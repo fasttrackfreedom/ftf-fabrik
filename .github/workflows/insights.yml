@@ -1,0 +1,30 @@
+name: Kennzahlen
+on:
+  schedule:
+    - cron: "30 16 * * *"   # 17:30 Berlin, vor dem Chef Agenten
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fabrik-git
+  cancel-in-progress: false
+jobs:
+  insights:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/insights.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - name: Commit
+        run: |
+          git config user.name "FTF Fabrik"
+          git config user.email "fabrik@users.noreply.github.com"
+          git add state/insights || true
+          git commit -m "Kennzahlen $(date -u +%F)" || exit 0
+          git pull --rebase -q
+          git push

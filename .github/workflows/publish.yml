@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       modus:
-        description: "leer = normal, pruefen = nur Token testen, jetzt = je Konto den ersten Beitrag sofort posten"
+        description: "leer = normal, pruefen = nur Token testen, jetzt = je Konto den ersten Beitrag sofort posten, highlights = Highlight Storys posten"
         required: false
         default: ""
 permissions:

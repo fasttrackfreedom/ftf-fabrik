@@ -71,6 +71,15 @@ def main():
     pub_path = os.path.join(ROOT, "state/published.json")
     done = json.load(open(pub_path)) if os.path.exists(pub_path) else {}
     now = datetime.datetime.now(datetime.timezone.utc)
+    if TOKEN and mode == "highlights":
+        base = os.environ.get("MEDIA_BASE_URL", "https://claudeweg.vercel.app")
+        order = {"de": ["START", "GRATIS", "BAUPLAN", "FAQ"], "en": ["START", "FREE", "BLUEPRINT", "FAQ"]}
+        for name, a in accounts.items():
+            for t in order[a["lang"]]:
+                it = {"kind": "story", "url": f"{base}/brand/hl/{a['lang']}_story_{t}.jpg"}
+                print("Highlight Story", name, t, publish(it, a["ig_user_id"]))
+                time.sleep(20)
+        return
     if TOKEN and mode == "pruefen":
         check(accounts)
         return

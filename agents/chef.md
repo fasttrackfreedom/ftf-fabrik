@@ -19,7 +19,7 @@ Ziel: Umsatz für die A.R FTF LTD mit dem KI Autopilot Bauplan (DE 27 €, EN 27
 - Analyse Agent: liest Insights und Verkäufe (Stripe)
 
 ## Täglicher Ablauf (geplante Aufgabe)
-1. Zahlen lesen: state/published.json, Instagram Insights, Stripe Verkäufe der letzten 7 Tage
+1. Zahlen lesen: state/insights/ (neueste Datei, täglich 17:30 Berlin durch Workflow "Kennzahlen"), state/published.json, Stripe Verkäufe der letzten 7 Tage (nur lesen)
 2. Muster erkennen: welche Zitate, Uhrzeiten, Formate laufen am besten
 3. Plan für übermorgen schreiben: content/plan/DATUM.json mit je Konto 6 Zitaten und 1 Tipp
 4. Zitatbank auffüllen, wenn weniger als 14 unbenutzte Zitate übrig sind
