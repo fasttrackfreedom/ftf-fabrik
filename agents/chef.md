@@ -36,3 +36,10 @@ Zitate 1 bis 3 werden Beiträge, 4 bis 6 Reels, Zitat 1 auch Story 1.
 - Bank: content/carousels_de.json und content/carousels_en.json, Format {"title","sub","slides":[[Überschrift, Text], ...]} mit 6 Inhaltsfolien.
 - Plan kann ein eigenes Karussell setzen: "carousel": {...} im Kontoeintrag.
 - Die Bank reicht für 3 Wochen. Rechtzeitig nachfüllen, nur echtes, nützliches Wissen zu KI, keine Fakes, keine erfundenen Zahlen.
+
+## Takt (ab 2026-11-29)
+GitHub Zeitpläne (cron) starten in diesem Repo nicht zuverlässig. Deshalb starten Pushes die Workflows:
+- trigger/publish: Veröffentlichen. Geplante Aufgaben "FTF Taktgeber" pushen zu allen Postzeiten (UTC 01:02, 07:32, 08:02, 12:02, 13:32, 14:02, 17:32, 18:02, 19:02, 19:32, 23:32).
+- trigger/insights: Kennzahlen (17:32 UTC).
+- trigger/produce: Produktion für morgen, pusht der Chef Agent am Ende seines Laufs.
+Neue Postzeiten in config/accounts.json brauchen passende Taktzeiten.
