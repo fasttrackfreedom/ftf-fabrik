@@ -1,7 +1,7 @@
 name: Content produzieren
 on:
   schedule:
-    - cron: "0 19 * * *"   # 20:00 Berlin (Winterzeit), produziert den nächsten Tag
+    - cron: "13 19 * * *"   # 20:13 Berlin (Winterzeit), produziert den naechsten Tag
   workflow_dispatch:
     inputs:
       date:
