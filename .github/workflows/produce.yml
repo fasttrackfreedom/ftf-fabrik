@@ -1,5 +1,8 @@
 name: Content produzieren
 on:
+  push:
+    branches: [main]
+    paths: ["trigger/produce"]
   schedule:
     - cron: "13 19 * * *"   # 20:13 Berlin (Winterzeit), produziert den naechsten Tag
   workflow_dispatch:

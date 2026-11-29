@@ -1,5 +1,8 @@
 name: Veröffentlichen
 on:
+  push:
+    branches: [main]
+    paths: ["trigger/publish"]
   schedule:
     - cron: "7,37 * * * *"
   workflow_dispatch:

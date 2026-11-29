@@ -1,5 +1,8 @@
 name: Kennzahlen
 on:
+  push:
+    branches: [main]
+    paths: ["trigger/insights"]
   schedule:
     - cron: "23 16 * * *"   # 17:23 Berlin, vor dem Chef Agenten
   workflow_dispatch:
