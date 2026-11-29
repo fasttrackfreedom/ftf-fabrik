@@ -1,0 +1,22 @@
+{"claudeweg": {
+  "quotes": [
+    "Du scrollst durch fremde Erfolge.|Bau lieber an deinem eigenen.",
+    "Eine Stunde am Abend|ist genug, um ein System zu starten.",
+    "Frag nicht, ob KI dich ersetzt.|Frag, was du mit ihr baust.",
+    "Ein guter Prompt spart Minuten.|Ein guter Prozess spart Jahre.",
+    "Du musst nicht schneller arbeiten.|Du musst weniger von Hand arbeiten.",
+    "Heute ein kleiner Baustein.|Morgen eine Maschine."
+  ],
+  "tip": "Prompt des Tages:|\"Zerlege meine Aufgabe [Aufgabe] in Schritte und sag mir, welche davon KI übernehmen kann.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+    "You scroll through other people's wins.|Build your own instead.",
+    "One hour every evening|is enough to start a system.",
+    "Don't ask if AI will replace you.|Ask what you'll build with it.",
+    "A good prompt saves minutes.|A good process saves years.",
+    "You don't need to work faster.|You need to work less by hand.",
+    "Today a small building block.|Tomorrow a machine."
+  ],
+  "tip": "Prompt of the day:|\"Break my task [task] into steps and tell me which ones AI can handle.\""
+ }}

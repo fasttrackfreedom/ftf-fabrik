@@ -200,6 +200,10 @@ def produce(date):
         os.makedirs(outdir, exist_ok=True)
         p = plan.get(acct, {})
         quotes = p.get("quotes") or next_quotes(acct, lang, 6)
+        if p.get("quotes"):  # Plan Zitate als benutzt merken, damit die Bank sie nicht wiederholt
+            with open(os.path.join(ROOT, f"state/used_{acct}.txt"), "a", encoding="utf-8") as f:
+                for q in p["quotes"]:
+                    f.write((q if isinstance(q, str) else "|".join(q)) + "\n")
         quotes = [q.split("|", 1) if isinstance(q, str) else q for q in quotes]
         # 3 Beiträge, Mo Mi Fr ist Beitrag 2 ein Karussell (zeitgleich mit Reel 2)
         for i in range(3):
