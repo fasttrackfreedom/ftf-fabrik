@@ -253,8 +253,12 @@ def produce(date):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1:
-        day = datetime.date.fromisoformat(sys.argv[1])
+    args = [a for a in sys.argv[1:] if a != "--force"]
+    if args:
+        day = datetime.date.fromisoformat(args[0])
     else:
         day = datetime.datetime.now(ZoneInfo("Europe/Berlin")).date() + datetime.timedelta(days=1)
+    if os.path.exists(os.path.join(ROOT, f"state/schedule/{day.isoformat()}.json")) and "--force" not in sys.argv:
+        print(f"{day} ist schon produziert, nichts zu tun (--force erzwingt)")
+        sys.exit(0)
     produce(day)
