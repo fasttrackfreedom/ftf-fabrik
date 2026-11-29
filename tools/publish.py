@@ -54,7 +54,13 @@ def publish(item, ig_id):
         c = call("POST", f"{ig_id}/media", {"video_url": item["url"], "caption": item["caption"],
                                             "media_type": "REELS", "share_to_feed": "true"})
     wait_ready(c["id"])
-    return call("POST", f"{ig_id}/media_publish", {"creation_id": c["id"]})["id"]
+    for attempt in range(3):  # Meta meldet direkt nach FINISHED manchmal "nicht gefunden"
+        try:
+            return call("POST", f"{ig_id}/media_publish", {"creation_id": c["id"]})["id"]
+        except RuntimeError as e:
+            if "2207006" not in str(e) or attempt == 2:
+                raise
+            time.sleep(15)
 
 
 def check(accounts):
@@ -71,11 +77,19 @@ def main():
     pub_path = os.path.join(ROOT, "state/published.json")
     done = json.load(open(pub_path)) if os.path.exists(pub_path) else {}
     now = datetime.datetime.now(datetime.timezone.utc)
-    if TOKEN and mode == "highlights":
+    if TOKEN and mode.startswith("highlights"):
+        # highlights  oder  highlights:konto:TITEL,TITEL
+        parts = mode.split(":")
+        only_acct = parts[1] if len(parts) > 1 else None
+        only_t = parts[2].split(",") if len(parts) > 2 else None
         base = os.environ.get("MEDIA_BASE_URL", "https://claudeweg.vercel.app")
         order = {"de": ["START", "GRATIS", "BAUPLAN", "FAQ"], "en": ["START", "FREE", "BLUEPRINT", "FAQ"]}
         for name, a in accounts.items():
+            if only_acct and name != only_acct:
+                continue
             for t in order[a["lang"]]:
+                if only_t and t not in only_t:
+                    continue
                 it = {"kind": "story", "url": f"{base}/brand/hl/{a['lang']}_story_{t}.jpg"}
                 print("Highlight Story", name, t, publish(it, a["ig_user_id"]))
                 time.sleep(20)
