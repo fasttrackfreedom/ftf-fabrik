@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       modus:
-        description: "leer = normal, pruefen = nur Token testen, jetzt = je Konto den ersten Beitrag sofort posten, highlights = Highlight Storys posten"
+        description: "leer = normal, pruefen = nur Token testen, jetzt = je Konto den ersten Beitrag sofort posten, highlights = Highlight Storys posten, yt_jetzt = ersten Short sofort hochladen"
         required: false
         default: ""
 permissions:
@@ -28,6 +28,9 @@ jobs:
       - run: python3 tools/publish.py
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           MODE: ${{ github.event.inputs.modus }}
       - name: Status speichern
         run: |

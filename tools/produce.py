@@ -230,6 +230,11 @@ def produce(date):
             reel.render(f"{light}|{bold}", handle, os.path.join(outdir, fn), 9, rng.randint(1, 10**6))
             schedule.append({"acct": acct, "kind": "reel", "url": f"{base_url}/m/{date}/{acct}/{fn}",
                              "caption": caption(lang, handle, light, bold, rng), "at": to_utc(date, cfg["times"]["reel"][i], cfg["tz"])})
+            if cfg.get("youtube"):
+                schedule.append({"acct": acct, "kind": "yt", "url": f"{base_url}/m/{date}/{acct}/{fn}",
+                                 "title": f"{light} {bold}"[:90] + " #shorts",
+                                 "caption": f"{light} {bold}\n\nDaily AI, systems and freedom.\nFree: 30 Days of Content in 1 Hour: https://{cfg['product_url']}/free/\nThe AI Autopilot Blueprint: https://{cfg['product_url']}\n\n#shorts #ai #chatgpt #claude #automation #passiveincome",
+                                 "at": to_utc(date, cfg["times"]["reel"][i], cfg["tz"])})
         # 3 Stories: Zitat, Tipp, Aufruf
         tips = load_lines(os.path.join(ROOT, f"content/tips_{lang}.txt"))
         tip = p.get("tip") or tips[date.toordinal() % len(tips)]

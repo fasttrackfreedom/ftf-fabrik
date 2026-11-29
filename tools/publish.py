@@ -5,6 +5,8 @@ Bereits veröffentlichte Einträge stehen in state/published.json.
 Ohne Token läuft das Skript im Testmodus und zeigt nur an, was fällig wäre.
 """
 import json, os, sys, time, glob, datetime, urllib.request, urllib.parse, urllib.error
+sys.path.insert(0, os.path.dirname(__file__))
+import youtube  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 API = "https://graph.facebook.com/v21.0"
@@ -101,11 +103,18 @@ def main():
     due = []
     for f in files:
         for it in json.load(open(f, encoding="utf-8")):
-            key = it["url"]
+            if it["kind"] == "yt" and not youtube.enabled():
+                continue
+            key = it["url"] + ("#yt" if it["kind"] == "yt" else "")
             st = done.get(key, {})
             if st.get("media_id") or st.get("tries", 0) >= MAX_TRIES:
                 continue
             at = datetime.datetime.fromisoformat(it["at"])
+            if mode == "yt_jetzt" and it["kind"] == "yt" and youtube.enabled() and not any(d["kind"] == "yt" for d in due):
+                due.append(it)
+                continue
+            if mode == "yt_jetzt":
+                continue
             if mode == "jetzt" and it["kind"] in ("post", "carousel") and not any(d["acct"] == it["acct"] for d in due):
                 due.append(it)
                 continue
@@ -119,10 +128,13 @@ def main():
             print(" ", it["acct"], it["kind"], it["at"], it["url"])
         return
     for it in due:
-        key = it["url"]
+        key = it["url"] + ("#yt" if it["kind"] == "yt" else "")
         st = done.setdefault(key, {"tries": 0})
         try:
-            st["media_id"] = publish(it, accounts[it["acct"]]["ig_user_id"])
+            if it["kind"] == "yt":
+                st["media_id"] = youtube.upload(it["url"], it["title"], it["caption"], ["ai", "chatgpt", "claude", "automation", "shorts"])
+            else:
+                st["media_id"] = publish(it, accounts[it["acct"]]["ig_user_id"])
             st["published_at"] = now.isoformat()
             print("veröffentlicht", it["acct"], it["kind"], st["media_id"])
         except Exception as e:  # noqa: BLE001
