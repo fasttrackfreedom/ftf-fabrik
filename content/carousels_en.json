@@ -1,0 +1,83 @@
+[
+ {"title": "7 prompts that save you 10 hours a week", "sub": "Save this before you forget it",
+  "slides": [
+   ["Emails in 2 minutes", "\"Here are 5 bullet points. Turn them into a friendly, clear email under 120 words.\" You bring the content, AI brings the form."],
+   ["Meetings at a glance", "\"Summarize these notes in 5 points: decisions, tasks, owners, deadlines, open questions.\""],
+   ["A week of content", "\"Give me 7 post ideas about [topic] for [audience]. For each: hook, key message, call to action.\""],
+   ["Sharper writing", "\"Read this as a skeptical customer. What is unclear, what is unnecessary, what is missing?\" Then: \"Rewrite it 30 percent shorter.\""],
+   ["Better decisions", "\"Compare option A and B in a table: cost, time, risk, leverage. Give a clear recommendation.\""],
+   ["Learning on turbo", "\"Explain [topic] in 5 levels, beginner to expert. Add one practice question after each level.\"\nAnd finally: \"Which task do I do by hand every week that you could take over?\" The most valuable prompt of all."]
+  ]},
+ {"title": "The prompt formula that changes everything", "sub": "Why your results feel average",
+  "slides": [
+   ["The problem", "Most people type one sentence and wonder why the answer is generic. The AI is not bad. It just knows nothing about you."],
+   ["1. Role", "Tell it who it is. \"You are a copywriter with 10 years of online marketing experience.\" The role sets tone and level."],
+   ["2. Context", "Who is the audience, what is the goal, what have you tried? Context is the difference between filler and a direct hit."],
+   ["3. Task", "One clear verb, one clear result. Not \"help me with marketing\" but \"write 5 subject lines for a sales email\"."],
+   ["4. Format", "List, table, 100 words, 3 versions. Define the format and you never have to rework the output."],
+   ["5. Example", "Show a sample you like. One example tells the AI more than ten adjectives.\nRole, context, task, format, example. Learn it once, get better results forever."]
+  ]},
+ {"title": "A digital product in one weekend", "sub": "With AI, no team, no budget",
+  "slides": [
+   ["Friday: find the problem", "What do people keep asking you? That is what they pay for. Write down 10 problems and pick the one you know best."],
+   ["Saturday morning: outline", "Let AI suggest 3 outlines. Pick the best one and cut everything that does not lead straight to the result."],
+   ["Saturday: content", "Chapter by chapter: you speak your experience, AI shapes it. Your knowledge, its speed."],
+   ["Sunday morning: design", "Simple layout, clean font, one strong cover. Done beats perfect."],
+   ["Sunday: sales page", "Problem, solution, contents, price, button. Create a payment link, delivery runs automatically."],
+   ["Monday: ship it", "A product nobody sees sells nothing. Talk about it every day. The weekend builds the product, consistency builds the revenue."]
+  ]},
+ {"title": "The 5 levels of AI automation", "sub": "Which level are you on?",
+  "slides": [
+   ["Level 1: Asking", "You use AI like a search engine. Useful, but you barely save time."],
+   ["Level 2: Delegating", "You hand off whole tasks: writing, summaries, ideas. This is where most people save their first hours each week."],
+   ["Level 3: Templates", "Your best prompts are saved as templates. Same quality, every time, in seconds."],
+   ["Level 4: Workflows", "Several steps run in a row without you: idea, text, image, scheduling. You only review."],
+   ["Level 5: Systems", "A system works daily, measures results and improves itself. You decide, the machine delivers."],
+   ["The jump", "Most people stay at level 1. The biggest lever sits between 2 and 4. Start with one single task you repeat every week."]
+  ]},
+ {"title": "30 days of content in 1 hour", "sub": "The exact process",
+  "slides": [
+   ["Minute 0 to 10: pillars", "Pick 3 topics you talk about. Anything that does not fit gets cut."],
+   ["Minute 10 to 20: ideas", "10 ideas per pillar from AI. Cut the weak ones, keep 30."],
+   ["Minute 20 to 35: hooks", "3 hooks per idea, 8 words max. The hook decides whether anyone stops scrolling."],
+   ["Minute 35 to 50: captions", "Short captions in your own voice. Give AI 3 old posts as a style reference."],
+   ["Minute 50 to 60: schedule", "Everything into the planner, set the times, done. From now on you post without thinking about it daily."],
+   ["The real trick", "It is not about speed. It is about making the decision once instead of thirty times."]
+  ]},
+ {"title": "5 mistakes that cost AI beginners time", "sub": "Almost everyone makes number 4",
+  "slides": [
+   ["1. Everything in one prompt", "Huge tasks in one sentence produce mush. Break it into steps and let AI handle them one by one."],
+   ["2. Taking the first answer", "The first version is a draft. Push back: shorter, more specific, with an example. Round three is usually the best."],
+   ["3. No context", "Without audience and goal, AI writes for nobody. Two sentences of context double the quality."],
+   ["4. Tool hopping", "A new tool every week, never a finished system. Mastering one tool beats knowing ten halfway."],
+   ["5. Saving nothing", "Great prompts get lost in chat history. Build a template library and grow it every week."],
+   ["The rule", "AI does not replace your thinking. It multiplies it. Clear thinking gets clear results."]
+  ]},
+ {"title": "How an AI theme page makes money", "sub": "The model behind this page",
+  "slides": [
+   ["1. Attention", "Quotes and reels bring reach. They cost nothing but consistency."],
+   ["2. Trust", "Carousels like this one show knowledge. People who learned something come back."],
+   ["3. Relationship", "Stories are where real contact happens: tips, behind the scenes, answers."],
+   ["4. Free entry", "A free pack solves a small problem instantly. That creates the first click."],
+   ["5. Product", "People who want more buy the main product. Digital, delivered instantly, no inventory."],
+   ["6. Automation", "Creating, posting and delivering run inside a system. The human only sets the direction. That is exactly how this page works."]
+  ]},
+ {"title": "From knowledge to product in 6 steps", "sub": "You know more than you think",
+  "slides": [
+   ["1. Inventory", "List everything you can do, learned or solved. Including what feels obvious to you."],
+   ["2. Check demand", "What do people ask in comments, forums, groups? That is where the money is."],
+   ["3. Promise one result", "Not \"everything about Excel\" but \"your budget sheet in 30 minutes\". Specific sells."],
+   ["4. The shortest path", "Only the steps that lead to the result. Less content, more action."],
+   ["5. Pick a format", "Guide, templates, checklist, video course. A good guide is enough to start."],
+   ["6. Test it", "Offer it before it is perfect. Your first buyers show you what to improve."]
+  ]},
+ {"title": "Your first AI morning routine", "sub": "15 minutes that organize your day",
+  "slides": [
+   ["Minute 1 to 3: brain dump", "Dictate everything on your mind. Unsorted. AI does the sorting."],
+   ["Minute 3 to 6: priorities", "\"Rank this by impact and urgency. Which 3 things move the needle most today?\""],
+   ["Minute 6 to 9: hand off", "\"Which of these tasks can you fully or partly take over?\" Get those done right away."],
+   ["Minute 9 to 12: learn", "One topic that moves you forward, explained in 5 sentences. A small step every day."],
+   ["Minute 12 to 15: plan", "\"Turn this into a schedule with breaks.\" Done. You start with clarity instead of chaos."],
+   ["Why it works", "AI does not make you productive. The daily habit does. AI just makes it easier."]
+  ]}
+]

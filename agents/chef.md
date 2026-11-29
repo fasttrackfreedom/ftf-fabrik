@@ -30,3 +30,9 @@ Ziel: Umsatz für die A.R FTF LTD mit dem KI Autopilot Bauplan (DE 27 €, EN 27
 {"claudeweg": {"quotes": ["leicht|fett", ... 6 Stück], "tip": "Titel:|Text"},
  "theaifreeway": {"quotes": [...6], "tip": "Title:|Text"}}
 Zitate 1 bis 3 werden Beiträge, 4 bis 6 Reels, Zitat 1 auch Story 1.
+
+## Karussells (ab 2026-11-29)
+- Mo, Mi, Fr ist Beitrag 2 ein Karussell (8 Folien), zeitgleich mit Reel 2. Reels und Beiträge laufen immer zur selben Uhrzeit.
+- Bank: content/carousels_de.json und content/carousels_en.json, Format {"title","sub","slides":[[Überschrift, Text], ...]} mit 6 Inhaltsfolien.
+- Plan kann ein eigenes Karussell setzen: "carousel": {...} im Kontoeintrag.
+- Die Bank reicht für 3 Wochen. Rechtzeitig nachfüllen, nur echtes, nützliches Wissen zu KI, keine Fakes, keine erfundenen Zahlen.

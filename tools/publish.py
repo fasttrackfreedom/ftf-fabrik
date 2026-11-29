@@ -40,6 +40,14 @@ def wait_ready(cid, tries=30):
 def publish(item, ig_id):
     if item["kind"] == "post":
         c = call("POST", f"{ig_id}/media", {"image_url": item["url"], "caption": item["caption"]})
+    elif item["kind"] == "carousel":
+        kids = []
+        for u in item["urls"]:
+            k = call("POST", f"{ig_id}/media", {"image_url": u, "is_carousel_item": "true"})
+            wait_ready(k["id"])
+            kids.append(k["id"])
+        c = call("POST", f"{ig_id}/media", {"media_type": "CAROUSEL", "children": ",".join(kids),
+                                            "caption": item["caption"]})
     elif item["kind"] == "story":
         c = call("POST", f"{ig_id}/media", {"image_url": item["url"], "media_type": "STORIES"})
     else:
@@ -75,7 +83,7 @@ def main():
             if st.get("media_id") or st.get("tries", 0) >= MAX_TRIES:
                 continue
             at = datetime.datetime.fromisoformat(it["at"])
-            if mode == "jetzt" and it["kind"] == "post" and not any(d["acct"] == it["acct"] for d in due):
+            if mode == "jetzt" and it["kind"] in ("post", "carousel") and not any(d["acct"] == it["acct"] for d in due):
                 due.append(it)
                 continue
             if mode == "jetzt":
