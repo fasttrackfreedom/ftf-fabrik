@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+    inputs:
+      modus:
+        description: "leer = normal, pruefen = nur Token testen, jetzt = je Konto den ersten Beitrag sofort posten"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -20,6 +25,7 @@ jobs:
       - run: python3 tools/publish.py
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          MODE: ${{ github.event.inputs.modus }}
       - name: Status speichern
         run: |
           git config user.name "FTF Fabrik"

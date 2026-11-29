@@ -49,11 +49,23 @@ def publish(item, ig_id):
     return call("POST", f"{ig_id}/media_publish", {"creation_id": c["id"]})["id"]
 
 
+def check(accounts):
+    for name, a in accounts.items():
+        ig = a["ig_user_id"]
+        info = call("GET", ig, {"fields": "username,followers_count,media_count"})
+        lim = call("GET", f"{ig}/content_publishing_limit", {"fields": "quota_usage,config"})
+        print("OK", name, json.dumps(info), json.dumps(lim))
+
+
 def main():
+    mode = os.environ.get("MODE", "")
     accounts = json.load(open(os.path.join(ROOT, "config/accounts.json")))
     pub_path = os.path.join(ROOT, "state/published.json")
     done = json.load(open(pub_path)) if os.path.exists(pub_path) else {}
     now = datetime.datetime.now(datetime.timezone.utc)
+    if TOKEN and mode == "pruefen":
+        check(accounts)
+        return
     files = sorted(glob.glob(os.path.join(ROOT, "state/schedule/*.json")))[-3:]
     due = []
     for f in files:
@@ -63,6 +75,11 @@ def main():
             if st.get("media_id") or st.get("tries", 0) >= MAX_TRIES:
                 continue
             at = datetime.datetime.fromisoformat(it["at"])
+            if mode == "jetzt" and it["kind"] == "post" and not any(d["acct"] == it["acct"] for d in due):
+                due.append(it)
+                continue
+            if mode == "jetzt":
+                continue
             if at <= now and (now - at).total_seconds() < 6 * 3600:
                 due.append(it)
     if not TOKEN:
