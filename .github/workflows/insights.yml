@@ -1,7 +1,7 @@
 name: Kennzahlen
 on:
   schedule:
-    - cron: "30 16 * * *"   # 17:30 Berlin, vor dem Chef Agenten
+    - cron: "23 16 * * *"   # 17:23 Berlin, vor dem Chef Agenten
   workflow_dispatch:
 permissions:
   contents: write
