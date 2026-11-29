@@ -1,0 +1,89 @@
+"""Veröffentlicht fällige Einträge aus state/schedule über die Instagram Graph API.
+
+Braucht das GitHub Secret IG_TOKEN (Systemnutzer Token der Meta App "FTF Fabrik").
+Bereits veröffentlichte Einträge stehen in state/published.json.
+Ohne Token läuft das Skript im Testmodus und zeigt nur an, was fällig wäre.
+"""
+import json, os, sys, time, glob, datetime, urllib.request, urllib.parse, urllib.error
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+API = "https://graph.facebook.com/v21.0"
+TOKEN = os.environ.get("IG_TOKEN", "")
+MAX_TRIES = 3
+
+
+def call(method, path, params):
+    params = dict(params, access_token=TOKEN)
+    data = urllib.parse.urlencode(params).encode()
+    if method == "GET":
+        req = urllib.request.Request(f"{API}/{path}?{data.decode()}")
+    else:
+        req = urllib.request.Request(f"{API}/{path}", data=data, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(e.read().decode()[:500])
+
+
+def wait_ready(cid, tries=30):
+    for _ in range(tries):
+        st = call("GET", cid, {"fields": "status_code"}).get("status_code")
+        if st == "FINISHED":
+            return
+        if st == "ERROR":
+            raise RuntimeError(f"Container {cid} ERROR")
+        time.sleep(10)
+    raise RuntimeError(f"Container {cid} nicht fertig")
+
+
+def publish(item, ig_id):
+    if item["kind"] == "post":
+        c = call("POST", f"{ig_id}/media", {"image_url": item["url"], "caption": item["caption"]})
+    elif item["kind"] == "story":
+        c = call("POST", f"{ig_id}/media", {"image_url": item["url"], "media_type": "STORIES"})
+    else:
+        c = call("POST", f"{ig_id}/media", {"video_url": item["url"], "caption": item["caption"],
+                                            "media_type": "REELS", "share_to_feed": "true"})
+    wait_ready(c["id"])
+    return call("POST", f"{ig_id}/media_publish", {"creation_id": c["id"]})["id"]
+
+
+def main():
+    accounts = json.load(open(os.path.join(ROOT, "config/accounts.json")))
+    pub_path = os.path.join(ROOT, "state/published.json")
+    done = json.load(open(pub_path)) if os.path.exists(pub_path) else {}
+    now = datetime.datetime.now(datetime.timezone.utc)
+    files = sorted(glob.glob(os.path.join(ROOT, "state/schedule/*.json")))[-3:]
+    due = []
+    for f in files:
+        for it in json.load(open(f, encoding="utf-8")):
+            key = it["url"]
+            st = done.get(key, {})
+            if st.get("media_id") or st.get("tries", 0) >= MAX_TRIES:
+                continue
+            at = datetime.datetime.fromisoformat(it["at"])
+            if at <= now and (now - at).total_seconds() < 6 * 3600:
+                due.append(it)
+    if not TOKEN:
+        print(f"Testmodus, kein IG_TOKEN. Fällig: {len(due)}")
+        for it in due:
+            print(" ", it["acct"], it["kind"], it["at"], it["url"])
+        return
+    for it in due:
+        key = it["url"]
+        st = done.setdefault(key, {"tries": 0})
+        try:
+            st["media_id"] = publish(it, accounts[it["acct"]]["ig_user_id"])
+            st["published_at"] = now.isoformat()
+            print("veröffentlicht", it["acct"], it["kind"], st["media_id"])
+        except Exception as e:  # noqa: BLE001
+            st["tries"] = st.get("tries", 0) + 1
+            st["error"] = str(e)[:300]
+            print("Fehler", it["acct"], it["kind"], st["error"], file=sys.stderr)
+        with open(pub_path, "w") as f:
+            json.dump(done, f, indent=1)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,1 +1,8 @@
-{ "outputDirectory": "site", "cleanUrls": true, "trailingSlash": true }
+{
+  "outputDirectory": "site",
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/", "has": [{ "type": "host", "value": "theaifreeway.vercel.app" }], "destination": "/en/", "permanent": false }
+  ]
+}

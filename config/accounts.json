@@ -1,0 +1,18 @@
+{
+  "claudeweg": {
+    "lang": "de",
+    "handle": "@claudeweg",
+    "ig_user_id": "17841470620113460",
+    "tz": "Europe/Berlin",
+    "times": {"story": ["08:30", "14:30", "20:00"], "post": ["09:00", "13:00", "18:30"], "reel": ["11:00", "17:00", "21:00"]},
+    "product_url": "claudeweg.vercel.app"
+  },
+  "theaifreeway": {
+    "lang": "en",
+    "handle": "@the.ai.freeway",
+    "ig_user_id": "17841480402443410",
+    "tz": "America/New_York",
+    "times": {"story": ["08:30", "14:30", "20:00"], "post": ["09:00", "13:00", "18:30"], "reel": ["11:00", "17:00", "21:00"]},
+    "product_url": "theaifreeway.vercel.app"
+  }
+}
