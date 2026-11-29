@@ -1,0 +1,59 @@
+{
+ "generated": "2026-11-29T17:45:54.490579+00:00",
+ "accounts": {
+  "claudeweg": {
+   "info": {
+    "id": "17841470620113460",
+    "followers_count": 1,
+    "media_count": 1,
+    "username": "claudeweg"
+   },
+   "media": [
+    {
+     "id": "18290684422290843",
+     "caption": "Während du scrollst, arbeitet die KI von jemand anderem.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nDen",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgVNtIvEdMx/",
+     "timestamp": "2026-11-29T16:03:12+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 1,
+      "total_interactions": 1
+     }
+    }
+   ]
+  },
+  "theaifreeway": {
+   "info": {
+    "id": "17841480402443410",
+    "followers_count": 1,
+    "media_count": 1,
+    "username": "the.ai.freeway"
+   },
+   "media": [
+    {
+     "id": "18096201872199008",
+     "caption": "While you scroll, someone else's AI is working.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The A",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgVNucdkb9s/",
+     "timestamp": "2026-11-29T16:03:40+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 2,
+      "total_interactions": 1
+     }
+    }
+   ]
+  }
+ }
+}
