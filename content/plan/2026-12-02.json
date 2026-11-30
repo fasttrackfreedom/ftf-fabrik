@@ -1,0 +1,22 @@
+{"claudeweg": {
+  "quotes": [
+    "Fleiß skaliert nicht.|Systeme schon.",
+    "Du verkaufst Stunden.|Verkauf lieber Ergebnisse.",
+    "Jede Aufgabe, die du zweimal machst,|ist ein Kandidat für KI.",
+    "Ein Gehalt hat eine Obergrenze.|Ein System nicht.",
+    "Du tauschst Lebenszeit gegen Geld.|KI kann diesen Tausch beenden.",
+    "Nicht mehr arbeiten.|Anders bauen."
+  ],
+  "tip": "Prompt des Tages:|\"Ich mache jede Woche diese Aufgaben: [Liste]. Welche drei kosten mich am meisten Zeit und wie automatisiere ich sie mit KI?\""
+ },
+ "theaifreeway": {
+  "quotes": [
+    "Hard work doesn't scale.|Systems do.",
+    "You sell hours.|Sell results instead.",
+    "Every task you do twice|is a job for AI.",
+    "A salary has a ceiling.|A system doesn't.",
+    "You trade your life for money.|AI can end that trade.",
+    "Don't work more.|Build differently."
+  ],
+  "tip": "Prompt of the day:|\"Here are my weekly tasks: [list]. Which three cost me the most time, and how can I automate them with AI?\""
+ }}
