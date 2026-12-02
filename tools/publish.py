@@ -60,7 +60,7 @@ def publish(item, ig_id):
         try:
             return call("POST", f"{ig_id}/media_publish", {"creation_id": c["id"]})["id"]
         except RuntimeError as e:
-            if "2207006" not in str(e) or attempt == 2:
+            if not any(c in str(e) for c in ("2207006", "2207027")) or attempt == 2:
                 raise
             time.sleep(15)
 
@@ -136,6 +136,7 @@ def main():
             else:
                 st["media_id"] = publish(it, accounts[it["acct"]]["ig_user_id"])
             st["published_at"] = now.isoformat()
+            st.pop("error", None)
             print("veröffentlicht", it["acct"], it["kind"], st["media_id"])
         except Exception as e:  # noqa: BLE001
             st["tries"] = st.get("tries", 0) + 1

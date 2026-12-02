@@ -1,0 +1,22 @@
+{"claudeweg": {
+  "quotes": [
+    "Du musst nicht mehr leisten.|Du musst weniger wiederholen.",
+    "Jede Aufgabe, die du zweimal machst,|verdient ein System.",
+    "Ein Prompt ist ein Werkzeug.|Ein Ablauf ist eine Maschine.",
+    "Wer nur fleißig ist,|bleibt austauschbar.",
+    "Arbeite nicht härter am Problem.|Baue einmal die Lösung.",
+    "Dein Kalender zeigt deine Arbeit.|Deine Systeme zeigen deine Zukunft."
+  ],
+  "tip": "Prompt des Tages:|\"Ich beschreibe dir meinen Arbeitstag: [Ablauf]. Nenne mir die 3 Aufgaben, die sich am leichtesten mit KI automatisieren lassen, und den ersten Schritt für jede.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+    "You don't need to do more.|You need to repeat less.",
+    "Every task you do twice|deserves a system.",
+    "A prompt is a tool.|A workflow is a machine.",
+    "Being busy|keeps you replaceable.",
+    "Don't work harder on the problem.|Build the solution once.",
+    "Your calendar shows your work.|Your systems show your future."
+  ],
+  "tip": "Prompt of the day:|\"Here is my workday: [routine]. Name the 3 tasks that are easiest to automate with AI and the first step for each.\""
+ }}
