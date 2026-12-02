@@ -213,5 +213,14 @@
   "tries": 0,
   "media_id": "18100005767688937",
   "published_at": "2026-12-02T12:03:32.610645+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-02/claudeweg/story2.jpg": {
+  "tries": 0,
+  "media_id": "18141944509634260",
+  "published_at": "2026-12-02T13:33:34.772352+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-02/theaifreeway/story1.jpg": {
+  "tries": 1,
+  "error": "{\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien k\u00f6nnen noch nicht ver\u00f6ffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht ver\u00f6ffentlicht werden\",\"fbtrace_id\":\"A"
  }
 }
