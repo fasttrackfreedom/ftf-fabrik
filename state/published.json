@@ -221,6 +221,18 @@
  },
  "https://claudeweg.vercel.app/m/2026-12-02/theaifreeway/story1.jpg": {
   "tries": 1,
-  "error": "{\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien k\u00f6nnen noch nicht ver\u00f6ffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht ver\u00f6ffentlicht werden\",\"fbtrace_id\":\"A"
+  "error": "{\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien k\u00f6nnen noch nicht ver\u00f6ffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht ver\u00f6ffentlicht werden\",\"fbtrace_id\":\"A",
+  "media_id": "18578618188079986",
+  "published_at": "2026-12-02T14:03:53.526818+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-02/theaifreeway/post1.jpg": {
+  "tries": 0,
+  "media_id": "18377987449208948",
+  "published_at": "2026-12-02T14:03:53.526818+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-02/theaifreeway/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18108887852365689",
+  "published_at": "2026-12-02T14:03:53.526818+00:00"
  }
 }
