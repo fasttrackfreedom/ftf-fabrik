@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-03T17:34:33.424730+00:00",
+ "generated": "2026-12-03T18:17:40.782026+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
     "id": "17841470620113460",
     "followers_count": 2,
-    "media_count": 37,
+    "media_count": 38,
     "username": "claudeweg"
    },
    "media": [
@@ -56,7 +56,7 @@
       "reach": 10,
       "saved": 0,
       "shares": 0,
-      "views": 11,
+      "views": 12,
       "total_interactions": 1
      }
     },
@@ -440,10 +440,44 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 1,
-    "media_count": 21,
+    "media_count": 23,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18121585159974098",
+     "caption": "You can't multiply hours. You can multiply systems.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet T",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgfvIkeozsx/",
+     "timestamp": "2026-12-03T18:08:08+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18354777904280634",
+     "caption": "If you do everything yourself, you'll never be free.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgfvGBGG7W-/",
+     "timestamp": "2026-12-03T18:07:31+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18025139405728436",
      "caption": "Work you build once can run a thousand times for you.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet",
@@ -454,10 +488,10 @@
      "permalink": "https://www.instagram.com/reel/DgfTQBGhq05/",
      "timestamp": "2026-12-03T14:04:20+0000",
      "insights": {
-      "reach": 48,
+      "reach": 55,
       "saved": 0,
       "shares": 1,
-      "views": 57,
+      "views": 64,
       "total_interactions": 3
      }
     },
@@ -522,10 +556,10 @@
      "permalink": "https://www.instagram.com/reel/DgdKGGEBXHu/",
      "timestamp": "2026-12-02T18:05:59+0000",
      "insights": {
-      "reach": 22,
+      "reach": 23,
       "saved": 0,
       "shares": 0,
-      "views": 22,
+      "views": 23,
       "total_interactions": 0
      }
     },
