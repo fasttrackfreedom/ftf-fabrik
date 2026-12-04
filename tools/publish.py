@@ -39,7 +39,25 @@ def wait_ready(cid, tries=30):
     raise RuntimeError(f"Container {cid} nicht fertig")
 
 
+def already_live(item, ig_id):
+    """Meta meldet bei 2207051 einen Fehler, obwohl der Beitrag online ist.
+    Vor jedem Feed Versuch prüfen, ob derselbe Text in den letzten 24 h schon live ist."""
+    cap = (item.get("caption") or "").strip()
+    if item["kind"] == "story" or not cap:
+        return None
+    since = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=24)
+    for m in call("GET", f"{ig_id}/media", {"fields": "id,caption,timestamp", "limit": "25"}).get("data", []):
+        ts = datetime.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        if ts >= since and (m.get("caption") or "").strip() == cap:
+            return m["id"]
+    return None
+
+
 def publish(item, ig_id):
+    live = already_live(item, ig_id)
+    if live:
+        print("schon online, kein zweiter Versuch", item["acct"], item["kind"], live)
+        return live
     if item["kind"] == "post":
         c = call("POST", f"{ig_id}/media", {"image_url": item["url"], "caption": item["caption"]})
     elif item["kind"] == "carousel":
@@ -141,6 +159,17 @@ def main():
         except Exception as e:  # noqa: BLE001
             st["tries"] = st.get("tries", 0) + 1
             st["error"] = str(e)[:300]
+            if "2207051" in str(e):  # Sperre durch Meta: nicht wiederholen, sonst Doppelposts
+                try:
+                    live = already_live(it, accounts[it["acct"]]["ig_user_id"])
+                except Exception:  # noqa: BLE001
+                    live = None
+                if live:
+                    st["media_id"] = live
+                    st["published_at"] = now.isoformat()
+                    st.pop("error", None)
+                else:
+                    st["tries"] = MAX_TRIES
             print("Fehler", it["acct"], it["kind"], st["error"], file=sys.stderr)
         with open(pub_path, "w") as f:
             json.dump(done, f, indent=1)
