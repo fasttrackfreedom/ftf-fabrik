@@ -384,5 +384,14 @@
   "tries": 0,
   "media_id": "17887333860527731",
   "published_at": "2026-12-04T08:03:00.876399+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-04/claudeweg/car/s01.jpg": {
+  "tries": 1,
+  "error": "{\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Wir schr\u00e4nken bestimmte Handlungen ein, um unsere Community zu sch\u00fctzen. Sag uns, wenn wir deiner Meinung nach einen Fehler gemacht haben.\",\"error_u"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-04/claudeweg/reel2.mp4": {
+  "tries": 0,
+  "media_id": "18122256439992179",
+  "published_at": "2026-12-04T12:02:58.964952+00:00"
  }
 }
