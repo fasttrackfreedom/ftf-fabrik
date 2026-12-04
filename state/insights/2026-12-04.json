@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:34:01.488393+00:00",
+ "generated": "2026-12-04T23:19:42.807074+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -19,10 +19,10 @@
      "permalink": "https://www.instagram.com/reel/DgiP_69hGoR/",
      "timestamp": "2026-12-04T17:33:43+0000",
      "insights": {
-      "reach": 0,
+      "reach": 5,
       "saved": 0,
       "shares": 0,
-      "views": 0,
+      "views": 6,
       "total_interactions": 0
      }
     },
@@ -87,10 +87,10 @@
      "permalink": "https://www.instagram.com/reel/DghqgGbsiyc/",
      "timestamp": "2026-12-04T12:06:08+0000",
      "insights": {
-      "reach": 0,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
-      "views": 0,
+      "views": 1,
       "total_interactions": 0
      }
     },
@@ -121,10 +121,10 @@
      "permalink": "https://www.instagram.com/reel/DghO1bTKtYO/",
      "timestamp": "2026-12-04T08:04:26+0000",
      "insights": {
-      "reach": 18,
+      "reach": 22,
       "saved": 0,
       "shares": 0,
-      "views": 18,
+      "views": 24,
       "total_interactions": 0
      }
     },
@@ -576,10 +576,44 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 1,
-    "media_count": 27,
+    "media_count": 29,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18003271521025139",
+     "caption": "Don't work harder on the problem. Build the solution once.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom",
+     "comments_count": 0,
+     "like_count": 6,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgiTtBxT2Wp/",
+     "timestamp": "2026-12-04T18:06:11+0000",
+     "insights": {
+      "reach": 107,
+      "saved": 0,
+      "shares": 0,
+      "views": 125,
+      "total_interactions": 6
+     }
+    },
+    {
+     "id": "18192408022415773",
+     "caption": "A digital product in one weekend\n\nSave this carousel so you can find it again.\n\nFollow @the.ai.freeway for your daily do",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DgiTrjzjuhy/",
+     "timestamp": "2026-12-04T18:05:31+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18136037647893206",
      "caption": "Being busy keeps you replaceable.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The AI Autopilot Bl",
@@ -590,10 +624,10 @@
      "permalink": "https://www.instagram.com/reel/Dgh4DhVp_aI/",
      "timestamp": "2026-12-04T14:04:25+0000",
      "insights": {
-      "reach": 98,
+      "reach": 99,
       "saved": 0,
       "shares": 0,
-      "views": 120,
+      "views": 121,
       "total_interactions": 4
      }
     },
