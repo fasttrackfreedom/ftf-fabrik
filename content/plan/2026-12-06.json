@@ -1,0 +1,22 @@
+{"claudeweg": {
+  "quotes": [
+    "Sonntag ist kein Ruhetag für Ideen.|Nur für Handarbeit.",
+    "Du musst nicht alles können.|Du musst wissen, was KI übernimmt.",
+    "Erst verstehen, was du wiederholst.|Dann aufhören, es selbst zu tun.",
+    "Freiheit fängt klein an.|Mit einer Aufgabe, die du abgibst.",
+    "Beschäftigt sein ist kein Plan.|Ein System ist einer.",
+    "Zeit lässt sich nicht sparen.|Nur zurückholen."
+  ],
+  "tip": "Prompt des Tages:|\"Ich gebe dir meine To do Liste dieser Woche: [Liste]. Sortiere sie in drei Gruppen: nur ich, mit KI schneller, komplett an KI abgeben. Begründe jede Einordnung in einem Satz.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+    "Sunday isn't a day off for ideas.|Only for manual work.",
+    "You don't need to know everything.|You need to know what AI takes over.",
+    "First see what you repeat.|Then stop doing it yourself.",
+    "Freedom starts small.|With one task you hand off.",
+    "Being busy isn't a plan.|A system is.",
+    "You can't save time.|You can only take it back."
+  ],
+  "tip": "Prompt of the day:|\"Here is my to do list for this week: [list]. Sort it into three groups: only me, faster with AI, fully hand off to AI. Explain each choice in one sentence.\""
+ }}
