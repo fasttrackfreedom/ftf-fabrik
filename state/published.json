@@ -413,5 +413,14 @@
   "tries": 0,
   "media_id": "18136037647893206",
   "published_at": "2026-12-04T14:03:04.726261+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-04/claudeweg/post3.jpg": {
+  "tries": 1,
+  "error": "{\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Wir schr\u00e4nken bestimmte Handlungen ein, um unsere Community zu sch\u00fctzen. Sag uns, wenn wir deiner Meinung nach einen Fehler gemacht haben.\",\"error_u"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-04/claudeweg/reel3.mp4": {
+  "tries": 0,
+  "media_id": "18033897428870982",
+  "published_at": "2026-12-04T17:32:51.467588+00:00"
  }
 }
