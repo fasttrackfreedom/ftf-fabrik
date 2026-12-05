@@ -170,7 +170,10 @@ def main():
                     st.pop("error", None)
                 else:
                     st["tries"] = MAX_TRIES
-            print("Fehler", it["acct"], it["kind"], st["error"], file=sys.stderr)
+            if st.get("media_id"):
+                print("trotz Fehler 2207051 online", it["acct"], it["kind"], st["media_id"])
+            else:
+                print("Fehler", it["acct"], it["kind"], st.get("error", ""), file=sys.stderr)
         with open(pub_path, "w") as f:
             json.dump(done, f, indent=1)
 

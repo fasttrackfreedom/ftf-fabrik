@@ -1,0 +1,22 @@
+{"claudeweg": {
+  "quotes": [
+    "Montag entscheidet nicht deine Woche.|Dein System tut es.",
+    "Stunden kannst du nicht vermehren.|Abläufe schon.",
+    "Niemand schenkt dir Freiheit.|Du baust sie dir.",
+    "Mehr arbeiten ist keine Strategie.|Klüger bauen ist eine.",
+    "Jede Aufgabe, die du zweimal machst,|ist eine Aufgabe für die KI.",
+    "Du willst nicht weniger Arbeit.|Du willst mehr Leben."
+  ],
+  "tip": "Prompt des Tages:|\"Hier sind meine E Mails von heute: [Text]. Schreib mir für jede eine kurze Antwort in meinem Ton und markiere die, die ich wirklich selbst lesen muss.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+    "Monday doesn't decide your week.|Your system does.",
+    "You can't add hours.|You can add systems.",
+    "Nobody hands you freedom.|You build it.",
+    "Working more isn't a strategy.|Building smarter is.",
+    "Every task you do twice|is a task for AI.",
+    "You don't want less work.|You want more life."
+  ],
+  "tip": "Prompt of the day:|\"Here are today's emails: [text]. Draft a short reply to each in my tone and flag the ones I really need to read myself.\""
+ }}
