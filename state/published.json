@@ -476,5 +476,25 @@
   "tries": 0,
   "media_id": "18204684835384310",
   "published_at": "2026-12-05T09:44:17.476654+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-05/claudeweg/post2.jpg": {
+  "tries": 0,
+  "media_id": "18085749974345217",
+  "published_at": "2026-12-05T13:32:58.259023+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-05/claudeweg/reel2.mp4": {
+  "tries": 0,
+  "media_id": "17977698078179303",
+  "published_at": "2026-12-05T13:32:58.259023+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-05/claudeweg/story2.jpg": {
+  "tries": 0,
+  "media_id": "18119492492026938",
+  "published_at": "2026-12-05T13:32:58.259023+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-05/theaifreeway/story1.jpg": {
+  "tries": 0,
+  "media_id": "18096171737295736",
+  "published_at": "2026-12-05T13:32:58.259023+00:00"
  }
 }
