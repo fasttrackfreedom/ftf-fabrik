@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-05T17:33:18.413604+00:00",
+ "generated": "2026-12-05T22:43:18.647097+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
     "id": "17841470620113460",
     "followers_count": 2,
-    "media_count": 52,
+    "media_count": 53,
     "username": "claudeweg"
    },
    "media": [
+    {
+     "id": "18021295916966869",
+     "caption": "Weniger von Hand. Mehr vom Leben.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nDen KI Autopilot Bauplan f",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dgk4VLAt47g/",
+     "timestamp": "2026-12-05T18:04:38+0000",
+     "insights": {
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "views": 2,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18138636214666502",
      "caption": "Frag nicht, was die KI kann. Frag, was du nie wieder tun willst.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freih",
@@ -36,10 +53,10 @@
      "permalink": "https://www.instagram.com/reel/DgkZTKGTaEB/",
      "timestamp": "2026-12-05T13:33:23+0000",
      "insights": {
-      "reach": 30,
+      "reach": 61,
       "saved": 0,
       "shares": 0,
-      "views": 34,
+      "views": 80,
       "total_interactions": 1
      }
     },
@@ -70,10 +87,10 @@
      "permalink": "https://www.instagram.com/reel/Dgj_N8ehpSl/",
      "timestamp": "2026-12-05T09:45:34+0000",
      "insights": {
-      "reach": 4,
+      "reach": 12,
       "saved": 0,
       "shares": 0,
-      "views": 6,
+      "views": 15,
       "total_interactions": 1
      }
     },
@@ -661,10 +678,44 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 1,
-    "media_count": 33,
+    "media_count": 35,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18117193859268671",
+     "caption": "You don't need a second job. You need a workflow that works for you.\n\nFollow @the.ai.freeway for your daily dose of AI a",
+     "comments_count": 0,
+     "like_count": 4,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dgk4ipGJtGM/",
+     "timestamp": "2026-12-05T18:06:36+0000",
+     "insights": {
+      "reach": 103,
+      "saved": 0,
+      "shares": 0,
+      "views": 119,
+      "total_interactions": 4
+     }
+    },
+    {
+     "id": "18582787618078039",
+     "caption": "Motivation lasts a day. A system lasts years.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The AI ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dgk4ZliGmOk/",
+     "timestamp": "2026-12-05T18:05:04+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18224456128349628",
      "caption": "Build it right once. Beats doing it fast a thousand times.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom",
@@ -709,11 +760,11 @@
      "permalink": "https://www.instagram.com/reel/Dgi5NH7B_wm/",
      "timestamp": "2026-12-04T23:33:54+0000",
      "insights": {
-      "reach": 49,
-      "saved": 0,
+      "reach": 68,
+      "saved": 2,
       "shares": 1,
-      "views": 59,
-      "total_interactions": 3
+      "views": 81,
+      "total_interactions": 5
      }
     },
     {
