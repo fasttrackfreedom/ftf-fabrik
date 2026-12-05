@@ -506,5 +506,25 @@
   "tries": 0,
   "media_id": "18224456128349628",
   "published_at": "2026-12-05T14:03:02.616290+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-05/claudeweg/post3.jpg": {
+  "tries": 0,
+  "media_id": "18138636214666502",
+  "published_at": "2026-12-05T18:03:08.378758+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-05/claudeweg/reel3.mp4": {
+  "tries": 0,
+  "media_id": "18021295916966869",
+  "published_at": "2026-12-05T18:03:08.378758+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-05/theaifreeway/post2.jpg": {
+  "tries": 0,
+  "media_id": "18582787618078039",
+  "published_at": "2026-12-05T18:03:08.378758+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-05/theaifreeway/reel2.mp4": {
+  "tries": 0,
+  "media_id": "18117193859268671",
+  "published_at": "2026-12-05T18:03:08.378758+00:00"
  }
 }
