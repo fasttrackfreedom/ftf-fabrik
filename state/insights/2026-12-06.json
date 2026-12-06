@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:33:57.639133+00:00",
+ "generated": "2026-12-06T22:48:53.586397+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -19,10 +19,10 @@
      "permalink": "https://www.instagram.com/reel/DgnZkwUoDUe/",
      "timestamp": "2026-12-06T17:33:40+0000",
      "insights": {
-      "reach": 0,
+      "reach": 9,
       "saved": 0,
       "shares": 0,
-      "views": 0,
+      "views": 11,
       "total_interactions": 0
      }
     },
@@ -53,10 +53,10 @@
      "permalink": "https://www.instagram.com/reel/Dgmz0cmsdWE/",
      "timestamp": "2026-12-06T12:03:38+0000",
      "insights": {
-      "reach": 2,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
-      "views": 3,
+      "views": 6,
       "total_interactions": 0
      }
     },
@@ -87,10 +87,10 @@
      "permalink": "https://www.instagram.com/reel/DgmYXcYKrMG/",
      "timestamp": "2026-12-06T08:03:52+0000",
      "insights": {
-      "reach": 24,
+      "reach": 42,
       "saved": 0,
       "shares": 0,
-      "views": 25,
+      "views": 47,
       "total_interactions": 3
      }
     },
@@ -695,10 +695,44 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 2,
-    "media_count": 39,
+    "media_count": 41,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "17921251806469862",
+     "caption": "Being busy isn't a plan. A system is.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The AI Autopilo",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dgnc_q_gUg_/",
+     "timestamp": "2026-12-06T18:03:37+0000",
+     "insights": {
+      "reach": 45,
+      "saved": 1,
+      "shares": 0,
+      "views": 50,
+      "total_interactions": 1
+     }
+    },
+    {
+     "id": "17962803723272353",
+     "caption": "You don't need to know everything. You need to know what AI takes over.\n\nFollow @the.ai.freeway for your daily dose of A",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dgnc-OSGlK1/",
+     "timestamp": "2026-12-06T18:02:55+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18092163779295620",
      "caption": "Freedom starts small. With one task you hand off.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The",
@@ -709,10 +743,10 @@
      "permalink": "https://www.instagram.com/reel/DgnBpRpSUJg/",
      "timestamp": "2026-12-06T14:04:28+0000",
      "insights": {
-      "reach": 64,
+      "reach": 94,
       "saved": 1,
       "shares": 0,
-      "views": 90,
+      "views": 119,
       "total_interactions": 3
      }
     },
@@ -1343,23 +1377,6 @@
       "shares": 0,
       "views": 0,
       "total_interactions": 0
-     }
-    },
-    {
-     "id": "18096201872199008",
-     "caption": "While you scroll, someone else's AI is working.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The A",
-     "comments_count": 0,
-     "like_count": 1,
-     "media_product_type": "FEED",
-     "media_type": "IMAGE",
-     "permalink": "https://www.instagram.com/p/DgVNucdkb9s/",
-     "timestamp": "2026-11-29T16:03:40+0000",
-     "insights": {
-      "reach": 1,
-      "saved": 0,
-      "shares": 0,
-      "views": 2,
-      "total_interactions": 1
      }
     }
    ]
