@@ -596,5 +596,15 @@
   "tries": 0,
   "media_id": "18092163779295620",
   "published_at": "2026-12-06T14:03:19.008036+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-06/claudeweg/post3.jpg": {
+  "tries": 1,
+  "media_id": "18138030730778978",
+  "published_at": "2026-12-06T17:32:55.939271+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-06/claudeweg/reel3.mp4": {
+  "tries": 0,
+  "media_id": "18121524266607261",
+  "published_at": "2026-12-06T17:32:55.939271+00:00"
  }
 }
