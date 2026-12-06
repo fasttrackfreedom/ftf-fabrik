@@ -1,0 +1,22 @@
+{"claudeweg": {
+  "quotes": [
+    "Du brauchst keinen zweiten Job.|Du brauchst einen Ablauf, der ohne dich läuft.",
+    "Einmal gebaut|arbeitet es jeden Tag weiter.",
+    "Freiheit ist kein Zufall.|Freiheit ist eine Bauweise.",
+    "Deine Stunden sind begrenzt.|Deine Systeme nicht.",
+    "Was du heute automatisierst,|musst du morgen nicht mehr tun.",
+    "Arbeite einmal am System|statt jeden Tag im System."
+  ],
+  "tip": "Prompt des Tages:|\"Hier ist eine Aufgabe, die ich jede Woche mache: [Beschreibung]. Zerlege sie in Schritte und sag mir, welche davon eine KI komplett übernehmen kann.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+    "Freedom isn't given.|It's built, one system at a time.",
+    "You can't buy more hours.|You can build more systems.",
+    "Build it once.|Let it run every day.",
+    "Busy is a trap.|Systems are the exit.",
+    "What you automate today|you never do again.",
+    "Stop working in the system.|Start working on it."
+  ],
+  "tip": "Prompt of the day:|\"Here is a task I do every week: [description]. Break it into steps and tell me which ones AI can fully take over.\""
+ }}
