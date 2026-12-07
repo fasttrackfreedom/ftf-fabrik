@@ -1,0 +1,22 @@
+{"claudeweg": {
+  "quotes": [
+    "Die Woche ist halb rum.|Was davon hätte die KI erledigen können?",
+    "Du arbeitest nicht zu wenig.|Du wiederholst zu viel.",
+    "Ein Nebenjob kostet jeden Abend.|Ein Ablauf kostet einen Abend.",
+    "Was du dreimal erklärst,|kann ab morgen die KI erklären.",
+    "Mehr Stunden machen dich müde.|Mehr Systeme machen dich frei.",
+    "Bau es heute einmal.|Morgen läuft es ohne dich."
+  ],
+  "tip": "Prompt des Tages:|\"Hier sind meine Notizen aus einem Gespräch: [Notizen]. Schreib daraus eine kurze, freundliche Mail mit Zusammenfassung und den nächsten 3 Schritten.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+    "Halfway through the week.|What could AI have done for you?",
+    "You don't work too little.|You repeat too much.",
+    "A side job costs every evening.|A workflow costs one evening.",
+    "Anything you explain three times,|AI can explain from tomorrow.",
+    "More hours make you tired.|More systems make you free.",
+    "Build it once today.|Tomorrow it runs without you."
+  ],
+  "tip": "Prompt of the day:|\"Here are my notes from a call: [notes]. Turn them into a short, friendly email with a summary and the next 3 steps.\""
+ }}
