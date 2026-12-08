@@ -1,0 +1,22 @@
+{"claudeweg": {
+  "quotes": [
+    "Du hast keinen Zeitmangel.|Du hast einen Ablaufmangel.",
+    "Jeden Tag dieselbe Aufgabe?|Dann ist sie reif für die KI.",
+    "Ein zweiter Job verkauft deine Abende.|Ein System gibt sie dir zurück.",
+    "Deine Zeit wächst nicht mit.|Dein System schon.",
+    "Was du heute von Hand machst,|baust du morgen einmal.",
+    "Welche Aufgabe nervt dich am meisten?|Genau die gibst du zuerst ab."
+  ],
+  "tip": "Prompt des Tages:|\"Hier ist eine Aufgabe, die ich jede Woche mache: [Aufgabe]. Zerleg sie in Schritte und markiere, welche davon eine KI übernehmen kann.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+    "You don't lack time.|You lack a workflow.",
+    "Same task every day?|Then it's ready for AI.",
+    "A second job sells your evenings.|A system gives them back.",
+    "Your hours don't scale.|Your systems do.",
+    "What you do by hand today,|you build once tomorrow.",
+    "Which task annoys you most?|That's the first one you hand off."
+  ],
+  "tip": "Prompt of the day:|\"Here is a task I do every week: [task]. Break it into steps and mark which ones an AI can take over.\""
+ }}
