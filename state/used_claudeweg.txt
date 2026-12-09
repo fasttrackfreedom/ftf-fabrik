@@ -59,3 +59,9 @@ Ein Nebenjob kostet jeden Abend.|Ein Ablauf kostet einen Abend.
 Was du dreimal erklärst,|kann ab morgen die KI erklären.
 Mehr Stunden machen dich müde.|Mehr Systeme machen dich frei.
 Bau es heute einmal.|Morgen läuft es ohne dich.
+Du hast keinen Zeitmangel.|Du hast einen Ablaufmangel.
+Jeden Tag dieselbe Aufgabe?|Dann ist sie reif für die KI.
+Ein zweiter Job verkauft deine Abende.|Ein System gibt sie dir zurück.
+Deine Zeit wächst nicht mit.|Dein System schon.
+Was du heute von Hand machst,|baust du morgen einmal.
+Welche Aufgabe nervt dich am meisten?|Genau die gibst du zuerst ab.
