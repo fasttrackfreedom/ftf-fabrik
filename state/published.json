@@ -856,5 +856,15 @@
   "tries": 0,
   "media_id": "18105409583373414",
   "published_at": "2026-12-09T13:32:42.412857+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-09/theaifreeway/post1.jpg": {
+  "tries": 0,
+  "media_id": "17917614189481773",
+  "published_at": "2026-12-09T14:02:51.688876+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-09/theaifreeway/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18138256099664812",
+  "published_at": "2026-12-09T14:02:51.688876+00:00"
  }
 }
