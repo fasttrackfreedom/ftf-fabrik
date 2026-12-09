@@ -1,14 +1,82 @@
 {
- "generated": "2026-12-09T01:55:02.022321+00:00",
+ "generated": "2026-12-09T17:32:44.833583+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
     "id": "17841470620113460",
     "followers_count": 2,
-    "media_count": 71,
+    "media_count": 75,
     "username": "claudeweg"
    },
    "media": [
+    {
+     "id": "18112734812360389",
+     "caption": "Mehr Stunden machen dich müde. Mehr Systeme machen dich frei.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DguiW0KsG4T/",
+     "timestamp": "2026-12-09T12:05:02+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 1,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18139020301750020",
+     "caption": "30 Tage Content in 1 Stunde\n\nSpeichere dir das Karussell, damit du es wiederfindest.\n\nFolge @claudeweg für deine täglich",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DguiTiNoc4V/",
+     "timestamp": "2026-12-09T12:04:12+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18117432254634473",
+     "caption": "Was du dreimal erklärst, kann ab morgen die KI erklären.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nDen",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DguG1lDB5qE/",
+     "timestamp": "2026-12-09T08:04:27+0000",
+     "insights": {
+      "reach": 15,
+      "saved": 0,
+      "shares": 0,
+      "views": 17,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18039202487856707",
+     "caption": "Die Woche ist halb rum. Was davon hätte die KI erledigen können?\n\nFolge @claudeweg für deine tägliche Dosis KI und Freih",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DguGxfPGN9_/",
+     "timestamp": "2026-12-09T08:03:39+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18225677155351399",
      "caption": "Arbeite einmal am System statt jeden Tag im System.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nDen KI A",
@@ -620,74 +688,6 @@
       "views": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18124444846979280",
-     "caption": "Arbeit, die du einmal baust, kann tausendmal für dich laufen.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit",
-     "comments_count": 0,
-     "like_count": 3,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DgeqDg0JHnU/",
-     "timestamp": "2026-12-03T08:04:31+0000",
-     "insights": {
-      "reach": 99,
-      "saved": 0,
-      "shares": 0,
-      "views": 110,
-      "total_interactions": 3
-     }
-    },
-    {
-     "id": "18239997172325310",
-     "caption": "Dein Job bezahlt deine Zeit. Dein System bezahlt dein Leben.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "IMAGE",
-     "permalink": "https://www.instagram.com/p/DgeqCOBFNcq/",
-     "timestamp": "2026-12-03T08:03:53+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18112554539525362",
-     "caption": "Nicht mehr arbeiten. Anders bauen.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nDen KI Autopilot Bauplan ",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DgdGkpNh31F/",
-     "timestamp": "2026-12-02T17:35:15+0000",
-     "insights": {
-      "reach": 47,
-      "saved": 0,
-      "shares": 0,
-      "views": 52,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18279287755305972",
-     "caption": "Jede Aufgabe, die du zweimal machst, ist ein Kandidat für KI.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "IMAGE",
-     "permalink": "https://www.instagram.com/p/DgdGiBZDkv6/",
-     "timestamp": "2026-12-02T17:34:37+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
     }
    ]
   },
@@ -695,25 +695,59 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 2,
-    "media_count": 55,
+    "media_count": 57,
     "username": "the.ai.freeway"
    },
    "media": [
     {
+     "id": "18138256099664812",
+     "caption": "Anything you explain three times, AI can explain from tomorrow.\n\nFollow @the.ai.freeway for your daily dose of AI and fr",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dguv6lyJSeZ/",
+     "timestamp": "2026-12-09T14:03:36+0000",
+     "insights": {
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
+      "views": 10,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17917614189481773",
+     "caption": "Halfway through the week. What could AI have done for you?\n\nFollow @the.ai.freeway for your daily dose of AI and freedom",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dguv5WqF8Rv/",
+     "timestamp": "2026-12-09T14:02:58+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
      "id": "18156553459531045",
      "caption": "Stop working in the system. Start working on it.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The ",
      "comments_count": 0,
-     "like_count": 0,
+     "like_count": 1,
      "media_product_type": "REELS",
      "media_type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DgtMbIJNYoA/",
      "timestamp": "2026-12-08T23:34:12+0000",
      "insights": {
-      "reach": 5,
+      "reach": 23,
       "saved": 0,
       "shares": 0,
-      "views": 5,
-      "total_interactions": 0
+      "views": 25,
+      "total_interactions": 1
      }
     },
     {
@@ -743,10 +777,10 @@
      "permalink": "https://www.instagram.com/reel/DgsmmXBPJ6X/",
      "timestamp": "2026-12-08T18:03:43+0000",
      "insights": {
-      "reach": 24,
+      "reach": 29,
       "saved": 0,
       "shares": 0,
-      "views": 27,
+      "views": 32,
       "total_interactions": 0
      }
     },
@@ -1337,40 +1371,6 @@
      "media_type": "IMAGE",
      "permalink": "https://www.instagram.com/p/DgdvlBoEc5S/",
      "timestamp": "2026-12-02T23:33:17+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "17918658951490499",
-     "caption": "You trade your life for money. AI can end that trade.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DgdKGGEBXHu/",
-     "timestamp": "2026-12-02T18:05:59+0000",
-     "insights": {
-      "reach": 24,
-      "saved": 0,
-      "shares": 0,
-      "views": 24,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18121431827087758",
-     "caption": "The prompt formula that changes everything\n\nSave this carousel so you can find it again.\n\nFollow @the.ai.freeway for you",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DgdKDHImx7o/",
-     "timestamp": "2026-12-02T18:05:19+0000",
      "insights": {
       "reach": 0,
       "saved": 0,
