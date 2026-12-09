@@ -1,0 +1,22 @@
+{"claudeweg": {
+  "quotes": [
+    "Du arbeitest nicht zu wenig.|Du baust zu wenig.",
+    "Was du jede Woche neu machst,|kostet dich jede Woche neu.",
+    "Eine Stunde arbeitet einmal.|Ein System arbeitet jeden Tag.",
+    "Freiheit ist kein Zufall.|Sie ist eine Aufgabe weniger pro Woche.",
+    "Zweimal dieselbe Mail geschrieben?|Beim dritten Mal schreibt sie die KI.",
+    "Was würdest du mit 5 freien Stunden pro Woche machen?|Fang an, sie dir zu bauen."
+  ],
+  "tip": "Prompt des Tages:|\"Hier sind meine Aufgaben dieser Woche: [Liste]. Welche drei wiederholen sich jede Woche, und wie kann ich sie mit einer Vorlage oder KI vorbereiten?\""
+ },
+ "theaifreeway": {
+  "quotes": [
+    "You're not working too little.|You're building too little.",
+    "What you redo every week|costs you every week.",
+    "An hour works once.|A system works every day.",
+    "Freedom isn't luck.|It's one less task every week.",
+    "Wrote the same email twice?|The third time, AI writes it.",
+    "What would you do with 5 free hours a week?|Start building them."
+  ],
+  "tip": "Prompt of the day:|\"Here are my tasks this week: [list]. Which three repeat every week, and how can I prepare them with a template or AI?\""
+ }}
