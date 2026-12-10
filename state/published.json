@@ -936,5 +936,15 @@
   "tries": 0,
   "media_id": "18142120492710375",
   "published_at": "2026-12-10T12:02:59.405467+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-10/claudeweg/story2.jpg": {
+  "tries": 0,
+  "media_id": "18122074661120211",
+  "published_at": "2026-12-10T13:32:55.322646+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-10/theaifreeway/story1.jpg": {
+  "tries": 0,
+  "media_id": "18150433921579016",
+  "published_at": "2026-12-10T13:32:55.322646+00:00"
  }
 }
