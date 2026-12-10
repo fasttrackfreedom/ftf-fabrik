@@ -1,0 +1,24 @@
+{
+ "claudeweg": {
+  "quotes": [
+   "Du brauchst keine Extrastunde.|Du brauchst einen Ablauf, der ohne dich läuft.",
+   "Was du zweimal erklärst,|schreibst du einmal als Vorlage.",
+   "Freiheit kommt nicht am Wochenende.|Sie kommt mit jeder Aufgabe, die du abgibst.",
+   "Du verkaufst deine Stunden.|Verkauf lieber, was du einmal gebaut hast.",
+   "Jede Woche dieselbe Liste?|Lass sie dir einmal von der KI bauen.",
+   "Stell dir vor, du öffnest den Laptop und es ist schon erledigt.|Das ist kein Traum. Das ist ein Ablauf."
+  ],
+  "tip": "Prompt des Tages:|\"Ich erkläre dir jetzt, wie ich [Aufgabe] mache. Schreib daraus eine Schritt für Schritt Vorlage, die ich jedes Mal wiederverwenden kann.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+   "You don't need an extra hour.|You need a process that runs without you.",
+   "Explained it twice?|Turn it into a template once.",
+   "Freedom doesn't come on weekends.|It comes with every task you hand off.",
+   "You're selling your hours.|Sell what you built once instead.",
+   "Same checklist every week?|Let AI build it for you once.",
+   "Imagine opening your laptop and it's already done.|That's not a dream. That's a process."
+  ],
+  "tip": "Prompt of the day:|\"I'll explain how I do [task]. Turn it into a step by step template I can reuse every time.\""
+ }
+}

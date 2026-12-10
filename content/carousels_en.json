@@ -79,5 +79,32 @@
    ["Minute 9 to 12: learn", "One topic that moves you forward, explained in 5 sentences. A small step every day."],
    ["Minute 12 to 15: plan", "\"Turn this into a schedule with breaks.\" Done. You start with clarity instead of chaos."],
    ["Why it works", "AI does not make you productive. The daily habit does. AI just makes it easier."]
+  ]},
+ {"title": "6 ways AI takes email off your plate", "sub": "Your inbox in half the time",
+  "slides": [
+   ["Summarize long threads", "\"Summarize this thread in 3 sentences. What is expected of me?\" Instead of reading 20 emails."],
+   ["Draft replies", "Bullet points in, finished reply out. You review and hit send."],
+   ["Templates for common questions", "Have the 5 questions you always get turned into templates once. Then just paste."],
+   ["Adjust the tone", "\"Make this friendlier and shorter.\" Especially useful for tricky replies."],
+   ["Pull out tasks", "\"Which tasks and deadlines are in these emails?\" Straight into a list for your calendar."],
+   ["One rule", "Always read before sending. And never paste sensitive data that doesn't belong there."]
+  ]},
+ {"title": "Check AI output in 6 steps", "sub": "So you never publish something wrong",
+  "slides": [
+   ["AI can be wrong", "Language models write convincingly even when something is false. That's called hallucination."],
+   ["Verify the numbers", "Check every number, date and quote against a real source. No exceptions."],
+   ["Ask about uncertainty", "\"Which statements are you unsure about?\" The answer shows you where to look closer."],
+   ["Get the other side", "\"What are the arguments against this?\" You'll see what's missing."],
+   ["Read it out loud", "Does it sound like you? If not, rewrite it. Your voice is your edge."],
+   ["You're the boss", "AI delivers the draft. Responsibility for the result stays with you."]
+  ]},
+ {"title": "Set up your own AI assistant", "sub": "Configure once, use every day",
+  "slides": [
+   ["Use saved instructions", "Many AI tools offer projects or custom instructions. Write once what you'd otherwise repeat in every prompt."],
+   ["Who are you?", "Job, audience, goals. The better AI knows you, the less you have to explain."],
+   ["How should it answer?", "Length, tone, format. For example: short, casual, with bullet points."],
+   ["Upload examples", "A few of your own texts as a style guide. The output will sound like you."],
+   ["Test and refine", "After a week, check: what did you keep correcting? Put that into the instructions."],
+   ["One assistant per topic", "One for content, one for email, one for planning. Clear roles, better results."]
   ]}
 ]

@@ -79,5 +79,32 @@
    ["Minute 9 bis 12: Lernen", "Ein Thema, das dich weiterbringt, in 5 Sätzen erklärt. Jeden Tag ein kleiner Schritt."],
    ["Minute 12 bis 15: Plan", "\"Mach daraus einen Zeitplan mit Pausen.\" Fertig. Du startest mit Klarheit statt mit Chaos."],
    ["Warum es wirkt", "Nicht die KI macht dich produktiv. Die tägliche Gewohnheit tut es. Die KI macht sie nur leichter."]
+  ]},
+ {"title": "6 Wege, wie KI dir E-Mails abnimmt", "sub": "Dein Postfach in der halben Zeit",
+  "slides": [
+   ["Lange Verläufe zusammenfassen", "\"Fass diesen Verlauf in 3 Sätzen zusammen. Was wird von mir erwartet?\" Statt 20 Mails zu lesen."],
+   ["Antworten entwerfen", "Stichpunkte rein, fertige Antwort raus. Du prüfst und schickst ab."],
+   ["Vorlagen für Standardfragen", "Die 5 Fragen, die du ständig bekommst, einmal als Vorlage schreiben lassen. Danach nur noch einfügen."],
+   ["Ton anpassen", "\"Schreib das freundlicher und kürzer.\" Hilft besonders bei heiklen Antworten."],
+   ["Aufgaben herausziehen", "\"Welche Aufgaben und Fristen stecken in diesen Mails?\" Direkt als Liste für deinen Kalender."],
+   ["Eine Regel", "Immer vor dem Senden lesen. Und keine sensiblen Daten einfügen, die dort nicht hingehören."]
+  ]},
+ {"title": "KI Ergebnisse prüfen in 6 Schritten", "sub": "Damit du nichts Falsches veröffentlichst",
+  "slides": [
+   ["KI kann sich irren", "Sprachmodelle schreiben überzeugend, auch wenn etwas nicht stimmt. Das nennt man Halluzination."],
+   ["Zahlen gegenprüfen", "Jede Zahl, jedes Datum, jedes Zitat an einer echten Quelle prüfen. Ohne Ausnahme."],
+   ["Nach Unsicherheit fragen", "\"Bei welchen Aussagen bist du dir unsicher?\" Die Antwort zeigt dir, wo du genauer hinschauen musst."],
+   ["Gegenseite einholen", "\"Welche Argumente sprechen dagegen?\" So siehst du, was fehlt."],
+   ["Laut lesen", "Klingt es nach dir? Wenn nicht, umschreiben. Deine Stimme ist dein Vorteil."],
+   ["Du bist der Chef", "Die KI liefert den Entwurf. Die Verantwortung für das Ergebnis bleibt bei dir."]
+  ]},
+ {"title": "Richte dir deinen eigenen KI Assistenten ein", "sub": "Einmal einstellen, jeden Tag nutzen",
+  "slides": [
+   ["Feste Anweisungen nutzen", "Viele KI Tools haben Projekte oder eigene Anweisungen. Dort steht einmal, was sonst in jedem Prompt steht."],
+   ["Wer bist du?", "Beruf, Zielgruppe, Ziele. Je besser die KI dich kennt, desto weniger musst du erklären."],
+   ["Wie soll er antworten?", "Länge, Ton, Format. Zum Beispiel: kurz, per Du, mit Stichpunkten."],
+   ["Beispiele hochladen", "Ein paar deiner eigenen Texte als Stilvorlage. So klingt das Ergebnis nach dir."],
+   ["Testen und nachschärfen", "Nach einer Woche prüfen: Was musstest du immer wieder korrigieren? Das kommt in die Anweisung."],
+   ["Ein Assistent pro Thema", "Einer für Content, einer für Mails, einer für Planung. Klare Rollen, bessere Ergebnisse."]
   ]}
 ]
