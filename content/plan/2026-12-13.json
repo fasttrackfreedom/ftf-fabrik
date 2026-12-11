@@ -1,0 +1,24 @@
+{
+ "claudeweg": {
+  "quotes": [
+   "Deine Stunden enden am Abend.|Ein System arbeitet auch, wenn du schläfst.",
+   "Du machst es jeden Montag gleich?|Dann sollte es die KI machen.",
+   "Freiheit wird nicht verdient.|Sie wird gebaut, Aufgabe für Aufgabe.",
+   "Nicht länger arbeiten.|Einmal richtig bauen.",
+   "Was sich wiederholt,|gehört nicht mehr in deinen Kalender.",
+   "Sonntagabend und schon Kopf beim Montag?|Bau dir diese Woche einen Ablauf, der ihn leichter macht."
+  ],
+  "tip": "Prompt des Tages:|\"Hier ist meine Woche als Liste: [Aufgaben]. Markiere alles, was sich jede Woche wiederholt, und schlag für jede dieser Aufgaben eine Vorlage vor, die ich der KI geben kann.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+   "Your hours end at night.|A system keeps working while you sleep.",
+   "Doing it the same way every Monday?|Then AI should be doing it.",
+   "Freedom isn't earned.|It's built, one task at a time.",
+   "Don't work longer.|Build it right once.",
+   "If it repeats,|it doesn't belong in your calendar anymore.",
+   "Sunday night and already dreading Monday?|Build one process this week that makes it lighter."
+  ],
+  "tip": "Prompt of the day:|\"Here is my week as a list: [tasks]. Mark everything that repeats every week and suggest a template for each one that I can hand to AI.\""
+ }
+}
