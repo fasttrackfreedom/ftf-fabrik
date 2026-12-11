@@ -1,14 +1,82 @@
 {
- "generated": "2026-12-11T08:06:39.716899+00:00",
+ "generated": "2026-12-11T17:32:59.557105+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
     "id": "17841470620113460",
     "followers_count": 2,
-    "media_count": 85,
+    "media_count": 89,
     "username": "claudeweg"
    },
    "media": [
+    {
+     "id": "17919977835559202",
+     "caption": "Was würdest du mit 5 freien Stunden pro Woche machen? Fang an, sie dir zu bauen.\n\nFolge @claudeweg für deine tägliche Do",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dgz2FohxmRW/",
+     "timestamp": "2026-12-11T13:33:43+0000",
+     "insights": {
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "views": 3,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18110628818634200",
+     "caption": "Eine Stunde arbeitet einmal. Ein System arbeitet jeden Tag.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\n",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dgz2EOpDODR/",
+     "timestamp": "2026-12-11T13:33:04+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18121407857139803",
+     "caption": "Zweimal dieselbe Mail geschrieben? Beim dritten Mal schreibt sie die KI.\n\nFolge @claudeweg für deine tägliche Dosis KI u",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgzsCHagYik/",
+     "timestamp": "2026-12-11T12:05:53+0000",
+     "insights": {
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "views": 2,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18114172973230456",
+     "caption": "5 Fehler, die KI Anfänger Zeit kosten\n\nSpeichere dir das Karussell, damit du es wiederfindest.\n\nFolge @claudeweg für dei",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dgzr-TkF4F7/",
+     "timestamp": "2026-12-11T12:04:53+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17913941277395856",
      "caption": "Freiheit ist kein Zufall. Sie ist eine Aufgabe weniger pro Woche.\n\nFolge @claudeweg für deine tägliche Dosis KI und Frei",
@@ -19,10 +87,10 @@
      "permalink": "https://www.instagram.com/reel/DgzQXDWNn9U/",
      "timestamp": "2026-12-11T08:04:05+0000",
      "insights": {
-      "reach": 0,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
-      "views": 0,
+      "views": 2,
       "total_interactions": 0
      }
     },
@@ -620,74 +688,6 @@
       "views": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18204684835384310",
-     "caption": "Einmal sauber bauen schlägt tausendmal schnell machen.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nDen K",
-     "comments_count": 0,
-     "like_count": 1,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/Dgj_N8ehpSl/",
-     "timestamp": "2026-12-05T09:45:34+0000",
-     "insights": {
-      "reach": 41,
-      "saved": 0,
-      "shares": 0,
-      "views": 44,
-      "total_interactions": 1
-     }
-    },
-    {
-     "id": "17910865287600131",
-     "caption": "Was du heute automatisierst, musst du morgen nicht mehr machen.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freihe",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "IMAGE",
-     "permalink": "https://www.instagram.com/p/DgjziWAjG79/",
-     "timestamp": "2026-12-05T08:03:17+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18033897428870982",
-     "caption": "Dein Kalender zeigt deine Arbeit. Deine Systeme zeigen deine Zukunft.\n\nFolge @claudeweg für deine tägliche Dosis KI und ",
-     "comments_count": 0,
-     "like_count": 1,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DgiP_69hGoR/",
-     "timestamp": "2026-12-04T17:33:43+0000",
-     "insights": {
-      "reach": 14,
-      "saved": 0,
-      "shares": 0,
-      "views": 14,
-      "total_interactions": 1
-     }
-    },
-    {
-     "id": "18106783340430376",
-     "caption": "Ein Prompt ist ein Werkzeug. Ein Ablauf ist eine Maschine.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nD",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "IMAGE",
-     "permalink": "https://www.instagram.com/p/DgiP85gjQ0R/",
-     "timestamp": "2026-12-04T17:33:07+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
     }
    ]
   },
@@ -695,10 +695,44 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 2,
-    "media_count": 67,
+    "media_count": 69,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18024959282947691",
+     "caption": "Freedom isn't luck. It's one less task every week.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet Th",
+     "comments_count": 0,
+     "like_count": 8,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dgz5jAxM3_m/",
+     "timestamp": "2026-12-11T14:04:00+0000",
+     "insights": {
+      "reach": 104,
+      "saved": 2,
+      "shares": 0,
+      "views": 120,
+      "total_interactions": 10
+     }
+    },
+    {
+     "id": "17916808089603879",
+     "caption": "You're not working too little. You're building too little.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dgz5gAiDf7O/",
+     "timestamp": "2026-12-11T14:03:16+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18017012660768356",
      "caption": "Which task annoys you most? That's the first one you hand off.\n\nFollow @the.ai.freeway for your daily dose of AI and fre",
@@ -709,10 +743,10 @@
      "permalink": "https://www.instagram.com/reel/DgyV7dFh7Q5/",
      "timestamp": "2026-12-10T23:33:18+0000",
      "insights": {
-      "reach": 20,
+      "reach": 25,
       "saved": 0,
       "shares": 0,
-      "views": 23,
+      "views": 28,
       "total_interactions": 0
      }
     },
@@ -1337,40 +1371,6 @@
      "media_type": "IMAGE",
      "permalink": "https://www.instagram.com/p/Dgi5KlPIVVJ/",
      "timestamp": "2026-12-04T23:33:15+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18003271521025139",
-     "caption": "Don't work harder on the problem. Build the solution once.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom",
-     "comments_count": 0,
-     "like_count": 6,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DgiTtBxT2Wp/",
-     "timestamp": "2026-12-04T18:06:11+0000",
-     "insights": {
-      "reach": 111,
-      "saved": 0,
-      "shares": 0,
-      "views": 128,
-      "total_interactions": 6
-     }
-    },
-    {
-     "id": "18192408022415773",
-     "caption": "A digital product in one weekend\n\nSave this carousel so you can find it again.\n\nFollow @the.ai.freeway for your daily do",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DgiTrjzjuhy/",
-     "timestamp": "2026-12-04T18:05:31+0000",
      "insights": {
       "reach": 0,
       "saved": 0,
