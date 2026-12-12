@@ -1,0 +1,24 @@
+{
+ "claudeweg": {
+  "quotes": [
+   "Du verkaufst deine Zeit stückweise.|Bau etwas, das sich ohne dich verkauft.",
+   "Jeden Montag dieselben Mails?|Diese Woche schreibt sie die KI.",
+   "Stunden kannst du nur einmal verkaufen.|Ein System verkauft jeden Tag.",
+   "Mehr Stunden bringen mehr Müdigkeit.|Ein Ablauf bringt mehr Freiheit.",
+   "Was du jede Woche wiederholst,|baust du einmal und gibst es ab.",
+   "Neue Woche, alte Liste?|Streich heute eine Aufgabe für immer."
+  ],
+  "tip": "Prompt des Tages:|\"Hier sind drei Mails, die ich jede Woche ähnlich schreibe: [Mails]. Mach daraus eine Vorlage mit Platzhaltern in eckigen Klammern, die ich nur noch ausfüllen muss.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+   "You sell your time piece by piece.|Build something that sells without you.",
+   "Same emails every Monday?|This week, AI writes them.",
+   "You can only sell an hour once.|A system sells every day.",
+   "More hours just wear you out.|A process sets you free.",
+   "What you repeat every week,|you build once and hand off.",
+   "New week, same old list?|Cross one task off forever today."
+  ],
+  "tip": "Prompt of the day:|\"Here are three emails I write almost the same way every week: [emails]. Turn them into one template with placeholders in square brackets that I only need to fill in.\""
+ }
+}
