@@ -55,3 +55,11 @@ Vorbild: Themenseite @daserfolgskraftwerk. Keine kurzen Sprüche mehr.
 - Plan Format v2 (content/plan/DATUM.json je Konto): {"carousels": [3 Karussells im Format von content/v2/carousels_<lang>.json mit title, sub, img, slides], "hooks": ["Text|bildsuche", ...3], "tip": "kurzer Tipp"}.
 - Bänke: content/v2/carousels_<lang>.json (benutzt: state/used_v2_car_<konto>.txt) und content/v2/hooks_<lang>.txt (state/used_v2_hook_<konto>.txt). Unter 6 unbenutzten Karussells oder 15 Hooks je Sprache: nachfüllen.
 - Kennzahlen v2: Speicherungen und geteilte Beiträge der Karussells, Reichweite der Reels, AUTOPILOT Treffer in state/dm.json, Verkäufe in Stripe. Fehler in state/dm.json "errors" im Bericht nennen.
+
+## Neue deutsche Themenseiten (ab 2026-12-13)
+Fünf Seiten in Vorbereitung: techfakten, wissenin60sek, mindsetfabrik, dasgeldkraftwerk, geldwissenkompakt.
+Konfiguration liegt in config/accounts_pending.json, bis ig_user_id und page_id eingetragen sind. Erst dann nach config/accounts.json verschieben.
+Jede Seite hat eine eigene Bank unter content/v2/<niche>/ (carousels.json, hooks.txt, tips.txt). Mischung: Nischenwissen plus 1 von 6 Karussells über das automatische System (FTF Funnel).
+Woche 1 Hochlauf: per_day car 1, reel 1, story 1. Ab Woche 2 schrittweise auf 3/3/3 erhöhen, wenn keine Sperren auftreten.
+Geldseiten: keine Anlageempfehlungen, keine konkreten Produkte, keine Renditeversprechen, Rechenbeispiele immer als Beispiel kennzeichnen.
+Bänke nachfüllen, sobald weniger als 6 Karussells oder 15 Hooks frisch sind.

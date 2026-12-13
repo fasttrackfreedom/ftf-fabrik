@@ -1,0 +1,242 @@
+{
+ "techfakten": {
+  "lang": "de",
+  "handle": "@techfakten.de",
+  "ig_user_id": "",
+  "page_id": "",
+  "tz": "Europe/Berlin",
+  "times": {
+   "story": [
+    "08:30",
+    "14:30",
+    "20:00"
+   ],
+   "post": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ],
+   "reel": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ]
+  },
+  "niche": "techfakten",
+  "mono": "TF",
+  "per_day": {
+   "car": 1,
+   "reel": 1,
+   "story": 1
+  },
+  "funnel_url": "https://fasttrackfreedom.de",
+  "product_url": "claudeweg.vercel.app",
+  "tags": [
+   "#tech",
+   "#technik",
+   "#iphone",
+   "#iphonetipps",
+   "#handytipps",
+   "#kitools",
+   "#gadgets",
+   "#techtipps",
+   "#smartphone",
+   "#digital",
+   "#wissen",
+   "#lifehacks"
+  ],
+  "cap_reel": "{t}\n\nFolge {h} für mehr Tech Wissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+ },
+ "wissenin60sek": {
+  "lang": "de",
+  "handle": "@wissen.in.60.sek",
+  "ig_user_id": "",
+  "page_id": "",
+  "tz": "Europe/Berlin",
+  "times": {
+   "story": [
+    "08:30",
+    "14:30",
+    "20:00"
+   ],
+   "post": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ],
+   "reel": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ]
+  },
+  "niche": "wissenin60sek",
+  "mono": "60",
+  "per_day": {
+   "car": 1,
+   "reel": 1,
+   "story": 1
+  },
+  "funnel_url": "https://fasttrackfreedom.de",
+  "product_url": "claudeweg.vercel.app",
+  "tags": [
+   "#wissen",
+   "#fakten",
+   "#funfacts",
+   "#wusstestdu",
+   "#allgemeinwissen",
+   "#lernen",
+   "#geschichte",
+   "#wissenschaft",
+   "#interessant",
+   "#faktencheck",
+   "#bildung",
+   "#neugierig"
+  ],
+  "cap_reel": "{t}\n\nFolge {h} für mehr Wissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+ },
+ "mindsetfabrik": {
+  "lang": "de",
+  "handle": "@die.mindsetfabrik",
+  "ig_user_id": "",
+  "page_id": "",
+  "tz": "Europe/Berlin",
+  "times": {
+   "story": [
+    "08:30",
+    "14:30",
+    "20:00"
+   ],
+   "post": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ],
+   "reel": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ]
+  },
+  "niche": "mindsetfabrik",
+  "mono": "MF",
+  "per_day": {
+   "car": 1,
+   "reel": 1,
+   "story": 1
+  },
+  "funnel_url": "https://fasttrackfreedom.de",
+  "product_url": "claudeweg.vercel.app",
+  "tags": [
+   "#mindset",
+   "#motivation",
+   "#disziplin",
+   "#erfolg",
+   "#selbstbewusstsein",
+   "#gewohnheiten",
+   "#stoizismus",
+   "#persönlichkeitsentwicklung",
+   "#ziele",
+   "#fokus",
+   "#selbstliebe",
+   "#erfolgsmindset"
+  ],
+  "cap_reel": "{t}\n\nFolge {h} für mehr Mindset.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+ },
+ "dasgeldkraftwerk": {
+  "lang": "de",
+  "handle": "@dasgeldkraftwerk",
+  "ig_user_id": "",
+  "page_id": "",
+  "tz": "Europe/Berlin",
+  "times": {
+   "story": [
+    "08:30",
+    "14:30",
+    "20:00"
+   ],
+   "post": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ],
+   "reel": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ]
+  },
+  "niche": "dasgeldkraftwerk",
+  "mono": "GK",
+  "per_day": {
+   "car": 1,
+   "reel": 1,
+   "story": 1
+  },
+  "funnel_url": "https://fasttrackfreedom.de",
+  "product_url": "claudeweg.vercel.app",
+  "tags": [
+   "#geld",
+   "#finanzen",
+   "#sparen",
+   "#geldsparen",
+   "#budget",
+   "#vermögen",
+   "#finanzielleFreiheit",
+   "#zinseszins",
+   "#geldtipps",
+   "#finanzwissen",
+   "#money",
+   "#sparplan"
+  ],
+  "cap_reel": "{t}\n\nFolge {h} für mehr Geldwissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+ },
+ "geldwissenkompakt": {
+  "lang": "de",
+  "handle": "@geld.wissenkompakt",
+  "ig_user_id": "",
+  "page_id": "",
+  "tz": "Europe/Berlin",
+  "times": {
+   "story": [
+    "08:30",
+    "14:30",
+    "20:00"
+   ],
+   "post": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ],
+   "reel": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ]
+  },
+  "niche": "geldwissenkompakt",
+  "mono": "GW",
+  "per_day": {
+   "car": 1,
+   "reel": 1,
+   "story": 1
+  },
+  "funnel_url": "https://fasttrackfreedom.de",
+  "product_url": "claudeweg.vercel.app",
+  "tags": [
+   "#finanzwissen",
+   "#finanzen",
+   "#etf",
+   "#inflation",
+   "#schufa",
+   "#geld",
+   "#börse",
+   "#aktien",
+   "#steuern",
+   "#geldanlage",
+   "#wissen",
+   "#finanzbildung"
+  ],
+  "cap_reel": "{t}\n\nFolge {h} für mehr Finanzwissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+ }
+}

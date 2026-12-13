@@ -40,8 +40,23 @@ def plain(t):
     return re.sub(r"\*", "", t or "")
 
 
-def mono(handle):
+def mono(handle, cfg=None):
+    if cfg and cfg.get("mono"):
+        return cfg["mono"]
     return "CW" if "claudeweg" in handle else "AF"
+
+
+def bank_path(cfg, name):
+    """Nischen-Bank (content/v2/<niche>/) hat Vorrang vor der Sprach-Bank."""
+    niche = cfg.get("niche")
+    if niche:
+        p = os.path.join(ROOT, f"content/v2/{niche}/{name}")
+        if os.path.exists(p):
+            return p
+    lang = cfg["lang"]
+    base = {"carousels.json": f"content/v2/carousels_{lang}.json", "hooks.txt": f"content/v2/hooks_{lang}.txt",
+            "tips.txt": f"content/tips_{lang}.txt"}[name]
+    return os.path.join(ROOT, base)
 
 
 def _used(path):
@@ -80,7 +95,9 @@ def produce(date, offline=False):
     schedule = []
     for acct, cfg in accounts.items():
         lang, handle, tz = cfg["lang"], cfg["handle"], cfg["tz"]
-        mo = mono(handle)
+        mo = mono(handle, cfg)
+        n_car, n_reel, n_story = (cfg.get("per_day") or {}).get("car", 3), (cfg.get("per_day") or {}).get("reel", 3), (cfg.get("per_day") or {}).get("story", 3)
+        tagpool = cfg.get("tags") or HASHTAGS[lang]
         rng = random.Random(f"{acct}{date}")
         outdir = os.path.join(ROOT, f"site/m/{date.isoformat()}/{acct}")
         os.makedirs(outdir, exist_ok=True)
@@ -90,14 +107,14 @@ def produce(date, offline=False):
         cars = list(p.get("carousels") or [])
         if cars:
             mark(acct, "car", [plain(c["title"]) for c in cars])
-        if len(cars) < 3:
-            bank = json.load(open(os.path.join(ROOT, f"content/v2/carousels_{lang}.json"), encoding="utf-8"))
-            cars += take(acct, "car", bank, lambda c: plain(c["title"]), 3 - len(cars))
-        for i, item in enumerate(cars[:3]):
+        if len(cars) < n_car:
+            bank = json.load(open(bank_path(cfg, "carousels.json"), encoding="utf-8"))
+            cars += take(acct, "car", bank, lambda c: plain(c["title"]), n_car - len(cars))
+        for i, item in enumerate(cars[:n_car]):
             cdir = os.path.join(outdir, f"car{i+1}")
             os.makedirs(cdir, exist_ok=True)
             files = design.carousel(item, mo, handle, cdir, lang, seed=rng.randint(1, 10**6), offline=offline)
-            tags = " ".join(rng.sample(HASHTAGS[lang], 7))
+            tags = " ".join(rng.sample(tagpool, 7))
             cap = item.get("caption") or CAP[lang]["car"].format(t=plain(item["title"]), s=plain(item.get("sub", "")), h=handle)
             schedule.append({"acct": acct, "kind": "carousel", "url": f"{base_url}/m/{date}/{acct}/car{i+1}/{files[0]}",
                              "urls": [f"{base_url}/m/{date}/{acct}/car{i+1}/{fn}" for fn in files],
@@ -107,16 +124,16 @@ def produce(date, offline=False):
         hooks = list(p.get("hooks") or [])
         if hooks:
             mark(acct, "hook", hooks)
-        if len(hooks) < 3:
-            bank = [l.strip() for l in open(os.path.join(ROOT, f"content/v2/hooks_{lang}.txt"), encoding="utf-8") if "|" in l]
-            hooks += take(acct, "hook", bank, lambda h: h, 3 - len(hooks))
-        for i, h in enumerate(hooks[:3]):
+        if len(hooks) < n_reel:
+            bank = [l.strip() for l in open(bank_path(cfg, "hooks.txt"), encoding="utf-8") if "|" in l]
+            hooks += take(acct, "hook", bank, lambda h: h, n_reel - len(hooks))
+        for i, h in enumerate(hooks[:n_reel]):
             text, img = h.split("|", 1)
             fn = f"reel{i+1}.mp4"
             design.reel(text, img, mo, os.path.join(outdir, fn), seed=rng.randint(1, 10**6), offline=offline)
-            tags = " ".join(rng.sample(HASHTAGS[lang], 7))
+            tags = " ".join(rng.sample(tagpool, 7))
             schedule.append({"acct": acct, "kind": "reel", "url": f"{base_url}/m/{date}/{acct}/{fn}",
-                             "caption": CAP[lang]["reel"].format(t=plain(text), h=handle) + f"\n\n{tags}",
+                             "caption": (cfg.get("cap_reel") or CAP[lang]["reel"]).format(t=plain(text), h=handle) + f"\n\n{tags}",
                              "at": to_utc(date, cfg["times"]["reel"][i], tz)})
             if cfg.get("youtube"):
                 schedule.append({"acct": acct, "kind": "yt", "url": f"{base_url}/m/{date}/{acct}/{fn}",
@@ -126,11 +143,11 @@ def produce(date, offline=False):
                                  "at": to_utc(date, cfg["times"]["reel"][i], tz)})
 
         # Storys: Tipp, Beweis, Aufruf
-        tips = [l.strip() for l in open(os.path.join(ROOT, f"content/tips_{lang}.txt"), encoding="utf-8") if "|" in l]
+        tips = [l.strip() for l in open(bank_path(cfg, "tips.txt"), encoding="utf-8") if "|" in l]
         tip = p.get("tip") or tips[date.toordinal() % len(tips)]
         tip = plain(" ".join(tip) if isinstance(tip, list) else tip.replace("|", " "))
         simg = design.get_image(cars[0].get("img", "technology"), rng.randint(1, 10**6), offline)
-        for i in range(3):
+        for i in range(n_story):
             fn = f"story{i+1}.jpg"
             design.story(i, lang, tip, mo, os.path.join(outdir, fn), img=simg)
             schedule.append({"acct": acct, "kind": "story", "url": f"{base_url}/m/{date}/{acct}/{fn}",

@@ -276,10 +276,10 @@ def reel(hook, img_query, mono, out, seed=0, seconds=8, offline=False):
 # ---------- Pitch Storys ----------
 STORY = {
     "de": [("WUSSTEST DU DAS?", "{tip}"),
-           ("DIESE SEITE *POSTET 9x AM TAG*", "Ohne dass ich etwas mache. KI schreibt, gestaltet, plant und postet. Ich schaue nur auf die Zahlen."),
+           ("DIESE SEITE *POSTET JEDEN TAG*", "Ohne dass ich etwas mache. KI schreibt, gestaltet, plant und postet. Ich schaue nur auf die Zahlen."),
            ("WILLST DU *DAS GLEICHE*?", "Schreib mir *AUTOPILOT* per DM. Ich schicke dir den Weg zu deiner eigenen Seite.")],
     "en": [("DID YOU KNOW?", "{tip}"),
-           ("THIS PAGE *POSTS 9x A DAY*", "Without me lifting a finger. AI writes, designs, schedules and posts. I just check the numbers."),
+           ("THIS PAGE *POSTS EVERY DAY*", "Without me lifting a finger. AI writes, designs, schedules and posts. I just check the numbers."),
            ("WANT *THE SAME*?", "DM me *AUTOPILOT*. I'll send you the path to your own page.")],
 }
 

@@ -1,0 +1,184 @@
+[
+ {
+  "title": "7 Finanzbegriffe, die *jeder Erwachsene* kennen sollte.",
+  "sub": "In je einem Satz erklärt:",
+  "img": "finance newspaper",
+  "slides": [
+   [
+    "1. Inflation",
+    "Preise steigen, dein Geld kauft dir dadurch jedes Jahr etwas weniger."
+   ],
+   [
+    "2. Brutto und Netto",
+    "Brutto ist dein Gehalt laut Vertrag, Netto das, was nach Steuern und Abgaben ankommt."
+   ],
+   [
+    "3. Zinseszins",
+    "Du bekommst Zinsen auf deine bisherigen Zinsen."
+   ],
+   [
+    "4. ETF",
+    "Ein Fonds, der an der Börse gehandelt wird und meist einen ganzen Index abbildet."
+   ],
+   [
+    "5. Dividende",
+    "Ein Teil des Gewinns, den eine Firma an ihre Aktionäre ausschüttet."
+   ],
+   [
+    "6. Rendite",
+    "Wie viel eine Geldanlage im Verhältnis zum Einsatz abwirft."
+   ],
+   [
+    "7. Liquidität",
+    "Wie schnell du an dein Geld kommst, wenn du es brauchst."
+   ]
+  ]
+ },
+ {
+  "title": "Was ist ein ETF? *In 6 Folien* erklärt.",
+  "sub": "Ohne Fachchinesisch:",
+  "img": "stock market chart",
+  "slides": [
+   [
+    "1. Die Abkürzung",
+    "ETF heißt Exchange Traded Fund, also ein Fonds, der an der Börse gehandelt wird."
+   ],
+   [
+    "2. Das Prinzip",
+    "Statt einzelne Aktien zu kaufen, kaufst du ein Paket, das einen Index nachbildet."
+   ],
+   [
+    "3. Ein Beispiel",
+    "Ein ETF auf den MSCI World enthält Aktien von weit über 1.000 Unternehmen aus Industrieländern."
+   ],
+   [
+    "4. Die Kosten",
+    "Die laufenden Kosten stehen als TER im Datenblatt. Bei vielen ETFs sind sie gering."
+   ],
+   [
+    "5. Zwei Varianten",
+    "Ausschüttend zahlt Erträge aus. Thesaurierend legt sie automatisch wieder an."
+   ],
+   [
+    "6. Das Risiko",
+    "Kurse schwanken, auch stark. Ein ETF ist keine Garantie, sondern eine Form der Streuung."
+   ]
+  ]
+ },
+ {
+  "title": "Inflation erklärt: *Warum dein Geld* jedes Jahr weniger wert ist.",
+  "sub": "Mit Rechenbeispiel:",
+  "img": "supermarket prices",
+  "slides": [
+   [
+    "1. Was ist Inflation?",
+    "Das allgemeine Preisniveau steigt. Für denselben Betrag bekommst du weniger."
+   ],
+   [
+    "2. Rechenbeispiel",
+    "Bei 2 % Inflation pro Jahr haben 1.000 € nach 10 Jahren nur noch die Kaufkraft von rund 820 €."
+   ],
+   [
+    "3. Das Ziel der EZB",
+    "Die Europäische Zentralbank strebt mittelfristig eine Inflation von 2 % an."
+   ],
+   [
+    "4. Ursachen",
+    "Zum Beispiel steigende Energiepreise, hohe Nachfrage oder mehr Geld im Umlauf."
+   ],
+   [
+    "5. Was das für dich heißt",
+    "Geld auf dem Girokonto ohne Zinsen verliert real an Wert. Darum lohnt es sich, Finanzwissen aufzubauen."
+   ]
+  ]
+ },
+ {
+  "title": "Schufa: *5 Fakten*, die du kennen solltest.",
+  "sub": "Nummer 1 nutzt kaum jemand:",
+  "img": "documents paperwork",
+  "slides": [
+   [
+    "1. Kostenlose Auskunft",
+    "Du kannst nach der DSGVO kostenlos eine Kopie deiner gespeicherten Daten anfordern."
+   ],
+   [
+    "2. Kein Einkommen",
+    "Die Schufa speichert weder dein Gehalt noch dein Vermögen."
+   ],
+   [
+    "3. Konditionsanfragen",
+    "Wer nur Kreditkonditionen vergleichen lässt, verschlechtert damit nicht seinen Score."
+   ],
+   [
+    "4. Was gespeichert wird",
+    "Zum Beispiel Girokonten, Kreditkarten, Kredite, Handyverträge und Zahlungsausfälle."
+   ],
+   [
+    "5. Fehler korrigieren",
+    "Falsche Einträge kannst du berichtigen lassen. Ein Blick in die Auskunft lohnt sich."
+   ]
+  ]
+ },
+ {
+  "title": "Brutto vs. Netto: *Wohin dein Gehalt* wirklich geht.",
+  "sub": "Das steht auf deiner Abrechnung:",
+  "img": "payslip office",
+  "slides": [
+   [
+    "1. Lohnsteuer",
+    "Sie hängt von deinem Einkommen und deiner Steuerklasse ab."
+   ],
+   [
+    "2. Rentenversicherung",
+    "Ein Teil geht in die gesetzliche Rente. Den Beitrag teilen sich du und dein Arbeitgeber."
+   ],
+   [
+    "3. Krankenversicherung",
+    "Auch hier zahlen Arbeitnehmer und Arbeitgeber jeweils einen Anteil."
+   ],
+   [
+    "4. Pflege und Arbeitslosigkeit",
+    "Zwei weitere Sozialversicherungen, die vom Brutto abgehen."
+   ],
+   [
+    "5. Kirchensteuer",
+    "Fällt nur an, wenn du Mitglied einer steuererhebenden Kirche bist."
+   ],
+   [
+    "6. Was übrig bleibt",
+    "Das ist dein Netto. Wer die Posten versteht, kann seine Abrechnung prüfen."
+   ]
+  ]
+ },
+ {
+  "title": "Diese Seite postet *jeden Tag*. Und *niemand* sitzt dafür am Handy.",
+  "sub": "So funktioniert das System:",
+  "img": "server room lights",
+  "slides": [
+   [
+    "1. Die Idee",
+    "Eine Themenseite mit klarer Nische. Kein Gesicht, keine Kamera, kein Studio."
+   ],
+   [
+    "2. Die Inhalte",
+    "KI schreibt Karussells, Reels und Storys nach einem festen Stil. Jeden Tag neu."
+   ],
+   [
+    "3. Die Gestaltung",
+    "Vorlagen setzen Bilder und Texte automatisch zusammen. Gleicher Look, jeden Tag."
+   ],
+   [
+    "4. Das Posten",
+    "Ein Zeitplan veröffentlicht alles zur richtigen Uhrzeit. Auch nachts und am Wochenende."
+   ],
+   [
+    "5. Die Antworten",
+    "Wer ein Stichwort kommentiert, bekommt automatisch eine Nachricht mit dem nächsten Schritt."
+   ],
+   [
+    "6. Deine Rolle",
+    "Du schaust auf die Zahlen und entscheidest. Den Rest erledigt das System."
+   ]
+  ]
+ }
+]
