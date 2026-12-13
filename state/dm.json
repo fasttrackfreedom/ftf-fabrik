@@ -1,0 +1,8 @@
+{
+ "comments": {},
+ "users": {},
+ "errors": [
+  "2026-12-13T23:33:09.530240+00:00 claudeweg page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61597142335795' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API",
+  "2026-12-13T23:33:09.530240+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API"
+ ]
+}

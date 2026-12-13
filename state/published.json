@@ -1256,5 +1256,13 @@
   "tries": 0,
   "media_id": "17962438134277974",
   "published_at": "2026-12-13T19:33:07.162563+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-13/theaifreeway/post3.jpg": {
+  "tries": 1,
+  "error": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Die Mediendatei konnte nicht von dieser URI abgerufen werden: https://claudeweg.vercel.app/m/2026-12-13/theaifreeway/post3.jpg.W"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-13/theaifreeway/reel3.mp4": {
+  "tries": 1,
+  "error": "Container 17876428521680082 ERROR"
  }
 }
