@@ -193,6 +193,7 @@ def carousel(item, mono, handle, outdir, lang, seed=0, offline=False):
     blur = cover_crop(img, W, H).filter(ImageFilter.GaussianBlur(30))
     item = dict(item, slides=item["slides"][:8])  # Instagram: höchstens 10 Bilder pro Karussell
     for i, (head, body) in enumerate(item["slides"], start=2):
+        head = re.sub(r"^\s*\d+[.)]\s*", "", head)  # Nummer steht schon groß oben
         cv = Image.blend(Image.new("RGB", (W, H)), blur, 0.18)
         d = ImageDraw.Draw(cv)
         fn = font(ANTON, 150)
