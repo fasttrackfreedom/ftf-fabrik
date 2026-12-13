@@ -1,0 +1,96 @@
+[
+ {"title": "ChatGPT kann eine komplette *Instagram-Themenseite* von null aufbauen, die *Geld verdienen kann*, wenn du weißt, was du fragen musst.", "sub": "Hier sind die *7 Prompts*:", "img": "laptop desk night",
+  "slides": [
+   ["1. Die Nische", "\"Nenne mir 10 Nischen für eine Instagram-Themenseite mit hoher Nachfrage und wenig starker Konkurrenz. Bewerte jede nach Reichweite, Werbewert und Verkaufspotenzial.\""],
+   ["2. Der Name", "\"Gib mir 20 kurze, einprägsame Namen für eine Seite über [Nische]. Kein Name länger als 15 Zeichen, keine Zahlen.\""],
+   ["3. Die Bio", "\"Schreib 5 Instagram-Bios für [Name] mit maximal 150 Zeichen: Was bekommt man hier, warum folgen, was ist der nächste Schritt?\""],
+   ["4. Die Content-Säulen", "\"Definiere 4 Content-Säulen für [Nische]. Pro Säule 10 Ideen für Karussells und 10 Hooks für Reels.\""],
+   ["5. Die Karussells", "\"Schreib ein Karussell mit 8 Folien zu [Idee]: Folie 1 eine Headline, die neugierig macht, Folien 2 bis 7 je ein konkreter Punkt, Folie 8 ein Aufruf zum Handeln.\""],
+   ["6. Die Reels", "\"Gib mir 20 Hooks für Reels zu [Nische], jeder unter 15 Wörtern, die zum Stehenbleiben zwingen.\""],
+   ["7. Der Verkauf", "\"Welches digitale Produkt passt zu dieser Seite? Entwirf Angebot, Preis und eine DM-Antwort für Leute, die AUTOPILOT kommentieren.\""],
+   ["Der Haken", "Die Prompts bauen die Seite. Aber jeden Tag posten musst du trotzdem. Genau dieser Teil lässt sich komplett automatisieren, so wie bei dieser Seite."]
+  ]},
+ {"title": "Diese *7 KI-Tools* ersetzen dir ein *ganzes Team*. Die meisten kennen nur eins davon.", "sub": "Hier ist die *komplette Liste*:", "img": "office team computer",
+  "slides": [
+   ["ChatGPT oder Claude: der Texter", "Ideen, Captions, Karussells, E-Mails, Produktbeschreibungen. Mit dem richtigen Prompt in Sekunden statt Stunden."],
+   ["Canva: der Designer", "Vorlagen für Beiträge, Storys und Reels. Einmal ein Design bauen und danach nur noch den Text tauschen."],
+   ["CapCut: der Cutter", "Automatische Untertitel, Schnitt und Effekte. Aus einem Rohvideo werden in Minuten mehrere Reels."],
+   ["ElevenLabs: die Stimme", "Natürliche Sprachaufnahmen in vielen Sprachen. Perfekt für Reels ohne Gesicht und ohne Mikrofon."],
+   ["Notion: der Planer", "Content-Kalender, Ideen und Aufgaben an einem Ort. Du siehst jeden Tag, was rausgeht."],
+   ["Make oder Zapier: der Assistent", "Verbindet alles miteinander. Neuer Beitrag fertig, automatisch geplant, automatisch gepostet."],
+   ["Stripe: die Kasse", "Zahlungen, Rechnungen und Auszahlungen laufen automatisch. Auch wenn du schläfst."],
+   ["Oder alles in einem", "Statt sieben Tools zu verbinden, kannst du alles in einem System laufen lassen. So läuft diese Seite."]
+  ]},
+ {"title": "Seiten *ohne Gesicht* sind 2026 eines der *unterschätztesten Online-Modelle*. Hier ist, warum.", "sub": "Die *6 Gründe*:", "img": "city lights night",
+  "slides": [
+   ["1. Du bleibst privat", "Keine Kamera, kein Name, kein Gesicht. Die Seite steht für ein Thema, nicht für eine Person."],
+   ["2. Du kannst skalieren", "Eine Person kann nur ein Gesicht zeigen. Aber du kannst fünf, zehn oder zwanzig Themenseiten betreiben."],
+   ["3. Inhalte lassen sich automatisieren", "Karussells, Reels und Storys folgen festen Mustern. Genau das kann KI heute zuverlässig erstellen."],
+   ["4. Die Seite ist ein Wert", "Eine Seite mit treuen Followern lässt sich bewerben, monetarisieren oder sogar verkaufen."],
+   ["5. Niedrige Kosten", "Kein Studio, kein Team, kein Büro. Ein Handy und ein gutes System reichen."],
+   ["6. Mehrere Einnahmequellen", "Digitale Produkte, Partnerprogramme, Kooperationen. Eine Seite kann auf vielen Wegen verdienen."],
+   ["Wichtig", "Der Erfolg kommt nicht über Nacht. Er kommt durch Konstanz. Wer jeden Tag postet, ohne daran zu arbeiten, hat einen riesigen Vorteil."]
+  ]},
+ {"title": "Wenn deine Themenseite *nicht wächst*, liegt es fast immer an *einem dieser 5 Fehler*.", "sub": "Nummer *4* macht fast jeder:", "img": "empty road",
+  "slides": [
+   ["1. Kein klares Thema", "Heute Motivation, morgen Rezepte, übermorgen Autos. Der Algorithmus weiß nicht, wem er dich zeigen soll."],
+   ["2. Schwache Hooks", "Die ersten zwei Sekunden entscheiden alles. Ohne Hook scrollt jeder weiter, egal wie gut der Inhalt ist."],
+   ["3. Nur kurze Sprüche", "Sprüche bringen Likes, aber keine Follower. Lange Karussells mit echtem Nutzen werden gespeichert und geteilt."],
+   ["4. Unregelmäßig posten", "Drei Tage Vollgas, dann eine Woche Pause. Konstanz schlägt Perfektion, jedes Mal."],
+   ["5. Kein Ziel", "Reichweite ohne Angebot ist ein Hobby. Jede Seite braucht einen klaren nächsten Schritt für ihre Follower."],
+   ["Die Lösung", "Ein klares Thema, starke Hooks, lange Karussells, täglich posten und ein Angebot. Und das alles am besten automatisch."]
+  ]},
+ {"title": "Diese Seite *postet 9x am Tag*, ohne dass *ein Mensch* daran arbeitet.", "sub": "So funktioniert *das System*:", "img": "robot technology",
+  "slides": [
+   ["1. Ideen", "Ein KI-Agent sucht jeden Tag Themen, die in der Nische gerade funktionieren, und wertet aus, was am besten lief."],
+   ["2. Texte", "Ein zweiter Agent schreibt Karussells, Hooks und Captions im Stil der Seite."],
+   ["3. Design", "Aus Vorlagen entstehen fertige Beiträge, Reels und Storys. Immer im gleichen, wiedererkennbaren Look."],
+   ["4. Planung", "Alles wird auf feste Uhrzeiten verteilt: Storys, Beiträge und Reels."],
+   ["5. Posten", "Zu jeder Uhrzeit geht der Inhalt automatisch raus. Kein Handy, keine Erinnerung, kein Vergessen."],
+   ["6. Antworten", "Wer AUTOPILOT kommentiert oder schreibt, bekommt automatisch eine Nachricht mit dem nächsten Schritt."],
+   ["7. Verbessern", "Jeden Abend prüft ein Agent die Zahlen und passt den Plan für die nächsten Tage an."],
+   ["Der Mensch?", "Schaut auf die Zahlen und entscheidet. Mehr nicht."]
+  ]},
+ {"title": "Diese *9 Prompts* sparen dir *jede Woche 10 Stunden*. Speichere sie, bevor du sie vergisst.", "sub": "Hier ist *die Liste*:", "img": "clock time",
+  "slides": [
+   ["E-Mails in 2 Minuten", "\"Hier sind 5 Stichpunkte. Schreib daraus eine freundliche, klare Mail mit maximal 120 Wörtern.\""],
+   ["Meetings auf einen Blick", "\"Fasse dieses Protokoll in 5 Punkten zusammen: Entscheidungen, Aufgaben, Verantwortliche, Fristen, offene Fragen.\""],
+   ["Content für eine Woche", "\"Gib mir 7 Post-Ideen zu [Thema] für [Zielgruppe]. Pro Idee: Hook, Kernaussage, Aufruf.\""],
+   ["Texte schärfen", "\"Lies das als skeptischer Kunde. Was ist unklar, was ist überflüssig, was fehlt?\""],
+   ["Entscheidungen", "\"Vergleiche Option A und B in einer Tabelle: Kosten, Zeit, Risiko, Hebel. Gib eine klare Empfehlung.\""],
+   ["Lernen im Turbo", "\"Erkläre mir [Thema] in 5 Stufen, vom Anfänger bis zum Profi, mit einer Übungsfrage pro Stufe.\""],
+   ["Kunden verstehen", "\"Schreib die 10 häufigsten Einwände meiner Zielgruppe gegen [Angebot] auf und eine ehrliche Antwort auf jeden.\""],
+   ["Ideen testen", "\"Spiel drei Kunden mit unterschiedlichen Budgets. Wer kauft [Angebot], wer nicht, und warum?\""],
+   ["Der wichtigste", "\"Welche Aufgabe mache ich jede Woche von Hand, die du übernehmen könntest?\" Danach automatisierst du genau diese."]
+  ]},
+ {"title": "Warum deine KI-Antworten *mittelmäßig* sind und *die Formel*, die das sofort ändert.", "sub": "Die *5 Bausteine*:", "img": "keyboard code",
+  "slides": [
+   ["Das Problem", "Ein Satz rein, generische Antwort raus. Die KI ist nicht schlecht, sie weiß nur nichts über dich."],
+   ["1. Rolle", "\"Du bist ein Copywriter mit 10 Jahren Erfahrung.\" Die Rolle bestimmt Ton und Niveau."],
+   ["2. Kontext", "Zielgruppe, Ziel, was du schon probiert hast. Kontext macht den Unterschied zwischen Floskel und Treffer."],
+   ["3. Aufgabe", "Ein klares Verb, ein klares Ergebnis. \"Schreib 5 Betreffzeilen\" statt \"hilf mir mit Marketing\"."],
+   ["4. Format", "Liste, Tabelle, 100 Wörter, 3 Varianten. Wer das Format vorgibt, muss nichts umbauen."],
+   ["5. Beispiel", "Zeig ein Muster, das dir gefällt. Ein Beispiel sagt mehr als zehn Adjektive."],
+   ["Merke dir", "Rolle, Kontext, Aufgabe, Format, Beispiel. Damit wird aus einem Chatbot ein Mitarbeiter."]
+  ]},
+ {"title": "*6 realistische Wege*, wie Menschen *mit KI nebenbei Geld verdienen*. Ohne Hype.", "sub": "Hier ist, *was wirklich funktioniert*:", "img": "coffee laptop morning",
+  "slides": [
+   ["1. Themenseiten", "Seiten zu einem Thema, die Reichweite aufbauen und über Produkte oder Partnerprogramme verdienen."],
+   ["2. Digitale Produkte", "Guides, Vorlagen, Checklisten. Einmal erstellt, beliebig oft verkauft."],
+   ["3. Content als Dienstleistung", "Unternehmen brauchen täglich Inhalte. Mit KI schaffst du in einer Stunde, wofür andere einen Tag brauchen."],
+   ["4. Automatisierungen bauen", "Abläufe für kleine Firmen einrichten: Anfragen, Termine, Rechnungen."],
+   ["5. Übersetzen und Lokalisieren", "Inhalte für andere Länder anpassen. KI übersetzt, du prüfst und verfeinerst."],
+   ["6. Wissen verpacken", "Was du weißt, als Kurs oder Community anbieten. KI hilft beim Strukturieren."],
+   ["Die Wahrheit", "Kein Weg funktioniert ohne Arbeit am Anfang. Aber mit dem richtigen System sinkt der laufende Aufwand gegen null."]
+  ]},
+ {"title": "Was ein Reel *viral* macht, lässt sich auf *7 Bausteine* runterbrechen.", "sub": "Speichere dir *die Checkliste*:", "img": "smartphone screen",
+  "slides": [
+   ["1. Der Hook", "Die ersten 1 bis 2 Sekunden. Eine Aussage, die überrascht, provoziert oder neugierig macht."],
+   ["2. Eine Idee", "Ein Reel, eine Botschaft. Wer drei Dinge sagt, wird an keins erinnert."],
+   ["3. Text im Bild", "Die meisten schauen ohne Ton. Der Text oben im Video muss allein funktionieren."],
+   ["4. Tempo", "Kurz, schnell, kein Leerlauf. 7 bis 15 Sekunden reichen oft."],
+   ["5. Wiedererkennung", "Gleicher Stil, gleiche Schrift, gleicher Aufbau. So wirst du im Feed erkannt."],
+   ["6. Teilbarkeit", "Würde jemand das einem Freund schicken? Wenn ja, hast du gewonnen."],
+   ["7. Konstanz", "Ein virales Reel ist Glück. Jeden Tag drei Reels ist ein System."]
+  ]}
+]

@@ -3,6 +3,27 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
-    { "source": "/", "has": [{ "type": "host", "value": "theaifreeway.vercel.app" }], "destination": "/en/", "permanent": false }
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "theaifreeway.vercel.app"
+        }
+      ],
+      "destination": "/en/autopilot/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "claudeweg.vercel.app"
+        }
+      ],
+      "destination": "/autopilot/",
+      "permanent": false
+    }
   ]
 }

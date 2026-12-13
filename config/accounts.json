@@ -21,7 +21,9 @@
         "14:30"
       ]
     },
-    "product_url": "claudeweg.vercel.app"
+    "product_url": "claudeweg.vercel.app",
+    "page_id": "61597142335795",
+    "funnel_url": "https://fasttrackfreedom.de"
   },
   "theaifreeway": {
     "lang": "en",
@@ -46,6 +48,8 @@
       ]
     },
     "product_url": "theaifreeway.vercel.app",
-    "youtube": true
+    "youtube": true,
+    "page_id": "61596777611628",
+    "funnel_url": "https://theaifreeway.vercel.app/en/autopilot/"
   }
 }

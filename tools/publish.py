@@ -15,7 +15,7 @@ MAX_TRIES = 3
 
 
 def call(method, path, params):
-    params = dict(params, access_token=TOKEN)
+    params = dict({"access_token": TOKEN}, **params)
     data = urllib.parse.urlencode(params).encode()
     if method == "GET":
         req = urllib.request.Request(f"{API}/{path}?{data.decode()}")

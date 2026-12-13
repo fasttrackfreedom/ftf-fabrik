@@ -43,3 +43,15 @@ GitHub Zeitpläne (cron) starten in diesem Repo nicht zuverlässig. Deshalb star
 - trigger/insights: Kennzahlen (17:32 UTC).
 - trigger/produce: Produktion für morgen, pusht der Chef Agent am Ende seines Laufs.
 Neue Postzeiten in config/accounts.json brauchen passende Taktzeiten.
+
+## Stil v2 und FTF Funnel (ab 2026-12-13, Vorgabe Alexander)
+Vorbild: Themenseite @daserfolgskraftwerk. Keine kurzen Sprüche mehr.
+- Beiträge: 3 lange Karussells pro Tag und Konto im News Stil. Deckblatt: Bild oben, darunter eine Headline, die neugierig macht, mit 1 bis 3 *hervorgehobenen* Stellen (gelb), dazu eine Unterzeile wie "Hier sind die *7 Prompts*:". Danach 6 bis 8 Inhaltsfolien [Überschrift, Text], jede mit echtem, konkretem Nutzen. Die Abschlussfolie mit dem Aufruf AUTOPILOT setzt das System automatisch.
+- Mischung: 2 von 3 Karussells liefern Nutzen zu KI, Tools, Prompts, Online Business. 1 von 3 zeigt die Meta Ebene: Themenseiten, Automatisierung, "diese Seite läuft von allein".
+- Reels: 3 pro Tag, nur für Reichweite und Follower. Hook im Meme Stil (ein Satz, 1 bis 2 *hervorgehobene* Stellen), Format "Text|bildsuche", bildsuche = 1 bis 3 englische Wörter für ein lizenzfreies Stimmungsbild (keine Personennamen, keine Marken).
+- Storys: Tipp, Beweis, Aufruf AUTOPILOT. Werden automatisch erzeugt, nur "tip" im Plan.
+- Funnel: Kommentar oder DM "AUTOPILOT" wird automatisch beantwortet (tools/dm.py, state/dm.json). DE Link fasttrackfreedom.de, EN Link theaifreeway.vercel.app/en/autopilot/. Ziel ist die FTF Plattform (Influencer Starter 97 €, Pro 197 €, Unlimited 497 €).
+- Verboten: Fotos oder Namen echter Personen als Aufhänger, fremde Clips, erfundene Zahlen, erfundene News, Einkommensversprechen.
+- Plan Format v2 (content/plan/DATUM.json je Konto): {"carousels": [3 Karussells im Format von content/v2/carousels_<lang>.json mit title, sub, img, slides], "hooks": ["Text|bildsuche", ...3], "tip": "kurzer Tipp"}.
+- Bänke: content/v2/carousels_<lang>.json (benutzt: state/used_v2_car_<konto>.txt) und content/v2/hooks_<lang>.txt (state/used_v2_hook_<konto>.txt). Unter 6 unbenutzten Karussells oder 15 Hooks je Sprache: nachfüllen.
+- Kennzahlen v2: Speicherungen und geteilte Beiträge der Karussells, Reichweite der Reels, AUTOPILOT Treffer in state/dm.json, Verkäufe in Stripe. Fehler in state/dm.json "errors" im Bericht nennen.

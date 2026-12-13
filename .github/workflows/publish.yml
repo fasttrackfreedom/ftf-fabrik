@@ -32,11 +32,16 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           MODE: ${{ github.event.inputs.modus }}
+      - name: Funnel (AUTOPILOT Antworten)
+        if: ${{ github.event.inputs.modus == '' || github.event.inputs.modus == null }}
+        run: python3 tools/dm.py || true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
       - name: Status speichern
         run: |
           git config user.name "FTF Fabrik"
           git config user.email "fabrik@users.noreply.github.com"
-          git add state/published.json || true
+          git add state/published.json state/dm.json || true
           git commit -m "Veröffentlicht $(date -u +%FT%H:%M)" || exit 0
           git pull --rebase -q
           git push

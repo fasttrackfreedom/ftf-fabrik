@@ -1,0 +1,96 @@
+[
+ {"title": "ChatGPT can build an entire *Instagram theme page* from scratch that *can make money*, if you know what to ask.", "sub": "Here are the *7 prompts*:", "img": "laptop desk night",
+  "slides": [
+   ["1. The niche", "\"Give me 10 niches for an Instagram theme page with high demand and little strong competition. Rate each by reach, ad value and sales potential.\""],
+   ["2. The name", "\"Give me 20 short, memorable names for a page about [niche]. Under 15 characters, no numbers.\""],
+   ["3. The bio", "\"Write 5 Instagram bios for [name] under 150 characters: what you get here, why follow, what's the next step?\""],
+   ["4. Content pillars", "\"Define 4 content pillars for [niche]. For each, 10 carousel ideas and 10 reel hooks.\""],
+   ["5. The carousels", "\"Write an 8 slide carousel about [idea]: slide 1 a curiosity headline, slides 2 to 7 one concrete point each, slide 8 a call to action.\""],
+   ["6. The reels", "\"Give me 20 reel hooks about [niche], each under 15 words, that force people to stop scrolling.\""],
+   ["7. The sale", "\"Which digital product fits this page? Draft the offer, price and a DM reply for people who comment AUTOPILOT.\""],
+   ["The catch", "The prompts build the page. But you still have to post every day. That exact part can be fully automated, just like this page."]
+  ]},
+ {"title": "These *7 AI tools* replace an *entire team*. Most people only know one of them.", "sub": "Here's the *full list*:", "img": "office team computer",
+  "slides": [
+   ["ChatGPT or Claude: the writer", "Ideas, captions, carousels, emails, product descriptions. With the right prompt in seconds instead of hours."],
+   ["Canva: the designer", "Templates for posts, stories and reels. Build a design once, then just swap the text."],
+   ["CapCut: the editor", "Auto captions, cuts and effects. One raw video becomes several reels in minutes."],
+   ["ElevenLabs: the voice", "Natural voiceovers in many languages. Perfect for faceless reels without a microphone."],
+   ["Notion: the planner", "Content calendar, ideas and tasks in one place. You see what goes out every day."],
+   ["Make or Zapier: the assistant", "Connects everything. Post finished, automatically scheduled, automatically published."],
+   ["Stripe: the cashier", "Payments, invoices and payouts run automatically. Even while you sleep."],
+   ["Or all in one", "Instead of connecting seven tools, you can run everything in one system. That's how this page runs."]
+  ]},
+ {"title": "*Faceless pages* are one of the *most underrated online models* in 2026. Here's why.", "sub": "The *6 reasons*:", "img": "city lights night",
+  "slides": [
+   ["1. You stay private", "No camera, no name, no face. The page stands for a topic, not a person."],
+   ["2. You can scale", "A person can only show one face. But you can run five, ten or twenty theme pages."],
+   ["3. Content can be automated", "Carousels, reels and stories follow fixed patterns. Exactly what AI can now create reliably."],
+   ["4. The page is an asset", "A page with loyal followers can be promoted, monetized or even sold."],
+   ["5. Low costs", "No studio, no team, no office. A phone and a good system are enough."],
+   ["6. Multiple income streams", "Digital products, affiliate programs, partnerships. One page can earn in many ways."],
+   ["Important", "Success doesn't happen overnight. It comes from consistency. Whoever posts daily without working on it has a huge edge."]
+  ]},
+ {"title": "If your theme page *isn't growing*, it's almost always *one of these 5 mistakes*.", "sub": "Almost everyone makes *number 4*:", "img": "empty road",
+  "slides": [
+   ["1. No clear topic", "Motivation today, recipes tomorrow, cars the day after. The algorithm doesn't know who to show you to."],
+   ["2. Weak hooks", "The first two seconds decide everything. Without a hook, everyone scrolls past, no matter how good the content is."],
+   ["3. Only short quotes", "Quotes get likes, not followers. Long carousels with real value get saved and shared."],
+   ["4. Posting irregularly", "Three days full speed, then a week off. Consistency beats perfection, every time."],
+   ["5. No goal", "Reach without an offer is a hobby. Every page needs a clear next step for its followers."],
+   ["The fix", "One clear topic, strong hooks, long carousels, daily posting and an offer. Ideally all on autopilot."]
+  ]},
+ {"title": "This page *posts 9x a day* without *a single human* working on it.", "sub": "Here's how *the system* works:", "img": "robot technology",
+  "slides": [
+   ["1. Ideas", "An AI agent finds topics that are working in the niche every day and analyzes what performed best."],
+   ["2. Copy", "A second agent writes carousels, hooks and captions in the page's style."],
+   ["3. Design", "Templates turn into finished posts, reels and stories. Always the same recognizable look."],
+   ["4. Scheduling", "Everything gets spread across fixed times: stories, posts and reels."],
+   ["5. Posting", "At each time slot, content goes out automatically. No phone, no reminders, no forgetting."],
+   ["6. Replies", "Anyone who comments or DMs AUTOPILOT automatically gets a message with the next step."],
+   ["7. Improving", "Every evening an agent checks the numbers and adjusts the plan for the coming days."],
+   ["The human?", "Looks at the numbers and decides. That's it."]
+  ]},
+ {"title": "These *9 prompts* save you *10 hours every week*. Save them before you forget.", "sub": "Here's *the list*:", "img": "clock time",
+  "slides": [
+   ["Emails in 2 minutes", "\"Here are 5 bullet points. Turn them into a friendly, clear email under 120 words.\""],
+   ["Meetings at a glance", "\"Summarize these notes in 5 points: decisions, tasks, owners, deadlines, open questions.\""],
+   ["A week of content", "\"Give me 7 post ideas about [topic] for [audience]. For each: hook, key message, call to action.\""],
+   ["Sharper writing", "\"Read this as a skeptical customer. What is unclear, unnecessary or missing?\""],
+   ["Decisions", "\"Compare option A and B in a table: cost, time, risk, leverage. Give a clear recommendation.\""],
+   ["Learning on turbo", "\"Explain [topic] in 5 levels, beginner to expert, with one practice question per level.\""],
+   ["Know your customers", "\"List the 10 most common objections my audience has to [offer] and an honest answer to each.\""],
+   ["Test ideas", "\"Play three customers with different budgets. Who buys [offer], who doesn't, and why?\""],
+   ["The most important", "\"Which task do I do by hand every week that you could take over?\" Then automate exactly that."]
+  ]},
+ {"title": "Why your AI answers are *average* and *the formula* that fixes it instantly.", "sub": "The *5 building blocks*:", "img": "keyboard code",
+  "slides": [
+   ["The problem", "One sentence in, generic answer out. The AI isn't bad, it just knows nothing about you."],
+   ["1. Role", "\"You are a copywriter with 10 years of experience.\" The role sets tone and level."],
+   ["2. Context", "Audience, goal, what you've tried. Context is the difference between filler and a direct hit."],
+   ["3. Task", "One clear verb, one clear result. \"Write 5 subject lines\" instead of \"help me with marketing\"."],
+   ["4. Format", "List, table, 100 words, 3 versions. Define the format and you never rework the output."],
+   ["5. Example", "Show a sample you like. One example says more than ten adjectives."],
+   ["Remember", "Role, context, task, format, example. That turns a chatbot into an employee."]
+  ]},
+ {"title": "*6 realistic ways* people *make money on the side with AI*. No hype.", "sub": "Here's *what actually works*:", "img": "coffee laptop morning",
+  "slides": [
+   ["1. Theme pages", "Pages about one topic that build reach and earn through products or affiliate programs."],
+   ["2. Digital products", "Guides, templates, checklists. Create once, sell as often as you like."],
+   ["3. Content as a service", "Businesses need content every day. With AI you do in one hour what takes others a day."],
+   ["4. Building automations", "Set up workflows for small businesses: inquiries, bookings, invoices."],
+   ["5. Translation and localization", "Adapt content for other countries. AI translates, you review and refine."],
+   ["6. Packaging knowledge", "Offer what you know as a course or community. AI helps you structure it."],
+   ["The truth", "No path works without effort at the start. But with the right system, the ongoing work drops close to zero."]
+  ]},
+ {"title": "What makes a reel *go viral* comes down to *7 building blocks*.", "sub": "Save *the checklist*:", "img": "smartphone screen",
+  "slides": [
+   ["1. The hook", "The first 1 to 2 seconds. A statement that surprises, provokes or creates curiosity."],
+   ["2. One idea", "One reel, one message. Say three things and nobody remembers any of them."],
+   ["3. On screen text", "Most people watch without sound. The text at the top has to work on its own."],
+   ["4. Pace", "Short, fast, no dead time. 7 to 15 seconds is often enough."],
+   ["5. Recognition", "Same style, same font, same structure. That's how people recognize you in the feed."],
+   ["6. Shareability", "Would someone send this to a friend? If yes, you've won."],
+   ["7. Consistency", "One viral reel is luck. Three reels every day is a system."]
+  ]}
+]
