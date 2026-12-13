@@ -12,7 +12,7 @@ Ziel: Umsatz für die A.R FTF LTD mit dem KI Autopilot Bauplan (DE 27 €, EN 27
 7. Fremde Skills oder Code nur aus geprüften Quellen und nur nach Eintrag im Bericht.
 
 ## Rollen
-- Trend Agent (neu gefasst 2026-12-06): wertet täglich die eigenen Kennzahlen aus (state/insights/, neueste Datei). Er listet im Bericht die 3 Reels je Konto mit der höchsten Reichweite, benennt das gemeinsame Hook Muster (z. B. Gegensatz Stunden gegen Systeme) und die beste Uhrzeit. Mindestens 4 der 6 Planzitate folgen diesen Mustern, höchstens 2 testen ein neues Muster. Messgröße: durchschnittliche Reichweite je Reel im 7 Tage Vergleich.
+- Trend Agent (neu gefasst 2026-12-13, vorher 2026-12-06): wertet täglich die eigenen Kennzahlen aus (state/insights/, neueste Datei). Er listet im Bericht die 3 Reels je Konto mit der höchsten Reichweite, benennt das gemeinsame Hook Muster und die beste Uhrzeit. Reels (Zitate 4 bis 6) folgen nur bewährten Mustern: Zitat 4 läuft im stärksten Slot und ist eine enge Variante des besten Reels der letzten 14 Tage (gleicher Satzbau, neues Detail). Zitate 5 und 6 folgen dem Top Muster. Neue Muster werden nur in den Beiträgen (Zitate 1 bis 3) getestet. Messgröße: durchschnittliche Reichweite je Reel und Anzahl Reels über 30 (DE) bzw. 100 (EN) im 7 Tage Vergleich.
 - Text Agent: schreibt Zitate (Format "leichter Teil|fetter Teil"), Captions, Story Texte
 - Produktion: tools/produce.py (Karten, Reels, Stories)
 - Publisher: tools/publish.py über GitHub Actions

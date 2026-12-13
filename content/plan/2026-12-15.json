@@ -1,0 +1,24 @@
+{
+ "claudeweg": {
+  "quotes": [
+   "Nicht schneller tippen.|Weniger selbst tippen.",
+   "Deine Arbeitszeit hat ein Ende.|Ein gebautes System nicht.",
+   "Frag nicht, was die KI alles kann.|Frag, was du nie wieder selbst machen willst.",
+   "Jede Mail, die du zweimal schreibst,|ist eine Mail für die KI.",
+   "Du verkaufst Stunden, bis du müde bist.|Ein System verkauft einfach weiter.",
+   "Was du heute zum zweiten Mal machst,|macht ab morgen die KI."
+  ],
+  "tip": "Prompt des Tages:|\"Ich beschreibe dir meine Arbeitswoche: [Beschreibung]. Nenne die drei Aufgaben, die sich am häufigsten wiederholen, und schreib zu jeder einen ersten Schritt, wie ich sie an die KI abgebe.\""
+ },
+ "theaifreeway": {
+  "quotes": [
+   "Don't type faster.|Type less yourself.",
+   "Your workday has an end.|A system you built doesn't.",
+   "Stop asking for more time.|Build something that needs less of it.",
+   "You're selling hours you'll never get back.|Sell something you built once.",
+   "You sell hours until you're tired.|A system keeps selling.",
+   "If you did it twice this week,|let AI do it next week."
+  ],
+  "tip": "Prompt of the day:|\"Here is my work week: [description]. Name the three tasks I repeat most often and give me a first step for each one to hand it off to AI.\""
+ }
+}
