@@ -18,13 +18,14 @@ T = {
    cta="See plans", more="More about FAST TRACK FREEDOM", url="https://fasttrackfreedom.de",
    how="How it works", steps=[("Ideas","An agent finds topics that work in your niche every day."),("Copy","Carousels, hooks and captions in your page's style."),("Design","Finished posts, reels and stories in one consistent look."),("Scheduling","Everything is spread across the best times automatically."),("Posting","Instagram, TikTok, YouTube, Facebook, LinkedIn and Threads."),("DMs","Interested people automatically get the right reply."),("Optimization","Every evening the numbers are checked and the plan adjusted.")],
    proof_h="The proof", proof="You just landed here through exactly this kind of page. @the.ai.freeway posts 3 carousels, 3 reels and 3 stories every day without a human working on it.",
-   plans_h="Plans", per="/month", note="Cancel anytime. Secure checkout via Stripe.",
-   plans=[("Influencer Starter","€97",["1 brand","1 post per day per channel","Automatic posting on all channels","Dashboard and analytics"]),
-          ("Influencer Pro","€197",["3 brands","3 posts per day per channel","Content planner","Theme pages and digital products","DM automation"]),
-          ("Influencer Unlimited","€497",["Unlimited brands","Unlimited posts","All features","All AI agents"])],
+   plans_h="Plans", per="/month", note="Cancel anytime. Secure checkout via Stripe. Prices in USD.",
+   plans=[("Influencer Starter","$97",["1 brand","1 post per day per channel","Automatic posting on all channels","Dashboard and analytics"]),
+          ("Influencer Pro","$197",["3 brands","3 posts per day per channel","Content planner","Theme pages and digital products","DM automation"]),
+          ("Influencer Unlimited","$497",["Unlimited brands","Unlimited posts","All features","All AI agents"])],
    faq_h="FAQ", faq=[("Do I need experience?","No. You connect your accounts, the agents handle the rest."),("Do I have to show my face?","No. Theme pages work completely faceless."),("How much time does it take?","A few minutes a week to check the numbers.")],
    legal=[("Legal notice","/en/legal/notice.html"),("Privacy","/en/legal/privacy.html"),("Terms","/en/legal/terms.html")]),
 }
+LINKS_EN = {'starter': 'https://buy.stripe.com/fZu7sNaTYaJEe4S1w3gIo0o', 'pro': 'https://buy.stripe.com/bJe14p3rwdVQbWK8YvgIo0p', 'unlimited': 'https://buy.stripe.com/9B6eVfaTY0505ym0rZgIo0q'}
 LINKS = {'starter': 'https://buy.stripe.com/dRmdRb4vAg3Yf8W6QngIo09', 'pro': 'https://buy.stripe.com/5kQ00l3rw5pk1i65MjgIo0a', 'unlimited': 'https://buy.stripe.com/6oUdRb2ns8Bw4ui8YvgIo0b'}
 REF = {"de": "ig_claudeweg", "en": "ig_theaifreeway"}
 BUY = {"de": "Jetzt starten", "en": "Start now"}
@@ -47,7 +48,7 @@ for k, t in T.items():
     keys = ["starter", "pro", "unlimited"]
     plans = "".join(f'<div class="plan{" hl" if i==1 else ""}"><h3>{html.escape(n)}</h3><div class="price">{p}<small>{t["per"]}</small></div><ul>' +
                     "".join(f"<li>{html.escape(x)}</li>" for x in fs) +
-                    f'</ul><a class="btn buy" href="{LINKS[keys[i]]}?client_reference_id={REF[k]}">{BUY[k]}</a></div>'
+                    f'</ul><a class="btn buy" href="{(LINKS_EN if k == 'en' else LINKS)[keys[i]]}?client_reference_id={REF[k]}">{BUY[k]}</a></div>'
                     for i, (n, p, fs) in enumerate(t["plans"]))
     faq = "".join(f"<div><b>{html.escape(q)}</b>{html.escape(a)}</div>" for q, a in t["faq"])
     legal = "".join(f'<a href="{u}">{html.escape(n)}</a>' for n, u in t["legal"])
