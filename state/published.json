@@ -1268,5 +1268,10 @@
  "https://claudeweg.vercel.app/m/2026-12-13/theaifreeway/story3.jpg": {
   "tries": 2,
   "error": "{\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"Amrm_lEpifUb8f0SOMGcKNv\"}}"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-14/claudeweg/story1.jpg": {
+  "tries": 0,
+  "media_id": "18422525956086003",
+  "published_at": "2026-12-14T07:33:04.642692+00:00"
  }
 }
