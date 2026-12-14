@@ -72,7 +72,7 @@ def publish(item, ig_id):
         c = call("POST", f"{ig_id}/media", {"image_url": item["url"], "media_type": "STORIES"})
     else:
         c = call("POST", f"{ig_id}/media", {"video_url": item["url"], "caption": item["caption"],
-                                            "media_type": "REELS", "share_to_feed": "true"})
+                                            "media_type": "REELS", "share_to_feed": "false"})
     wait_ready(c["id"])
     for attempt in range(3):  # Meta meldet direkt nach FINISHED manchmal "nicht gefunden"
         try:
