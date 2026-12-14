@@ -1,0 +1,9 @@
+{"per_video": 6, "max_seconds": 58,
+ "picks": [
+  {"seg": "p1", "hook": "DIESES TIER STIRBT NIE"},
+  {"seg": "p6", "hook": "LAUTER ALS EIN GEWEHRSCHUSS"},
+  {"seg": "p9", "hook": "860 VOLT IM WASSER"},
+  {"seg": "p7", "hook": "DIESES TIER ALTERT NICHT"},
+  {"seg": "p2", "hook": "HAT DAS WELTALL ÜBERLEBT"},
+  {"seg": "p10", "hook": "FRIERT EIN UND LEBT WEITER"}
+ ]}
