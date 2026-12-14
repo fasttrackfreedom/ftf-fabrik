@@ -238,5 +238,149 @@
    "#finanzbildung"
   ],
   "cap_reel": "{t}\n\nFolge {h} für mehr Finanzwissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+ },
+ "digitalesbusiness": {
+  "lang": "de",
+  "handle": "@digitalesbusiness.kompakt",
+  "ig_user_id": "",
+  "page_id": "",
+  "tz": "Europe/Berlin",
+  "times": {
+   "story": [
+    "08:30",
+    "14:30",
+    "20:00"
+   ],
+   "post": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ],
+   "reel": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ]
+  },
+  "niche": "digitalesbusiness",
+  "mono": "DB",
+  "per_day": {
+   "car": 1,
+   "reel": 1,
+   "story": 1
+  },
+  "funnel_url": "https://fasttrackfreedom.de",
+  "product_url": "claudeweg.vercel.app",
+  "tags": [
+   "#onlinebusiness",
+   "#digitaleprodukte",
+   "#selbstständig",
+   "#nebeneinkommen",
+   "#businesstipps",
+   "#gründen",
+   "#unternehmer",
+   "#onlinegeldverdienen",
+   "#marketing",
+   "#ki",
+   "#automatisierung",
+   "#business"
+  ],
+  "cap_reel": "{t}\n\nFolge {h} für mehr Business Wissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+ },
+ "gewohnheiten": {
+  "lang": "de",
+  "handle": "@gewohnheiten.kompakt",
+  "ig_user_id": "",
+  "page_id": "",
+  "tz": "Europe/Berlin",
+  "times": {
+   "story": [
+    "08:30",
+    "14:30",
+    "20:00"
+   ],
+   "post": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ],
+   "reel": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ]
+  },
+  "niche": "gewohnheiten",
+  "mono": "GH",
+  "per_day": {
+   "car": 1,
+   "reel": 1,
+   "story": 1
+  },
+  "funnel_url": "https://fasttrackfreedom.de",
+  "product_url": "claudeweg.vercel.app",
+  "tags": [
+   "#gewohnheiten",
+   "#routine",
+   "#morgenroutine",
+   "#disziplin",
+   "#produktivität",
+   "#selbstoptimierung",
+   "#motivation",
+   "#mindset",
+   "#fokus",
+   "#ziele",
+   "#besserwerden",
+   "#lifestyle"
+  ],
+  "cap_reel": "{t}\n\nFolge {h} für mehr bessere Gewohnheiten.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+ },
+ "psychofakten": {
+  "lang": "de",
+  "handle": "@psychofaktende",
+  "ig_user_id": "",
+  "page_id": "",
+  "tz": "Europe/Berlin",
+  "times": {
+   "story": [
+    "08:30",
+    "14:30",
+    "20:00"
+   ],
+   "post": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ],
+   "reel": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ]
+  },
+  "niche": "psychofakten",
+  "mono": "PF",
+  "per_day": {
+   "car": 1,
+   "reel": 1,
+   "story": 1
+  },
+  "funnel_url": "https://fasttrackfreedom.de",
+  "product_url": "claudeweg.vercel.app",
+  "tags": [
+   "#psychologie",
+   "#psychologiefakten",
+   "#fakten",
+   "#wissen",
+   "#mindset",
+   "#verhalten",
+   "#kommunikation",
+   "#menschenkenntnis",
+   "#denkfehler",
+   "#lernen",
+   "#psyche",
+   "#interessant"
+  ],
+  "cap_reel": "{t}\n\nFolge {h} für mehr Psychologie.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
  }
 }
