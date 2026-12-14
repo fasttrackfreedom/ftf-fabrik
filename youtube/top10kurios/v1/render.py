@@ -133,13 +133,16 @@ def build(kind, seg_ids, texts, labels, names, title_card=None):
 
 
 if __name__ == "__main__":
-    S = json.load(open("/home/claude/yt/v1/script.json"))
+    S = json.load(open(sys.argv[2] if len(sys.argv)>2 else "/home/claude/yt/v1/script.json"))
     texts = {s["id"]: s["text"] for s in S["segments"]}
     labels = {s["id"]: s.get("label") for s in S["segments"]}
     names = {s["id"]: s.get("name", "") for s in S["segments"]}
     which = sys.argv[1] if len(sys.argv) > 1 else "all"
     if which in ("long", "all"):
-        print(build("long", [s["id"] for s in S["segments"]], texts, labels, names, "10 TIERE MIT ECHTEN SUPERKRÄFTEN"))
+        out, length = build("long", [s["id"] for s in S["segments"]], texts, labels, names, "10 TIERE MIT ECHTEN SUPERKRÄFTEN")
+        print(out, length)
+        if length < S.get("min_seconds", 630):
+            sys.exit(f"ZU KURZ: {length:.0f} s, Regel: lange Videos mindestens 10:30")
     if which in ("shorts", "all"):
         SH = json.load(open("/home/claude/yt/v1/shorts.json"))
         st = {s["id"]: s["text"] for s in SH["segments"]}
