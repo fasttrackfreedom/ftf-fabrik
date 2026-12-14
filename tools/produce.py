@@ -28,11 +28,11 @@ CAP = {
     "de": {"car": "{t}\n\n{s}\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\n"
                   "Kommentiere AUTOPILOT und ich schicke dir per DM, wie du eine Seite wie diese aufbaust, "
                   "die zu 100 % automatisch läuft.\n\nFolge {h} für mehr.",
-           "reel": "{t}\n\nFolge {h} und lass KI für dich arbeiten.\nKommentiere AUTOPILOT für die Anleitung."},
+           "reel": "Kommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge {h} und lass KI für dich arbeiten."},
     "en": {"car": "{t}\n\n{s}\n\nSave this post so you can find it again.\n\n"
                   "Comment AUTOPILOT and I'll DM you how to build a page like this one that runs 100% on autopilot.\n\n"
                   "Follow {h} for more.",
-           "reel": "{t}\n\nFollow {h} and let AI work for you.\nComment AUTOPILOT for the guide."},
+           "reel": "Comment AUTOPILOT and I'll send you everything.\n\nFollow {h} and let AI work for you."},
 }
 
 

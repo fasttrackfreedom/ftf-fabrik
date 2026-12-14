@@ -321,6 +321,11 @@ NET_LABELS = {
 NET_COLORS = [(255, 70, 70), (255, 214, 60), (90, 220, 120), (70, 210, 230), (220, 90, 230), (80, 120, 255),
               (235, 235, 235)]
 CTA_REEL = {"de": "Kommentiere AUTOPILOT.", "en": "Comment AUTOPILOT."}
+# Fester Reel Text 1:1 nach methodory, in jedem Reel gleich. Blöcke durch Leerzeile, Zeilen durch Zeilenumbruch
+REEL_TEXT = {
+    "en": "F*ck copy trading\nF*ck forex\n\nOpen Claude &\nObsidian.\n\nPost reels daily\nsell it 100x at $97\n\nDon't know what to make?\nSteal one of mine.",
+    "de": "F*ck Copy Trading\nF*ck Forex\n\nÖffne Claude &\nObsidian.\n\nPoste täglich Reels\nverkauf es 100x für 97 €\n\nKeine Idee, was du postest?\nKlau dir eins von mir.",
+}
 
 
 def _oswald(size, wght=500):
@@ -390,30 +395,31 @@ def _net_frames(seed, lang, n, w=540, h=960):
 
 
 def _reel_text(hook, lang, W, H):
-    """Transparente Textebene: mehrere kurze Absätze, schmale weiße Schrift mit Schatten, mittig."""
-    txt = re.sub(r"\*", "", hook).strip()
-    parts = [p.strip() for p in re.split(r"(?<=[.!?:])\s+", txt) if p.strip()]
-    parts.append(CTA_REEL.get(lang, CTA_REEL["en"]))
+    """Transparente Textebene im methodory Stil: feste Blöcke, schmale weiße Schrift mit Schatten, mittig."""
+    txt = REEL_TEXT.get(lang, REEL_TEXT["en"])
+    blocks_src = [[ln.strip() for ln in b.split("\n") if ln.strip()] for b in txt.split("\n\n")]
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    size = 96
+    size = 92
     while True:
         f = _oswald(size, 400)
         blocks = []
-        for p in parts:
-            words, lines, cur = p.split(), [], ""
-            for wd in words:
-                t = (cur + " " + wd).strip()
-                if d.textlength(t, font=f) <= W * 0.74:
-                    cur = t
-                else:
-                    lines.append(cur)
-                    cur = wd
-            lines.append(cur)
+        for b in blocks_src:
+            lines = []
+            for p in b:
+                words, cur = p.split(), ""
+                for wd in words:
+                    t = (cur + " " + wd).strip()
+                    if d.textlength(t, font=f) <= W * 0.8:
+                        cur = t
+                    else:
+                        lines.append(cur)
+                        cur = wd
+                lines.append(cur)
             blocks.append(lines)
-        lh = int(size * 1.08)
-        total = sum(len(b) * lh for b in blocks) + (len(blocks) - 1) * int(size * 0.7)
-        if total < H * 0.62 or size <= 60:
+        lh = int(size * 1.12)
+        total = sum(len(b) * lh for b in blocks) + (len(blocks) - 1) * int(size * 0.9)
+        if total < H * 0.6 or size <= 56:
             break
         size -= 4
     y = (H - total) // 2
@@ -423,10 +429,10 @@ def _reel_text(hook, lang, W, H):
         for ln in b:
             tw = d.textlength(ln, font=f)
             x = (W - tw) / 2
-            sd.text((x + 3, y + 4), ln, font=f, fill=(0, 0, 0, 200))
+            sd.text((x + 3, y + 4), ln, font=f, fill=(0, 0, 0, 210))
             d.text((x, y), ln, font=f, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(30, 30, 30, 160))
             y += lh
-        y += int(size * 0.7)
+        y += int(size * 0.9)
     shadow = shadow.filter(ImageFilter.GaussianBlur(6))
     return Image.alpha_composite(shadow, layer)
 
