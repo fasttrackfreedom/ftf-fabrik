@@ -419,7 +419,8 @@ def _reel_text(hook, lang, W, H):
             blocks.append(lines)
         lh = int(size * 1.12)
         total = sum(len(b) * lh for b in blocks) + (len(blocks) - 1) * int(size * 0.9)
-        if total < H * 0.6 or size <= 56:
+        fits = all(d.textlength(ln, font=f) <= W * 0.86 for b in blocks_src for ln in b)
+        if (fits and total < H * 0.6) or size <= 56:
             break
         size -= 4
     y = (H - total) // 2
