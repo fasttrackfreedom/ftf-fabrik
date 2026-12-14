@@ -25,5 +25,16 @@
       "destination": "/autopilot/",
       "permanent": false
     }
+  ],
+  "headers": [
+    {
+      "source": "/brand/yt/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
   ]
 }
