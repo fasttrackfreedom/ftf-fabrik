@@ -410,7 +410,7 @@ def _reel_text(hook, lang, W, H):
                 words, cur = p.split(), ""
                 for wd in words:
                     t = (cur + " " + wd).strip()
-                    if d.textlength(t, font=f) <= W * 0.8:
+                    if d.textlength(t, font=f) <= W * 0.86:
                         cur = t
                     else:
                         lines.append(cur)
