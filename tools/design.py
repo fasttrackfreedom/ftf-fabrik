@@ -306,3 +306,154 @@ def story(i, lang, tip, mono, out, img=None):
         d.rounded_rectangle(((W - kwid) / 2 - 60, y + 80, (W + kwid) / 2 + 60, y + 250), radius=28, fill=YEL)
         d.text(((W - kwid) / 2, y + 96), kw, font=fk, fill=(0, 0, 0))
     cv.save(out, quality=90)
+
+
+# ---------- Reels v3 (Stil methodory: Vollbild KI Netz, schmale weiße Schrift mittig) ----------
+OSWALD = os.path.join(ROOT, "assets/fonts/Oswald.ttf")
+NET_LABELS = {
+    "de": ["Prompt", "Agent", "Workflow", "Automatisierung", "Content Plan", "Reel Skript", "Hook Bank", "Karussell",
+           "Zeitplan", "Auto DM", "Funnel", "Analyse", "Themenseite", "KI Modell", "Vorlage", "Posting", "Wachstum",
+           "Nische", "Caption", "Story", "Daten", "System", "Checkout", "Start hier"],
+    "en": ["Prompt", "Agent", "Workflow", "Automation", "Content Plan", "Reel Script", "Hook Bank", "Carousel",
+           "Scheduler", "Auto DM", "Funnel", "Analytics", "Theme Page", "AI Model", "Template", "Posting", "Growth",
+           "Niche", "Caption", "Story", "Data", "System", "Checkout", "Start here"],
+}
+NET_COLORS = [(255, 70, 70), (255, 214, 60), (90, 220, 120), (70, 210, 230), (220, 90, 230), (80, 120, 255),
+              (235, 235, 235)]
+CTA_REEL = {"de": "Kommentiere AUTOPILOT.", "en": "Comment AUTOPILOT."}
+
+
+def _oswald(size, wght=500):
+    f = ImageFont.truetype(OSWALD, size)
+    try:
+        f.set_variation_by_axes([wght])
+    except Exception:  # noqa: BLE001
+        pass
+    return f
+
+
+def _net_frames(seed, lang, n, w=540, h=960):
+    """Erzeugt n Hintergrundbilder: rotierendes 3D Wissensnetz auf dunklem Petrol (eigenes Rendering)."""
+    import math
+    rng = random.Random(seed)
+    labels = NET_LABELS.get(lang, NET_LABELS["en"])
+    N = 70
+    pts = []
+    for i in range(N):
+        u, v = rng.random(), rng.random()
+        th, ph = 2 * math.pi * u, math.acos(2 * v - 1)
+        r = 0.55 + 0.45 * rng.random()
+        pts.append((r * math.sin(ph) * math.cos(th), r * math.cos(ph) * 0.42, r * math.sin(ph) * math.sin(th)))
+    hubs = rng.sample(range(N), 4)
+    edges = set()
+    for i in range(N):
+        for j in rng.sample(range(N), 2):
+            if i != j:
+                edges.add((min(i, j), max(i, j)))
+        edges.add((min(i, hubs[i % 4]), max(i, hubs[i % 4])))
+    col = [rng.choice(NET_COLORS) for _ in range(N)]
+    for hb in hubs:
+        col[hb] = (255, 60, 60)
+    lab = {i: rng.choice(labels) for i in rng.sample(range(N), 28)}
+    font = ImageFont.truetype(INTER, 9)
+    # Hintergrund: Petrol oben, dunkler Bildschirm in der Mitte, Vignette
+    base = Image.new("RGB", (w, h), (8, 30, 36))
+    bd = ImageDraw.Draw(base)
+    for y in range(h):
+        t = y / h
+        c = (int(10 + 20 * (1 - t)), int(40 + 50 * (1 - t) * (1 - t)), int(48 + 55 * (1 - t) * (1 - t)))
+        bd.line([(0, y), (w, y)], fill=c)
+    sy0, sy1 = int(h * 0.30), int(h * 0.74)
+    bd.rectangle((0, sy0, w, sy1), fill=(196, 200, 199))
+    bd.rectangle((0, sy1, w, sy1 + 14), fill=(20, 24, 26))
+    frames = []
+    for k in range(n):
+        a = 0.35 + k * 0.006
+        im = base.copy()
+        d = ImageDraw.Draw(im)
+        cx, cy, sc = w / 2, (sy0 + sy1) / 2, w * 0.95 * (1 + 0.06 * k / n)
+        proj = []
+        for (x, y, z) in pts:
+            xr, zr = x * math.cos(a) + z * math.sin(a), -x * math.sin(a) + z * math.cos(a)
+            p = 1.6 / (2.6 + zr)
+            proj.append((cx + xr * sc * p, cy + y * sc * p, p))
+        for i, j in edges:
+            d.line([proj[i][:2], proj[j][:2]], fill=(165, 170, 170), width=1)
+        for i in sorted(range(N), key=lambda q: proj[q][2]):
+            x, y, p = proj[i]
+            r = (7 if i in hubs else 3) * p * 1.6
+            d.ellipse((x - r, y - r, x + r, y + r), fill=col[i])
+            if i in lab:
+                d.text((x + r + 2, y - 6), lab[i], font=font, fill=(85, 90, 92))
+        frames.append(im.filter(ImageFilter.GaussianBlur(0.6)))
+    return frames
+
+
+def _reel_text(hook, lang, W, H):
+    """Transparente Textebene: mehrere kurze Absätze, schmale weiße Schrift mit Schatten, mittig."""
+    txt = re.sub(r"\*", "", hook).strip()
+    parts = [p.strip() for p in re.split(r"(?<=[.!?:])\s+", txt) if p.strip()]
+    parts.append(CTA_REEL.get(lang, CTA_REEL["en"]))
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    size = 96
+    while True:
+        f = _oswald(size, 400)
+        blocks = []
+        for p in parts:
+            words, lines, cur = p.split(), [], ""
+            for wd in words:
+                t = (cur + " " + wd).strip()
+                if d.textlength(t, font=f) <= W * 0.74:
+                    cur = t
+                else:
+                    lines.append(cur)
+                    cur = wd
+            lines.append(cur)
+            blocks.append(lines)
+        lh = int(size * 1.08)
+        total = sum(len(b) * lh for b in blocks) + (len(blocks) - 1) * int(size * 0.7)
+        if total < H * 0.62 or size <= 60:
+            break
+        size -= 4
+    y = (H - total) // 2
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(shadow)
+    for b in blocks:
+        for ln in b:
+            tw = d.textlength(ln, font=f)
+            x = (W - tw) / 2
+            sd.text((x + 3, y + 4), ln, font=f, fill=(0, 0, 0, 200))
+            d.text((x, y), ln, font=f, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(30, 30, 30, 160))
+            y += lh
+        y += int(size * 0.7)
+    shadow = shadow.filter(ImageFilter.GaussianBlur(6))
+    return Image.alpha_composite(shadow, layer)
+
+
+def reel3(hook, lang, out, seed=0, seconds=8):
+    W, H, fps = 1080, 1920, 30
+    n = seconds * fps
+    tmp = out + ".v3"
+    os.makedirs(tmp, exist_ok=True)
+    _reel_text(hook, lang, W, H).save(os.path.join(tmp, "text.png"))
+    frames = _net_frames(seed, lang, n)
+    music = os.path.join(ROOT, "assets/ambient.m4a")
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "540x960",
+           "-r", str(fps), "-i", "-", "-i", os.path.join(tmp, "text.png")]
+    if os.path.exists(music):
+        cmd += ["-stream_loop", "-1", "-i", music]
+    cmd += ["-filter_complex", f"[0:v]scale={W}:{H}:flags=bicubic[b];[b][1:v]overlay=0:0,format=yuv420p[v]",
+            "-map", "[v]"]
+    if os.path.exists(music):
+        cmd += ["-map", "2:a", "-c:a", "aac", "-b:a", "96k", "-shortest"]
+    cmd += ["-t", str(seconds), "-r", str(fps), "-c:v", "libx264", "-preset", "veryfast", "-crf", "24",
+            "-movflags", "+faststart", out]
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for fr in frames:
+        p.stdin.write(fr.tobytes())
+    p.stdin.close()
+    if p.wait() != 0:
+        raise RuntimeError("ffmpeg reel3 fehlgeschlagen")
+    os.remove(os.path.join(tmp, "text.png"))
+    os.rmdir(tmp)

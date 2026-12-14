@@ -130,7 +130,7 @@ def produce(date, offline=False):
         for i, h in enumerate(hooks[:n_reel]):
             text, img = h.split("|", 1)
             fn = f"reel{i+1}.mp4"
-            design.reel(text, img, mo, os.path.join(outdir, fn), seed=rng.randint(1, 10**6), offline=offline)
+            design.reel3(text, lang, os.path.join(outdir, fn), seed=rng.randint(1, 10**6))
             tags = " ".join(rng.sample(tagpool, 7))
             schedule.append({"acct": acct, "kind": "reel", "url": f"{base_url}/m/{date}/{acct}/{fn}",
                              "caption": (cfg.get("cap_reel") or CAP[lang]["reel"]).format(t=plain(text), h=handle) + f"\n\n{tags}",
