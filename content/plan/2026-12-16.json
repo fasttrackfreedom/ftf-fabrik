@@ -1,0 +1,240 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Alles, was du *zweimal* machst, kann ab heute *die KI übernehmen*. Fang mit diesen Aufgaben an.",
+    "sub": "Die *7 Aufgaben* mit Prompt:",
+    "img": "desk checklist",
+    "slides": [
+     [
+      "1. Standardantworten",
+      "\"Hier sind 5 Fragen, die mir ständig gestellt werden: [Fragen]. Schreib zu jeder eine freundliche, kurze Antwortvorlage.\" Einmal speichern, nie wieder neu tippen."
+     ],
+     [
+      "2. Notizen zusammenfassen",
+      "\"Fasse diese Notizen in 5 Stichpunkten zusammen und liste alle offenen Aufgaben mit Verantwortlichem auf: [Notizen]\""
+     ],
+     [
+      "3. Wochenplanung",
+      "\"Hier sind meine Aufgaben für diese Woche: [Liste]. Sortiere sie nach Wichtigkeit und verteile sie realistisch auf 5 Tage.\""
+     ],
+     [
+      "4. Angebote und Mails",
+      "\"Schreib aus diesen Stichpunkten ein klares Angebot in drei Absätzen: [Stichpunkte]. Ton: freundlich, direkt.\""
+     ],
+     [
+      "5. Ein Text, viele Formate",
+      "\"Mach aus diesem Text eine Caption, 3 Hooks für Reels und eine kurze Story: [Text]\""
+     ],
+     [
+      "6. Recherche kürzen",
+      "\"Lies diesen Artikel und erklär mir in 5 Sätzen, was davon für [Ziel] wirklich wichtig ist.\""
+     ],
+     [
+      "7. Abläufe als Checkliste",
+      "\"Ich beschreibe dir, wie ich [Aufgabe] mache. Mach daraus eine Schritt für Schritt Checkliste, die jemand anderes abarbeiten kann.\""
+     ],
+     [
+      "So startest du",
+      "Schreib eine Woche lang jede Aufgabe auf, die du mehr als einmal machst. Das ist deine Liste für die KI. Die erste Vorlage baust du heute."
+     ]
+    ]
+   },
+   {
+    "title": "So baust du dir an einem Abend einen *persönlichen KI-Assistenten*, der *deinen Stil* kennt.",
+    "sub": "Die *6 Schritte*:",
+    "img": "laptop evening lamp",
+    "slides": [
+     [
+      "1. Die Rolle",
+      "Sag der KI, wer sie ist: \"Du bist mein Assistent für [Bereich]. Du antwortest kurz, konkret und fragst nach, wenn etwas fehlt.\""
+     ],
+     [
+      "2. Der Kontext",
+      "Beschreib dich in 5 Sätzen: was du machst, für wen, welche Ziele du hast. Ohne Kontext bekommst du Antworten für alle, also für niemanden."
+     ],
+     [
+      "3. Dein Stil",
+      "Gib 3 Texte, die du selbst geschrieben hast, und bitte: \"Beschreibe meinen Schreibstil in 10 Regeln.\" Diese Regeln speicherst du als feste Anweisung."
+     ],
+     [
+      "4. Feste Anweisungen",
+      "Nutze die Funktion für eigene Anweisungen oder Projekte in deinem KI-Tool. Rolle, Kontext und Stil kommen dort einmal rein und gelten dann immer."
+     ],
+     [
+      "5. Vorlagen",
+      "Leg für jede wiederkehrende Aufgabe einen Prompt an: Mail, Caption, Wochenplan, Zusammenfassung. Kopieren, Lücke füllen, fertig."
+     ],
+     [
+      "6. Die Feedback Schleife",
+      "Wenn eine Antwort nicht passt, sag genau warum: \"Zu lang, zu förmlich, kein Beispiel.\" Gute Korrekturen übernimmst du in die festen Anweisungen."
+     ],
+     [
+      "Das Ergebnis",
+      "Ein Assistent, der jedes Mal so klingt wie du. Je öfter du ihn nutzt, desto weniger musst du erklären."
+     ]
+    ]
+   },
+   {
+    "title": "Diese Seite hat *keinen Redakteur*. So sieht der Ablauf *hinter jedem Beitrag* aus.",
+    "sub": "Die *6 Schritte*:",
+    "img": "server room lights",
+    "slides": [
+     [
+      "1. Der Plan",
+      "Jeden Tag entsteht ein Plan für übermorgen: welche Karussells, welche Reels, welcher Tipp. Grundlage sind die Zahlen der letzten Tage."
+     ],
+     [
+      "2. Die Texte",
+      "Die Inhalte kommen aus einer Bank mit fertigen Ideen und aus dem Plan. Was schon gelaufen ist, wird markiert und nicht wiederholt."
+     ],
+     [
+      "3. Das Design",
+      "Ein Skript setzt Bild, Headline und Folien in ein festes Layout. Jeder Beitrag sieht aus wie aus einem Guss, ohne Designprogramm."
+     ],
+     [
+      "4. Der Zeitplan",
+      "Für jeden Beitrag gibt es eine feste Uhrzeit. Die Liste für morgen liegt schon am Abend vorher bereit."
+     ],
+     [
+      "5. Die Veröffentlichung",
+      "Zur Uhrzeit wird der Beitrag automatisch hochgeladen. Klappt es nicht, wird es später noch einmal versucht."
+     ],
+     [
+      "6. Die Auswertung",
+      "Jeden Abend werden Reichweite, Speicherungen und Shares gelesen. Daraus entsteht der nächste Plan. Der Kreis schließt sich."
+     ],
+     [
+      "Der Punkt",
+      "Ein Mensch hat das System einmal gebaut. Seitdem läuft es jeden Tag. Genau diesen Bauplan bekommst du, wenn du AUTOPILOT kommentierst."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Wenn du es *zweimal* machst, ist es ab jetzt *ein Job für die KI*.|robot arm",
+   "Länger arbeiten ist keine Strategie. *Einmal richtig bauen* schon.|blueprint",
+   "Sonntagabend? Dein System hat die Woche *schon geplant*.|calendar desk"
+  ],
+  "tip": "Schreib eine Woche lang jede Aufgabe auf, die du zweimal machst. Das ist deine Liste für die KI."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Anything you do *twice* can be *handed to AI* starting today. Begin with these tasks.",
+    "sub": "The *7 tasks* with prompts:",
+    "img": "desk checklist",
+    "slides": [
+     [
+      "1. Standard replies",
+      "\"Here are 5 questions people ask me all the time: [questions]. Write a short, friendly reply template for each.\" Save once, never type again."
+     ],
+     [
+      "2. Summarize notes",
+      "\"Summarize these notes in 5 bullet points and list every open task with an owner: [notes]\""
+     ],
+     [
+      "3. Weekly planning",
+      "\"Here are my tasks for this week: [list]. Rank them by importance and spread them realistically over 5 days.\""
+     ],
+     [
+      "4. Offers and emails",
+      "\"Turn these bullet points into a clear offer in three paragraphs: [points]. Tone: friendly, direct.\""
+     ],
+     [
+      "5. One text, many formats",
+      "\"Turn this text into a caption, 3 reel hooks and a short story: [text]\""
+     ],
+     [
+      "6. Shorten research",
+      "\"Read this article and explain in 5 sentences what actually matters for [goal].\""
+     ],
+     [
+      "7. Processes as checklists",
+      "\"I'll describe how I do [task]. Turn it into a step by step checklist someone else could follow.\""
+     ],
+     [
+      "How to start",
+      "For one week, write down every task you do more than once. That's your list for AI. Build the first template today."
+     ]
+    ]
+   },
+   {
+    "title": "How to build a *personal AI assistant* that knows *your style* in one evening.",
+    "sub": "The *6 steps*:",
+    "img": "laptop evening lamp",
+    "slides": [
+     [
+      "1. The role",
+      "Tell the AI who it is: \"You are my assistant for [area]. You answer short and concrete, and you ask when something is missing.\""
+     ],
+     [
+      "2. The context",
+      "Describe yourself in 5 sentences: what you do, for whom, what your goals are. Without context you get answers for everyone, so for no one."
+     ],
+     [
+      "3. Your style",
+      "Paste 3 texts you wrote yourself and ask: \"Describe my writing style in 10 rules.\" Save those rules as a permanent instruction."
+     ],
+     [
+      "4. Permanent instructions",
+      "Use the custom instructions or projects feature in your AI tool. Role, context and style go in once and apply every time."
+     ],
+     [
+      "5. Templates",
+      "Create a prompt for every recurring task: email, caption, weekly plan, summary. Copy, fill the gap, done."
+     ],
+     [
+      "6. The feedback loop",
+      "When an answer is off, say exactly why: \"Too long, too formal, no example.\" Add good corrections to the permanent instructions."
+     ],
+     [
+      "The result",
+      "An assistant that sounds like you every time. The more you use it, the less you have to explain."
+     ]
+    ]
+   },
+   {
+    "title": "This page has *no editor*. Here's what happens *behind every post*.",
+    "sub": "The *6 steps*:",
+    "img": "server room lights",
+    "slides": [
+     [
+      "1. The plan",
+      "Every day a plan is created for the day after tomorrow: which carousels, which reels, which tip. It's based on the numbers of the last days."
+     ],
+     [
+      "2. The texts",
+      "Content comes from a bank of ready ideas and from the plan. Anything already used gets marked and isn't repeated."
+     ],
+     [
+      "3. The design",
+      "A script puts image, headline and slides into a fixed layout. Every post looks consistent, no design app needed."
+     ],
+     [
+      "4. The schedule",
+      "Every post has a fixed time. Tomorrow's list is ready the evening before."
+     ],
+     [
+      "5. Publishing",
+      "At that time the post uploads automatically. If it fails, it gets retried later."
+     ],
+     [
+      "6. The review",
+      "Every evening reach, saves and shares are read. That shapes the next plan. The loop closes."
+     ],
+     [
+      "The point",
+      "A human built the system once. Since then it runs every day. Comment AUTOPILOT and you get exactly this blueprint."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "If you do it *twice*, it's now *a job for AI*.|robot arm",
+   "Working longer isn't a strategy. *Building it right once* is.|blueprint",
+   "Sunday night? Your system already *planned your week*.|calendar desk"
+  ],
+  "tip": "For one week, write down every task you do twice. That's your list for AI."
+ }
+}
