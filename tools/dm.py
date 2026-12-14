@@ -29,7 +29,24 @@ def load():
     return json.load(open(STATE)) if os.path.exists(STATE) else {"comments": {}, "users": {}, "errors": []}
 
 
-def page_token(page_id):
+_PAGES = None
+
+
+def page_token(page_id, ig_id=None):
+    """Seiten Token über me/accounts holen (Zuordnung per Instagram Konto), sonst direkt über die Seiten ID."""
+    global _PAGES
+    if _PAGES is None:
+        try:
+            _PAGES = call("GET", "me/accounts", {"fields": "id,name,access_token,instagram_business_account",
+                                                 "limit": 100}).get("data", [])
+            print("Seiten gefunden:", [(p.get("name"), p.get("id"), (p.get("instagram_business_account") or {}).get("id"))
+                                       for p in _PAGES])
+        except Exception as e:  # noqa: BLE001
+            print("me/accounts Fehler:", str(e)[:200])
+            _PAGES = []
+    for p in _PAGES:
+        if (p.get("instagram_business_account") or {}).get("id") == ig_id or p.get("id") == page_id:
+            return p["access_token"]
     return call("GET", page_id, {"fields": "access_token"})["access_token"]
 
 
@@ -55,9 +72,9 @@ def main():
         lang, ig, page = a["lang"], a["ig_user_id"], a.get("page_id")
         link = a.get("funnel_url", "https://fasttrackfreedom.de")
         ptok = None
-        if page:
+        if page or ig:
             try:
-                ptok = page_token(page)
+                ptok = page_token(page, ig)
             except Exception as e:  # noqa: BLE001
                 st["errors"] = (st["errors"] + [f"{now} {name} page_token: {str(e)[:200]}"])[-30:]
         # Kommentare
