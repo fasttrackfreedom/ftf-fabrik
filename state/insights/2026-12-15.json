@@ -1,14 +1,48 @@
 {
- "generated": "2026-12-15T12:47:03.703791+00:00",
+ "generated": "2026-12-15T17:33:02.740563+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
     "id": "17841470620113460",
     "followers_count": 2,
-    "media_count": 64,
+    "media_count": 65,
     "username": "claudeweg"
    },
    "media": [
+    {
+     "id": "18660127066017993",
+     "caption": "Kein Gesicht. Keine Kamera. Kein Studio.\n\nFolge @claudeweg und lass KI für dich arbeiten.\n\n#instagramwachstum #chatgpt #",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg-Jf_Usb_Z/",
+     "timestamp": "2026-12-15T13:35:46+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18105443534691251",
+     "caption": "Diese 9 Prompts sparen dir jede Woche 10 Stunden. Speichere sie, bevor du sie vergisst.\n\nHier ist die Liste:\n\nSpeicher d",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg-JbZSl9NG/",
+     "timestamp": "2026-12-15T13:34:49+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18166187599500616",
      "caption": "Du postest jeden Tag selbst? Und niemand sieht es?\n\nFolge @claudeweg und lass KI für dich arbeiten.\n\n#chatgpt #onlinebus",
@@ -19,10 +53,10 @@
      "permalink": "https://www.instagram.com/reel/Dg9_KFPhY4H/",
      "timestamp": "2026-12-15T12:05:21+0000",
      "insights": {
-      "reach": 0,
+      "reach": 10,
       "saved": 0,
       "shares": 0,
-      "views": 0,
+      "views": 12,
       "total_interactions": 0
      }
     },
@@ -654,40 +688,6 @@
       "views": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18117432254634473",
-     "caption": "Was du dreimal erklärst, kann ab morgen die KI erklären.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nDen",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DguG1lDB5qE/",
-     "timestamp": "2026-12-09T08:04:27+0000",
-     "insights": {
-      "reach": 16,
-      "saved": 0,
-      "shares": 0,
-      "views": 18,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18039202487856707",
-     "caption": "Die Woche ist halb rum. Was davon hätte die KI erledigen können?\n\nFolge @claudeweg für deine tägliche Dosis KI und Freih",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "IMAGE",
-     "permalink": "https://www.instagram.com/p/DguGxfPGN9_/",
-     "timestamp": "2026-12-09T08:03:39+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
     }
    ]
   },
@@ -695,10 +695,44 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 45,
+    "media_count": 46,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18492160702112930",
+     "caption": "Forget dropshipping. Forget copy trading.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#artificialintelligence #pas",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg-M-MMCj7c/",
+     "timestamp": "2026-12-15T14:06:05+0000",
+     "insights": {
+      "reach": 33,
+      "saved": 1,
+      "shares": 0,
+      "views": 37,
+      "total_interactions": 1
+     }
+    },
+    {
+     "id": "17998488372116781",
+     "caption": "If your theme page isn't growing, it's almost always one of these 5 mistakes.\n\nAlmost everyone makes number 4:\n\nSave thi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg-M7JXD5Dm/",
+     "timestamp": "2026-12-15T14:05:23+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18101920583394642",
      "caption": "Comment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#artificialintelligenc",
@@ -712,7 +746,7 @@
       "reach": 67,
       "saved": 0,
       "shares": 0,
-      "views": 82,
+      "views": 83,
       "total_interactions": 0
      }
     },
@@ -746,7 +780,7 @@
       "reach": 31,
       "saved": 0,
       "shares": 0,
-      "views": 34,
+      "views": 35,
       "total_interactions": 0
      }
     },
@@ -1337,40 +1371,6 @@
      "media_type": "IMAGE",
      "permalink": "https://www.instagram.com/p/Dgsmk7PlVYY/",
      "timestamp": "2026-12-08T18:03:04+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "17966307171248369",
-     "caption": "Busy is a trap. Systems are the exit.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The AI Autopilo",
-     "comments_count": 0,
-     "like_count": 5,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DgsLH72JYQO/",
-     "timestamp": "2026-12-08T14:03:38+0000",
-     "insights": {
-      "reach": 103,
-      "saved": 2,
-      "shares": 2,
-      "views": 119,
-      "total_interactions": 9
-     }
-    },
-    {
-     "id": "18135873095306409",
-     "caption": "Freedom isn't given. It's built, one system at a time.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGe",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "IMAGE",
-     "permalink": "https://www.instagram.com/p/DgsLGp1nNBU/",
-     "timestamp": "2026-12-08T14:03:00+0000",
      "insights": {
       "reach": 0,
       "saved": 0,
