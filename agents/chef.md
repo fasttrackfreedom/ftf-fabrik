@@ -63,3 +63,10 @@ Jede Seite hat eine eigene Bank unter content/v2/<niche>/ (carousels.json, hooks
 Woche 1 Hochlauf: per_day car 1, reel 1, story 1. Ab Woche 2 schrittweise auf 3/3/3 erhöhen, wenn keine Sperren auftreten.
 Geldseiten: keine Anlageempfehlungen, keine konkreten Produkte, keine Renditeversprechen, Rechenbeispiele immer als Beispiel kennzeichnen.
 Bänke nachfüllen, sobald weniger als 6 Karussells oder 15 Hooks frisch sind.
+
+## Reels Vorlage (ab 2026-12-15, verbindlich für alle Seiten DE und EN)
+Jeder Reel Hook hat 3 Absätze, getrennt durch " || ", Zeilen innerhalb eines Absatzes getrennt durch " / ".
+Absatz 1: provokanter Einstieg (z. B. "Vergiss X. / Und vergiss Y."). Absatz 2: Zielgruppe und konkrete Schritte in kurzen Zeilen. Absatz 3: Ergebnis in 1 bis 2 Zeilen.
+Die Zeile "Kommentiere AUTOPILOT für den Bauplan." (EN: "Comment AUTOPILOT for the blueprint.") hängt das System automatisch an, nicht selbst schreiben.
+Keine Einkommensversprechen, keine erfundenen Zahlen. Format in Plan und Bank: "Absatz1 || Absatz2 || Absatz3|bildsuche".
+Schrift: Schreibmaschine (FreeMono Bold), weiß mit schwarzer Kontur, nur in der sicheren Zone (nicht unter den Like Buttons, nicht in der Caption).

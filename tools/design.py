@@ -366,11 +366,11 @@ def _net_frames(seed, lang, n, w=540, h=960):
     bd = ImageDraw.Draw(base)
     for y in range(h):
         t = y / h
-        c = (int(10 + 20 * (1 - t)), int(40 + 50 * (1 - t) * (1 - t)), int(48 + 55 * (1 - t) * (1 - t)))
+        c = (int(18 + 30 * (1 - t) ** 2), int(10 + 12 * (1 - t) ** 2), int(40 + 60 * (1 - t) ** 2))
         bd.line([(0, y), (w, y)], fill=c)
     sy0, sy1 = int(h * 0.30), int(h * 0.74)
-    bd.rectangle((0, sy0, w, sy1), fill=(196, 200, 199))
-    bd.rectangle((0, sy1, w, sy1 + 14), fill=(20, 24, 26))
+    bd.rectangle((0, sy0, w, sy1), fill=(118, 116, 130))
+    bd.rectangle((0, sy1, w, sy1 + 14), fill=(10, 8, 16))
     frames = []
     for k in range(n):
         a = 0.35 + k * 0.006
@@ -394,23 +394,34 @@ def _net_frames(seed, lang, n, w=540, h=960):
     return frames
 
 
+MONO = os.path.join(ROOT, "assets/fonts/FreeMonoBold.ttf")
+CTA_REEL = {"de": "Kommentiere AUTOPILOT für den Bauplan.", "en": "Comment AUTOPILOT for the blueprint."}
+# Sichere Zone: nicht unter die Buttons rechts, nicht in die Caption unten, nicht unter die Kopfleiste
+SAFE = {"x0": 60, "x1": 900, "y0": 330, "y1": 1380}
+
+
 def _reel_text(hook, lang, W, H):
-    """Transparente Textebene im methodory Stil: feste Blöcke, schmale weiße Schrift mit Schatten, mittig."""
-    txt = REEL_TEXT.get(lang, REEL_TEXT["en"])
-    blocks_src = [[ln.strip() for ln in b.split("\n") if ln.strip()] for b in txt.split("\n\n")]
+    """Textebene im Schreibmaschinen Stil: Absätze getrennt durch ||, weiße Mono Schrift mit dunkler Kontur."""
+    txt = re.sub(r"\*", "", hook).strip()
+    if "||" in txt:
+        parts = [p.strip() for p in txt.split("||") if p.strip()]
+    else:
+        parts = [p.strip() for p in re.split(r"(?<=[.!?])\s+", txt) if p.strip()]
+    parts.append(CTA_REEL.get(lang, CTA_REEL["en"]))
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    size = 92
+    maxw = SAFE["x1"] - SAFE["x0"]
+    size = 54
     while True:
-        f = _oswald(size, 400)
+        f = ImageFont.truetype(MONO, size)
         blocks = []
-        for b in blocks_src:
+        for p in parts:
             lines = []
-            for p in b:
-                words, cur = p.split(), ""
-                for wd in words:
+            for para in p.split(" / "):
+                cur = ""
+                for wd in para.split():
                     t = (cur + " " + wd).strip()
-                    if d.textlength(t, font=f) <= W * 0.86:
+                    if d.textlength(t, font=f) <= maxw:
                         cur = t
                     else:
                         lines.append(cur)
@@ -418,24 +429,20 @@ def _reel_text(hook, lang, W, H):
                 lines.append(cur)
             blocks.append(lines)
         lh = int(size * 1.12)
-        total = sum(len(b) * lh for b in blocks) + (len(blocks) - 1) * int(size * 0.9)
-        fits = all(d.textlength(ln, font=f) <= W * 0.86 for b in blocks_src for ln in b)
-        if (fits and total < H * 0.6) or size <= 56:
+        gap = int(size * 0.9)
+        total = sum(len(b) * lh for b in blocks) + (len(blocks) - 1) * gap
+        if total <= (SAFE["y1"] - SAFE["y0"]) or size <= 34:
             break
-        size -= 4
-    y = (H - total) // 2
-    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    sd = ImageDraw.Draw(shadow)
+        size -= 2
+    cx = (SAFE["x0"] + SAFE["x1"]) / 2
+    y = SAFE["y0"] + ((SAFE["y1"] - SAFE["y0"]) - total) // 2
     for b in blocks:
         for ln in b:
             tw = d.textlength(ln, font=f)
-            x = (W - tw) / 2
-            sd.text((x + 3, y + 4), ln, font=f, fill=(0, 0, 0, 210))
-            d.text((x, y), ln, font=f, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(30, 30, 30, 160))
+            d.text((cx - tw / 2, y), ln, font=f, fill=(255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
             y += lh
-        y += int(size * 0.9)
-    shadow = shadow.filter(ImageFilter.GaussianBlur(6))
-    return Image.alpha_composite(shadow, layer)
+        y += gap
+    return layer
 
 
 def reel3(hook, lang, out, seed=0, seconds=8):
