@@ -1363,5 +1363,14 @@
   "tries": 0,
   "media_id": "17979216987191863",
   "published_at": "2026-12-15T07:33:05.085220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-15/claudeweg/car1/s01.jpg": {
+  "tries": 1,
+  "media_id": "18119192369130048",
+  "published_at": "2026-12-15T08:02:58.720996+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-15/claudeweg/reel1.mp4": {
+  "tries": 1,
+  "error": "Container 17918868012354004 ERROR"
  }
 }
