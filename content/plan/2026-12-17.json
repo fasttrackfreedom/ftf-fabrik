@@ -1,0 +1,240 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Du verkaufst *deine Stunden*? So wird aus deinem Wissen *ein Produkt*, das ohne dich läuft.",
+    "sub": "Die *7 Schritte*:",
+    "img": "hourglass desk",
+    "slides": [
+     [
+      "1. Finde dein Wissen",
+      "Schreib 10 Fragen auf, die dir Freunde, Kunden oder Kollegen immer wieder stellen. Genau da liegt dein Produkt."
+     ],
+     [
+      "2. Ein Problem, nicht zehn",
+      "Wähl die Frage, bei der die Antwort am meisten Zeit oder Nerven spart. Ein Produkt löst ein Problem."
+     ],
+     [
+      "3. Das einfachste Format",
+      "Checkliste, Vorlage oder kurzer Leitfaden. Kein Kurs mit 40 Videos. Klein und fertig schlägt groß und geplant."
+     ],
+     [
+      "4. Gliederung mit KI",
+      "\"Ich will [Zielgruppe] helfen, [Problem] zu lösen. Erstelle eine Gliederung für einen kurzen Leitfaden mit 5 Kapiteln.\""
+     ],
+     [
+      "5. Erste Version am Wochenende",
+      "Schreib jedes Kapitel in deinen Worten. Lass die KI danach nur kürzen und klarer machen, nicht neu erfinden."
+     ],
+     [
+      "6. Ein Bezahllink reicht",
+      "Für den Start brauchst du keinen Shop. Eine einfache Seite mit Beschreibung und Bezahllink genügt."
+     ],
+     [
+      "7. Testen und verbessern",
+      "Gib die erste Version 5 Menschen aus deiner Zielgruppe. Jede Rückfrage zeigt dir, was im Produkt noch fehlt."
+     ],
+     [
+      "So startest du",
+      "Heute nur Schritt 1: die 10 Fragen. Der Rest baut darauf auf. Einmal gebaut, verkauft es sich ohne deine Stunden."
+     ]
+    ]
+   },
+   {
+    "title": "Aus *einem Thema* werden *30 Beiträge*. So planst du einen Monat Inhalte mit KI.",
+    "sub": "Der Ablauf in *6 Schritten*:",
+    "img": "calendar planner",
+    "slides": [
+     [
+      "1. Ein Kernthema",
+      "Leg ein Thema fest, das deine Zielgruppe wirklich beschäftigt, zum Beispiel \"KI im Alltag\" oder \"Zeit sparen im Job\"."
+     ],
+     [
+      "2. Unterthemen sammeln",
+      "\"Gib mir 10 Unterthemen zu [Thema] für [Zielgruppe]. Jedes soll ein konkretes Problem lösen.\""
+     ],
+     [
+      "3. Drei Blickwinkel",
+      "Zu jedem Unterthema: ein Fehler, eine Anleitung, ein Beispiel. So werden aus 10 Unterthemen 30 Beiträge."
+     ],
+     [
+      "4. Hooks zuerst",
+      "\"Schreib zu jedem der 30 Beiträge eine erste Zeile, die neugierig macht, ohne zu übertreiben.\" Der Hook entscheidet, ob jemand stehen bleibt."
+     ],
+     [
+      "5. Eine feste Vorlage",
+      "Gleicher Aufbau für jedes Karussell: Deckblatt, 6 Folien Nutzen, Abschluss. Dann füllst du nur noch Inhalte ein."
+     ],
+     [
+      "6. Einmal im Monat planen",
+      "Alle 30 Beiträge an einem Nachmittag vorbereiten und mit einem Planungstool einplanen. Danach läuft der Monat."
+     ],
+     [
+      "So startest du",
+      "Schreib dein Kernthema auf und lass dir heute die 10 Unterthemen geben. Das ist schon ein Drittel der Arbeit."
+     ]
+    ]
+   },
+   {
+    "title": "*5 Aufgaben* einer Themenseite, die du *heute schon automatisieren* kannst.",
+    "sub": "Und was ein Mensch *trotzdem entscheidet*:",
+    "img": "gears machine",
+    "slides": [
+     [
+      "1. Ideen sammeln",
+      "Eine feste Liste mit Themen, die jede Woche nachgefüllt wird. Die KI schlägt vor, du streichst, was nicht passt."
+     ],
+     [
+      "2. Texte in Vorlage",
+      "Jeder Beitrag folgt demselben Aufbau. Die KI füllt die Vorlage, du prüfst auf Fakten und Ton."
+     ],
+     [
+      "3. Design aus Vorlagen",
+      "Feste Farben, feste Schrift, feste Formate. Ein Skript oder Designtool baut daraus die Folien."
+     ],
+     [
+      "4. Planen und posten",
+      "Feste Uhrzeiten, die einmal eingestellt werden. Ein Planungstool oder eine eigene Automatisierung veröffentlicht pünktlich."
+     ],
+     [
+      "5. Antworten auf ein Stichwort",
+      "Wer ein festes Wort kommentiert, bekommt automatisch eine Nachricht mit dem nächsten Schritt."
+     ],
+     [
+      "Was ein Mensch entscheidet",
+      "Die Nische, die Regeln, was nie gepostet wird, und welche Zahlen zählen. Automatisiert wird die Wiederholung, nicht das Urteil."
+     ],
+     [
+      "So startest du",
+      "Nimm die Aufgabe, die dich jede Woche am meisten Zeit kostet, und automatisiere nur diese eine zuerst."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Du verkaufst deine Stunden. / Jeden Tag aufs Neue. || Bau einmal: / eine Seite, / einen Ablauf, / ein Produkt. || Dann arbeitet das System, / nicht deine Zeit.|hourglass",
+   "Vergiss mehr Stunden. / Und vergiss mehr Disziplin. || Schreib auf, was du jede Woche wiederholst. / Gib es der KI. / Prüf das Ergebnis. || So machst du es einmal / statt jeden Tag.|gears",
+   "Dein Job bezahlt deine Zeit. || Eine Themenseite braucht: / eine Nische, / feste Vorlagen, / automatisches Posten. || Sie postet auch, / wenn du schläfst.|night city"
+  ],
+  "tip": "Schreib heute 10 Fragen auf, die dir andere immer wieder stellen. Darin steckt dein erstes eigenes Produkt."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Selling *your hours*? Here's how your knowledge becomes *a product* that runs without you.",
+    "sub": "The *7 steps*:",
+    "img": "hourglass desk",
+    "slides": [
+     [
+      "1. Find your knowledge",
+      "Write down 10 questions friends, clients or coworkers keep asking you. That's where your product is."
+     ],
+     [
+      "2. One problem, not ten",
+      "Pick the question where the answer saves the most time or stress. One product solves one problem."
+     ],
+     [
+      "3. The simplest format",
+      "A checklist, a template or a short guide. Not a course with 40 videos. Small and finished beats big and planned."
+     ],
+     [
+      "4. Outline with AI",
+      "\"I want to help [audience] solve [problem]. Create an outline for a short guide with 5 chapters.\""
+     ],
+     [
+      "5. First version on a weekend",
+      "Write each chapter in your own words. Then let AI only shorten and clarify, not invent."
+     ],
+     [
+      "6. A payment link is enough",
+      "You don't need a store to start. A simple page with a description and a payment link does the job."
+     ],
+     [
+      "7. Test and improve",
+      "Give the first version to 5 people from your audience. Every question they ask shows you what's missing."
+     ],
+     [
+      "How to start",
+      "Today only step 1: the 10 questions. Everything else builds on it. Built once, it sells without your hours."
+     ]
+    ]
+   },
+   {
+    "title": "*One topic* becomes *30 posts*. How to plan a month of content with AI.",
+    "sub": "The process in *6 steps*:",
+    "img": "calendar planner",
+    "slides": [
+     [
+      "1. One core topic",
+      "Choose a topic your audience actually cares about, like \"AI in everyday life\" or \"saving time at work\"."
+     ],
+     [
+      "2. Collect subtopics",
+      "\"Give me 10 subtopics on [topic] for [audience]. Each one should solve a specific problem.\""
+     ],
+     [
+      "3. Three angles",
+      "For every subtopic: one mistake, one how to, one example. 10 subtopics become 30 posts."
+     ],
+     [
+      "4. Hooks first",
+      "\"Write a first line for each of the 30 posts that sparks curiosity without exaggerating.\" The hook decides if people stop."
+     ],
+     [
+      "5. One fixed template",
+      "Same structure for every carousel: cover, 6 value slides, closing. Then you only fill in content."
+     ],
+     [
+      "6. Plan once a month",
+      "Prepare all 30 posts in one afternoon and schedule them with a planning tool. Then the month runs."
+     ],
+     [
+      "How to start",
+      "Write down your core topic and get your 10 subtopics today. That's already a third of the work."
+     ]
+    ]
+   },
+   {
+    "title": "*5 theme page tasks* you can *automate today*.",
+    "sub": "And what a human *still decides*:",
+    "img": "gears machine",
+    "slides": [
+     [
+      "1. Collecting ideas",
+      "A fixed topic list that gets refilled every week. AI suggests, you cut what doesn't fit."
+     ],
+     [
+      "2. Copy in a template",
+      "Every post follows the same structure. AI fills the template, you check facts and tone."
+     ],
+     [
+      "3. Design from templates",
+      "Fixed colors, fixed font, fixed formats. A script or design tool builds the slides from that."
+     ],
+     [
+      "4. Scheduling and posting",
+      "Fixed times you set once. A planning tool or your own automation publishes on time."
+     ],
+     [
+      "5. Replies to a keyword",
+      "Anyone who comments a set word automatically gets a message with the next step."
+     ],
+     [
+      "What a human decides",
+      "The niche, the rules, what never gets posted, and which numbers matter. You automate the repetition, not the judgment."
+     ],
+     [
+      "How to start",
+      "Take the task that costs you the most time every week and automate only that one first."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "You're selling your hours. / Every single day. || Build once: / a page, / a process, / a product. || Then the system works, / not your time.|hourglass",
+   "Forget more hours. / And forget more discipline. || Write down what you repeat every week. / Hand it to AI. / Check the result. || Do it once / instead of every day.|gears",
+   "Your job pays for your time. || A theme page needs: / a niche, / fixed templates, / automated posting. || It posts / while you sleep.|night city"
+  ],
+  "tip": "Write down 10 questions people keep asking you. Your first product is hiding in there."
+ }
+}

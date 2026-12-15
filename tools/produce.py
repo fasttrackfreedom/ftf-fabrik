@@ -128,7 +128,11 @@ def produce(date, offline=False):
             bank = [l.strip() for l in open(bank_path(cfg, "hooks.txt"), encoding="utf-8") if "|" in l]
             hooks += take(acct, "hook", bank, lambda h: h, n_reel - len(hooks))
         for i, h in enumerate(hooks[:n_reel]):
-            text, img = h.split("|", 1)
+            # Bildsuche steht hinter dem letzten einzelnen "|"; "||" trennt Absätze und darf nicht zerschnitten werden
+            if re.search(r"(?<!\|)\|(?!\|)", h):
+                text, img = h.rsplit("|", 1)
+            else:
+                text, img = h, ""
             fn = f"reel{i+1}.mp4"
             design.reel3(text, lang, os.path.join(outdir, fn), seed=rng.randint(1, 10**6))
             tags = " ".join(rng.sample(tagpool, 7))
