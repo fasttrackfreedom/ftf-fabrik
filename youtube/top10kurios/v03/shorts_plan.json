@@ -1,0 +1,8 @@
+{"per_video": 6, "max_seconds": 58, "picks": [
+ {"seg": "p1", "hook": "DIESES ORGAN WÄCHST NACH", "title": "Dieses Organ wächst einfach nach"},
+ {"seg": "p10", "hook": "MORGENS BIST DU GRÖSSER", "title": "Warum du morgens größer bist"},
+ {"seg": "p9", "hook": "BABYS HABEN MEHR KNOCHEN", "title": "Babys haben mehr Knochen als du"},
+ {"seg": "p8", "hook": "SÄURE IN DEINEM BAUCH", "title": "Warum dein Magen sich nicht selbst verdaut"},
+ {"seg": "p3", "hook": "KEIN KNOCHEN!", "title": "Der Musikantenknochen ist gar kein Knochen"},
+ {"seg": "p2", "hook": "DEIN AUGE ATMET LUFT", "title": "Ein Teil deines Auges atmet Luft"}
+]}

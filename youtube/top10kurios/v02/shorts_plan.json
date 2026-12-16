@@ -1,0 +1,8 @@
+{"per_video": 6, "max_seconds": 58, "picks": [
+ {"seg": "p1", "hook": "DIESE INSEL IST VERBOTEN", "title": "Wer diese Insel betritt, kommt nicht zurück"},
+ {"seg": "p2", "hook": "TAUSENDE GIFTSCHLANGEN", "title": "Die Insel mit Tausenden Giftschlangen"},
+ {"seg": "p5", "hook": "WAS IST IN AREA 51?", "title": "Was wirklich in Area 51 passiert ist"},
+ {"seg": "p7", "hook": "FRAUEN VERBOTEN SEIT 1000 JAHREN", "title": "Hier dürfen seit 1000 Jahren keine Frauen hin"},
+ {"seg": "p9", "hook": "DER TRESOR FÜR DAS ENDE DER WELT", "title": "Der Tresor für das Ende der Welt"},
+ {"seg": "p4", "hook": "DIESE INSEL IST JÜNGER ALS DU", "title": "Diese Insel ist jünger als deine Eltern"}
+]}
