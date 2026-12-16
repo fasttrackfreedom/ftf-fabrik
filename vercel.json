@@ -35,6 +35,15 @@
           "value": "*"
         }
       ]
+    },
+    {
+      "source": "/yt/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
     }
   ]
 }
