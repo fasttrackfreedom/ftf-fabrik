@@ -114,6 +114,12 @@ def main():
                 print("Highlight Story", name, t, publish(it, a["ig_user_id"]))
                 time.sleep(20)
         return
+    if TOKEN and mode == "seiten":
+        r = call("GET", "me/accounts", {"fields": "id,name,instagram_business_account{id,username}", "limit": 100})
+        for pg in r.get("data", []):
+            print("SEITE", pg.get("name"), pg.get("id"), (pg.get("instagram_business_account") or {}).get("id"),
+                  (pg.get("instagram_business_account") or {}).get("username"))
+        return
     if TOKEN and mode == "pruefen":
         check(accounts)
         return
