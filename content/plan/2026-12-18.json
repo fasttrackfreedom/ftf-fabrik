@@ -1,0 +1,240 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Du sprichst *2 Minuten* in dein Handy. Die KI macht daraus *einen fertigen Beitrag*.",
+    "sub": "Die *6 Prompts*:",
+    "img": "phone microphone",
+    "slides": [
+     [
+      "1. Einfach drauflos reden",
+      "Nimm eine Sprachnachricht zu einer Frage auf, die du gut beantworten kannst. Kein Skript, keine Perfektion. Lass sie danach transkribieren."
+     ],
+     [
+      "2. Ordnen",
+      "\"Hier ist mein Transkript. Fasse die 3 wichtigsten Gedanken zusammen und behalte meine Formulierungen, wo es geht.\""
+     ],
+     [
+      "3. Hook finden",
+      "\"Schreib 10 erste Sätze zu diesem Thema, die neugierig machen, ohne zu übertreiben. Kurz, klar, ohne Emojis.\""
+     ],
+     [
+      "4. Karussell bauen",
+      "\"Mach daraus 7 Folien: Überschrift plus 2 Sätze pro Folie. Jede Folie muss allein verständlich sein.\""
+     ],
+     [
+      "5. Caption",
+      "\"Schreib eine Caption in 3 kurzen Absätzen: Problem, Lösung, Aufforderung zum Speichern. Klingt wie ich, nicht wie Werbung.\""
+     ],
+     [
+      "6. Gegenprüfen",
+      "\"Markiere jede Aussage, die eine Zahl oder Behauptung enthält, die ich belegen müsste.\" Was du nicht belegen kannst, fliegt raus."
+     ],
+     [
+      "Warum das funktioniert",
+      "Deine Gedanken bleiben deine. Die KI übernimmt nur Ordnen, Kürzen und Formatieren. Genau der Teil, der sonst am längsten dauert."
+     ]
+    ]
+   },
+   {
+    "title": "Bevor du *ein Produkt baust*: So prüfst du, ob es überhaupt *jemand will*.",
+    "sub": "Die *7 Schritte*:",
+    "img": "notebook checklist",
+    "slides": [
+     [
+      "1. Problem in einem Satz",
+      "Schreib auf: Wer hat welches Problem, und was kostet es ihn heute an Zeit, Geld oder Nerven? Passt es nicht in einen Satz, ist es noch zu unklar."
+     ],
+     [
+      "2. Wo wird darüber gesprochen?",
+      "Such in Foren, Kommentaren und Gruppen nach den Worten, die Betroffene selbst benutzen. Kopier dir echte Formulierungen in eine Liste."
+     ],
+     [
+      "3. KI als Sortierhilfe",
+      "\"Hier sind 30 Aussagen von Menschen mit diesem Problem. Gruppiere sie nach Thema und sag mir, welches am häufigsten vorkommt.\""
+     ],
+     [
+      "4. Eine Seite statt eines Produkts",
+      "Beschreib das Ergebnis, das dein Produkt liefern soll, auf einer einfachen Seite. Noch nichts bauen."
+     ],
+     [
+      "5. Echte Gespräche",
+      "Frag 5 Menschen aus der Zielgruppe, wie sie das Problem heute lösen. Nicht, ob sie dein Produkt gut finden."
+     ],
+     [
+      "6. Das klare Signal",
+      "Interesse ist kein Kauf. Ein gutes Zeichen ist, wenn jemand fragt, wann es fertig ist, oder sich auf eine Warteliste setzt."
+     ],
+     [
+      "7. Klein starten",
+      "Bau die kleinste Version, die das Kernproblem löst. Verbessern kannst du mit echten Rückmeldungen."
+     ],
+     [
+      "Merke",
+      "Erst prüfen, dann bauen. Eine Woche Fragen spart dir Monate an einem Produkt, das keiner braucht."
+     ]
+    ]
+   },
+   {
+    "title": "Diese Seite läuft *automatisch*. Aber diese *5 Dinge* entscheidet trotzdem ein Mensch.",
+    "sub": "Hier ist die *Grenze*:",
+    "img": "control panel",
+    "slides": [
+     [
+      "Was automatisch läuft",
+      "Bilder erstellen, Texte setzen, Beiträge planen und zur richtigen Uhrzeit veröffentlichen. Das sind feste Abläufe, die sich jeden Tag wiederholen."
+     ],
+     [
+      "1. Die Nische",
+      "Für wen die Seite da ist und welches Problem sie löst, legt ein Mensch fest. Ohne klare Richtung produziert die beste Automatik nur Lärm."
+     ],
+     [
+      "2. Die Regeln",
+      "Keine erfundenen Zahlen, keine fremden Inhalte, keine Versprechen. Solche Leitplanken schreibt man einmal auf, und das System hält sich daran."
+     ],
+     [
+      "3. Die Qualität",
+      "Stichproben prüfen: Stimmt der Inhalt? Ist er wirklich nützlich? Wer das nie macht, merkt Fehler erst, wenn die Reichweite fällt."
+     ],
+     [
+      "4. Die Auswertung",
+      "Welche Beiträge gespeichert und geteilt werden, liefern die Zahlen. Was daraus folgt, entscheidest du."
+     ],
+     [
+      "5. Echte Antworten",
+      "Fragen von echten Menschen verdienen eine echte Antwort. Automatik kann vorsortieren, aber nicht zuhören."
+     ],
+     [
+      "Das Prinzip",
+      "Automatisiere die Wiederholung, nicht das Denken. So sparst du Zeit, ohne die Kontrolle abzugeben."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Du tauschst Zeit gegen Geld. / Jede Woche von vorn. || Bau einmal: / eine Seite, / einen Ablauf, / ein kleines Produkt. || Und lass es *arbeiten*, / während du *lebst*.|hourglass sunset",
+   "Vergiss *mehr Motivation*. / Und vergiss die perfekte Idee. || Nimm eine Aufgabe, / die du jede Woche machst. / Schreib die Schritte auf. / Gib sie der KI. || Ab nächster Woche / *machst du sie nicht mehr*.|empty office chair",
+   "Du brauchst kein Gesicht. / Und keine Kamera. || Eine Nische. / Feste Abläufe. / Ein System, das täglich postet. || Eine Seite, / die *ohne dich* läuft.|night city window"
+  ],
+  "tip": "Sprich heute eine 2 Minuten Sprachnachricht zu deinem Thema ein und lass die KI daraus 7 Folien machen."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "You talk into your phone for *2 minutes*. AI turns it into *a finished post*.",
+    "sub": "The *6 prompts*:",
+    "img": "phone microphone",
+    "slides": [
+     [
+      "1. Just talk",
+      "Record a voice note on a question you can answer well. No script, no perfection. Then get it transcribed."
+     ],
+     [
+      "2. Organize",
+      "\"Here's my transcript. Summarize the 3 main ideas and keep my wording where possible.\""
+     ],
+     [
+      "3. Find the hook",
+      "\"Write 10 opening lines on this topic that spark curiosity without exaggerating. Short, clear, no emojis.\""
+     ],
+     [
+      "4. Build the carousel",
+      "\"Turn this into 7 slides: a heading plus 2 sentences each. Every slide must make sense on its own.\""
+     ],
+     [
+      "5. Caption",
+      "\"Write a caption in 3 short paragraphs: problem, solution, ask to save. Sounds like me, not like an ad.\""
+     ],
+     [
+      "6. Fact check",
+      "\"Flag every statement with a number or claim I would need to back up.\" Whatever you can't back up goes."
+     ],
+     [
+      "Why it works",
+      "Your thoughts stay yours. AI only sorts, trims and formats. That's exactly the part that usually takes the longest."
+     ]
+    ]
+   },
+   {
+    "title": "Before you *build a product*: here's how to check if anyone *actually wants it*.",
+    "sub": "The *7 steps*:",
+    "img": "notebook checklist",
+    "slides": [
+     [
+      "1. The problem in one sentence",
+      "Write down who has which problem and what it costs them today in time, money or stress. If it doesn't fit in one sentence, it's still too vague."
+     ],
+     [
+      "2. Where do people talk about it?",
+      "Search forums, comments and groups for the words people use themselves. Copy real phrases into a list."
+     ],
+     [
+      "3. AI as a sorter",
+      "\"Here are 30 statements from people with this problem. Group them by theme and tell me which comes up most.\""
+     ],
+     [
+      "4. A page, not a product",
+      "Describe the result your product should deliver on one simple page. Don't build anything yet."
+     ],
+     [
+      "5. Real conversations",
+      "Ask 5 people in your audience how they solve the problem today. Not whether they like your idea."
+     ],
+     [
+      "6. The clear signal",
+      "Interest isn't a purchase. A good sign is someone asking when it's ready or joining a waitlist."
+     ],
+     [
+      "7. Start small",
+      "Build the smallest version that solves the core problem. Improve it with real feedback."
+     ],
+     [
+      "Remember",
+      "Check first, then build. One week of questions can save you months on a product nobody needs."
+     ]
+    ]
+   },
+   {
+    "title": "This page runs *on autopilot*. But a human still decides these *5 things*.",
+    "sub": "Here's *the line*:",
+    "img": "control panel",
+    "slides": [
+     [
+      "What runs automatically",
+      "Creating images, setting text, scheduling posts and publishing at the right time. Fixed steps that repeat every day."
+     ],
+     [
+      "1. The niche",
+      "Who the page is for and which problem it solves is set by a human. Without clear direction, the best automation just makes noise."
+     ],
+     [
+      "2. The rules",
+      "No made up numbers, no borrowed content, no promises. Write these guardrails down once and the system follows them."
+     ],
+     [
+      "3. Quality",
+      "Spot checks: is it correct? Is it actually useful? Skip this and you only notice mistakes when reach drops."
+     ],
+     [
+      "4. The review",
+      "The numbers show which posts get saved and shared. What to do about it is your call."
+     ],
+     [
+      "5. Real replies",
+      "Questions from real people deserve a real answer. Automation can sort, but it can't listen."
+     ],
+     [
+      "The principle",
+      "Automate the repetition, not the thinking. You save time without giving up control."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "You trade time for money. / Every week, from scratch. || Build once: / a page, / a process, / a small product. || Then let it *work* / while you *live*.|hourglass sunset",
+   "Forget *more motivation*. / And forget the perfect idea. || Pick one task / you do every week. / Write down the steps. / Hand them to AI. || Starting next week / *you don't do it anymore*.|empty office chair",
+   "You don't need a face. / Or a camera. || One niche. / Fixed processes. / A system that posts daily. || A page / that runs *without you*.|night city window"
+  ],
+  "tip": "Record a 2 minute voice note on your topic today and let AI turn it into 7 slides."
+ }
+}
