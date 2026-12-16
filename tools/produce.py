@@ -28,16 +28,22 @@ CAP = {
     "de": {"car": "{t}\n\n{s}\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\n"
                   "Kommentiere AUTOPILOT und ich schicke dir per DM, wie du eine Seite wie diese aufbaust, "
                   "die zu 100 % automatisch läuft.\n\nFolge {h} für mehr.",
-           "reel": "Kommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge {h} und lass KI für dich arbeiten."},
+           "reel": "{t}\n\nKommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge {h} und lass KI für dich arbeiten."},
     "en": {"car": "{t}\n\n{s}\n\nSave this post so you can find it again.\n\n"
                   "Comment AUTOPILOT and I'll DM you how to build a page like this one that runs 100% on autopilot.\n\n"
                   "Follow {h} for more.",
-           "reel": "Comment AUTOPILOT and I'll send you everything.\n\nFollow {h} and let AI work for you."},
+           "reel": "{t}\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow {h} and let AI work for you."},
 }
 
 
 def plain(t):
     return re.sub(r"\*", "", t or "")
+
+
+def lead(text):
+    """Erste Zeile der Reel Caption: Absatz 1 des Hooks als ganzer Satz (seit 14.12. fehlte der Hook, Reichweite brach ein)."""
+    first = plain(text).split("||")[0]
+    return " ".join(x.strip() for x in first.split(" / ") if x.strip())
 
 
 def mono(handle, cfg=None):
@@ -137,7 +143,7 @@ def produce(date, offline=False):
             design.reel3(text, lang, os.path.join(outdir, fn), seed=rng.randint(1, 10**6))
             tags = " ".join(rng.sample(tagpool, 7))
             schedule.append({"acct": acct, "kind": "reel", "url": f"{base_url}/m/{date}/{acct}/{fn}",
-                             "caption": (cfg.get("cap_reel") or CAP[lang]["reel"]).format(t=plain(text), h=handle) + f"\n\n{tags}",
+                             "caption": (cfg.get("cap_reel") or CAP[lang]["reel"]).format(t=lead(text), h=handle) + f"\n\n{tags}",
                              "at": to_utc(date, cfg["times"]["reel"][i], tz)})
             if cfg.get("youtube"):
                 schedule.append({"acct": acct, "kind": "yt", "url": f"{base_url}/m/{date}/{acct}/{fn}",
