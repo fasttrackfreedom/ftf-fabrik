@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:33:23.835579+00:00",
+ "generated": "2026-12-16T23:06:39.288423+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -19,10 +19,10 @@
      "permalink": "https://www.instagram.com/reel/DhAuIYMTZqi/",
      "timestamp": "2026-12-16T13:34:18+0000",
      "insights": {
-      "reach": 0,
+      "reach": 18,
       "saved": 0,
       "shares": 0,
-      "views": 0,
+      "views": 19,
       "total_interactions": 0
      }
     },
@@ -53,10 +53,10 @@
      "permalink": "https://www.instagram.com/reel/DhAj_xYhST0/",
      "timestamp": "2026-12-16T12:05:41+0000",
      "insights": {
-      "reach": 0,
+      "reach": 3,
       "saved": 0,
       "shares": 0,
-      "views": 0,
+      "views": 3,
       "total_interactions": 0
      }
     },
@@ -87,10 +87,10 @@
      "permalink": "https://www.instagram.com/reel/DhAIYoKMazr/",
      "timestamp": "2026-12-16T08:04:19+0000",
      "insights": {
-      "reach": 5,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
-      "views": 5,
+      "views": 6,
       "total_interactions": 0
      }
     },
@@ -695,10 +695,44 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 49,
+    "media_count": 50,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "17918105907489773",
+     "caption": "Working longer isn't a strategy. Building it right once is.\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow @th",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhBNDfVIYia/",
+     "timestamp": "2026-12-16T18:04:29+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18009228348002240",
+     "caption": "How to build a personal AI assistant that knows your style in one evening.\n\nThe 6 steps:\n\nSave this post so you can find",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhBNAGzmEIL/",
+     "timestamp": "2026-12-16T18:03:38+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17884734402627818",
      "caption": "Comment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#contentcreator #facel",
@@ -709,10 +743,10 @@
      "permalink": "https://www.instagram.com/reel/DhAxrmRPxEa/",
      "timestamp": "2026-12-16T14:05:20+0000",
      "insights": {
-      "reach": 10,
+      "reach": 14,
       "saved": 1,
       "shares": 0,
-      "views": 12,
+      "views": 17,
       "total_interactions": 1
      }
     },
@@ -743,10 +777,10 @@
      "permalink": "https://www.instagram.com/reel/Dg_OT2bAXhg/",
      "timestamp": "2026-12-15T23:37:02+0000",
      "insights": {
-      "reach": 24,
+      "reach": 25,
       "saved": 0,
       "shares": 0,
-      "views": 31,
+      "views": 32,
       "total_interactions": 0
      }
     },
@@ -777,10 +811,10 @@
      "permalink": "https://www.instagram.com/reel/Dg-obWzBPa2/",
      "timestamp": "2026-12-15T18:06:00+0000",
      "insights": {
-      "reach": 11,
+      "reach": 12,
       "saved": 0,
       "shares": 0,
-      "views": 12,
+      "views": 13,
       "total_interactions": 0
      }
     },
@@ -1337,40 +1371,6 @@
      "media_type": "IMAGE",
      "permalink": "https://www.instagram.com/p/DgvxHgWjOxb/",
      "timestamp": "2026-12-09T23:32:54+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "17925811722457297",
-     "caption": "More hours make you tired. More systems make you free.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGe",
-     "comments_count": 0,
-     "like_count": 1,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DgvMj9fOi5a/",
-     "timestamp": "2026-12-09T18:13:57+0000",
-     "insights": {
-      "reach": 99,
-      "saved": 1,
-      "shares": 0,
-      "views": 116,
-      "total_interactions": 2
-     }
-    },
-    {
-     "id": "17884741950549098",
-     "caption": "30 days of content in 1 hour\n\nSave this carousel so you can find it again.\n\nFollow @the.ai.freeway for your daily dose o",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DgvMf2RjgPm/",
-     "timestamp": "2026-12-09T18:13:03+0000",
      "insights": {
       "reach": 0,
       "saved": 0,
