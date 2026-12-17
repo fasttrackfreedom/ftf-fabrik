@@ -1,0 +1,1385 @@
+{
+ "generated": "2026-12-17T17:33:04.863024+00:00",
+ "accounts": {
+  "claudeweg": {
+   "info": {
+    "id": "17841470620113460",
+    "followers_count": 2,
+    "media_count": 71,
+    "username": "claudeweg"
+   },
+   "media": [
+    {
+     "id": "18139912435795564",
+     "caption": "Dein Job bezahlt deine Zeit.\n\nKommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge @claudeweg und lass KI für d",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhDS9NTIxdW/",
+     "timestamp": "2026-12-17T13:34:32+0000",
+     "insights": {
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "views": 7,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18134246464847066",
+     "caption": "5 Aufgaben einer Themenseite, die du heute schon automatisieren kannst.\n\nUnd was ein Mensch trotzdem entscheidet:\n\nSpeic",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhDS5-AkfEN/",
+     "timestamp": "2026-12-17T13:33:41+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18126193942822233",
+     "caption": "Vergiss mehr Stunden. Und vergiss mehr Disziplin.\n\nKommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge @claude",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhDIrWBw8pe/",
+     "timestamp": "2026-12-17T12:04:48+0000",
+     "insights": {
+      "reach": 39,
+      "saved": 0,
+      "shares": 0,
+      "views": 40,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18136789405825438",
+     "caption": "Aus einem Thema werden 30 Beiträge. So planst du einen Monat Inhalte mit KI.\n\nDer Ablauf in 6 Schritten:\n\nSpeicher dir d",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhDInmKjXXK/",
+     "timestamp": "2026-12-17T12:03:48+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18239663140323963",
+     "caption": "Du verkaufst deine Stunden. Jeden Tag aufs Neue.\n\nKommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge @claudew",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhCtZLNK1ta/",
+     "timestamp": "2026-12-17T08:06:24+0000",
+     "insights": {
+      "reach": 11,
+      "saved": 0,
+      "shares": 0,
+      "views": 12,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17910040692349338",
+     "caption": "Du verkaufst deine Stunden? So wird aus deinem Wissen ein Produkt, das ohne dich läuft.\n\nDie 7 Schritte:\n\nSpeicher dir d",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhCtReQGQ8X/",
+     "timestamp": "2026-12-17T08:04:52+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17881739694573439",
+     "caption": "Kommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge @claudeweg und lass KI für dich arbeiten.\n\n#selbstständig ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhAuIYMTZqi/",
+     "timestamp": "2026-12-16T13:34:18+0000",
+     "insights": {
+      "reach": 29,
+      "saved": 0,
+      "shares": 0,
+      "views": 30,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17896088295455224",
+     "caption": "Diese Seite hat keinen Redakteur. So sieht der Ablauf hinter jedem Beitrag aus.\n\nDie 6 Schritte:\n\nSpeicher dir den Beitr",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhAuG0FD1Ra/",
+     "timestamp": "2026-12-16T13:33:39+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18118888850164880",
+     "caption": "Kommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge @claudeweg und lass KI für dich arbeiten.\n\n#ki #kitools #c",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhAj_xYhST0/",
+     "timestamp": "2026-12-16T12:05:41+0000",
+     "insights": {
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "views": 3,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18166429312504607",
+     "caption": "So baust du dir an einem Abend einen persönlichen KI-Assistenten, der deinen Stil kennt.\n\nDie 6 Schritte:\n\nSpeicher dir ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhAj7Isl0C7/",
+     "timestamp": "2026-12-16T12:04:50+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17880262950583949",
+     "caption": "Kommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge @claudeweg und lass KI für dich arbeiten.\n\n#selbstständig ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhAIYoKMazr/",
+     "timestamp": "2026-12-16T08:04:19+0000",
+     "insights": {
+      "reach": 9,
+      "saved": 0,
+      "shares": 0,
+      "views": 9,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18382756984208547",
+     "caption": "Alles, was du zweimal machst, kann ab heute die KI übernehmen. Fang mit diesen Aufgaben an.\n\nDie 7 Aufgaben mit Prompt:\n",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhAIXQ6oa7o/",
+     "timestamp": "2026-12-16T08:03:50+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18660127066017993",
+     "caption": "Kein Gesicht. Keine Kamera. Kein Studio.\n\nFolge @claudeweg und lass KI für dich arbeiten.\n\n#instagramwachstum #chatgpt #",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg-Jf_Usb_Z/",
+     "timestamp": "2026-12-15T13:35:46+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18105443534691251",
+     "caption": "Diese 9 Prompts sparen dir jede Woche 10 Stunden. Speichere sie, bevor du sie vergisst.\n\nHier ist die Liste:\n\nSpeicher d",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg-JbZSl9NG/",
+     "timestamp": "2026-12-15T13:34:49+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18166187599500616",
+     "caption": "Du postest jeden Tag selbst? Und niemand sieht es?\n\nFolge @claudeweg und lass KI für dich arbeiten.\n\n#chatgpt #onlinebus",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg9_KFPhY4H/",
+     "timestamp": "2026-12-15T12:05:21+0000",
+     "insights": {
+      "reach": 10,
+      "saved": 0,
+      "shares": 0,
+      "views": 12,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18111650264524789",
+     "caption": "Diese Seite postet 9x am Tag, ohne dass ein Mensch daran arbeitet.\n\nSo funktioniert das System:\n\nSpeicher dir den Beitra",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg9_B7GjxBz/",
+     "timestamp": "2026-12-15T12:03:49+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18055575035821090",
+     "caption": "Vergiss Dropshipping. Und vergiss Copy Trading.\n\nFolge @claudeweg und lass KI für dich arbeiten.\n\n#nebeneinkommen #onlin",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg95wR-hfhq/",
+     "timestamp": "2026-12-15T11:18:03+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18119192369130048",
+     "caption": "Wenn deine Themenseite nicht wächst, liegt es fast immer an einem dieser 5 Fehler.\n\nNummer 4 macht fast jeder:\n\nSpeicher",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg9jpfsjws-/",
+     "timestamp": "2026-12-15T08:04:34+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18117346918882155",
+     "caption": "Niemand redet darüber, aber Seiten ohne Gesicht bauen gerade still und leise Reichweite auf.\n\nFolge @claudeweg und lass ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg7kjevyv9o/",
+     "timestamp": "2026-12-14T13:34:27+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17898716847616711",
+     "caption": "Seiten ohne Gesicht sind 2026 eines der unterschätztesten Online-Modelle. Hier ist, warum.\n\nDie 6 Gründe:\n\nSpeicher dir ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg7kh9kDixc/",
+     "timestamp": "2026-12-14T13:33:46+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18105999233452833",
+     "caption": "POV: Deine Seite hat heute 9 Beiträge gepostet und du warst nicht mal am Handy.\n\nFolge @claudeweg und lass KI für dich a",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg7aUFXBlwg/",
+     "timestamp": "2026-12-14T12:04:58+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18277967242306077",
+     "caption": "Diese 7 KI-Tools ersetzen dir ein ganzes Team. Die meisten kennen nur eins davon.\n\nHier ist die komplette Liste:\n\nSpeich",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg7aSwAlwEr/",
+     "timestamp": "2026-12-14T12:04:19+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18123801833058201",
+     "caption": "Du arbeitest 40 Stunden für dein Gehalt. Andere bauen einmal ein System, das jeden Tag für sie arbeitet.\n\nFolge @claudew",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg6-3emTduY/",
+     "timestamp": "2026-12-14T08:04:57+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17911822638600211",
+     "caption": "ChatGPT kann eine komplette Instagram-Themenseite von null aufbauen, die Geld verdienen kann, wenn du weißt, was du frag",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg6-0_OFwKj/",
+     "timestamp": "2026-12-14T08:04:19+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18178294000460927",
+     "caption": "Sonntagabend und schon Kopf beim Montag? Bau dir diese Woche einen Ablauf, der ihn leichter macht.\n\nFolge @claudeweg für",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg4_rh2BV-z/",
+     "timestamp": "2026-12-13T13:33:46+0000",
+     "insights": {
+      "reach": 35,
+      "saved": 0,
+      "shares": 0,
+      "views": 34,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18103526690452018",
+     "caption": "Freiheit wird nicht verdient. Sie wird gebaut, Aufgabe für Aufgabe.\n\nFolge @claudeweg für deine tägliche Dosis KI und Fr",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg4_o8MIPNX/",
+     "timestamp": "2026-12-13T13:33:07+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17901049638418263",
+     "caption": "Was sich wiederholt, gehört nicht mehr in deinen Kalender.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nD",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg41YueBqGb/",
+     "timestamp": "2026-12-13T12:03:38+0000",
+     "insights": {
+      "reach": 15,
+      "saved": 0,
+      "shares": 0,
+      "views": 16,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18126635872911856",
+     "caption": "Du machst es jeden Montag gleich? Dann sollte es die KI machen.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freihe",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg41WJUG_Dl/",
+     "timestamp": "2026-12-13T12:03:00+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18366826249221113",
+     "caption": "Nicht länger arbeiten. Einmal richtig bauen.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nDen KI Autopilo",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg4boGzCC0X/",
+     "timestamp": "2026-12-13T08:18:40+0000",
+     "insights": {
+      "reach": 23,
+      "saved": 0,
+      "shares": 0,
+      "views": 22,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17884093881554770",
+     "caption": "Deine Stunden enden am Abend. Ein System arbeitet auch, wenn du schläfst.\n\nFolge @claudeweg für deine tägliche Dosis KI ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg4blSADEB-/",
+     "timestamp": "2026-12-13T08:18:03+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18028271381942920",
+     "caption": "Stell dir vor, du öffnest den Laptop und es ist schon erledigt. Das ist kein Traum. Das ist ein Ablauf.\n\nFolge @claudewe",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg2a9dAN-pU/",
+     "timestamp": "2026-12-12T13:34:23+0000",
+     "insights": {
+      "reach": 10,
+      "saved": 0,
+      "shares": 0,
+      "views": 10,
+      "total_interactions": 1
+     }
+    },
+    {
+     "id": "17909222085672123",
+     "caption": "Freiheit kommt nicht am Wochenende. Sie kommt mit jeder Aufgabe, die du abgibst.\n\nFolge @claudeweg für deine tägliche Do",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg2a3x4oGMi/",
+     "timestamp": "2026-12-12T13:33:21+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17982519690175709",
+     "caption": "Jede Woche dieselbe Liste? Lass sie dir einmal von der KI bauen.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freih",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg2Qq_ESYDy/",
+     "timestamp": "2026-12-12T12:04:29+0000",
+     "insights": {
+      "reach": 9,
+      "saved": 0,
+      "shares": 0,
+      "views": 10,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18183307918452585",
+     "caption": "Was du zweimal erklärst, schreibst du einmal als Vorlage.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\nDe",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg2Qi2iII78/",
+     "timestamp": "2026-12-12T12:02:57+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18160069078525446",
+     "caption": "Du verkaufst deine Stunden. Verkauf lieber, was du einmal gebaut hast.\n\nFolge @claudeweg für deine tägliche Dosis KI und",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg11Ip1K2AV/",
+     "timestamp": "2026-12-12T08:03:52+0000",
+     "insights": {
+      "reach": 95,
+      "saved": 0,
+      "shares": 0,
+      "views": 104,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18133264819645737",
+     "caption": "Du brauchst keine Extrastunde. Du brauchst einen Ablauf, der ohne dich läuft.\n\nFolge @claudeweg für deine tägliche Dosis",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg11F3ZIHHw/",
+     "timestamp": "2026-12-12T08:03:03+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17919977835559202",
+     "caption": "Was würdest du mit 5 freien Stunden pro Woche machen? Fang an, sie dir zu bauen.\n\nFolge @claudeweg für deine tägliche Do",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dgz2FohxmRW/",
+     "timestamp": "2026-12-11T13:33:43+0000",
+     "insights": {
+      "reach": 9,
+      "saved": 0,
+      "shares": 0,
+      "views": 10,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18110628818634200",
+     "caption": "Eine Stunde arbeitet einmal. Ein System arbeitet jeden Tag.\n\nFolge @claudeweg für deine tägliche Dosis KI und Freiheit.\n",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dgz2EOpDODR/",
+     "timestamp": "2026-12-11T13:33:04+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18121407857139803",
+     "caption": "Zweimal dieselbe Mail geschrieben? Beim dritten Mal schreibt sie die KI.\n\nFolge @claudeweg für deine tägliche Dosis KI u",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgzsCHagYik/",
+     "timestamp": "2026-12-11T12:05:53+0000",
+     "insights": {
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "views": 3,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18114172973230456",
+     "caption": "5 Fehler, die KI Anfänger Zeit kosten\n\nSpeichere dir das Karussell, damit du es wiederfindest.\n\nFolge @claudeweg für dei",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dgzr-TkF4F7/",
+     "timestamp": "2026-12-11T12:04:53+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    }
+   ]
+  },
+  "theaifreeway": {
+   "info": {
+    "id": "17841480402443410",
+    "followers_count": 4,
+    "media_count": 52,
+    "username": "the.ai.freeway"
+   },
+   "media": [
+    {
+     "id": "18135283925491418",
+     "caption": "You're selling your hours. Every single day.\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway an",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhDWbl8K40l/",
+     "timestamp": "2026-12-17T14:04:55+0000",
+     "insights": {
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "views": 4,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18005072928042880",
+     "caption": "Selling your hours? Here's how your knowledge becomes a product that runs without you.\n\nThe 7 steps:\n\nSave this post so ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhDWXkpDIEb/",
+     "timestamp": "2026-12-17T14:03:56+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17961179214334729",
+     "caption": "Sunday night? Your system already planned your week.\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.fr",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhBy1R1Avre/",
+     "timestamp": "2026-12-16T23:34:40+0000",
+     "insights": {
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "views": 3,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17927105583462572",
+     "caption": "This page has no editor. Here's what happens behind every post.\n\nThe 6 steps:\n\nSave this post so you can find it again.\n",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhByz0EjEdW/",
+     "timestamp": "2026-12-16T23:33:59+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17918105907489773",
+     "caption": "Working longer isn't a strategy. Building it right once is.\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow @th",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhBNDfVIYia/",
+     "timestamp": "2026-12-16T18:04:29+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18009228348002240",
+     "caption": "How to build a personal AI assistant that knows your style in one evening.\n\nThe 6 steps:\n\nSave this post so you can find",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhBNAGzmEIL/",
+     "timestamp": "2026-12-16T18:03:38+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17884734402627818",
+     "caption": "Comment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#contentcreator #facel",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhAxrmRPxEa/",
+     "timestamp": "2026-12-16T14:05:20+0000",
+     "insights": {
+      "reach": 38,
+      "saved": 1,
+      "shares": 0,
+      "views": 47,
+      "total_interactions": 1
+     }
+    },
+    {
+     "id": "18362963971267369",
+     "caption": "Anything you do twice can be handed to AI starting today. Begin with these tasks.\n\nThe 7 tasks with prompts:\n\nSave this ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhAxnPlF6lW/",
+     "timestamp": "2026-12-16T14:04:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18197714191404084",
+     "caption": "No face. No camera. No studio.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#chatgpt #sidehustle #themepage #passiv",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg_OT2bAXhg/",
+     "timestamp": "2026-12-15T23:37:02+0000",
+     "insights": {
+      "reach": 25,
+      "saved": 0,
+      "shares": 0,
+      "views": 32,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18110564171641854",
+     "caption": "These 9 prompts save you 10 hours every week. Save them before you forget.\n\nHere's the list:\n\nSave this post so you can ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg_OMhoiWx8/",
+     "timestamp": "2026-12-15T23:35:45+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18044486810893292",
+     "caption": "You post every day yourself? And nobody sees it?\n\nFollow @the.ai.freeway and let AI work for you.\n\n#automation #aitools ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg-obWzBPa2/",
+     "timestamp": "2026-12-15T18:06:00+0000",
+     "insights": {
+      "reach": 12,
+      "saved": 0,
+      "shares": 0,
+      "views": 13,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18134626162796936",
+     "caption": "This page posts 9x a day without a single human working on it.\n\nHere's how the system works:\n\nSave this post so you can ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg-oZweCdEn/",
+     "timestamp": "2026-12-15T18:05:20+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18492160702112930",
+     "caption": "Forget dropshipping. Forget copy trading.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#artificialintelligence #pas",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg-M-MMCj7c/",
+     "timestamp": "2026-12-15T14:06:05+0000",
+     "insights": {
+      "reach": 35,
+      "saved": 1,
+      "shares": 0,
+      "views": 39,
+      "total_interactions": 1
+     }
+    },
+    {
+     "id": "17998488372116781",
+     "caption": "If your theme page isn't growing, it's almost always one of these 5 mistakes.\n\nAlmost everyone makes number 4:\n\nSave thi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg-M7JXD5Dm/",
+     "timestamp": "2026-12-15T14:05:23+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18101920583394642",
+     "caption": "Comment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#artificialintelligenc",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg8pVA3uacF/",
+     "timestamp": "2026-12-14T23:35:25+0000",
+     "insights": {
+      "reach": 72,
+      "saved": 0,
+      "shares": 0,
+      "views": 87,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18367569850216576",
+     "caption": "Faceless pages are one of the most underrated online models in 2026. Here's why.\n\nThe 6 reasons:\n\nSave this post so you ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg8pTn-lzyY/",
+     "timestamp": "2026-12-14T23:34:45+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18297117550293851",
+     "caption": "Comment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#onlinebusiness #insta",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg8DnzpPhxs/",
+     "timestamp": "2026-12-14T18:05:57+0000",
+     "insights": {
+      "reach": 32,
+      "saved": 0,
+      "shares": 0,
+      "views": 35,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18155771680555355",
+     "caption": "These 7 AI tools replace an entire team. Most people only know one of them.\n\nHere's the full list:\n\nSave this post so yo",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg8Dma9jjMv/",
+     "timestamp": "2026-12-14T18:05:16+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17930212902202449",
+     "caption": "You work 40 hours for your salary. Others build one system that works for them every day.\n\nFollow @the.ai.freeway and le",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg7oRZZAIIV/",
+     "timestamp": "2026-12-14T14:06:48+0000",
+     "insights": {
+      "reach": 14,
+      "saved": 0,
+      "shares": 0,
+      "views": 15,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18139959625661871",
+     "caption": "ChatGPT can build an entire Instagram theme page from scratch that can make money, if you know what to ask.\n\nHere are th",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg7oJRhF1k5/",
+     "timestamp": "2026-12-14T14:05:31+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18073908503791300",
+     "caption": "If it repeats, it doesn't belong in your calendar anymore.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg5emfgTQgu/",
+     "timestamp": "2026-12-13T18:03:51+0000",
+     "insights": {
+      "reach": 106,
+      "saved": 1,
+      "shares": 0,
+      "views": 127,
+      "total_interactions": 2
+     }
+    },
+    {
+     "id": "17959520073337868",
+     "caption": "Doing it the same way every Monday? Then AI should be doing it.\n\nFollow @the.ai.freeway for your daily dose of AI and fr",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg5eh9WlSIW/",
+     "timestamp": "2026-12-13T18:03:03+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18001861295868122",
+     "caption": "Don't work longer. Build it right once.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The AI Autopi",
+     "comments_count": 0,
+     "like_count": 7,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg5DLMViKhW/",
+     "timestamp": "2026-12-13T14:04:19+0000",
+     "insights": {
+      "reach": 107,
+      "saved": 0,
+      "shares": 4,
+      "views": 123,
+      "total_interactions": 11
+     }
+    },
+    {
+     "id": "17980166252938482",
+     "caption": "Your hours end at night. A system keeps working while you sleep.\n\nFollow @the.ai.freeway for your daily dose of AI and f",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg5DFBYDXaR/",
+     "timestamp": "2026-12-13T14:03:10+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18104185067422717",
+     "caption": "Imagine opening your laptop and it's already done. That's not a dream. That's a process.\n\nFollow @the.ai.freeway for you",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg3fnCpOdaN/",
+     "timestamp": "2026-12-12T23:34:15+0000",
+     "insights": {
+      "reach": 106,
+      "saved": 0,
+      "shares": 0,
+      "views": 121,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18124601221971375",
+     "caption": "Freedom doesn't come on weekends. It comes with every task you hand off.\n\nFollow @the.ai.freeway for your daily dose of ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg3fhYNCTXi/",
+     "timestamp": "2026-12-12T23:33:14+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18139872388861499",
+     "caption": "Same checklist every week? Let AI build it for you once.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\n",
+     "comments_count": 0,
+     "like_count": 3,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg25xtXAr0r/",
+     "timestamp": "2026-12-12T18:03:31+0000",
+     "insights": {
+      "reach": 64,
+      "saved": 1,
+      "shares": 0,
+      "views": 74,
+      "total_interactions": 4
+     }
+    },
+    {
+     "id": "18135272344802201",
+     "caption": "Explained it twice? Turn it into a template once.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg25u_PDhmc/",
+     "timestamp": "2026-12-12T18:03:03+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18139788664671794",
+     "caption": "You're selling your hours. Sell what you built once instead.\n\nFollow @the.ai.freeway for your daily dose of AI and freed",
+     "comments_count": 0,
+     "like_count": 3,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg2eXhypnJ3/",
+     "timestamp": "2026-12-12T14:04:03+0000",
+     "insights": {
+      "reach": 112,
+      "saved": 0,
+      "shares": 0,
+      "views": 128,
+      "total_interactions": 3
+     }
+    },
+    {
+     "id": "18124195222996285",
+     "caption": "You don't need an extra hour. You need a process that runs without you.\n\nFollow @the.ai.freeway for your daily dose of A",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg2eSvml2rF/",
+     "timestamp": "2026-12-12T14:03:14+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17883277374562307",
+     "caption": "What would you do with 5 free hours a week? Start building them.\n\nFollow @the.ai.freeway for your daily dose of AI and f",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg06x0gvtlx/",
+     "timestamp": "2026-12-11T23:33:47+0000",
+     "insights": {
+      "reach": 81,
+      "saved": 0,
+      "shares": 0,
+      "views": 102,
+      "total_interactions": 1
+     }
+    },
+    {
+     "id": "18132691903890586",
+     "caption": "An hour works once. A system works every day.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The AI ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dg06vA-mgBI/",
+     "timestamp": "2026-12-11T23:33:18+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17898200268433569",
+     "caption": "Wrote the same email twice? The third time, AI writes it.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dg0VLs4xg-y/",
+     "timestamp": "2026-12-11T18:05:17+0000",
+     "insights": {
+      "reach": 64,
+      "saved": 0,
+      "shares": 0,
+      "views": 80,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18653089717026135",
+     "caption": "5 mistakes that cost AI beginners time\n\nSave this carousel so you can find it again.\n\nFollow @the.ai.freeway for your da",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dg0VJLFjNws/",
+     "timestamp": "2026-12-11T18:04:48+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18024959282947691",
+     "caption": "Freedom isn't luck. It's one less task every week.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet Th",
+     "comments_count": 0,
+     "like_count": 8,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dgz5jAxM3_m/",
+     "timestamp": "2026-12-11T14:04:00+0000",
+     "insights": {
+      "reach": 106,
+      "saved": 2,
+      "shares": 0,
+      "views": 123,
+      "total_interactions": 10
+     }
+    },
+    {
+     "id": "17916808089603879",
+     "caption": "You're not working too little. You're building too little.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/Dgz5gAiDf7O/",
+     "timestamp": "2026-12-11T14:03:16+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 3,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18017012660768356",
+     "caption": "Which task annoys you most? That's the first one you hand off.\n\nFollow @the.ai.freeway for your daily dose of AI and fre",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgyV7dFh7Q5/",
+     "timestamp": "2026-12-10T23:33:18+0000",
+     "insights": {
+      "reach": 28,
+      "saved": 0,
+      "shares": 0,
+      "views": 31,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17916179052579565",
+     "caption": "A second job sells your evenings. A system gives them back.\n\nFollow @the.ai.freeway for your daily dose of AI and freedo",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgyV6Izie-g/",
+     "timestamp": "2026-12-10T23:32:51+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18130219588916633",
+     "caption": "What you do by hand today, you build once tomorrow.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet T",
+     "comments_count": 0,
+     "like_count": 2,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DgxwNiLo6qD/",
+     "timestamp": "2026-12-10T18:03:54+0000",
+     "insights": {
+      "reach": 103,
+      "saved": 0,
+      "shares": 0,
+      "views": 115,
+      "total_interactions": 2
+     }
+    },
+    {
+     "id": "17915987853589353",
+     "caption": "Same task every day? Then it's ready for AI.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The AI A",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "IMAGE",
+     "permalink": "https://www.instagram.com/p/DgxwKwMoeGN/",
+     "timestamp": "2026-12-10T18:03:14+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    }
+   ]
+  }
+ }
+}
