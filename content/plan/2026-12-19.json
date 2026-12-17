@@ -1,0 +1,248 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Hör auf, *lange Prompts* zu schreiben. Lass die KI *dir die Fragen stellen*.",
+    "sub": "So geht's in *7 Schritten*:",
+    "img": "question mark notebook",
+    "slides": [
+     [
+      "1. Das Problem",
+      "Die meisten Prompts sind zu ungenau, weil dir beim Schreiben nicht einfällt, was die KI alles wissen müsste."
+     ],
+     [
+      "2. Der Umkehr Prompt",
+      "\"Ich will [Ziel]. Stell mir zuerst alle Fragen, die du brauchst, um das richtig gut zu machen. Eine Frage nach der anderen.\""
+     ],
+     [
+      "3. Ehrlich antworten",
+      "Beantworte jede Frage kurz. Wenn du etwas nicht weißt, schreib das. Auch das ist eine nützliche Information."
+     ],
+     [
+      "4. Zusammenfassen lassen",
+      "\"Fasse alles, was du jetzt über mein Vorhaben weißt, in 5 Stichpunkten zusammen.\" So prüfst du, ob sie dich verstanden hat."
+     ],
+     [
+      "5. Erst dann liefern",
+      "\"Jetzt erstelle [Ergebnis] auf Basis dieser Stichpunkte.\" Das Ergebnis passt viel genauer als beim ersten Versuch."
+     ],
+     [
+      "6. Gezielt nachschärfen",
+      "\"Was fehlt dir noch, um das besser zu machen?\" Die KI zeigt dir selbst die Lücken."
+     ],
+     [
+      "7. Als Vorlage speichern",
+      "Speicher dir die Stichpunkte aus Schritt 4. Beim nächsten Mal fügst du sie direkt ein und sparst die Fragerunde."
+     ],
+     [
+      "Merke",
+      "Du musst kein Prompt Profi sein. Du musst nur gute Fragen beantworten. Das Fragen übernimmt die KI."
+     ]
+    ]
+   },
+   {
+    "title": "Du beantwortest *jeden Tag dieselben Fragen*? So machst du daraus *einmal eine Antwortseite*.",
+    "sub": "Die *6 Schritte*:",
+    "img": "inbox messages",
+    "slides": [
+     [
+      "1. Sammeln",
+      "Kopier eine Woche lang jede Frage, die dir Kunden oder Follower stellen, in eine Liste. Wörtlich, nicht umformuliert."
+     ],
+     [
+      "2. Sortieren lassen",
+      "\"Hier sind alle Fragen der Woche. Gruppiere sie nach Thema und sortiere die Gruppen nach Häufigkeit.\""
+     ],
+     [
+      "3. Antworten entwerfen",
+      "\"Schreib zu jeder Gruppe eine klare Antwort in maximal 4 Sätzen. Einfache Sprache, keine Fachwörter.\""
+     ],
+     [
+      "4. Selbst prüfen",
+      "Lies jede Antwort und korrigiere, was nicht stimmt. Die KI kennt dein Angebot nicht so gut wie du."
+     ],
+     [
+      "5. Einmal veröffentlichen",
+      "Stell die Antworten auf eine Seite, in eine angepinnte Story oder in eine Notiz, die du verlinken kannst."
+     ],
+     [
+      "6. Ab jetzt verlinken",
+      "Kommt eine Frage zum dritten Mal, schickst du den Link statt einer neuen Antwort."
+     ],
+     [
+      "Warum das wirkt",
+      "Du schreibst jede Antwort genau einmal gut. Danach arbeitet sie für dich, auch wenn du gerade nicht erreichbar bist."
+     ]
+    ]
+   },
+   {
+    "title": "Hinter dieser Seite sitzt *kein Redakteur*. So läuft *ein ganzer Tag* ab.",
+    "sub": "Der *Ablauf in 7 Schritten*:",
+    "img": "control room screens",
+    "slides": [
+     [
+      "1. Planen",
+      "Ein KI Agent schreibt jeden Tag den Plan für übermorgen: welche Karussells, welche Reels, welcher Tipp."
+     ],
+     [
+      "2. Wissen aus der Bank",
+      "Fehlt etwas im Plan, greift das System auf eine vorbereitete Sammlung an Themen zurück. Nichts wird doppelt genutzt."
+     ],
+     [
+      "3. Gestalten",
+      "Ein Skript baut daraus Folien, Reels und Storys im immer gleichen Design. Ohne Grafikprogramm."
+     ],
+     [
+      "4. Zeitplan",
+      "Jeder Beitrag bekommt eine feste Uhrzeit. Der Zeitplan liegt einen Tag vorher fertig bereit."
+     ],
+     [
+      "5. Veröffentlichen",
+      "Zur geplanten Zeit geht der Beitrag automatisch online. Klappt etwas nicht, versucht es das System erneut."
+     ],
+     [
+      "6. Antworten",
+      "Wer AUTOPILOT kommentiert, bekommt automatisch eine Nachricht mit dem nächsten Schritt."
+     ],
+     [
+      "7. Auswerten",
+      "Einmal am Tag werden Reichweite, Speicherungen und Shares gelesen. Der Plan für den nächsten Tag richtet sich danach."
+     ],
+     [
+      "Was der Mensch macht",
+      "Regeln festlegen, Ergebnisse prüfen, Richtung vorgeben. Den Rest erledigt der Ablauf."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Du verkaufst deine Stunden. || Verkauf lieber, / was du *einmal* gebaut hast. || Das verkauft sich / auch *ohne dich*.|hourglass desk",
+   "Vergiss *mehr Arbeit*. || Eine Aufgabe. / Einmal aufschreiben. / Der KI geben. || Nie wieder / *selbst machen*.|clock gears",
+   "Kein Gesicht. / Keine Kamera. || Nur eine Nische / und ein *festes System*. || Es postet, / *während du schläfst*.|night window"
+  ],
+  "tip": "Schreib nicht den perfekten Prompt. Sag der KI dein Ziel und lass sie dir zuerst Fragen stellen."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Stop writing *long prompts*. Let AI *ask you the questions*.",
+    "sub": "Here's how in *7 steps*:",
+    "img": "question mark notebook",
+    "slides": [
+     [
+      "1. The problem",
+      "Most prompts are too vague because you can't think of everything the AI needs to know while you're typing."
+     ],
+     [
+      "2. The reverse prompt",
+      "\"I want [goal]. First ask me every question you need to do this really well. One question at a time.\""
+     ],
+     [
+      "3. Answer honestly",
+      "Keep each answer short. If you don't know something, say so. That's useful information too."
+     ],
+     [
+      "4. Get a summary",
+      "\"Summarize everything you now know about my project in 5 bullet points.\" This shows you whether it understood you."
+     ],
+     [
+      "5. Only then deliver",
+      "\"Now create [result] based on these bullet points.\" The result fits far better than a first attempt."
+     ],
+     [
+      "6. Sharpen it",
+      "\"What's still missing for you to make this better?\" The AI points out the gaps itself."
+     ],
+     [
+      "7. Save it as a template",
+      "Keep the bullet points from step 4. Next time you paste them in directly and skip the question round."
+     ],
+     [
+      "Remember",
+      "You don't need to be a prompt pro. You just need to answer good questions. The AI does the asking."
+     ]
+    ]
+   },
+   {
+    "title": "Answering *the same questions every day*? Turn them into *one answer page*.",
+    "sub": "The *6 steps*:",
+    "img": "inbox messages",
+    "slides": [
+     [
+      "1. Collect",
+      "For one week, copy every question customers or followers ask you into a list. Word for word."
+     ],
+     [
+      "2. Let AI sort",
+      "\"Here are all of this week's questions. Group them by topic and sort the groups by how often they come up.\""
+     ],
+     [
+      "3. Draft answers",
+      "\"Write a clear answer for each group in 4 sentences max. Plain language, no jargon.\""
+     ],
+     [
+      "4. Check them yourself",
+      "Read every answer and fix what's wrong. AI doesn't know your offer as well as you do."
+     ],
+     [
+      "5. Publish once",
+      "Put the answers on a page, in a pinned story or in a note you can link to."
+     ],
+     [
+      "6. Link from now on",
+      "When a question comes up for the third time, send the link instead of writing a new answer."
+     ],
+     [
+      "Why it works",
+      "You write each answer well exactly once. After that it works for you, even when you're offline."
+     ]
+    ]
+   },
+   {
+    "title": "There's *no editor* behind this page. Here's how *a full day* runs.",
+    "sub": "The *7 step process*:",
+    "img": "control room screens",
+    "slides": [
+     [
+      "1. Plan",
+      "An AI agent writes the plan for the day after tomorrow every day: which carousels, which reels, which tip."
+     ],
+     [
+      "2. Pull from the bank",
+      "If something is missing, the system uses a prepared collection of topics. Nothing gets used twice."
+     ],
+     [
+      "3. Design",
+      "A script turns it into slides, reels and stories in the same design every time. No design app."
+     ],
+     [
+      "4. Schedule",
+      "Every post gets a fixed time. The schedule is ready a day in advance."
+     ],
+     [
+      "5. Publish",
+      "At the planned time the post goes live automatically. If something fails, the system tries again."
+     ],
+     [
+      "6. Reply",
+      "Anyone who comments AUTOPILOT automatically gets a message with the next step."
+     ],
+     [
+      "7. Review",
+      "Once a day reach, saves and shares are read. The next plan is based on them."
+     ],
+     [
+      "What the human does",
+      "Set the rules, check the results, choose the direction. The process handles the rest."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "You're selling your hours. || Sell what you / built *once* instead. || That sells / even *without you*.|hourglass desk",
+   "Forget *more work*. || One task. / Write it down once. / Hand it to AI. || Never / *do it yourself* again.|clock gears",
+   "No face. / No camera. || Just a niche / and a *fixed system*. || It posts / *while you sleep*.|night window"
+  ],
+  "tip": "Don't write the perfect prompt. Tell AI your goal and let it ask you questions first."
+ }
+}
