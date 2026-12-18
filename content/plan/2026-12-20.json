@@ -1,0 +1,248 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Deine To do Liste wird *jeden Tag länger*? Lass die KI *deine Woche sortieren*.",
+    "sub": "So geht's in *7 Schritten*:",
+    "img": "desk planner",
+    "slides": [
+     [
+      "1. Alles rausschreiben",
+      "Schreib jede offene Aufgabe in eine Liste. Ohne Ordnung, ohne Bewertung. Auch die kleinen Dinge, die dir im Kopf herumgehen."
+     ],
+     [
+      "2. Liste einfügen",
+      "\"Hier sind alle meine offenen Aufgaben. Frag mich zuerst, welche Termine und Fristen ich diese Woche habe.\""
+     ],
+     [
+      "3. Nach Wirkung sortieren",
+      "\"Sortiere die Aufgaben in drei Gruppen: bringt mich wirklich weiter, muss erledigt werden, kann weg.\""
+     ],
+     [
+      "4. Zu Große zerlegen",
+      "\"Zerlege jede Aufgabe, die länger als eine Stunde dauert, in Schritte von maximal 30 Minuten.\""
+     ],
+     [
+      "5. Auf Tage verteilen",
+      "\"Verteile die Schritte auf Montag bis Freitag. Pro Tag höchstens 3 wichtige Aufgaben, dazu Puffer.\""
+     ],
+     [
+      "6. Streichen erlaubt",
+      "\"Welche Aufgaben kann ich streichen, abgeben oder automatisieren?\" Oft fällt hier ein Viertel der Liste weg."
+     ],
+     [
+      "7. Freitag prüfen",
+      "Gib der KI am Freitag die Liste mit Haken zurück: \"Was ist liegen geblieben und warum?\" So wird der nächste Plan besser."
+     ],
+     [
+      "Merke",
+      "Die KI kennt deine Prioritäten nicht. Sie fragt sie ab und ordnet. Entscheiden musst du trotzdem selbst."
+     ]
+    ]
+   },
+   {
+    "title": "Du hast eine Idee, aber *keine Ahnung, was du verlangen sollst*? Diese *6 Prompts* helfen beim Preis.",
+    "sub": "Die *6 Prompts*:",
+    "img": "price tag",
+    "slides": [
+     [
+      "1. Nutzen klären",
+      "\"Mein Angebot ist [Beschreibung]. Welches konkrete Problem löst es und für wen genau?\""
+     ],
+     [
+      "2. Alternativen finden",
+      "\"Was nutzen Menschen heute stattdessen, um dieses Problem zu lösen? Liste kostenlose und bezahlte Wege auf.\""
+     ],
+     [
+      "3. Aufwand ehrlich rechnen",
+      "\"Hilf mir, meinen Aufwand pro Kunde aufzuschreiben: Zeit, Werkzeuge, laufende Kosten.\" Die Zahlen trägst du selbst ein."
+     ],
+     [
+      "4. Stufen bauen",
+      "\"Schlag mir drei Pakete vor: Einstieg, Standard, Komplett. Was gehört jeweils hinein und was nicht?\""
+     ],
+     [
+      "5. Einwände sammeln",
+      "\"Welche 5 Einwände könnte jemand gegen diesen Preis haben? Wie beantworte ich sie ehrlich?\""
+     ],
+     [
+      "6. Klein testen",
+      "\"Schreib mir eine kurze Nachricht, mit der ich das Angebot 10 Menschen aus der Zielgruppe zeige und um ehrliches Feedback bitte.\""
+     ],
+     [
+      "Merke",
+      "Die KI kennt deinen Markt nicht besser als du. Sie stellt die richtigen Fragen. Den Preis bestätigen erst echte Käufer."
+     ]
+    ]
+   },
+   {
+    "title": "Eine Themenseite, die *von allein läuft*, besteht aus *genau 7 Bausteinen*.",
+    "sub": "Hier sind *alle 7*:",
+    "img": "building blocks",
+    "slides": [
+     [
+      "1. Eine klare Nische",
+      "Ein Thema, eine Zielgruppe, eine Sprache. Je enger, desto leichter wissen Menschen, warum sie folgen sollen."
+     ],
+     [
+      "2. Feste Vorlagen",
+      "Gleiches Deckblatt, gleiche Schrift, gleicher Aufbau. Vorlagen machen Beiträge wiedererkennbar und automatisierbar."
+     ],
+     [
+      "3. Eine Inhaltsbank",
+      "Eine Liste mit fertigen Texten für Karussells, Reels und Storys. Das System nimmt sich jeden Tag die nächsten."
+     ],
+     [
+      "4. Ein Tagesplan",
+      "Eine Datei legt fest, was an welchem Tag erscheint. So bleibt die Mischung aus Nutzen und Angebot im Gleichgewicht."
+     ],
+     [
+      "5. Automatische Produktion",
+      "Ein Programm baut aus Text und Vorlage die fertigen Bilder und Videos. Kein Grafikprogramm, kein Klicken."
+     ],
+     [
+      "6. Ein fester Takt",
+      "Zu festen Uhrzeiten wird veröffentlicht. Pünktlichkeit schlägt Spontanität, weil sie nie vergessen wird."
+     ],
+     [
+      "7. Auswertung",
+      "Jeden Tag werden Reichweite, Speicherungen und Nachrichten gelesen. Was gut läuft, bekommt mehr Platz im Plan."
+     ],
+     [
+      "Merke",
+      "Automatisch heißt nicht ohne Arbeit. Die Arbeit passiert einmal am Anfang. Danach läuft der Ablauf jeden Tag gleich."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Du verkaufst deine Zeit. / Jeden Monat aufs Neue. || Bau einmal: / eine Seite, / einen Ablauf. || Dann läuft es / *auch ohne dich*.|sand timer",
+   "Vergiss *mehr Stunden*. || Eine Aufgabe, / die du jede Woche machst. / Einmal der KI geben. || Nie wieder / *von vorn anfangen*.|calendar desk",
+   "Kein Gesicht. / Kein Studio. || Nur ein Thema / und *feste Vorlagen*. || Die Seite postet, / *während du lebst*.|quiet morning"
+  ],
+  "tip": "Gib der KI deine komplette To do Liste und lass sie fragen, welche Fristen du hast, bevor sie sortiert."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Your to do list *gets longer every day*? Let AI *sort your week*.",
+    "sub": "Here's how in *7 steps*:",
+    "img": "desk planner",
+    "slides": [
+     [
+      "1. Dump everything",
+      "Write every open task into one list. No order, no judging. Include the small things sitting in the back of your head."
+     ],
+     [
+      "2. Paste the list",
+      "\"Here are all my open tasks. First ask me which appointments and deadlines I have this week.\""
+     ],
+     [
+      "3. Sort by impact",
+      "\"Sort the tasks into three groups: actually moves me forward, has to be done, can go.\""
+     ],
+     [
+      "4. Break big ones down",
+      "\"Split every task that takes longer than an hour into steps of 30 minutes or less.\""
+     ],
+     [
+      "5. Spread across days",
+      "\"Spread the steps across Monday to Friday. At most 3 important tasks per day, plus buffer time.\""
+     ],
+     [
+      "6. Permission to cut",
+      "\"Which tasks can I drop, hand off or automate?\" This often removes a good chunk of the list."
+     ],
+     [
+      "7. Review on Friday",
+      "Give the checked off list back to AI on Friday: \"What got left behind and why?\" Next week's plan gets better."
+     ],
+     [
+      "Remember",
+      "AI doesn't know your priorities. It asks for them and organizes. The decisions are still yours."
+     ]
+    ]
+   },
+   {
+    "title": "Got an idea but *no clue what to charge*? These *6 prompts* help you price it.",
+    "sub": "The *6 prompts*:",
+    "img": "price tag",
+    "slides": [
+     [
+      "1. Clarify the value",
+      "\"My offer is [description]. What specific problem does it solve, and for whom exactly?\""
+     ],
+     [
+      "2. Find the alternatives",
+      "\"What do people use today to solve this problem instead? List free and paid options.\""
+     ],
+     [
+      "3. Count your effort honestly",
+      "\"Help me write down my effort per customer: time, tools, running costs.\" You fill in the numbers yourself."
+     ],
+     [
+      "4. Build tiers",
+      "\"Suggest three packages: starter, standard, complete. What belongs in each and what doesn't?\""
+     ],
+     [
+      "5. Collect objections",
+      "\"What 5 objections might someone have to this price? How do I answer them honestly?\""
+     ],
+     [
+      "6. Test small",
+      "\"Write a short message I can use to show this offer to 10 people in my audience and ask for honest feedback.\""
+     ],
+     [
+      "Remember",
+      "AI doesn't know your market better than you. It asks the right questions. Only real buyers confirm the price."
+     ]
+    ]
+   },
+   {
+    "title": "A theme page that *runs on its own* is built from *exactly 7 pieces*.",
+    "sub": "Here are *all 7*:",
+    "img": "building blocks",
+    "slides": [
+     [
+      "1. One clear niche",
+      "One topic, one audience, one language. The narrower it is, the easier people know why they should follow."
+     ],
+     [
+      "2. Fixed templates",
+      "Same cover, same font, same structure. Templates make posts recognizable and easy to automate."
+     ],
+     [
+      "3. A content bank",
+      "A list of finished texts for carousels, reels and stories. The system takes the next ones every day."
+     ],
+     [
+      "4. A daily plan",
+      "One file decides what goes out on which day. That keeps the mix of value and offer in balance."
+     ],
+     [
+      "5. Automated production",
+      "A program turns text and template into finished images and videos. No design app, no clicking."
+     ],
+     [
+      "6. A fixed rhythm",
+      "Posts go out at fixed times. Being on time beats being spontaneous, because it never gets forgotten."
+     ],
+     [
+      "7. Review",
+      "Reach, saves and messages are read every day. Whatever works gets more room in the plan."
+     ],
+     [
+      "Remember",
+      "Automatic doesn't mean no work. The work happens once at the start. After that the process runs the same every day."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "You're renting out your time. / Month after month. || Build once: / a page, / a process. || Then it runs / *without you*.|sand timer",
+   "Don't work *longer*. || One task / you do every week. / Hand it to AI once. || Never / *start from scratch* again.|calendar desk",
+   "No face. / No studio. || Just a topic / and *fixed templates*. || The page posts / *while you live*.|quiet morning"
+  ],
+  "tip": "Give AI your full to do list and let it ask about your deadlines before it sorts anything."
+ }
+}
