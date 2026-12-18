@@ -1643,5 +1643,15 @@
   "tries": 0,
   "media_id": "17918484780582919",
   "published_at": "2026-12-18T08:02:59.736557+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-18/claudeweg/car2/s01.jpg": {
+  "tries": 1,
+  "media_id": "18245452222317309",
+  "published_at": "2026-12-18T12:03:11.138416+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-18/claudeweg/reel2.mp4": {
+  "tries": 0,
+  "media_id": "18107154845692777",
+  "published_at": "2026-12-18T12:03:11.138416+00:00"
  }
 }
