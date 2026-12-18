@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:33:57.037869+00:00",
+ "generated": "2026-12-18T20:36:07.828736+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -19,10 +19,10 @@
      "permalink": "https://www.instagram.com/reel/DhF33FIMt5o/",
      "timestamp": "2026-12-18T13:35:33+0000",
      "insights": {
-      "reach": 2,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
-      "views": 3,
+      "views": 4,
       "total_interactions": 0
      }
     },
@@ -87,10 +87,10 @@
      "permalink": "https://www.instagram.com/reel/DhFR-FYCN-p/",
      "timestamp": "2026-12-18T08:04:23+0000",
      "insights": {
-      "reach": 10,
+      "reach": 11,
       "saved": 0,
       "shares": 0,
-      "views": 12,
+      "views": 13,
       "total_interactions": 0
      }
     },
@@ -695,10 +695,44 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 55,
+    "media_count": 56,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18119077109132472",
+     "caption": "Forget more motivation. And forget the perfect idea.\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.fr",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhGW2diK9pu/",
+     "timestamp": "2026-12-18T18:06:20+0000",
+     "insights": {
+      "reach": 14,
+      "saved": 0,
+      "shares": 0,
+      "views": 14,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18361897615172520",
+     "caption": "Before you build a product: here's how to check if anyone actually wants it.\n\nThe 7 steps:\n\nSave this post so you can fi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhGWzpiiXif/",
+     "timestamp": "2026-12-18T18:05:41+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18066711014559064",
      "caption": "You trade time for money. Every week, from scratch.\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.fre",
@@ -777,7 +811,7 @@
      "permalink": "https://www.instagram.com/reel/DhDyC--OElW/",
      "timestamp": "2026-12-17T18:06:18+0000",
      "insights": {
-      "reach": 44,
+      "reach": 45,
       "saved": 1,
       "shares": 0,
       "views": 58,
@@ -1337,40 +1371,6 @@
      "media_type": "IMAGE",
      "permalink": "https://www.instagram.com/p/Dg06vA-mgBI/",
      "timestamp": "2026-12-11T23:33:18+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "17898200268433569",
-     "caption": "Wrote the same email twice? The third time, AI writes it.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/Dg0VLs4xg-y/",
-     "timestamp": "2026-12-11T18:05:17+0000",
-     "insights": {
-      "reach": 64,
-      "saved": 0,
-      "shares": 0,
-      "views": 80,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18653089717026135",
-     "caption": "5 mistakes that cost AI beginners time\n\nSave this carousel so you can find it again.\n\nFollow @the.ai.freeway for your da",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/Dg0VJLFjNws/",
-     "timestamp": "2026-12-11T18:04:48+0000",
      "insights": {
       "reach": 0,
       "saved": 0,
