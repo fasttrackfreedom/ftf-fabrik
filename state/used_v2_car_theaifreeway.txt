@@ -13,3 +13,6 @@ One topic becomes 30 posts. How to plan a month of content with AI.
 You talk into your phone for 2 minutes. AI turns it into a finished post.
 Before you build a product: here's how to check if anyone actually wants it.
 This page runs on autopilot. But a human still decides these 5 things.
+Stop writing long prompts. Let AI ask you the questions.
+Answering the same questions every day? Turn them into one answer page.
+There's no editor behind this page. Here's how a full day runs.
