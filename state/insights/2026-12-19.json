@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:33:35.646046+00:00",
+ "generated": "2026-12-19T19:52:24.068443+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -22,7 +22,7 @@
       "reach": 9,
       "saved": 0,
       "shares": 0,
-      "views": 9,
+      "views": 10,
       "total_interactions": 0
      }
     },
@@ -53,10 +53,10 @@
      "permalink": "https://www.instagram.com/reel/DhISPdht8M9/",
      "timestamp": "2026-12-19T12:04:24+0000",
      "insights": {
-      "reach": 9,
+      "reach": 11,
       "saved": 0,
       "shares": 0,
-      "views": 13,
+      "views": 15,
       "total_interactions": 0
      }
     },
@@ -87,7 +87,7 @@
      "permalink": "https://www.instagram.com/reel/DhH28oeBAV1/",
      "timestamp": "2026-12-19T08:05:53+0000",
      "insights": {
-      "reach": 102,
+      "reach": 103,
       "saved": 0,
       "shares": 0,
       "views": 118,
@@ -695,10 +695,44 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 58,
+    "media_count": 59,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18108682658379114",
+     "caption": "Forget more work.\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#au",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhI7lw7RjdP/",
+     "timestamp": "2026-12-19T18:05:52+0000",
+     "insights": {
+      "reach": 19,
+      "saved": 0,
+      "shares": 0,
+      "views": 21,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18176414467421283",
+     "caption": "Answering the same questions every day? Turn them into one answer page.\n\nThe 6 steps:\n\nSave this post so you can find it",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhI7jPOCW2u/",
+     "timestamp": "2026-12-19T18:05:13+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18156312232508579",
      "caption": "You're selling your hours.\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway and let AI work for ",
@@ -709,10 +743,10 @@
      "permalink": "https://www.instagram.com/reel/DhIf_TMt9md/",
      "timestamp": "2026-12-19T14:04:41+0000",
      "insights": {
-      "reach": 39,
+      "reach": 60,
       "saved": 0,
       "shares": 0,
-      "views": 45,
+      "views": 70,
       "total_interactions": 0
      }
     },
@@ -743,10 +777,10 @@
      "permalink": "https://www.instagram.com/reel/DhG8kjQxHVj/",
      "timestamp": "2026-12-18T23:35:48+0000",
      "insights": {
-      "reach": 15,
+      "reach": 16,
       "saved": 0,
       "shares": 0,
-      "views": 21,
+      "views": 22,
       "total_interactions": 0
      }
     },
@@ -1337,40 +1371,6 @@
      "media_type": "IMAGE",
      "permalink": "https://www.instagram.com/p/Dg3fhYNCTXi/",
      "timestamp": "2026-12-12T23:33:14+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18139872388861499",
-     "caption": "Same checklist every week? Let AI build it for you once.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\n",
-     "comments_count": 0,
-     "like_count": 3,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/Dg25xtXAr0r/",
-     "timestamp": "2026-12-12T18:03:31+0000",
-     "insights": {
-      "reach": 64,
-      "saved": 1,
-      "shares": 0,
-      "views": 74,
-      "total_interactions": 4
-     }
-    },
-    {
-     "id": "18135272344802201",
-     "caption": "Explained it twice? Turn it into a template once.\n\nFollow @the.ai.freeway for your daily dose of AI and freedom.\nGet The",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "IMAGE",
-     "permalink": "https://www.instagram.com/p/Dg25u_PDhmc/",
-     "timestamp": "2026-12-12T18:03:03+0000",
      "insights": {
       "reach": 0,
       "saved": 0,
