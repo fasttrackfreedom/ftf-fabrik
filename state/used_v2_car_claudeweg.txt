@@ -16,3 +16,6 @@ Diese Seite läuft automatisch. Aber diese 5 Dinge entscheidet trotzdem ein Mens
 Hör auf, lange Prompts zu schreiben. Lass die KI dir die Fragen stellen.
 Du beantwortest jeden Tag dieselben Fragen? So machst du daraus einmal eine Antwortseite.
 Hinter dieser Seite sitzt kein Redakteur. So läuft ein ganzer Tag ab.
+Deine To do Liste wird jeden Tag länger? Lass die KI deine Woche sortieren.
+Du hast eine Idee, aber keine Ahnung, was du verlangen sollst? Diese 6 Prompts helfen beim Preis.
+Eine Themenseite, die von allein läuft, besteht aus genau 7 Bausteinen.
