@@ -1,0 +1,240 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Du schreibst jede E-Mail *von Hand*? Mit diesen *7 Prompts* antwortet die KI *in deinem Ton*.",
+    "sub": "Die *7 Prompts*:",
+    "img": "laptop email",
+    "slides": [
+     [
+      "1. Deinen Ton lernen",
+      "\"Hier sind 3 E-Mails, die ich selbst geschrieben habe. Beschreib meinen Stil in 5 Punkten: Länge, Anrede, Satzbau, Wortwahl, Schluss.\""
+     ],
+     [
+      "2. Antwort entwerfen",
+      "\"Beantworte diese E-Mail in meinem Stil. Halte dich an die 5 Punkte. Höchstens 6 Sätze.\""
+     ],
+     [
+      "3. Kürzer machen",
+      "\"Kürze die Antwort auf das Nötigste. Was muss der Empfänger wissen und was soll er als Nächstes tun?\""
+     ],
+     [
+      "4. Freundlich absagen",
+      "\"Schreib eine höfliche Absage in meinem Stil. Klar, ohne Ausreden, mit einem kurzen Dank.\""
+     ],
+     [
+      "5. Nachfassen",
+      "\"Ich habe vor einer Woche keine Antwort bekommen. Schreib eine kurze, freundliche Erinnerung, die nicht drängt.\""
+     ],
+     [
+      "6. Vorlagen bauen",
+      "\"Welche 5 Arten von E-Mails schreibe ich laut diesen Beispielen am häufigsten? Mach für jede eine Vorlage mit Platzhaltern.\""
+     ],
+     [
+      "7. Gegenlesen",
+      "\"Lies meine Antwort wie der Empfänger. Was könnte missverstanden werden? Schlag eine klarere Formulierung vor.\""
+     ],
+     [
+      "Merke",
+      "Die KI schreibt den Entwurf. Du liest jede Mail vor dem Senden. Persönliche oder heikle Daten gehören nicht in den Chat."
+     ]
+    ]
+   },
+   {
+    "title": "Du willst ein *digitales Produkt* bauen, weißt aber *nicht worüber*? So findest du dein Thema.",
+    "sub": "In *6 Schritten*:",
+    "img": "notebook ideas",
+    "slides": [
+     [
+      "1. Fragen sammeln",
+      "Schreib auf, wobei dich Freunde, Kollegen oder Kunden immer wieder um Hilfe bitten. Das sind die ersten Kandidaten."
+     ],
+     [
+      "2. Mit der KI sortieren",
+      "\"Hier ist meine Liste. Welche Themen lösen ein konkretes Problem, für das Menschen heute schon Zeit oder Geld aufwenden?\""
+     ],
+     [
+      "3. Zielgruppe schärfen",
+      "\"Für wen genau ist Thema X? Beschreib 3 unterschiedliche Personen mit ihrer Situation und ihrem größten Ärger.\""
+     ],
+     [
+      "4. Klein anfangen",
+      "\"Welches kleinste Produkt löst einen Teil des Problems? Zum Beispiel eine Checkliste, eine Vorlage oder ein kurzer Leitfaden.\""
+     ],
+     [
+      "5. Gliederung bauen",
+      "\"Erstelle eine Gliederung für dieses Produkt. Jeder Punkt muss eine Frage der Zielgruppe beantworten.\""
+     ],
+     [
+      "6. Echt testen",
+      "Zeig die Gliederung 5 Menschen aus der Zielgruppe und frag: Würdest du das nutzen? Was fehlt? Erst dann baust du es fertig."
+     ],
+     [
+      "Merke",
+      "Die KI findet Muster in deinen Ideen. Ob jemand das Produkt wirklich will, zeigen nur echte Gespräche."
+     ]
+    ]
+   },
+   {
+    "title": "Automatische Themenseiten scheitern oft an *denselben 6 Fehlern*.",
+    "sub": "Hier sind *alle 6*:",
+    "img": "broken gears",
+    "slides": [
+     [
+      "1. Kein klares Thema",
+      "Heute KI, morgen Fitness, übermorgen Geld. Niemand weiß, warum er folgen soll. Ein Thema, eine Zielgruppe."
+     ],
+     [
+      "2. Keine Vorlagen",
+      "Jeder Beitrag sieht anders aus. Dann lässt sich nichts automatisieren und nichts wird wiedererkannt."
+     ],
+     [
+      "3. Leere Inhaltsbank",
+      "Der Ablauf läuft, aber die Texte gehen aus. Eine Bank braucht immer Vorrat für mehrere Wochen."
+     ],
+     [
+      "4. Kein fester Takt",
+      "Mal fünf Beiträge, dann eine Woche nichts. Feste Uhrzeiten sorgen dafür, dass nichts vergessen wird."
+     ],
+     [
+      "5. Niemand schaut auf die Zahlen",
+      "Automatisch heißt nicht blind. Reichweite, Speicherungen und Nachrichten zeigen, was mehr Platz bekommt."
+     ],
+     [
+      "6. Kein nächster Schritt",
+      "Wer einen Beitrag mag, braucht einen klaren Weg danach. Ein Kommentar Wort mit automatischer Antwort reicht schon."
+     ],
+     [
+      "Merke",
+      "Die Technik ist selten das Problem. Es fehlt meist an Thema, Vorrat oder Auswertung. Genau das lässt sich planen."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Du verkaufst deine Stunden. / Jede Woche aufs Neue. || Bau einmal: / ein Thema, / eine Vorlage, / einen Ablauf. || Dann arbeitet / *das System weiter*.|empty office",
+   "Vergiss *mehr Fleiß*. / Und vergiss mehr Kaffee. || Schreib auf, / was du jede Woche wiederholst. / Gib es der KI. / Einmal. || Zurück bekommst du / *deine Abende*.|evening window",
+   "Kein Gesicht. / Kein Mikrofon. || Nur ein Thema, / feste Vorlagen / und ein Takt. || Die Seite postet, / *während du schläfst*.|night city"
+  ],
+  "tip": "Gib der KI 3 deiner eigenen E-Mails und lass sie deinen Stil beschreiben, bevor sie eine Antwort entwirft."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Still writing every email *by hand*? With these *7 prompts* AI replies *in your tone*.",
+    "sub": "The *7 prompts*:",
+    "img": "laptop email",
+    "slides": [
+     [
+      "1. Learn your tone",
+      "\"Here are 3 emails I wrote myself. Describe my style in 5 points: length, greeting, sentence structure, word choice, sign off.\""
+     ],
+     [
+      "2. Draft a reply",
+      "\"Answer this email in my style. Stick to the 5 points. 6 sentences max.\""
+     ],
+     [
+      "3. Make it shorter",
+      "\"Cut the reply down to what matters. What does the reader need to know and what should they do next?\""
+     ],
+     [
+      "4. Say no politely",
+      "\"Write a polite decline in my style. Clear, no excuses, with a short thank you.\""
+     ],
+     [
+      "5. Follow up",
+      "\"I got no reply a week ago. Write a short, friendly reminder that doesn't push.\""
+     ],
+     [
+      "6. Build templates",
+      "\"Based on these examples, which 5 kinds of emails do I write most? Make a template with placeholders for each.\""
+     ],
+     [
+      "7. Proofread",
+      "\"Read my reply as the recipient. What could be misunderstood? Suggest a clearer wording.\""
+     ],
+     [
+      "Remember",
+      "AI writes the draft. You read every email before sending. Personal or sensitive data doesn't belong in the chat."
+     ]
+    ]
+   },
+   {
+    "title": "You want to build a *digital product* but have *no idea what about*? Here's how to find your topic.",
+    "sub": "In *6 steps*:",
+    "img": "notebook ideas",
+    "slides": [
+     [
+      "1. Collect questions",
+      "Write down what friends, colleagues or clients keep asking you for help with. Those are your first candidates."
+     ],
+     [
+      "2. Sort with AI",
+      "\"Here's my list. Which topics solve a concrete problem people already spend time or money on today?\""
+     ],
+     [
+      "3. Sharpen the audience",
+      "\"Who exactly is topic X for? Describe 3 different people, their situation and their biggest frustration.\""
+     ],
+     [
+      "4. Start small",
+      "\"What's the smallest product that solves part of the problem? For example a checklist, a template or a short guide.\""
+     ],
+     [
+      "5. Build an outline",
+      "\"Create an outline for this product. Every point has to answer a question the audience actually has.\""
+     ],
+     [
+      "6. Test for real",
+      "Show the outline to 5 people from your audience and ask: Would you use this? What's missing? Only then finish it."
+     ],
+     [
+      "Remember",
+      "AI finds patterns in your ideas. Whether anyone really wants the product, only real conversations can tell you."
+     ]
+    ]
+   },
+   {
+    "title": "Automated theme pages often fail because of *the same 6 mistakes*.",
+    "sub": "Here are *all 6*:",
+    "img": "broken gears",
+    "slides": [
+     [
+      "1. No clear topic",
+      "AI today, fitness tomorrow, money the day after. Nobody knows why to follow. One topic, one audience."
+     ],
+     [
+      "2. No templates",
+      "Every post looks different. Then nothing can be automated and nothing gets recognized."
+     ],
+     [
+      "3. Empty content bank",
+      "The process runs but the texts run out. A bank always needs stock for several weeks."
+     ],
+     [
+      "4. No fixed rhythm",
+      "Five posts one day, then nothing for a week. Fixed times make sure nothing gets forgotten."
+     ],
+     [
+      "5. Nobody checks the numbers",
+      "Automated doesn't mean blind. Reach, saves and messages show what deserves more space."
+     ],
+     [
+      "6. No next step",
+      "Someone who likes a post needs a clear path after it. One comment keyword with an automatic reply is enough."
+     ],
+     [
+      "Remember",
+      "The tech is rarely the problem. Usually it's topic, stock or review. And all three can be planned."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "You're selling your hours. / Every week, from scratch. || Build once: / a topic, / a template, / a process. || Then *the system keeps working*.|empty office",
+   "Forget *working harder*. / And forget more coffee. || Write down / what you repeat every week. / Hand it to AI. / Once. || You get back / *your evenings*.|evening window",
+   "No face. / No microphone. || Just a topic, / fixed templates / and a rhythm. || The page posts / *while you sleep*.|night city"
+  ],
+  "tip": "Give AI 3 of your own emails and let it describe your style before it drafts a reply."
+ }
+}
