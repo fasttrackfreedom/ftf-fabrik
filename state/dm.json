@@ -2,7 +2,6 @@
  "comments": {},
  "users": {},
  "errors": [
-  "2026-12-17T19:33:24.122999+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API",
   "2026-12-17T23:01:41.576350+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API",
   "2026-12-17T23:36:57.012461+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API",
   "2026-12-18T01:03:18.126682+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API",
@@ -31,6 +30,7 @@
   "2026-12-19T14:04:48.744714+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API",
   "2026-12-19T15:50:01.407668+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API",
   "2026-12-19T17:33:06.108561+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API",
-  "2026-12-19T18:05:59.542975+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API"
+  "2026-12-19T18:05:59.542975+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API",
+  "2026-12-19T19:03:25.166847+00:00 theaifreeway page_token: {\"error\":{\"message\":\"Unsupported get request. Object with ID '61596777611628' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API"
  ]
 }
