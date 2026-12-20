@@ -26,10 +26,13 @@ def main(n=30):
         except Exception as e:
             print("Suche", q, e); time.sleep(20); continue
         time.sleep(4)
+        print("Treffer", q, len(js.get("results", [])))
         for a in js.get("results", []):
             if len(pool) >= n or len([t for t in pool if t["mood"] == q]) >= 5:
                 break
-            if a["id"] in have or not a.get("url") or not (60000 <= (a.get("duration") or 0) <= 400000):
+            dur = a.get("duration") or 0
+            if a["id"] in have or not a.get("url") or (dur and not (45000 <= dur <= 600000)):
+                print("skip", q, a.get("title"), dur, a.get("filetype"))
                 continue
             try:
                 data = get(a["url"], raw=True)
@@ -42,7 +45,8 @@ def main(n=30):
             r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "15", "-t", "45", "-i", src,
                                 "-af", "afade=t=in:d=0.3", "-c:a", "aac", "-b:a", "128k", out])
             os.remove(src)
-            if r.returncode or os.path.getsize(out) < 100000:
+            if r.returncode or not os.path.exists(out) or os.path.getsize(out) < 100000:
+                print("ffmpeg/kurz", q, a.get("title"), r.returncode, len(data))
                 continue
             pool.append({"id": a["id"], "file": f"{a['id']}.m4a", "title": a.get("title"), "by": a.get("creator"),
                          "license": f"CC {a.get('license', '').upper()}", "src": a.get("foreign_landing_url"), "mood": q})
