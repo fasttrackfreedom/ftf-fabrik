@@ -10,6 +10,9 @@ on:
       date:
         description: "Datum YYYY-MM-DD (leer = morgen)"
         required: false
+      force:
+        description: "1 = neu produzieren, auch wenn schon vorhanden"
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -28,7 +31,7 @@ jobs:
       - run: pip install -q pillow numpy tzdata librosa soundfile
       - env:
           PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
-        run: python3 tools/produce.py ${{ github.event.inputs.date }}
+        run: python3 tools/produce.py ${{ github.event.inputs.date }} ${{ github.event.inputs.force == '1' && '--force' || '' }}
       - name: Commit
         run: |
           git config user.name "FTF Fabrik"
