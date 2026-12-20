@@ -10,3 +10,11 @@
 6. Danach in der Shorts und Videos Liste prüfen, dass alles "Geplant" ist, und site/yt/<vNN> im Repo wieder löschen.
 
 Zeiten: lange Videos 11:00 und 18:00 (Europe/Madrid), Shorts ab 20 Minuten danach im 10 Minuten Takt.
+
+## Warteschlange (QUEUE.json)
+Jeder Eintrag ist ein Video mit Datum, Uhrzeit des langen Videos und 6 Shorts Zeiten. done_long und done_shorts zeigen, was schon eingeplant ist.
+Pro Lauf: Einträge der Reihe nach abarbeiten mit runSet(v, Jahr, Monat, Tag, long, shorts, !done_long, done_shorts).
+Nach jedem Lauf done_long und done_shorts anhand von JOB.log aktualisieren und QUEUE.json committen.
+Liegt eine geplante Zeit weniger als 30 Minuten in der Zukunft oder in der Vergangenheit, den Eintrag um so viele Tage verschieben, bis sie in der Zukunft liegt (Reihenfolge bleibt gleich, nachfolgende Einträge ebenfalls entsprechend verschieben, nie zwei lange Videos zur gleichen Zeit).
+Wenn das Upload Limit erreicht ist: aufhören, Stand committen, beim nächsten Lauf weitermachen.
+Fertig eingeplante Ordner site/yt/<vNN> erst löschen, wenn das Video und alle 6 Shorts eingeplant sind.
