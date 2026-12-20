@@ -18,3 +18,8 @@ Nach jedem Lauf done_long und done_shorts anhand von JOB.log aktualisieren und Q
 Liegt eine geplante Zeit weniger als 30 Minuten in der Zukunft oder in der Vergangenheit, den Eintrag um so viele Tage verschieben, bis sie in der Zukunft liegt (Reihenfolge bleibt gleich, nachfolgende Einträge ebenfalls entsprechend verschieben, nie zwei lange Videos zur gleichen Zeit).
 Wenn das Upload Limit erreicht ist: aufhören, Stand committen, beim nächsten Lauf weitermachen.
 Fertig eingeplante Ordner site/yt/<vNN> erst löschen, wenn das Video und alle 6 Shorts eingeplant sind.
+
+## Thumbnails (seit 2026-12-20, Telefonnummer bestätigt)
+Thumbnails liegen unter https://claudeweg.vercel.app/yt/thumbs/<vNN>.jpg (Generator tools/thumb.py).
+Nach dem Einplanen eines langen Videos die Video ID aus dem Link in JOB.log nehmen, https://studio.youtube.com/video/<ID>/edit?authuser=support@fasttrackfreedom.de öffnen, Helfer erneut einfügen und upThumb('<vNN>') ausführen. Ergebnis muss "Änderungen gespeichert" sein. Shorts bekommen kein eigenes Thumbnail.
+Seit der Bestätigung sollten mehr als 10 Uploads pro Tag möglich sein.
