@@ -159,9 +159,9 @@ def build(out, hook, lang, queries, mquery, seconds=10):
     open(lst, "w").write("".join(f"file '{s}'\n" for s in segs))
     design._reel_text(hook, lang, W, H).save(os.path.join(tmp, "t.png"))
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
-         "-i", os.path.join(tmp, "t.png"), "-ss", f"{start:.3f}", "-i", mp,
+         "-loop", "1", "-i", os.path.join(tmp, "t.png"), "-ss", f"{start:.3f}", "-i", mp,
          "-filter_complex",
-         "[0:v]drawbox=x=0:y=0:w=iw:h=ih:color=black@0.18:t=fill[d];[d][1:v]overlay=0:0,format=yuv420p[v];"
+         "[0:v]setpts=N/(30*TB),drawbox=x=0:y=0:w=iw:h=ih:color=black@0.18:t=fill[d];[d][1:v]overlay=0:0:shortest=1,format=yuv420p[v];"
          f"[2:a]afade=t=in:d=0.3,afade=t=out:st={seconds - 1.2:.2f}:d=1.2[a]",
          "-map", "[v]", "-map", "[a]", "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast",
          "-crf", "22", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out])
