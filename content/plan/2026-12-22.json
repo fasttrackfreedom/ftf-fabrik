@@ -1,0 +1,256 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Du weißt nicht, wie du dein Angebot *beschreiben* sollst? So schreibt die KI mit dir eine *klare Verkaufsseite*.",
+    "sub": "In *7 Schritten*:",
+    "img": "laptop writing",
+    "slides": [
+     [
+      "1. Erst fragen lassen",
+      "\"Stell mir 5 Fragen zu meinem Angebot, bevor du etwas schreibst: Für wen, welches Problem, was steckt drin, was kostet es, was passiert danach.\""
+     ],
+     [
+      "2. Das Problem benennen",
+      "\"Beschreib in 3 Sätzen das Problem meiner Zielgruppe so, wie sie es selbst sagen würde. Ohne Fachwörter.\""
+     ],
+     [
+      "3. Die Überschrift",
+      "\"Schreib 10 Überschriften, die das Ergebnis meines Angebots in einem Satz sagen. Keine Übertreibungen, keine Versprechen.\""
+     ],
+     [
+      "4. Was drin ist",
+      "\"Mach aus meinem Inhalt eine Liste mit 5 Punkten. Jeder Punkt beginnt mit einem Verb und sagt, was der Käufer damit tun kann.\""
+     ],
+     [
+      "5. Für wen nicht",
+      "\"Schreib 3 Sätze, für wen dieses Angebot nicht passt.\" Das schafft Vertrauen und spart dir Rückfragen."
+     ],
+     [
+      "6. Einwände klären",
+      "\"Welche 5 Fragen hat jemand kurz vor dem Kauf? Beantworte jede in 2 Sätzen.\" Daraus wird dein FAQ Bereich."
+     ],
+     [
+      "7. Gegenlesen",
+      "\"Lies die Seite wie ein skeptischer Käufer. Wo ist sie unklar oder klingt zu werblich? Schlag bessere Sätze vor.\""
+     ],
+     [
+      "Merke",
+      "Die KI liefert den Entwurf. Jeder Satz auf der Seite muss stimmen. Schreib nur, was dein Produkt wirklich enthält."
+     ]
+    ]
+   },
+   {
+    "title": "Sprachnachrichten, Notizen, Meetings: So *fasst die KI alles* für dich zusammen, damit *nichts verloren geht*.",
+    "sub": "Die *6 Prompts*:",
+    "img": "notebook coffee",
+    "slides": [
+     [
+      "1. Das Wichtigste zuerst",
+      "\"Fass diesen Text in 5 Stichpunkten zusammen. Oben das Wichtigste, unten die Details.\""
+     ],
+     [
+      "2. Aufgaben herausziehen",
+      "\"Welche Aufgaben stecken in diesen Notizen? Liste sie mit Verantwortlichem und Termin, falls genannt.\""
+     ],
+     [
+      "3. Offene Fragen",
+      "\"Welche Fragen sind in diesem Gespräch offen geblieben? Liste sie, damit ich nachhaken kann.\""
+     ],
+     [
+      "4. Entscheidungen festhalten",
+      "\"Welche Entscheidungen wurden hier getroffen? Ein Satz pro Entscheidung, mit Begründung, falls genannt.\""
+     ],
+     [
+      "5. Für andere aufbereiten",
+      "\"Schreib aus dieser Zusammenfassung eine kurze Nachricht an jemanden, der nicht dabei war. Höchstens 6 Sätze.\""
+     ],
+     [
+      "6. Wiederverwenden",
+      "\"Welche Gedanken aus diesen Notizen eignen sich als Beitrag oder Checkliste? Gib mir 3 Ideen.\""
+     ],
+     [
+      "So nutzt du es",
+      "Sprich deine Gedanken als Sprachnachricht ein, lass sie abtippen und gib den Text mit einem dieser Prompts an die KI."
+     ],
+     [
+      "Merke",
+      "Vertrauliche Inhalte und Daten anderer Personen gehören nicht in den Chat. Prüf jede Zusammenfassung gegen das Original."
+     ]
+    ]
+   },
+   {
+    "title": "Eine Seite, die *von allein postet*, braucht zuerst eine *Inhaltsbank*. So baust du deine erste.",
+    "sub": "In *6 Schritten*:",
+    "img": "library shelves",
+    "slides": [
+     [
+      "1. Säulen festlegen",
+      "Wähle 3 Themen, zu denen deine Seite immer etwas sagt. Alles, was gepostet wird, gehört zu einer dieser Säulen."
+     ],
+     [
+      "2. Formate festlegen",
+      "Lege fest, welche Formate es gibt, zum Beispiel Karussell mit Schritten, Reel mit einem Satz, Story mit Tipp. Jedes Format hat eine feste Vorlage."
+     ],
+     [
+      "3. Vorrat anlegen",
+      "Lass die KI je Säule 20 Ideen schreiben. Streich alles, was du nicht selbst prüfen kannst. Was übrig bleibt, kommt in die Bank."
+     ],
+     [
+      "4. Einheitliches Format",
+      "Speicher jede Idee im gleichen Aufbau, zum Beispiel Titel, Unterzeile, Folien. So kann ein Programm sie später ohne dich verarbeiten."
+     ],
+     [
+      "5. Benutztes markieren",
+      "Führ eine Liste, was schon gepostet wurde. So wiederholt sich nichts und du siehst, wann die Bank leer wird."
+     ],
+     [
+      "6. Rechtzeitig nachfüllen",
+      "Leg eine Grenze fest, zum Beispiel 6 freie Karussells. Fällt die Bank darunter, wird nachgefüllt, bevor sie leer ist."
+     ],
+     [
+      "So läuft es hier",
+      "Genau so arbeitet diese Seite: Eine Bank mit Inhalten, eine Liste mit Benutztem und ein Ablauf, der täglich daraus Beiträge baut."
+     ],
+     [
+      "Merke",
+      "Automatisierung ersetzt nicht die Prüfung. Jeder Inhalt in der Bank muss stimmen, bevor er automatisch rausgeht."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Du verkaufst deine Stunden. / Jede Woche aufs Neue. || Ich habe mit Claude ein digitales Produkt gebaut / und verkaufe es für 27 €. || Das kannst du auch.|laptop night",
+   "Kein Team. / Kein Budget. || Nur Claude und eine klare Idee. / Daraus wurde ein Produkt für 27 €. || Das kannst du auch.|desk lamp",
+   "Vergiss mehr Stunden. || Ich habe mit Claude ein Produkt gebaut, / das ich für 27 € verkaufe. || Einmal gebaut. Jederzeit verfügbar.|city night"
+  ],
+  "tip": "Lass die KI dir zuerst 5 Fragen zu deinem Angebot stellen, bevor sie einen Text dafür schreibt."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Not sure how to *describe* your offer? Here's how AI helps you write a *clear sales page*.",
+    "sub": "In *7 steps*:",
+    "img": "laptop writing",
+    "slides": [
+     [
+      "1. Let it ask first",
+      "\"Ask me 5 questions about my offer before you write anything: who it's for, which problem, what's inside, what it costs, what happens next.\""
+     ],
+     [
+      "2. Name the problem",
+      "\"Describe my audience's problem in 3 sentences, the way they would say it themselves. No jargon.\""
+     ],
+     [
+      "3. The headline",
+      "\"Write 10 headlines that state the result of my offer in one sentence. No exaggeration, no promises.\""
+     ],
+     [
+      "4. What's inside",
+      "\"Turn my content into a list of 5 points. Each starts with a verb and says what the buyer can do with it.\""
+     ],
+     [
+      "5. Who it's not for",
+      "\"Write 3 sentences about who this offer is not for.\" It builds trust and saves you questions."
+     ],
+     [
+      "6. Handle objections",
+      "\"What 5 questions does someone have right before buying? Answer each in 2 sentences.\" That's your FAQ section."
+     ],
+     [
+      "7. Review",
+      "\"Read the page like a skeptical buyer. Where is it unclear or too salesy? Suggest better sentences.\""
+     ],
+     [
+      "Remember",
+      "AI writes the draft. Every sentence on the page has to be true. Only write what your product really contains."
+     ]
+    ]
+   },
+   {
+    "title": "Voice notes, notes, meetings: How *AI sums it all up* for you so *nothing gets lost*.",
+    "sub": "The *6 prompts*:",
+    "img": "notebook coffee",
+    "slides": [
+     [
+      "1. Most important first",
+      "\"Summarize this text in 5 bullet points. Most important on top, details at the bottom.\""
+     ],
+     [
+      "2. Pull out tasks",
+      "\"Which tasks are hidden in these notes? List them with owner and deadline if mentioned.\""
+     ],
+     [
+      "3. Open questions",
+      "\"Which questions were left open in this conversation? List them so I can follow up.\""
+     ],
+     [
+      "4. Record decisions",
+      "\"Which decisions were made here? One sentence per decision, with the reason if mentioned.\""
+     ],
+     [
+      "5. Share with others",
+      "\"Turn this summary into a short message for someone who wasn't there. 6 sentences max.\""
+     ],
+     [
+      "6. Reuse it",
+      "\"Which ideas from these notes would work as a post or checklist? Give me 3 ideas.\""
+     ],
+     [
+      "How to use it",
+      "Record your thoughts as a voice note, get it transcribed and give the text to AI with one of these prompts."
+     ],
+     [
+      "Remember",
+      "Confidential content and other people's data don't belong in the chat. Check every summary against the original."
+     ]
+    ]
+   },
+   {
+    "title": "A page that *posts on its own* needs a *content bank* first. Here's how to build your first one.",
+    "sub": "In *6 steps*:",
+    "img": "library shelves",
+    "slides": [
+     [
+      "1. Pick your pillars",
+      "Choose 3 topics your page always talks about. Everything that gets posted belongs to one of these pillars."
+     ],
+     [
+      "2. Fix your formats",
+      "Decide which formats exist, for example a carousel with steps, a reel with one sentence, a story with a tip. Each format gets a fixed template."
+     ],
+     [
+      "3. Build a stock",
+      "Let AI write 20 ideas per pillar. Cut anything you can't check yourself. What's left goes into the bank."
+     ],
+     [
+      "4. One structure",
+      "Save every idea in the same structure, for example title, subline, slides. That way a program can process it later without you."
+     ],
+     [
+      "5. Mark what's used",
+      "Keep a list of what has been posted. Nothing repeats and you see when the bank runs low."
+     ],
+     [
+      "6. Refill in time",
+      "Set a limit, for example 6 unused carousels. When the bank drops below it, refill before it's empty."
+     ],
+     [
+      "How it works here",
+      "This page works exactly like this: a bank of content, a list of what's used and a routine that turns it into posts every day."
+     ],
+     [
+      "Remember",
+      "Automation doesn't replace checking. Every piece of content in the bank has to be right before it goes out automatically."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "You're selling your hours. / Every week, from scratch. || I built a digital product with Claude / and sell it for $27. || You can do it too.|laptop night",
+   "No team. / No budget. || Just Claude and a clear idea. / It became a $27 product. || You can do it too.|desk lamp",
+   "Forget more hours. || I built a product with Claude / that I sell for $27. || Built once. Available anytime.|city night"
+  ],
+  "tip": "Let AI ask you 5 questions about your offer before it writes a single line for it."
+ }
+}
