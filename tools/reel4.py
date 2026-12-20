@@ -178,3 +178,41 @@ def build(out, hook, lang, queries, mquery=None, seconds=10, cta=True, music_pat
 if __name__ == "__main__":
     o, hook, lang, qs, mq = sys.argv[1:6]
     print(json.dumps(build(o, hook, lang, [q.strip() for q in qs.split(",")], mq), ensure_ascii=False, indent=1))
+
+
+def build_images(out, hook, lang, images, music_path, seconds=10, cta=False):
+    """Reel aus Luxus Bildern mit langsamem Zoom (Ken Burns), Schnitt auf den Beat."""
+    tmp = tempfile.mkdtemp()
+    try:
+        tempo, bt = beats(music_path)
+        start = bt[0]
+        cuts = [b - start for b in bt[::4] if b - start <= seconds + 0.01]
+    except Exception:
+        start, cuts = 0.0, []
+    if len(cuts) < 3:
+        cuts = [i * 2.5 for i in range(int(seconds / 2.5) + 1)]
+    if cuts[-1] < seconds - 0.05:
+        cuts.append(seconds)
+    segs = []
+    for i in range(len(cuts) - 1):
+        img = images[i % len(images)]
+        d = cuts[i + 1] - cuts[i]
+        frames = max(2, int(round(d * FPS)))
+        zin = i % 2 == 0
+        z = "min(1+0.0012*on,1.25)" if zin else "max(1.18-0.0012*on,1.0)"
+        seg = os.path.join(tmp, f"s{i}.mp4")
+        run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", img, "-frames:v", str(frames), "-an",
+             "-vf", f"scale=1620:2880,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS},"
+                    "eq=saturation=1.1:contrast=1.05,format=yuv420p",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg])
+        segs.append(seg)
+    lst = os.path.join(tmp, "l.txt")
+    open(lst, "w").write("".join(f"file '{s}'\n" for s in segs))
+    design._reel_text(hook, lang, W, H, cta).save(os.path.join(tmp, "t.png"))
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
+         "-loop", "1", "-i", os.path.join(tmp, "t.png"), "-ss", f"{start:.3f}", "-i", music_path,
+         "-filter_complex",
+         "[0:v]setpts=N/(30*TB),drawbox=x=0:y=0:w=iw:h=ih:color=black@0.45:t=fill[d];[d][1:v]overlay=0:0:shortest=1,format=yuv420p[v];"
+         f"[2:a]afade=t=in:d=0.3,afade=t=out:st={seconds - 1.2:.2f}:d=1.2[a]",
+         "-map", "[v]", "-map", "[a]", "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast",
+         "-crf", "22", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out])

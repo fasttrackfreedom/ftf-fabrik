@@ -183,6 +183,16 @@ def produce(date, offline=False):
                     done = True
                 except Exception as e:
                     print("reel4", acct, e)
+            lux_path = os.path.join(ROOT, "assets/luxury/pool.json")
+            if not done and mpath and os.path.exists(lux_path):
+                try:
+                    lux = json.load(open(lux_path, encoding="utf-8"))
+                    pick = rng.sample(lux, min(5, len(lux)))
+                    reel4.build_images(out, text, lang, [os.path.join(ROOT, "assets/luxury", x["file"]) for x in pick],
+                                       mpath, cta=(kind == "pitch"))
+                    done = True
+                except Exception as e:
+                    print("Luxus Reel", acct, e)
             if not done:
                 design.reel3(text, lang, out, seed=rng.randint(1, 10**6), music=mpath, cta=(kind == "pitch"))
             for x in (out.rsplit(".", 1)[0] + ".json",):
