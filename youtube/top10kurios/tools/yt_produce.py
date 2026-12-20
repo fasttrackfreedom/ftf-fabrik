@@ -166,7 +166,7 @@ if not any(e["v"] == V for e in Q):
                 else dt.datetime.combine(cand.date() + dt.timedelta(days=1), dt.time.fromisoformat(slots[0])))
         if cand > now.replace(tzinfo=None) + dt.timedelta(hours=20):
             break
-    sh = [(cand + dt.timedelta(minutes=20 + 10 * i)).strftime("%H:%M") for i in range(6)]
+    sh = [(cand + dt.timedelta(minutes=15 * (i + 1))).strftime("%H:%M") for i in range(6)]
     Q.append({"v": V, "date": cand.strftime("%Y-%m-%d"), "long": cand.strftime("%H:%M"), "shorts": sh,
               "done_long": False, "done_shorts": 0, "done_thumb": False})
     json.dump(Q, open(QF, "w"), indent=1)

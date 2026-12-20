@@ -9,7 +9,7 @@
 5. Jeder Eintrag in JOB.log muss "ok" sein. Bei "DISABLED" oder "bad" stoppt der Lauf. Dann Screenshot ansehen. "Tägliches Upload Limit erreicht" heißt: ohne Identitätsbestätigung ca. 10 Uploads pro 24 Stunden.
 6. Danach in der Shorts und Videos Liste prüfen, dass alles "Geplant" ist, und site/yt/<vNN> im Repo wieder löschen.
 
-Zeiten: lange Videos 11:00 und 18:00 (Europe/Madrid), Shorts ab 20 Minuten danach im 10 Minuten Takt.
+Zeiten: lange Videos 11:00 und 18:00 (Europe/Madrid), Shorts im 15 Minuten Takt danach (Studio nimmt nur Viertelstunden zuverlässig an).
 
 ## Warteschlange (QUEUE.json)
 Jeder Eintrag ist ein Video mit Datum, Uhrzeit des langen Videos und 6 Shorts Zeiten. done_long und done_shorts zeigen, was schon eingeplant ist.

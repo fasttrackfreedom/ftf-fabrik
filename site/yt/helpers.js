@@ -13,21 +13,24 @@ window.startUpload=async(file,title,desc)=>{ if(!(await openDlg())) return 'nodl
  const nk=document.querySelector('ytcp-uploads-dialog tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]'); nk&&nk.click();
  for(let i=0;i<3;i++){ document.querySelector('ytcp-uploads-dialog #next-button').click(); await sleep(1500);} return 'ok'; };
 window.closeDone=async()=>{ const c=[...document.querySelectorAll('ytcp-button, button, ytcp-icon-button')].find(e=>e.offsetParent&&(/^Schließen$/.test(e.textContent.trim())||/Schließen/.test(e.getAttribute('aria-label')||''))); c&&c.click(); await sleep(1500); return !!c; };
-window.pickDay=async(y,m,d)=>{ let dp=[...document.querySelectorAll('ytcp-date-picker')].find(e=>e.offsetParent); if(!dp){ document.querySelector('ytcp-uploads-dialog ytcp-datetime-picker ytcp-dropdown-trigger').click(); await sleep(800); dp=[...document.querySelectorAll('ytcp-date-picker')].find(e=>e.offsetParent);}
+window.pickDay=async(y,m,d)=>{ let dp;
+ for(let t=0;t<10;t++){ dp=[...document.querySelectorAll('ytcp-date-picker')].find(e=>e.offsetParent&&e.querySelectorAll('span.calendar-day').length>20);
+  if(dp) break; const tr=document.querySelector('ytcp-uploads-dialog ytcp-datetime-picker ytcp-dropdown-trigger'); if(tr&&t%3==0) tr.click(); await sleep(700); }
+ if(!dp) return 'bad nopicker';
  const hdr=dp.innerText.match(/([A-ZÄÖÜ]{3})\.? (\d{4})/); const mon={JAN:0,FEB:1,'MÄR':2,MRZ:2,APR:3,MAI:4,JUN:5,JUL:6,AUG:7,SEP:8,OKT:9,NOV:10,DEZ:11};
  const sm=hdr?mon[hdr[1]]:11, sy=hdr?+hdr[2]:2026;
  const spans=[...dp.querySelectorAll('span.calendar-day')].filter(e=>e.textContent.trim()!='');
- const idx=Math.round((Date.UTC(y,m-1,d)-Date.UTC(sy,sm,1))/864e5); const el=spans[idx]; if(!el||el.textContent.trim()!=String(d)) return 'bad '+(el&&el.textContent); el.click(); await sleep(700); return 'ok'; };
+ const idx=Math.round((Date.UTC(y,m-1,d)-Date.UTC(sy,sm,1))/864e5); const el=spans[idx]; if(!el||el.textContent.trim()!=String(d)) return 'bad '+(el&&el.textContent)+' '+idx; el.click(); await sleep(700); return 'ok'; };
 window.setTime=async(time)=>{ const pk=document.querySelector('ytcp-uploads-dialog ytcp-datetime-picker'); const inp=pk.querySelector('tp-yt-paper-input input');
- const [h,mi]=time.split(':').map(Number); const fl=String(h).padStart(2,'0')+':'+String(Math.floor(mi/15)*15).padStart(2,'0');
- inp.click(); inp.focus(); await sleep(600);
- const it=[...document.querySelectorAll('tp-yt-paper-item, [role=option]')].find(e=>e.textContent.trim()==fl); if(it){ it.click(); await sleep(700);}
- if(fl!=time){ inp.focus(); inp.value=time; inp.dispatchEvent(new Event('input',{bubbles:true})); inp.dispatchEvent(new Event('change',{bubbles:true})); inp.blur(); await sleep(700); }
+ inp.click(); inp.focus(); await sleep(700);
+ const it=[...document.querySelectorAll('tp-yt-paper-item, [role=option]')].find(e=>e.textContent.trim()==time); if(!it) return time+' NOITEM (nur Viertelstunden möglich)'; it.click(); await sleep(700);
  const db=document.querySelector('ytcp-uploads-dialog #done-button'); return inp.value+(db.hasAttribute('disabled')?' DISABLED':' ok'); };
 window.sched=async(y,m,d,time)=>{ let pk=document.querySelector('ytcp-uploads-dialog ytcp-datetime-picker'); if(!pk||!pk.offsetParent){ const sec=[...document.querySelectorAll('ytcp-uploads-dialog *')].filter(e=>e.offsetParent&&e.children.length==0&&e.textContent.trim()=='Veröffentlichungszeitpunkt festlegen'); sec[0]&&sec[0].click(); await sleep(1200);} const r=await pickDay(y,m,d); if(r!='ok') return r; return await setTime(time); };
+window.ackDlg=async()=>{ const ok=[...document.querySelectorAll('ytcp-button, button, tp-yt-paper-button')].find(e=>{const r=e.getBoundingClientRect(); return r.width>0&&/^OK$/.test(e.textContent.trim());}); if(ok){ok.click(); await sleep(1500); return true;} return false; };
 window.finishSched=async()=>{ const db=document.querySelector('ytcp-uploads-dialog #done-button'); if(db.hasAttribute('disabled')) return 'DISABLED'; db.click(); let t='';
- for(let i=0;i<30;i++){ await sleep(1000); t=[...document.querySelectorAll('tp-yt-paper-dialog, ytcp-dialog')].filter(e=>e.offsetParent).map(e=>e.innerText).join(' '); if(!dlgOpen()&&/https:/.test(t)) break; }
- const l=t.match(/https:\/\/\S+/); await closeDone(); await sleep(500); return dlgOpen()?'STILL_OPEN':('ok '+(l&&l[0])); };
+ for(let i=0;i<30;i++){ await sleep(1000); if(await ackDlg()){ await sleep(1000); const d2=document.querySelector('ytcp-uploads-dialog #done-button'); if(dlgOpen()&&d2&&!d2.hasAttribute('disabled')) d2.click(); }
+  t=[...document.querySelectorAll('tp-yt-paper-dialog, ytcp-dialog')].filter(e=>e.getBoundingClientRect().width>0).map(e=>e.innerText).join(' '); if(!dlgOpen()&&/festgelegt/.test(t)) break; }
+ const m=t.match(/am (.*?) auf öffentlich/); const l=t.match(/https:\/\/\S+/); await closeDone(); await sleep(500); return dlgOpen()?'STILL_OPEN':('ok '+(m&&m[1])+' '+(l&&l[0])); };
 window.runSet=async(v,y,m,d,longTime,shortTimes,doLong=true,start=0)=>{ window.JOB={v,log:[],done:false}; const B='https://claudeweg.vercel.app/yt/'+v+'/';
  try{ const M=await (await fetch(B+'meta.json',{cache:'no-store'})).json();
   if(doLong){ const f=await getFile([B+'long.part00',B+'long.part01',B+'long.part02'].slice(0,M.parts||2),v+'.mp4'); const u=await startUpload(f,M.title,M.description); JOB.log.push('long '+u); if(u!='ok') throw 'stop'; const r=await sched(y,m,d,longTime); JOB.log.push(r); if(!/ ok$/.test(r)) throw 'stop'; const fr=await finishSched(); JOB.log.push(fr); if(!/^ok/.test(fr)) throw 'stop'; }
