@@ -1,0 +1,142 @@
+"""Reel v4: echte Stock Clips (Pexels, sonst Wikimedia Commons) + freie Musik (Openverse, CC0/CC BY)
++ Schnitt auf den Beat + Text Vorlage aus design._reel_text.
+
+Aufruf: python3 tools/reel4.py OUT.mp4 "HOOK" de "dubai skyline,luxury car,yacht" "hip hop beat"
+Schreibt OUT.json mit Quellen und Lizenzen (für die Caption, CC BY braucht Namensnennung).
+"""
+import json, os, random, re, subprocess, sys, tempfile, urllib.parse, urllib.request
+
+sys.path.insert(0, os.path.dirname(__file__))
+import design  # noqa: E402
+
+UA = {"User-Agent": "FTF-Fabrik/1.0 (https://fasttrackfreedom.de)"}
+W, H, FPS = 1080, 1920, 30
+
+
+def get(url, headers=None, raw=False):
+    req = urllib.request.Request(url, headers={**UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=90) as r:
+        data = r.read()
+    return data if raw else json.loads(data)
+
+
+def pexels_clips(query, n, key):
+    js = get("https://api.pexels.com/videos/search?" + urllib.parse.urlencode(
+        {"query": query, "orientation": "portrait", "per_page": 15}), {"Authorization": key})
+    out = []
+    for v in js.get("videos", []):
+        files = [f for f in v["video_files"] if (f.get("height") or 0) >= 1280 and (f.get("width") or 0) < (f.get("height") or 0)]
+        if not files:
+            continue
+        f = min(files, key=lambda f: abs(f["height"] - 1920))
+        out.append({"url": f["link"], "src": v["url"], "license": "Pexels License", "by": v["user"]["name"]})
+    random.shuffle(out)
+    return out[:n]
+
+
+def commons_clips(query, n):
+    js = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 30,
+        "gsrsearch": f"filetype:video {query}", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata"}))
+    out = []
+    for p in (js.get("query", {}).get("pages", {}) or {}).values():
+        ii = (p.get("imageinfo") or [{}])[0]
+        md = ii.get("extmetadata", {})
+        lic = md.get("LicenseShortName", {}).get("value", "")
+        if not any(x in lic for x in ("CC0", "Public domain", "CC BY")):
+            continue
+        if (ii.get("height") or 0) < 700 or (ii.get("size") or 0) > 150_000_000:
+            continue
+        by = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()[:60]
+        out.append({"url": ii["url"], "src": ii.get("descriptionurl", ""), "license": lic, "by": by})
+    random.shuffle(out)
+    return out[:n]
+
+
+def music(query):
+    js = get("https://api.openverse.org/v1/audio/?" + urllib.parse.urlencode({
+        "q": query, "license": "cc0,by", "category": "music", "page_size": 40}))
+    cands = [a for a in js.get("results", []) if a.get("url") and 40000 <= (a.get("duration") or 0) <= 400000]
+    random.shuffle(cands)
+    for a in cands:
+        try:
+            data = get(a["url"], raw=True)
+            if len(data) > 200000:
+                return data, {"title": a.get("title"), "by": a.get("creator"),
+                              "license": f"CC {a.get('license', '').upper()}", "src": a.get("foreign_landing_url")}
+        except Exception:
+            continue
+    raise RuntimeError("keine Musik gefunden")
+
+
+def beats(path):
+    import librosa
+    y, sr = librosa.load(path, sr=22050, mono=True, offset=10, duration=40)
+    tempo, bt = librosa.beat.beat_track(y=y, sr=sr)
+    t = librosa.frames_to_time(bt, sr=sr) + 10
+    tempo = float(tempo[0]) if hasattr(tempo, "__len__") else float(tempo)
+    return tempo, [float(x) for x in t]
+
+
+def run(cmd):
+    subprocess.run(cmd, check=True)
+
+
+def build(out, hook, lang, queries, mquery, seconds=10):
+    tmp = tempfile.mkdtemp()
+    key = os.environ.get("PEXELS_KEY", "").strip()
+    clips = []
+    for q in queries:
+        try:
+            clips += pexels_clips(q, 2, key) if key else commons_clips(q, 2)
+        except Exception as e:
+            print("Clipsuche", q, e)
+    if len(clips) < 3:
+        raise RuntimeError(f"zu wenige Clips: {len(clips)}")
+    random.shuffle(clips)
+    mdata, minfo = music(mquery)
+    mp = os.path.join(tmp, "m.audio")
+    open(mp, "wb").write(mdata)
+    tempo, bt = beats(mp)
+    start = bt[0]
+    cuts = [b - start for b in bt[::4] if b - start <= seconds + 0.01]
+    if len(cuts) < 3:
+        step = max(1.6, seconds / 5)
+        cuts = [i * step for i in range(int(seconds / step) + 1)]
+    if cuts[-1] < seconds - 0.05:
+        cuts.append(seconds)
+    segs, used, done = [], [], set()
+    for i in range(len(cuts) - 1):
+        j = i % len(clips)
+        c = clips[j]
+        src = os.path.join(tmp, f"c{j}.src")
+        if j not in done:
+            open(src, "wb").write(get(c["url"], raw=True))
+            done.add(j)
+            used.append(c)
+        d = cuts[i + 1] - cuts[i]
+        seg = os.path.join(tmp, f"s{i}.mp4")
+        ss = random.uniform(0.5, 3.0)
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss:.2f}", "-i", src, "-t", f"{d:.3f}", "-an",
+             "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+                    "eq=brightness=-0.06:saturation=1.1,format=yuv420p",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg])
+        segs.append(seg)
+    lst = os.path.join(tmp, "l.txt")
+    open(lst, "w").write("".join(f"file '{s}'\n" for s in segs))
+    design._reel_text(hook, lang, W, H).save(os.path.join(tmp, "t.png"))
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
+         "-i", os.path.join(tmp, "t.png"), "-ss", f"{start:.3f}", "-i", mp,
+         "-filter_complex",
+         "[0:v]drawbox=x=0:y=0:w=iw:h=ih:color=black@0.30:t=fill[d];[d][1:v]overlay=0:0,format=yuv420p[v];"
+         f"[2:a]afade=t=in:d=0.3,afade=t=out:st={seconds - 1.2:.2f}:d=1.2[a]",
+         "-map", "[v]", "-map", "[a]", "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast",
+         "-crf", "22", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out])
+    meta = {"clips": used, "music": minfo, "tempo": tempo, "cuts": cuts}
+    json.dump(meta, open(out.rsplit(".", 1)[0] + ".json", "w"), ensure_ascii=False, indent=1)
+    return meta
+
+
+if __name__ == "__main__":
+    o, hook, lang, qs, mq = sys.argv[1:6]
+    print(json.dumps(build(o, hook, lang, [q.strip() for q in qs.split(",")], mq), ensure_ascii=False, indent=1))

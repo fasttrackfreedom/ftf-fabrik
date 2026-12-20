@@ -1,0 +1,39 @@
+name: Beispiel Reel
+on:
+  workflow_dispatch:
+    inputs:
+      hook:
+        required: true
+      queries:
+        default: "dubai skyline night,luxury car,yacht sea"
+      music:
+        default: "hip hop instrumental"
+permissions:
+  contents: write
+concurrency:
+  group: fabrik-git
+  cancel-in-progress: false
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q pillow numpy librosa soundfile
+      - env:
+          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
+        run: |
+          mkdir -p site/m/sample
+          python3 tools/reel4.py site/m/sample/beispiel.mp4 "${{ github.event.inputs.hook }}" de "${{ github.event.inputs.queries }}" "${{ github.event.inputs.music }}"
+      - name: Commit
+        run: |
+          git config user.name "FTF Fabrik"
+          git config user.email "fabrik@users.noreply.github.com"
+          git add site/m/sample
+          git commit -m "Beispiel Reel" || exit 0
+          git pull --rebase -q
+          git push
