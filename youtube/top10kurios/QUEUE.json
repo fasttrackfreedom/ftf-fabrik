@@ -12,7 +12,8 @@
    "13:10"
   ],
   "done_long": false,
-  "done_shorts": 0
+  "done_shorts": 0,
+  "done_thumb": false
  },
  {
   "v": "v05",
@@ -27,7 +28,8 @@
    "19:10"
   ],
   "done_long": false,
-  "done_shorts": 0
+  "done_shorts": 0,
+  "done_thumb": false
  },
  {
   "v": "v03",
@@ -42,7 +44,9 @@
    "09:50"
   ],
   "done_long": true,
-  "done_shorts": 2
+  "done_shorts": 2,
+  "done_thumb": true,
+  "id": "kYgha0Fkd0g"
  },
  {
   "v": "v06",
@@ -57,7 +61,8 @@
    "12:10"
   ],
   "done_long": false,
-  "done_shorts": 0
+  "done_shorts": 0,
+  "done_thumb": false
  },
  {
   "v": "v07",
@@ -72,7 +77,8 @@
    "19:10"
   ],
   "done_long": false,
-  "done_shorts": 0
+  "done_shorts": 0,
+  "done_thumb": false
  },
  {
   "v": "v08",
@@ -87,6 +93,23 @@
    "12:10"
   ],
   "done_long": false,
-  "done_shorts": 0
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "v09",
+  "date": "2026-12-23",
+  "long": "18:00",
+  "shorts": [
+   "18:20",
+   "18:30",
+   "18:40",
+   "18:50",
+   "19:00",
+   "19:10"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]

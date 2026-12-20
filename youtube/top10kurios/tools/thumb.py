@@ -1,7 +1,8 @@
 import sys, json
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance, ImageFilter
 W,H=1280,720
-A="/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf"
+import os
+A=next(p for p in [os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../assets/fonts/Anton-Regular.ttf"),"/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf"] if os.path.exists(p))
 def make(img, lines, badge, out):
     im=Image.open(img).convert("RGB")
     s=max(W/im.width,H/im.height); im=im.resize((int(im.width*s)+1,int(im.height*s)+1),Image.LANCZOS)

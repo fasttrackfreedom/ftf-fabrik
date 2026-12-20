@@ -1,0 +1,60 @@
+name: YouTube Top 10 Kurios produzieren
+on:
+  push:
+    branches: [main]
+    paths: ["youtube/top10kurios/v*/script.json"]
+  schedule:
+    - cron: "17 3 * * *"   # 04:17 Berlin, holt alles nach, was noch nicht produziert ist
+  workflow_dispatch:
+    inputs:
+      v:
+        description: "Video Ordner, z.B. v09 (leer = alle offenen, max 2)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: yt-produce
+  cancel-in-progress: false
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig
+      - run: pip install -q piper-tts pillow numpy
+      - name: Schriften
+        run: mkdir -p ~/.fonts && cp assets/fonts/Poppins-Bold.ttf assets/fonts/Anton-Regular.ttf ~/.fonts/ && fc-cache -f >/dev/null
+      - name: Stimme laden
+        uses: actions/cache@v4
+        with:
+          path: ~/voices
+          key: piper-thorsten-high-v1
+      - run: |
+          mkdir -p ~/voices && cd ~/voices
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/high
+          [ -f de_DE-thorsten-high.onnx ] || curl -sSL -o de_DE-thorsten-high.onnx $B/de_DE-thorsten-high.onnx
+          [ -f de_DE-thorsten-high.onnx.json ] || curl -sSL -o de_DE-thorsten-high.onnx.json $B/de_DE-thorsten-high.onnx.json
+      - name: Offene Videos finden
+        id: todo
+        run: |
+          if [ -n "${{ github.event.inputs.v }}" ]; then L="${{ github.event.inputs.v }}"; else
+            L=$(for d in youtube/top10kurios/v*/; do n=$(basename $d); [ -f $d/script.json ] && [ ! -f $d/produced.json ] && echo $n; done | sort | head -2 | tr '\n' ' '); fi
+          echo "list=$L" >> $GITHUB_OUTPUT; echo "Offen: $L"
+      - name: Produzieren
+        if: steps.todo.outputs.list != ''
+        run: |
+          for v in ${{ steps.todo.outputs.list }}; do
+            python3 youtube/top10kurios/tools/yt_produce.py . $v || echo "FEHLER bei $v"
+          done
+      - name: Commit
+        if: steps.todo.outputs.list != ''
+        run: |
+          git config user.name "FTF Fabrik"
+          git config user.email "fabrik@users.noreply.github.com"
+          git add -A site/yt youtube/top10kurios
+          git commit -m "YouTube produziert: ${{ steps.todo.outputs.list }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
