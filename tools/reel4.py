@@ -72,9 +72,9 @@ def music(query, avoid=()):
 
 def beats(path):
     import librosa
-    y, sr = librosa.load(path, sr=22050, mono=True, offset=10, duration=40)
+    y, sr = librosa.load(path, sr=22050, mono=True, offset=1, duration=40)
     tempo, bt = librosa.beat.beat_track(y=y, sr=sr)
-    t = librosa.frames_to_time(bt, sr=sr) + 10
+    t = librosa.frames_to_time(bt, sr=sr) + 1
     tempo = float(tempo[0]) if hasattr(tempo, "__len__") else float(tempo)
     return tempo, [float(x) for x in t]
 
@@ -123,6 +123,7 @@ def build(out, hook, lang, queries, mquery=None, seconds=10, cta=True, music_pat
         mp = os.path.join(tmp, "m.audio")
         open(mp, "wb").write(mdata)
     tempo, bt = beats(mp)
+    bt = [b for b in bt]
     start = bt[0]
     cuts = [b - start for b in bt[::4] if b - start <= seconds + 0.01]
     if len(cuts) < 3:

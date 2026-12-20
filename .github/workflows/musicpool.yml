@@ -1,0 +1,31 @@
+name: Musikpool
+on:
+  workflow_dispatch:
+    inputs:
+      n:
+        default: "30"
+permissions:
+  contents: write
+concurrency:
+  group: fabrik-git
+  cancel-in-progress: false
+jobs:
+  pool:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q pillow numpy
+      - run: python3 tools/musicpool.py ${{ github.event.inputs.n }}
+      - name: Commit
+        run: |
+          git config user.name "FTF Fabrik"
+          git config user.email "fabrik@users.noreply.github.com"
+          git add assets/music
+          git commit -m "Musikpool" || exit 0
+          git pull --rebase -q
+          git push

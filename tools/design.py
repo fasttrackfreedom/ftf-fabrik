@@ -261,7 +261,7 @@ def reel(hook, img_query, mono, out, seed=0, seconds=8, offline=False):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-t", str(seconds), "-i", os.path.join(tmp, "bar.png"),
            "-loop", "1", "-t", str(seconds), "-i", os.path.join(tmp, "img.jpg")]
     if os.path.exists(music):
-        cmd += (["-ss", "12"] if not music.endswith("ambient.m4a") else []) + ["-stream_loop", "-1", "-i", music]
+        cmd += ["-stream_loop", "-1", "-i", music]
     cmd += ["-filter_complex", filt, "-map", "[v]"]
     if os.path.exists(music):
         cmd += ["-map", "2:a", "-c:a", "aac", "-b:a", "96k", "-shortest"]
@@ -457,7 +457,7 @@ def reel3(hook, lang, out, seed=0, seconds=8, music=None, cta=True):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "540x960",
            "-r", str(fps), "-i", "-", "-i", os.path.join(tmp, "text.png")]
     if os.path.exists(music):
-        cmd += (["-ss", "12"] if not music.endswith("ambient.m4a") else []) + ["-stream_loop", "-1", "-i", music]
+        cmd += ["-stream_loop", "-1", "-i", music]
     cmd += ["-filter_complex", f"[0:v]scale={W}:{H}:flags=bicubic[b];[b][1:v]overlay=0:0,format=yuv420p[v]",
             "-map", "[v]"]
     if os.path.exists(music):

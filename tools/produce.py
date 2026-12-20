@@ -156,20 +156,19 @@ def produce(date, offline=False):
             out = os.path.join(outdir, fn)
             minfo = None
             mpath = None
-            if not offline:
-                try:
-                    mfile = os.path.join(ROOT, f"state/used_v2_music_{acct}.txt")
-                    avoid = _used(mfile)
-                    if len(avoid) > 60:
-                        open(mfile, "w").close()
-                        avoid = set()
-                    mdata, minfo = reel4.music(rng.choice(musicq), avoid)
-                    mpath = out + ".audio"
-                    open(mpath, "wb").write(mdata)
+            pool_path = os.path.join(ROOT, "assets/music/pool.json")
+            if os.path.exists(pool_path):
+                pool = json.load(open(pool_path, encoding="utf-8"))
+                mfile = os.path.join(ROOT, f"state/used_v2_music_{acct}.txt")
+                avoid = _used(mfile)
+                fresh = [t for t in pool if t["id"] not in avoid]
+                if not fresh:
+                    open(mfile, "w").close()
+                    fresh = pool
+                if fresh:
+                    minfo = rng.choice(fresh)
+                    mpath = os.path.join(ROOT, "assets/music", minfo["file"])
                     mark(acct, "music", [minfo["id"]])
-                except Exception as e:
-                    print("Musik", acct, e)
-                    mpath, minfo = None, None
             done = False
             if key and mpath:
                 try:
@@ -180,7 +179,7 @@ def produce(date, offline=False):
                     print("reel4", acct, e)
             if not done:
                 design.reel3(text, lang, out, seed=rng.randint(1, 10**6), music=mpath, cta=(kind == "pitch"))
-            for x in (mpath, out.rsplit(".", 1)[0] + ".json"):
+            for x in (out.rsplit(".", 1)[0] + ".json",):
                 if x and os.path.exists(x):
                     os.remove(x)
             tags = " ".join(rng.sample(tagpool, 7))
