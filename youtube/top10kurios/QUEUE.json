@@ -111,21 +111,5 @@
   "done_long": false,
   "done_shorts": 0,
   "done_thumb": false
- },
- {
-  "v": "vtest",
-  "date": "2026-12-24",
-  "long": "11:00",
-  "shorts": [
-   "11:20",
-   "11:30",
-   "11:40",
-   "11:50",
-   "12:00",
-   "12:10"
-  ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
  }
 ]
