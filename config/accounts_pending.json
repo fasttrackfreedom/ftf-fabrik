@@ -327,7 +327,8 @@
    "reel": 3,
    "story": 3
   },
-  "live_since": null
+  "live_since": null,
+  "status": "deaktiviert"
  },
  "gewohnheiten": {
   "lang": "de",
@@ -382,7 +383,8 @@
    "reel": 3,
    "story": 3
   },
-  "live_since": null
+  "live_since": null,
+  "status": "deaktiviert"
  },
  "psychofakten": {
   "lang": "de",
