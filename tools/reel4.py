@@ -82,13 +82,34 @@ def run(cmd):
     subprocess.run(cmd, check=True)
 
 
+def bright(src, t):
+    from PIL import Image, ImageStat
+    p = src + ".png"
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", src, "-frames:v", "1",
+                        "-vf", "scale=160:-1", p])
+    if r.returncode or not os.path.exists(p):
+        return 0
+    return ImageStat.Stat(Image.open(p).convert("L")).mean[0]
+
+
+def good_offset(src):
+    best = (0, 1.0)
+    for t in (1, 3, 6, 10, 15, 22, 30):
+        b = bright(src, t)
+        if b > best[0]:
+            best = (b, t)
+        if b > 70:
+            return t, b
+    return best[1], best[0]
+
+
 def build(out, hook, lang, queries, mquery, seconds=10):
     tmp = tempfile.mkdtemp()
     key = os.environ.get("PEXELS_KEY", "").strip()
     clips = []
     for q in queries:
         try:
-            clips += pexels_clips(q, 2, key) if key else commons_clips(q, 3)
+            clips += pexels_clips(q, 2, key) if key else commons_clips(q, 4)
         except Exception as e:
             print("Clipsuche", q, e)
     if len(clips) < 3:
@@ -105,21 +126,33 @@ def build(out, hook, lang, queries, mquery, seconds=10):
         cuts = [i * step for i in range(int(seconds / step) + 1)]
     if cuts[-1] < seconds - 0.05:
         cuts.append(seconds)
-    segs, used, done = [], [], set()
-    for i in range(len(cuts) - 1):
-        j = i % len(clips)
-        c = clips[j]
+    good = []
+    for j, c in enumerate(clips):
+        if len(good) >= 4:
+            break
         src = os.path.join(tmp, f"c{j}.src")
-        if j not in done:
+        try:
             open(src, "wb").write(get(c["url"], raw=True))
-            done.add(j)
+        except Exception as e:
+            print("Download", e)
+            continue
+        t, b = good_offset(src)
+        print("Clip", c["src"], "Helligkeit", round(b), "ab", t)
+        if b >= 45:
+            good.append((src, t, c))
+    if len(good) < 2:
+        raise RuntimeError("zu wenige helle Clips")
+    segs, used = [], []
+    for i in range(len(cuts) - 1):
+        src, t0, c = good[i % len(good)]
+        if c not in used:
             used.append(c)
         d = cuts[i + 1] - cuts[i]
         seg = os.path.join(tmp, f"s{i}.mp4")
-        ss = random.uniform(0.5, 3.0)
+        ss = t0 + (i // len(good)) * 3
         run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss:.2f}", "-i", src, "-t", f"{d:.3f}", "-an",
              "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
-                    "eq=brightness=-0.06:saturation=1.1,format=yuv420p",
+                    "eq=saturation=1.15:contrast=1.05,format=yuv420p",
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg])
         segs.append(seg)
     lst = os.path.join(tmp, "l.txt")
@@ -128,7 +161,7 @@ def build(out, hook, lang, queries, mquery, seconds=10):
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
          "-i", os.path.join(tmp, "t.png"), "-ss", f"{start:.3f}", "-i", mp,
          "-filter_complex",
-         "[0:v]drawbox=x=0:y=0:w=iw:h=ih:color=black@0.30:t=fill[d];[d][1:v]overlay=0:0,format=yuv420p[v];"
+         "[0:v]drawbox=x=0:y=0:w=iw:h=ih:color=black@0.18:t=fill[d];[d][1:v]overlay=0:0,format=yuv420p[v];"
          f"[2:a]afade=t=in:d=0.3,afade=t=out:st={seconds - 1.2:.2f}:d=1.2[a]",
          "-map", "[v]", "-map", "[a]", "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast",
          "-crf", "22", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out])
