@@ -95,7 +95,7 @@ def bright(src, t):
 
 def good_offset(src):
     best = (0, 1.0)
-    for t in (1, 3, 6, 10, 15, 22, 30):
+    for t in (0.5, 1.5, 3, 6, 10, 15, 22, 30):
         b = bright(src, t)
         if b > best[0]:
             best = (b, t)
@@ -104,11 +104,11 @@ def good_offset(src):
     return best[1], best[0]
 
 
-def build(out, hook, lang, queries, mquery=None, seconds=10, cta=True, music_path=None, music_info=None):
+def build(out, hook, lang, queries, mquery=None, seconds=10, cta=True, music_path=None, music_info=None, local=None):
     tmp = tempfile.mkdtemp()
     key = os.environ.get("PEXELS_KEY", "").strip()
-    clips = []
-    for q in queries:
+    clips = [{"path": p, "src": p} for p in (local or [])]
+    for q in ([] if local else queries):
         try:
             clips += pexels_clips(q, 2, key) if key else commons_clips(q, 4)
         except Exception as e:
@@ -122,8 +122,11 @@ def build(out, hook, lang, queries, mquery=None, seconds=10, cta=True, music_pat
         mdata, minfo = music(mquery)
         mp = os.path.join(tmp, "m.audio")
         open(mp, "wb").write(mdata)
-    tempo, bt = beats(mp)
-    bt = [b for b in bt]
+    try:
+        tempo, bt = beats(mp)
+    except Exception as e:
+        print("Beat", e)
+        tempo, bt = 0.0, [0.0]
     start = bt[0]
     cuts = [b - start for b in bt[::4] if b - start <= seconds + 0.01]
     if len(cuts) < 3:
@@ -135,12 +138,15 @@ def build(out, hook, lang, queries, mquery=None, seconds=10, cta=True, music_pat
     for j, c in enumerate(clips):
         if len(good) >= 4:
             break
-        src = os.path.join(tmp, f"c{j}.src")
-        try:
-            open(src, "wb").write(get(c["url"], raw=True))
-        except Exception as e:
-            print("Download", e)
-            continue
+        if c.get("path"):
+            src = c["path"]
+        else:
+            src = os.path.join(tmp, f"c{j}.src")
+            try:
+                open(src, "wb").write(get(c["url"], raw=True))
+            except Exception as e:
+                print("Download", e)
+                continue
         t, b = good_offset(src)
         print("Clip", c["src"], "Helligkeit", round(b), "ab", t)
         if b >= 45:
@@ -154,7 +160,7 @@ def build(out, hook, lang, queries, mquery=None, seconds=10, cta=True, music_pat
             used.append(c)
         d = cuts[i + 1] - cuts[i]
         seg = os.path.join(tmp, f"s{i}.mp4")
-        ss = t0 + (i // len(good)) * 3
+        ss = (t0 + (i // len(good)) * 2.5) % 3.5
         run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss:.2f}", "-i", src, "-t", f"{d:.3f}", "-an",
              "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
                     "eq=saturation=1.15:contrast=1.05,format=yuv420p",

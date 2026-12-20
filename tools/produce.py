@@ -183,6 +183,16 @@ def produce(date, offline=False):
                     done = True
                 except Exception as e:
                     print("reel4", acct, e)
+            clip_path = os.path.join(ROOT, "assets/clips/pool.json")
+            if not done and mpath and os.path.exists(clip_path):
+                try:
+                    cl = json.load(open(clip_path, encoding="utf-8"))
+                    pick = rng.sample(cl, min(5, len(cl)))
+                    reel4.build(out, text, lang, [], cta=(kind == "pitch"), music_path=mpath, music_info=minfo,
+                                local=[os.path.join(ROOT, "assets/clips", x["file"]) for x in pick])
+                    done = True
+                except Exception as e:
+                    print("Clip Reel", acct, e)
             lux_path = os.path.join(ROOT, "assets/luxury/pool.json")
             if not done and mpath and os.path.exists(lux_path):
                 try:
