@@ -320,7 +320,7 @@ NET_LABELS = {
 }
 NET_COLORS = [(255, 70, 70), (255, 214, 60), (90, 220, 120), (70, 210, 230), (220, 90, 230), (80, 120, 255),
               (235, 235, 235)]
-CTA_REEL = {"de": "Kommentiere AUTOPILOT.", "en": "Comment AUTOPILOT."}
+CTA_REEL = {"de": "", "en": ""}
 # Fester Reel Text 1:1 nach methodory, in jedem Reel gleich. Blöcke durch Leerzeile, Zeilen durch Zeilenumbruch
 REEL_TEXT = {
     "en": "F*ck copy trading\nF*ck forex\n\nOpen Claude &\nObsidian.\n\nPost reels daily\nsell it 100x at $97\n\nDon't know what to make?\nSteal one of mine.",
@@ -395,7 +395,7 @@ def _net_frames(seed, lang, n, w=540, h=960):
 
 
 MONO = os.path.join(ROOT, "assets/fonts/FreeMonoBold.ttf")
-CTA_REEL = {"de": "Kommentiere AUTOPILOT für den Bauplan.", "en": "Comment AUTOPILOT for the blueprint."}
+CTA_REEL = {"de": "", "en": ""}
 # Sichere Zone: nicht unter die Buttons rechts, nicht in die Caption unten, nicht unter die Kopfleiste
 SAFE = {"x0": 60, "x1": 900, "y0": 330, "y1": 1380}
 
@@ -407,8 +407,8 @@ def _reel_text(hook, lang, W, H, cta=True):
         parts = [p.strip() for p in txt.split("||") if p.strip()]
     else:
         parts = [p.strip() for p in re.split(r"(?<=[.!?])\s+", txt) if p.strip()]
-    if cta:
-        parts.append(CTA_REEL.get(lang, CTA_REEL["en"]))
+    if cta and CTA_REEL.get(lang):
+        parts.append(CTA_REEL.get(lang))
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     maxw = SAFE["x1"] - SAFE["x0"]
