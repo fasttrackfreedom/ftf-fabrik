@@ -1,43 +1,42 @@
 {
  "clips": [
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Dubai_skyline_2013.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "src": "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2013.webm",
-   "license": "CC BY-SA 4.0",
-   "by": "Pradana Aumars (talk · contribs)"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ride_the_Drive_Timelapse_%2833922872410%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "src": "https://commons.wikimedia.org/wiki/File:Ride_the_Drive_Timelapse_(33922872410).webm",
-   "license": "Public domain",
-   "by": "ShenandoahNPS"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dubai_International_Film_Festival_2013_Frozen_03.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "src": "https://commons.wikimedia.org/wiki/File:Dubai_International_Film_Festival_2013_Frozen_03.webm",
-   "license": "CC BY-SA 4.0",
-   "by": "Pradana Aumars (talk · contribs)"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/San_Francisco_Skyline_Timelapse_July_1st%2C_2014.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "src": "https://commons.wikimedia.org/wiki/File:San_Francisco_Skyline_Timelapse_July_1st,_2014.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Statesman_Vintage_%26_Classic_Car_Rally_-_Eastern_Command_Sports_Stadium_-_Fort_William_-_Kolkata_2016-01-31_9683.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "src": "https://commons.wikimedia.org/wiki/File:Statesman_Vintage_%26_Classic_Car_Rally_-_Eastern_Command_Sports_Stadium_-_Fort_William_-_Kolkata_2016-01-31_9683.ogv",
    "license": "CC BY 3.0",
-   "by": "Todd Anderson"
+   "by": "Biswarup Ganguly"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/1969_AMC_AMX_SS_Hurst_factory_dragcar_as_McCorkle_Bros_at_AMO_2024_meet_15of16.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "src": "https://commons.wikimedia.org/wiki/File:1969_AMC_AMX_SS_Hurst_factory_dragcar_as_McCorkle_Bros_at_AMO_2024_meet_15of16.ogv",
+   "license": "CC BY-SA 4.0",
+   "by": "CZmarlin — Christopher Ziemnowicz, a photo credit would be a"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Pull_Start_-_Rytecraft_-_1935_-_98_cc_-_1_cyl_-_Kolkata_2016-01-31_9681.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "src": "https://commons.wikimedia.org/wiki/File:Pull_Start_-_Rytecraft_-_1935_-_98_cc_-_1_cyl_-_Kolkata_2016-01-31_9681.ogv",
+   "license": "CC BY 3.0",
+   "by": "Biswarup Ganguly"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Rib%E2%80%99Car_2_%28video%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "src": "https://commons.wikimedia.org/wiki/File:Rib%E2%80%99Car_2_(video).webm",
+   "license": "CC BY-SA 4.0",
+   "by": "Cjp24"
   }
  ],
  "music": {
-  "title": "05. Hip-Hop Jazz",
-  "by": "Prospect Of Idiots",
+  "title": "Epic Hip-Hop",
+  "by": "Soundrider/Dope",
   "license": "CC BY",
-  "src": "https://www.jamendo.com/track/1199610"
+  "src": "https://www.jamendo.com/track/1670662"
  },
- "tempo": 117.45383522727273,
+ "tempo": 92.28515625,
  "cuts": [
   0.0,
-  1.9969160997732427,
-  4.017052154195012,
-  6.013968253968255,
-  8.010884353741499,
-  10.00780045351474
+  2.5774149659863923,
+  5.154829931972788,
+  7.732244897959184,
+  10
  ]
 }
