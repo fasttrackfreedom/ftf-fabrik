@@ -43,7 +43,7 @@ def main(n=30):
             open(src, "wb").write(data)
             out = os.path.join(DIR, f"{a['id']}.m4a")
             r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "15", "-t", "45", "-i", src,
-                                "-af", "afade=t=in:d=0.3", "-c:a", "aac", "-b:a", "128k", out])
+                                "-vn", "-af", "afade=t=in:d=0.3", "-c:a", "aac", "-b:a", "128k", out])
             os.remove(src)
             if r.returncode or not os.path.exists(out) or os.path.getsize(out) < 100000:
                 print("ffmpeg/kurz", q, a.get("title"), r.returncode, len(data))
