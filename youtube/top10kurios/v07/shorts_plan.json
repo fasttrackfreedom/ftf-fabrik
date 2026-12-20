@@ -1,0 +1,8 @@
+{"per_video": 6, "max_seconds": 58, "picks": [
+ {"seg": "p1", "hook": "DIE STADT AUS DER SAGE", "title": "Diese Stadt hielt man für eine Sage"},
+ {"seg": "p2", "hook": "ER KAM NUR VERKLEIDET REIN", "title": "Er musste sich verkleiden, um sie zu sehen"},
+ {"seg": "p10", "hook": "VERKOHLTE BÜCHER LESEN", "title": "Verkohlte Bücher, die man jetzt lesen kann"},
+ {"seg": "p8", "hook": "EIN STURM LEGTE SIE FREI", "title": "Ein Sturm legte dieses Dorf frei"},
+ {"seg": "p6", "hook": "EINE STADT UNTER DEM MEER", "title": "Diese Stadt lag 2000 Jahre unter Wasser"},
+ {"seg": "p7", "hook": "GRABRÄUBER FANDEN SIE ZUERST", "title": "Grabräuber fanden diese Stadt zuerst"}
+]}

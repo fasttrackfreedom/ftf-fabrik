@@ -1,0 +1,8 @@
+{"per_video": 6, "max_seconds": 58, "picks": [
+ {"seg": "p1", "hook": "NIEMAND KANN DIESES BUCH LESEN", "title": "Dieses Buch kann niemand auf der Welt lesen"},
+ {"seg": "p8", "hook": "DAS GEISTERSCHIFF", "title": "Das Geisterschiff ohne Besatzung"},
+ {"seg": "p6", "hook": "DAS VERSCHWUNDENE ZIMMER", "title": "Wo ist das Bernsteinzimmer?"},
+ {"seg": "p3", "hook": "ER SPRANG UND VERSCHWAND", "title": "Er sprang aus dem Flugzeug und verschwand für immer"},
+ {"seg": "p2", "hook": "ÄLTER ALS STONEHENGE", "title": "6000 Jahre älter als Stonehenge"},
+ {"seg": "p7", "hook": "EINE KOLONIE VERSCHWINDET", "title": "Über 100 Menschen spurlos verschwunden"}
+]}
