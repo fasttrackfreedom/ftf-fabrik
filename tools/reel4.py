@@ -88,7 +88,7 @@ def build(out, hook, lang, queries, mquery, seconds=10):
     clips = []
     for q in queries:
         try:
-            clips += pexels_clips(q, 2, key) if key else commons_clips(q, 2)
+            clips += pexels_clips(q, 2, key) if key else commons_clips(q, 3)
         except Exception as e:
             print("Clipsuche", q, e)
     if len(clips) < 3:
