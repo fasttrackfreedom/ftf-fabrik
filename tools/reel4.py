@@ -55,7 +55,7 @@ def commons_clips(query, n):
 
 def music(query):
     js = get("https://api.openverse.org/v1/audio/?" + urllib.parse.urlencode({
-        "q": query, "license": "cc0,by", "category": "music", "page_size": 40}))
+        "q": query, "license": "cc0,by", "category": "music", "page_size": 20}))
     cands = [a for a in js.get("results", []) if a.get("url") and 40000 <= (a.get("duration") or 0) <= 400000]
     random.shuffle(cands)
     for a in cands:
