@@ -1,13 +1,13 @@
 window.sleep=ms=>new Promise(r=>setTimeout(r,ms));
-window.dlgOpen=()=>{const d=document.querySelector('ytcp-uploads-dialog tp-yt-paper-dialog'); return !!(d&&d.offsetParent);};
-window.openDlg=async()=>{
+window.dlgOpen=()=>{const d=document.querySelector('ytcp-uploads-dialog tp-yt-paper-dialog'); if(!d) return false; const r=d.getBoundingClientRect(); return r.width>0&&getComputedStyle(d).display!='none';};
+window.openDlg=async()=>{ const fp=document.querySelector('ytcp-uploads-dialog ytcp-uploads-file-picker'); if(dlgOpen()&&fp&&fp.getBoundingClientRect().width>0) return true;
  let it=[...document.querySelectorAll('[role=menuitem], tp-yt-paper-item')].find(e=>e.offsetParent&&/Videos hochladen/.test(e.textContent));
  if(!it){ const b=[...document.querySelectorAll('ytcp-button, button')].find(e=>e.offsetParent&&e.textContent.trim()=='Erstellen'); b&&b.click(); await sleep(1000);
   it=[...document.querySelectorAll('[role=menuitem], tp-yt-paper-item')].find(e=>e.offsetParent&&/Videos hochladen/.test(e.textContent)); }
  it&&it.click(); for(let i=0;i<20;i++){ const inp=document.querySelector('ytcp-uploads-dialog input[type=file]'); if(inp&&dlgOpen()) return true; await sleep(500);} return false; };
 window.getFile=async(urls,name)=>{ const parts=[]; for(const u of urls){ const r=await fetch(u,{cache:'no-store'}); if(!r.ok) throw 'fetch '+r.status+' '+u; parts.push(await r.blob()); } return new File(parts,name,{type:'video/mp4'}); };
 window.setTxt=(el,t)=>{ el.focus(); document.execCommand('selectAll'); document.execCommand('delete'); document.execCommand('insertText',false,t); };
-window.startUpload=async(file,title,desc)=>{ if(dlgOpen()) return 'dialog_already_open'; if(!(await openDlg())) return 'nodlg'; const inp=document.querySelector('ytcp-uploads-dialog input[type=file]'); const dt=new DataTransfer(); dt.items.add(file); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true}));
+window.startUpload=async(file,title,desc)=>{ if(!(await openDlg())) return 'nodlg'; const inp=document.querySelector('ytcp-uploads-dialog input[type=file]'); const dt=new DataTransfer(); dt.items.add(file); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true}));
  let tb=[]; for(let i=0;i<60;i++){ tb=[...document.querySelectorAll('ytcp-uploads-dialog #textbox[contenteditable=true]')]; if(tb.length>=2)break; await sleep(500);} if(tb.length<2) return 'notb';
  await sleep(800); setTxt(tb[0],title); await sleep(300); setTxt(tb[1],desc); await sleep(300);
  const nk=document.querySelector('ytcp-uploads-dialog tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]'); nk&&nk.click();
