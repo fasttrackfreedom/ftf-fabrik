@@ -1853,5 +1853,15 @@
   "tries": 0,
   "media_id": "17973289197238561",
   "published_at": "2026-12-20T13:37:16.192854+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-20/theaifreeway/car1/s01.jpg": {
+  "tries": 1,
+  "media_id": "18130645486677217",
+  "published_at": "2026-12-20T14:13:23.404204+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-20/theaifreeway/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18398809990230913",
+  "published_at": "2026-12-20T14:13:23.404204+00:00"
  }
 }
