@@ -70,3 +70,6 @@ Absatz 1: provokanter Einstieg (z. B. "Vergiss X. / Und vergiss Y."). Absatz 2: 
 Die Zeile "Kommentiere AUTOPILOT für den Bauplan." (EN: "Comment AUTOPILOT for the blueprint.") hängt das System automatisch an, nicht selbst schreiben.
 Keine Einkommensversprechen, keine erfundenen Zahlen. Format in Plan und Bank: "Absatz1 || Absatz2 || Absatz3|bildsuche".
 Schrift: Schreibmaschine (FreeMono Bold), weiß mit schwarzer Kontur, nur in der sicheren Zone (nicht unter den Like Buttons, nicht in der Caption).
+
+## Reels Mix (ab 2026-12-21, verbindlich)
+Pro Seite und Tag 3 Reels: 1. Erfolgszitat, 2. Pitch (AUTOPILOT), 3. Erfolgszitat. Zitate aus content/v2/quotes_<lang>.txt, eigene Formulierungen, keine erfundenen Zitate echter Personen. Zitat Reels ohne CTA im Bild. Musik automatisch aus Openverse/Jamendo (CC0/CC BY, Namensnennung in der Caption), ohne Wiederholung. Clips aus Pexels, sobald PEXELS_KEY gesetzt ist, sonst das KI Netz. Trend Sounds nur manuell in der App.

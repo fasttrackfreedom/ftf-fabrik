@@ -15,7 +15,10 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.dirname(__file__))
-import design  # noqa: E402
+import design
+import reel4
+CLIPQ = ["luxury car night", "dubai skyline", "yacht ocean", "private jet", "city night drive", "penthouse view", "sports car", "luxury watch", "skyscraper timelapse", "sunset ocean drone"]
+MUSICQ = ["hip hop instrumental", "trap beat", "motivational", "cinematic epic", "lofi hip hop"]  # noqa: E402
 
 KEEP_DAYS = 4
 HASHTAGS = {
@@ -28,11 +31,13 @@ CAP = {
     "de": {"car": "{t}\n\n{s}\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\n"
                   "Kommentiere AUTOPILOT und ich schicke dir per DM, wie du eine Seite wie diese aufbaust, "
                   "die zu 100 % automatisch läuft.\n\nFolge {h} für mehr.",
-           "reel": "{t}\n\nKommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge {h} und lass KI für dich arbeiten."},
+           "reel": "{t}\n\nKommentiere AUTOPILOT und ich schick dir alles per DM.\n\nFolge {h} und lass KI für dich arbeiten.",
+           "quote": "{t}\n\nSpeicher dir das für die Tage, an denen es schwer wird.\n\nFolge {h} für tägliche Motivation."},
     "en": {"car": "{t}\n\n{s}\n\nSave this post so you can find it again.\n\n"
                   "Comment AUTOPILOT and I'll DM you how to build a page like this one that runs 100% on autopilot.\n\n"
                   "Follow {h} for more.",
-           "reel": "{t}\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow {h} and let AI work for you."},
+           "reel": "{t}\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow {h} and let AI work for you.",
+           "quote": "{t}\n\nSave this for the days when it gets hard.\n\nFollow {h} for daily motivation."},
 }
 
 
@@ -126,30 +131,75 @@ def produce(date, offline=False):
                              "urls": [f"{base_url}/m/{date}/{acct}/car{i+1}/{fn}" for fn in files],
                              "caption": f"{cap}\n\n{tags}", "at": to_utc(date, cfg["times"]["post"][i], tz)})
 
-        # Reels
+        # Reels: Wechsel aus Erfolgszitat und Pitch (2 Zitate, 1 Pitch bei 3 am Tag)
+        kinds = (["quote", "pitch", "quote"] * 3)[:n_reel] if n_reel >= 2 else ["pitch"]
         hooks = list(p.get("hooks") or [])
         if hooks:
             mark(acct, "hook", hooks)
-        if len(hooks) < n_reel:
+        n_pitch = kinds.count("pitch")
+        if len(hooks) < n_pitch:
             bank = [l.strip() for l in open(bank_path(cfg, "hooks.txt"), encoding="utf-8") if "|" in l]
-            hooks += take(acct, "hook", bank, lambda h: h, n_reel - len(hooks))
-        for i, h in enumerate(hooks[:n_reel]):
-            # Bildsuche steht hinter dem letzten einzelnen "|"; "||" trennt Absätze und darf nicht zerschnitten werden
-            if re.search(r"(?<!\|)\|(?!\|)", h):
-                text, img = h.rsplit("|", 1)
+            hooks += take(acct, "hook", bank, lambda h: h, n_pitch - len(hooks))
+        qbank = [l.strip() for l in open(os.path.join(ROOT, f"content/v2/quotes_{lang}.txt"), encoding="utf-8") if l.strip()]
+        quotes = take(acct, "quote", qbank, lambda q: q, kinds.count("quote"))
+        key = os.environ.get("PEXELS_KEY", "").strip()
+        clipq = cfg.get("clip_queries") or CLIPQ
+        musicq = cfg.get("music_queries") or MUSICQ
+        hi = qi = 0
+        for i, kind in enumerate(kinds):
+            if kind == "pitch":
+                h = hooks[hi]; hi += 1
+                text = h.rsplit("|", 1)[0] if re.search(r"(?<!\|)\|(?!\|)", h) else h
             else:
-                text, img = h, ""
+                text = quotes[qi]; qi += 1
             fn = f"reel{i+1}.mp4"
-            design.reel3(text, lang, os.path.join(outdir, fn), seed=rng.randint(1, 10**6))
+            out = os.path.join(outdir, fn)
+            minfo = None
+            mpath = None
+            if not offline:
+                try:
+                    mfile = os.path.join(ROOT, f"state/used_v2_music_{acct}.txt")
+                    avoid = _used(mfile)
+                    if len(avoid) > 60:
+                        open(mfile, "w").close()
+                        avoid = set()
+                    mdata, minfo = reel4.music(rng.choice(musicq), avoid)
+                    mpath = out + ".audio"
+                    open(mpath, "wb").write(mdata)
+                    mark(acct, "music", [minfo["id"]])
+                except Exception as e:
+                    print("Musik", acct, e)
+                    mpath, minfo = None, None
+            done = False
+            if key and mpath:
+                try:
+                    reel4.build(out, text, lang, rng.sample(clipq, min(4, len(clipq))), cta=(kind == "pitch"),
+                                music_path=mpath, music_info=minfo)
+                    done = True
+                except Exception as e:
+                    print("reel4", acct, e)
+            if not done:
+                design.reel3(text, lang, out, seed=rng.randint(1, 10**6), music=mpath, cta=(kind == "pitch"))
+            for x in (mpath, out.rsplit(".", 1)[0] + ".json"):
+                if x and os.path.exists(x):
+                    os.remove(x)
             tags = " ".join(rng.sample(tagpool, 7))
+            credit = ""
+            if minfo and "BY" in (minfo.get("license") or ""):
+                credit = (f"\n\nMusik: {minfo.get('title')} von {minfo.get('by')} ({minfo.get('license')})" if lang == "de"
+                          else f"\n\nMusic: {minfo.get('title')} by {minfo.get('by')} ({minfo.get('license')})")
+            if kind == "pitch":
+                cap = (cfg.get("cap_reel") or CAP[lang]["reel"]).format(t=lead(text), h=handle)
+            else:
+                cap = CAP[lang]["quote"].format(t=plain(text.replace(" || ", " ").replace(" / ", " ")), h=handle)
             schedule.append({"acct": acct, "kind": "reel", "url": f"{base_url}/m/{date}/{acct}/{fn}",
-                             "caption": (cfg.get("cap_reel") or CAP[lang]["reel"]).format(t=lead(text), h=handle) + f"\n\n{tags}",
+                             "caption": cap + credit + f"\n\n{tags}",
                              "at": to_utc(date, cfg["times"]["reel"][i], tz)})
             if cfg.get("youtube"):
                 schedule.append({"acct": acct, "kind": "yt", "url": f"{base_url}/m/{date}/{acct}/{fn}",
-                                 "title": plain(text)[:88] + " #shorts",
+                                 "title": plain(text.replace(" || ", " ").replace(" / ", " "))[:88] + " #shorts",
                                  "caption": f"{plain(text)}\n\nThis channel runs 100% on autopilot. Want the same?\n"
-                                            f"https://{cfg['product_url']}/en/autopilot/\n\n#shorts #ai #chatgpt #automation #themepage",
+                                            f"https://{cfg['product_url']}/en/autopilot/\n\n#shorts #ai #chatgpt #automation #themepage" + credit,
                                  "at": to_utc(date, cfg["times"]["reel"][i], tz)})
 
         # Storys: Tipp, Beweis, Aufruf

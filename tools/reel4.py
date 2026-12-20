@@ -53,16 +53,17 @@ def commons_clips(query, n):
     return out[:n]
 
 
-def music(query):
+def music(query, avoid=()):
     js = get("https://api.openverse.org/v1/audio/?" + urllib.parse.urlencode({
         "q": query, "license": "cc0,by", "category": "music", "page_size": 20}))
-    cands = [a for a in js.get("results", []) if a.get("url") and 40000 <= (a.get("duration") or 0) <= 400000]
+    cands = [a for a in js.get("results", []) if a.get("url") and 40000 <= (a.get("duration") or 0) <= 400000
+             and a.get("id") not in avoid]
     random.shuffle(cands)
     for a in cands:
         try:
             data = get(a["url"], raw=True)
             if len(data) > 200000:
-                return data, {"title": a.get("title"), "by": a.get("creator"),
+                return data, {"id": a.get("id"), "title": a.get("title"), "by": a.get("creator"),
                               "license": f"CC {a.get('license', '').upper()}", "src": a.get("foreign_landing_url")}
         except Exception:
             continue
@@ -103,7 +104,7 @@ def good_offset(src):
     return best[1], best[0]
 
 
-def build(out, hook, lang, queries, mquery, seconds=10):
+def build(out, hook, lang, queries, mquery=None, seconds=10, cta=True, music_path=None, music_info=None):
     tmp = tempfile.mkdtemp()
     key = os.environ.get("PEXELS_KEY", "").strip()
     clips = []
@@ -115,9 +116,12 @@ def build(out, hook, lang, queries, mquery, seconds=10):
     if len(clips) < 3:
         raise RuntimeError(f"zu wenige Clips: {len(clips)}")
     random.shuffle(clips)
-    mdata, minfo = music(mquery)
-    mp = os.path.join(tmp, "m.audio")
-    open(mp, "wb").write(mdata)
+    if music_path:
+        mp, minfo = music_path, music_info
+    else:
+        mdata, minfo = music(mquery)
+        mp = os.path.join(tmp, "m.audio")
+        open(mp, "wb").write(mdata)
     tempo, bt = beats(mp)
     start = bt[0]
     cuts = [b - start for b in bt[::4] if b - start <= seconds + 0.01]
@@ -157,7 +161,7 @@ def build(out, hook, lang, queries, mquery, seconds=10):
         segs.append(seg)
     lst = os.path.join(tmp, "l.txt")
     open(lst, "w").write("".join(f"file '{s}'\n" for s in segs))
-    design._reel_text(hook, lang, W, H).save(os.path.join(tmp, "t.png"))
+    design._reel_text(hook, lang, W, H, cta).save(os.path.join(tmp, "t.png"))
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
          "-loop", "1", "-i", os.path.join(tmp, "t.png"), "-ss", f"{start:.3f}", "-i", mp,
          "-filter_complex",

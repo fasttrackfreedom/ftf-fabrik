@@ -261,7 +261,7 @@ def reel(hook, img_query, mono, out, seed=0, seconds=8, offline=False):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-t", str(seconds), "-i", os.path.join(tmp, "bar.png"),
            "-loop", "1", "-t", str(seconds), "-i", os.path.join(tmp, "img.jpg")]
     if os.path.exists(music):
-        cmd += ["-stream_loop", "-1", "-i", music]
+        cmd += (["-ss", "12"] if not music.endswith("ambient.m4a") else []) + ["-stream_loop", "-1", "-i", music]
     cmd += ["-filter_complex", filt, "-map", "[v]"]
     if os.path.exists(music):
         cmd += ["-map", "2:a", "-c:a", "aac", "-b:a", "96k", "-shortest"]
@@ -400,14 +400,15 @@ CTA_REEL = {"de": "Kommentiere AUTOPILOT für den Bauplan.", "en": "Comment AUTO
 SAFE = {"x0": 60, "x1": 900, "y0": 330, "y1": 1380}
 
 
-def _reel_text(hook, lang, W, H):
+def _reel_text(hook, lang, W, H, cta=True):
     """Textebene im Schreibmaschinen Stil: Absätze getrennt durch ||, weiße Mono Schrift mit dunkler Kontur."""
     txt = re.sub(r"\*", "", hook).strip()
     if "||" in txt:
         parts = [p.strip() for p in txt.split("||") if p.strip()]
     else:
         parts = [p.strip() for p in re.split(r"(?<=[.!?])\s+", txt) if p.strip()]
-    parts.append(CTA_REEL.get(lang, CTA_REEL["en"]))
+    if cta:
+        parts.append(CTA_REEL.get(lang, CTA_REEL["en"]))
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     maxw = SAFE["x1"] - SAFE["x0"]
@@ -445,18 +446,18 @@ def _reel_text(hook, lang, W, H):
     return layer
 
 
-def reel3(hook, lang, out, seed=0, seconds=8):
+def reel3(hook, lang, out, seed=0, seconds=8, music=None, cta=True):
     W, H, fps = 1080, 1920, 30
     n = seconds * fps
     tmp = out + ".v3"
     os.makedirs(tmp, exist_ok=True)
-    _reel_text(hook, lang, W, H).save(os.path.join(tmp, "text.png"))
+    _reel_text(hook, lang, W, H, cta).save(os.path.join(tmp, "text.png"))
     frames = _net_frames(seed, lang, n)
-    music = os.path.join(ROOT, "assets/ambient.m4a")
+    music = music or os.path.join(ROOT, "assets/ambient.m4a")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "540x960",
            "-r", str(fps), "-i", "-", "-i", os.path.join(tmp, "text.png")]
     if os.path.exists(music):
-        cmd += ["-stream_loop", "-1", "-i", music]
+        cmd += (["-ss", "12"] if not music.endswith("ambient.m4a") else []) + ["-stream_loop", "-1", "-i", music]
     cmd += ["-filter_complex", f"[0:v]scale={W}:{H}:flags=bicubic[b];[b][1:v]overlay=0:0,format=yuv420p[v]",
             "-map", "[v]"]
     if os.path.exists(music):
