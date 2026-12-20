@@ -1,36 +1,43 @@
 {
  "clips": [
   {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Dubai_skyline_2013.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "src": "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2013.webm",
+   "license": "CC BY-SA 4.0",
+   "by": "Pradana Aumars (talk · contribs)"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ride_the_Drive_Timelapse_%2833922872410%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "src": "https://commons.wikimedia.org/wiki/File:Ride_the_Drive_Timelapse_(33922872410).webm",
+   "license": "Public domain",
+   "by": "ShenandoahNPS"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dubai_International_Film_Festival_2013_Frozen_03.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "src": "https://commons.wikimedia.org/wiki/File:Dubai_International_Film_Festival_2013_Frozen_03.webm",
+   "license": "CC BY-SA 4.0",
+   "by": "Pradana Aumars (talk · contribs)"
+  },
+  {
    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/San_Francisco_Skyline_Timelapse_July_1st%2C_2014.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "src": "https://commons.wikimedia.org/wiki/File:San_Francisco_Skyline_Timelapse_July_1st,_2014.webm",
    "license": "CC BY 3.0",
    "by": "Todd Anderson"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Shanghai_Bund%2C_Lujiazui_Skyline_Timelapse.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "src": "https://commons.wikimedia.org/wiki/File:Shanghai_Bund,_Lujiazui_Skyline_Timelapse.webm",
-   "license": "CC0",
-   "by": "Yigang Yu"
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Earth_Hour_Dallas_2009.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "src": "https://commons.wikimedia.org/wiki/File:Earth_Hour_Dallas_2009.webm",
-   "license": "CC BY 2.0",
-   "by": "Charlie McRae"
   }
  ],
  "music": {
-  "title": "Hip-Hop 4",
-  "by": "Deff Syndicate",
+  "title": "05. Hip-Hop Jazz",
+  "by": "Prospect Of Idiots",
   "license": "CC BY",
-  "src": "https://www.jamendo.com/track/163761"
+  "src": "https://www.jamendo.com/track/1199610"
  },
- "tempo": 89.10290948275862,
+ "tempo": 117.45383522727273,
  "cuts": [
   0.0,
-  2.693514739229025,
-  5.38702947845805,
-  8.080544217687077,
-  10
+  1.9969160997732427,
+  4.017052154195012,
+  6.013968253968255,
+  8.010884353741499,
+  10.00780045351474
  ]
 }
