@@ -45,7 +45,14 @@
    "#wissen",
    "#lifehacks"
   ],
-  "cap_reel": "{t}\n\nFolge {h} für mehr Tech Wissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+  "cap_reel": "{t}\n\nFolge {h} für mehr Tech Wissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft.",
+  "ramp_days": 7,
+  "ramp_after": {
+   "car": 3,
+   "reel": 3,
+   "story": 3
+  },
+  "live_since": null
  },
  "wissenin60sek": {
   "lang": "de",
@@ -93,7 +100,14 @@
    "#bildung",
    "#neugierig"
   ],
-  "cap_reel": "{t}\n\nFolge {h} für mehr Wissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+  "cap_reel": "{t}\n\nFolge {h} für mehr Wissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft.",
+  "ramp_days": 7,
+  "ramp_after": {
+   "car": 3,
+   "reel": 3,
+   "story": 3
+  },
+  "live_since": null
  },
  "mindsetfabrik": {
   "lang": "de",
@@ -141,7 +155,14 @@
    "#selbstliebe",
    "#erfolgsmindset"
   ],
-  "cap_reel": "{t}\n\nFolge {h} für mehr Mindset.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+  "cap_reel": "{t}\n\nFolge {h} für mehr Mindset.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft.",
+  "ramp_days": 7,
+  "ramp_after": {
+   "car": 3,
+   "reel": 3,
+   "story": 3
+  },
+  "live_since": null
  },
  "dasgeldkraftwerk": {
   "lang": "de",
@@ -189,7 +210,14 @@
    "#money",
    "#sparplan"
   ],
-  "cap_reel": "{t}\n\nFolge {h} für mehr Geldwissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+  "cap_reel": "{t}\n\nFolge {h} für mehr Geldwissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft.",
+  "ramp_days": 7,
+  "ramp_after": {
+   "car": 3,
+   "reel": 3,
+   "story": 3
+  },
+  "live_since": null
  },
  "geldwissenkompakt": {
   "lang": "de",
@@ -237,7 +265,14 @@
    "#wissen",
    "#finanzbildung"
   ],
-  "cap_reel": "{t}\n\nFolge {h} für mehr Finanzwissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+  "cap_reel": "{t}\n\nFolge {h} für mehr Finanzwissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft.",
+  "ramp_days": 7,
+  "ramp_after": {
+   "car": 3,
+   "reel": 3,
+   "story": 3
+  },
+  "live_since": null
  },
  "digitalesbusiness": {
   "lang": "de",
@@ -285,7 +320,14 @@
    "#automatisierung",
    "#business"
   ],
-  "cap_reel": "{t}\n\nFolge {h} für mehr Business Wissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+  "cap_reel": "{t}\n\nFolge {h} für mehr Business Wissen.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft.",
+  "ramp_days": 7,
+  "ramp_after": {
+   "car": 3,
+   "reel": 3,
+   "story": 3
+  },
+  "live_since": null
  },
  "gewohnheiten": {
   "lang": "de",
@@ -333,7 +375,14 @@
    "#besserwerden",
    "#lifestyle"
   ],
-  "cap_reel": "{t}\n\nFolge {h} für mehr bessere Gewohnheiten.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+  "cap_reel": "{t}\n\nFolge {h} für mehr bessere Gewohnheiten.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft.",
+  "ramp_days": 7,
+  "ramp_after": {
+   "car": 3,
+   "reel": 3,
+   "story": 3
+  },
+  "live_since": null
  },
  "psychofakten": {
   "lang": "de",
@@ -381,6 +430,13 @@
    "#psyche",
    "#interessant"
   ],
-  "cap_reel": "{t}\n\nFolge {h} für mehr Psychologie.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft."
+  "cap_reel": "{t}\n\nFolge {h} für mehr Psychologie.\nKommentiere AUTOPILOT, wenn du wissen willst, wie diese Seite von allein läuft.",
+  "ramp_days": 7,
+  "ramp_after": {
+   "car": 3,
+   "reel": 3,
+   "story": 3
+  },
+  "live_since": null
  }
 }

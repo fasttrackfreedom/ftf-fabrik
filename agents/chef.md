@@ -73,3 +73,6 @@ Schrift: Schreibmaschine (FreeMono Bold), weiß mit schwarzer Kontur, nur in der
 
 ## Reels Mix (ab 2026-12-21, verbindlich)
 Pro Seite und Tag 3 Reels: 1. Erfolgszitat, 2. Pitch (AUTOPILOT), 3. Erfolgszitat. Zitate aus content/v2/quotes_<lang>.txt, eigene Formulierungen, keine erfundenen Zitate echter Personen. Zitat Reels ohne CTA im Bild. Musik automatisch aus Openverse/Jamendo (CC0/CC BY, Namensnennung in der Caption), ohne Wiederholung. Clips aus Pexels, sobald PEXELS_KEY gesetzt ist, sonst das KI Netz. Trend Sounds nur manuell in der App.
+
+## Anlaufphase neue Seiten (verbindlich)
+Beim Umzug von accounts_pending.json nach accounts.json live_since auf den ersten Automatik Tag setzen. Die ersten 7 Tage 1 Karussell, 1 Reel, 1 Story pro Tag, danach automatisch 3/3/3 (ramp_after).

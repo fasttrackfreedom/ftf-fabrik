@@ -107,7 +107,13 @@ def produce(date, offline=False):
     for acct, cfg in accounts.items():
         lang, handle, tz = cfg["lang"], cfg["handle"], cfg["tz"]
         mo = mono(handle, cfg)
-        n_car, n_reel, n_story = (cfg.get("per_day") or {}).get("car", 3), (cfg.get("per_day") or {}).get("reel", 3), (cfg.get("per_day") or {}).get("story", 3)
+        pd = dict(cfg.get("per_day") or {})
+        # Anlaufphase: neue Seiten die ersten ramp_days Tage 1/1/1, danach ramp_after (Standard 3/3/3)
+        if cfg.get("live_since"):
+            age = (date - datetime.date.fromisoformat(cfg["live_since"])).days
+            if age >= cfg.get("ramp_days", 7):
+                pd = dict(cfg.get("ramp_after") or {"car": 3, "reel": 3, "story": 3})
+        n_car, n_reel, n_story = pd.get("car", 3), pd.get("reel", 3), pd.get("story", 3)
         tagpool = cfg.get("tags") or HASHTAGS[lang]
         rng = random.Random(f"{acct}{date}")
         outdir = os.path.join(ROOT, f"site/m/{date.isoformat()}/{acct}")
@@ -132,7 +138,7 @@ def produce(date, offline=False):
                              "caption": f"{cap}\n\n{tags}", "at": to_utc(date, cfg["times"]["post"][i], tz)})
 
         # Reels: Wechsel aus Erfolgszitat und Pitch (2 Zitate, 1 Pitch bei 3 am Tag)
-        kinds = (["quote", "pitch", "quote"] * 3)[:n_reel] if n_reel >= 2 else ["pitch"]
+        kinds = (["quote", "pitch", "quote"] * 3)[:n_reel] if n_reel >= 2 else [["quote", "pitch", "quote"][date.toordinal() % 3]]
         hooks = list(p.get("hooks") or [])
         if hooks:
             mark(acct, "hook", hooks)
