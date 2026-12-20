@@ -76,3 +76,6 @@ Pro Seite und Tag 3 Reels: 1. Erfolgszitat, 2. Pitch (AUTOPILOT), 3. Erfolgszita
 
 ## Anlaufphase neue Seiten (verbindlich)
 Beim Umzug von accounts_pending.json nach accounts.json live_since auf den ersten Automatik Tag setzen. Die ersten 7 Tage 1 Karussell, 1 Reel, 1 Story pro Tag, danach automatisch 3/3/3 (ramp_after).
+
+## Pitch Reels (ab 2026-12-20, verbindlich, ersetzt Kommentar Pitch)
+Kein "Kommentiere AUTOPILOT" in Reels. Das Pitch Reel erzählt schlicht: Ich habe mit Claude ein digitales Produkt gebaut und verkaufe es für 27 € (EN 27 $). Das kannst du auch. Caption: Link in der Bio. Bank: content/v2/hooks_de.txt und hooks_en.txt.
