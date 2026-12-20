@@ -1,0 +1,36 @@
+{
+ "clips": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/San_Francisco_Skyline_Timelapse_July_1st%2C_2014.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "src": "https://commons.wikimedia.org/wiki/File:San_Francisco_Skyline_Timelapse_July_1st,_2014.webm",
+   "license": "CC BY 3.0",
+   "by": "Todd Anderson"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Shanghai_Bund%2C_Lujiazui_Skyline_Timelapse.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "src": "https://commons.wikimedia.org/wiki/File:Shanghai_Bund,_Lujiazui_Skyline_Timelapse.webm",
+   "license": "CC0",
+   "by": "Yigang Yu"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Earth_Hour_Dallas_2009.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "src": "https://commons.wikimedia.org/wiki/File:Earth_Hour_Dallas_2009.webm",
+   "license": "CC BY 2.0",
+   "by": "Charlie McRae"
+  }
+ ],
+ "music": {
+  "title": "Hip-Hop 4",
+  "by": "Deff Syndicate",
+  "license": "CC BY",
+  "src": "https://www.jamendo.com/track/163761"
+ },
+ "tempo": 89.10290948275862,
+ "cuts": [
+  0.0,
+  2.693514739229025,
+  5.38702947845805,
+  8.080544217687077,
+  10
+ ]
+}
