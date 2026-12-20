@@ -115,11 +115,6 @@
     ]
    }
   ],
-  "hooks": [
-   "Du verkaufst deine Zeit. / Jeden Monat aufs Neue. || Bau einmal: / eine Seite, / einen Ablauf. || Dann läuft es / *auch ohne dich*.|sand timer",
-   "Vergiss *mehr Stunden*. || Eine Aufgabe, / die du jede Woche machst. / Einmal der KI geben. || Nie wieder / *von vorn anfangen*.|calendar desk",
-   "Kein Gesicht. / Kein Studio. || Nur ein Thema / und *feste Vorlagen*. || Die Seite postet, / *während du lebst*.|quiet morning"
-  ],
   "tip": "Gib der KI deine komplette To do Liste und lass sie fragen, welche Fristen du hast, bevor sie sortiert."
  },
  "theaifreeway": {
@@ -237,11 +232,6 @@
      ]
     ]
    }
-  ],
-  "hooks": [
-   "You're renting out your time. / Month after month. || Build once: / a page, / a process. || Then it runs / *without you*.|sand timer",
-   "Don't work *longer*. || One task / you do every week. / Hand it to AI once. || Never / *start from scratch* again.|calendar desk",
-   "No face. / No studio. || Just a topic / and *fixed templates*. || The page posts / *while you live*.|quiet morning"
   ],
   "tip": "Give AI your full to do list and let it ask about your deadlines before it sorts anything."
  }

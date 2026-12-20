@@ -111,11 +111,6 @@
     ]
    }
   ],
-  "hooks": [
-   "Du verkaufst deine Stunden. / Jede Woche aufs Neue. || Bau einmal: / ein Thema, / eine Vorlage, / einen Ablauf. || Dann arbeitet / *das System weiter*.|empty office",
-   "Vergiss *mehr Fleiß*. / Und vergiss mehr Kaffee. || Schreib auf, / was du jede Woche wiederholst. / Gib es der KI. / Einmal. || Zurück bekommst du / *deine Abende*.|evening window",
-   "Kein Gesicht. / Kein Mikrofon. || Nur ein Thema, / feste Vorlagen / und ein Takt. || Die Seite postet, / *während du schläfst*.|night city"
-  ],
   "tip": "Gib der KI 3 deiner eigenen E-Mails und lass sie deinen Stil beschreiben, bevor sie eine Antwort entwirft."
  },
  "theaifreeway": {
@@ -229,11 +224,6 @@
      ]
     ]
    }
-  ],
-  "hooks": [
-   "You're selling your hours. / Every week, from scratch. || Build once: / a topic, / a template, / a process. || Then *the system keeps working*.|empty office",
-   "Forget *working harder*. / And forget more coffee. || Write down / what you repeat every week. / Hand it to AI. / Once. || You get back / *your evenings*.|evening window",
-   "No face. / No microphone. || Just a topic, / fixed templates / and a rhythm. || The page posts / *while you sleep*.|night city"
   ],
   "tip": "Give AI 3 of your own emails and let it describe your style before it drafts a reply."
  }
