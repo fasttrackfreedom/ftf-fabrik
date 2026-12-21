@@ -58,7 +58,7 @@ def render(name, parts, W, H, title=None, styles=None, capw=6):
             if not os.path.exists(o): clip(im, per, o, W, H, i)
     run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=22050:cl=mono", "-t", str(SEGPAD), f"{TMP}/pad.wav"])
     if title: ev.append(("Title", 0.2, 5.0 if W > H else t, title))
-    ev.append(("Mark", 0, t, "TOP 10 KURIOS"))
+    ev.append(("Mark", 0, t, S.get("brand", "TOP 10 KURIOS")))
     hdr = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "", "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding"]
     lines = hdr + styles + ["", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]

@@ -7,10 +7,16 @@ Ausgabe: site/yt/<vNN>/ (long.partNN, short1..6.mp4, meta.json), site/yt/thumbs/
 import datetime as dt, glob, json, os, re, shutil, subprocess, sys, time, wave, urllib.parse, urllib.request
 from PIL import Image
 
-ROOT, V = os.path.abspath(sys.argv[1]), sys.argv[2]
+ROOT = os.path.abspath(sys.argv[1])
+if len(sys.argv) > 3: SLUG, V = sys.argv[2], sys.argv[3]
+else: SLUG, V = "top10kurios", sys.argv[2]
+KAN = {k["slug"]: k for k in json.load(open(f"{ROOT}/youtube/kanaele.json"))}.get(SLUG, {}) if os.path.exists(f"{ROOT}/youtube/kanaele.json") else {}
+PRE = "" if SLUG == "top10kurios" else SLUG + "/"
+CRED = V if SLUG == "top10kurios" else f"{SLUG}_{V}"
+os.environ["YT_CRED_NAME"] = CRED
 TOOLS = os.path.dirname(os.path.abspath(__file__))
-SRC = f"{ROOT}/youtube/top10kurios/{V}"
-W = os.environ.get("YT_WORK", f"/tmp/ytwork/{V}")
+SRC = f"{ROOT}/youtube/{SLUG}/{V}"
+W = os.environ.get("YT_WORK", f"/tmp/ytwork/{SLUG}_{V}")
 VOICE = os.environ.get("YT_VOICE", os.path.expanduser("~/voices/de_DE-thorsten-high.onnx"))
 UA = {"User-Agent": "Top10KuriosBot/1.0 (https://fasttrackfreedom.de)"}
 os.makedirs(W, exist_ok=True)
@@ -20,6 +26,11 @@ for f in ("script.json", "shorts_plan.json", "wiki_titles.json", "pick.json"):
 for d in ("audio", "img", "small"):
     os.makedirs(f"{W}/{d}", exist_ok=True)
 S = json.load(open(f"{W}/script.json"))
+if KAN.get("brand") and not S.get("brand"):
+    S["brand"] = KAN["brand"]
+if KAN.get("hashtags") and not S.get("hashtags"):
+    S["hashtags"] = KAN["hashtags"]
+json.dump(S, open(f"{W}/script.json", "w"), ensure_ascii=False, indent=1)
 
 
 def log(*a):
@@ -136,26 +147,28 @@ if len(lines) == 1:
 sys.path.insert(0, TOOLS)
 from thumb import make
 os.makedirs(f"{ROOT}/site/yt/thumbs", exist_ok=True)
-make(f"{W}/small/{hero}.jpg", lines, th.get("badge", "TOP 10"), f"{ROOT}/site/yt/thumbs/{V}.jpg")
+THUMB = f"{ROOT}/site/yt/thumbs/{V}.jpg" if not PRE else f"{ROOT}/site/yt/{PRE}{V}.thumb.jpg"
+os.makedirs(os.path.dirname(THUMB), exist_ok=True)
+make(f"{W}/small/{hero}.jpg", lines, th.get("badge", "TOP 10"), THUMB)
 
 # 5. Veröffentlichen ins Repo (Vercel) und Warteschlange
-OUT = f"{ROOT}/site/yt/{V}"
+OUT = f"{ROOT}/site/yt/{PRE}{V}"
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
 subprocess.run(["split", "-b", "40m", "-d", f"{W}/out/long.mp4", f"{OUT}/long.part"], check=True)
 for f in glob.glob(f"{W}/out/short*.mp4"):
     shutil.copy(f, OUT)
 M = json.load(open(f"{W}/metadaten.json"))
-M["parts"] = len(glob.glob(f"{OUT}/long.part*")); M["thumb"] = f"{V}.jpg"
+M["parts"] = len(glob.glob(f"{OUT}/long.part*")); M["thumb_url"] = "https://claudeweg.vercel.app/yt/" + (f"thumbs/{V}.jpg" if not PRE else f"{PRE}{V}.thumb.jpg"); M["kanal"] = SLUG; M["channel_id"] = KAN.get("channel_id", "UCHZ2sOWW_i9nH7xCwvhjrAQ")
 json.dump(M, open(f"{OUT}/meta.json", "w"), ensure_ascii=False)
 os.makedirs(f"{ROOT}/site/yt/credits", exist_ok=True)
-shutil.copy(f"{W}/credits.txt", f"{ROOT}/site/yt/credits/{V}.txt")
+shutil.copy(f"{W}/credits.txt", f"{ROOT}/site/yt/credits/{CRED}.txt")
 for f in ("pick.json", "credits.json", "metadaten.json"):
     shutil.copy(f"{W}/{f}", SRC)
 
-QF = f"{ROOT}/youtube/top10kurios/QUEUE.json"
+QF = f"{ROOT}/youtube/{SLUG}/QUEUE.json"
 Q = json.load(open(QF)) if os.path.exists(QF) else []
-if not any(e["v"] == V for e in Q):
-    slots = ["11:00", "18:00"]
+if not any(e["v"] in (V, PRE + V) for e in Q):
+    slots = KAN.get("slots", ["11:00", "18:00"])
     now = dt.datetime.now(dt.timezone(dt.timedelta(hours=1)))
     last = max([dt.datetime.fromisoformat(e["date"] + "T" + e["long"]) for e in Q if e.get("long")] or [now.replace(tzinfo=None)])
     cand = last
@@ -166,8 +179,8 @@ if not any(e["v"] == V for e in Q):
                 else dt.datetime.combine(cand.date() + dt.timedelta(days=1), dt.time.fromisoformat(slots[0])))
         if cand > now.replace(tzinfo=None) + dt.timedelta(hours=20):
             break
-    sh = [(cand + dt.timedelta(minutes=15 * (i + 1))).strftime("%H:%M") for i in range(6)]
-    Q.append({"v": V, "date": cand.strftime("%Y-%m-%d"), "long": cand.strftime("%H:%M"), "shorts": sh,
+    sh = [(cand + dt.timedelta(minutes=15 * (i + 1))).strftime("%H:%M") for i in range(KAN.get("shorts_per_video", 6))]
+    Q.append({"v": PRE + V, "kanal": SLUG, "date": cand.strftime("%Y-%m-%d"), "long": cand.strftime("%H:%M"), "shorts": sh,
               "done_long": False, "done_shorts": 0, "done_thumb": False})
     json.dump(Q, open(QF, "w"), indent=1)
 json.dump({"at": dt.datetime.utcnow().isoformat() + "Z", "seconds": M["seconds"], "title": M["title"]},

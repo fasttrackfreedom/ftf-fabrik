@@ -27,3 +27,8 @@ Seit der Bestätigung sollten mehr als 10 Uploads pro Tag möglich sein.
 ## Shorts mit dem langen Video verknüpfen (Pflicht, seit 2026-12-21)
 Nach dem Einplanen eines Videos samt Shorts: Shorts Liste öffnen (https://studio.youtube.com/channel/UCHZ2sOWW_i9nH7xCwvhjrAQ/videos/short?authuser=support@fasttrackfreedom.de), Helfer einfügen, linkAll('<Anfang des Titels des langen Videos>') ohne await starten, LINKJOB pollen bis done. Jeder Eintrag muss ok oder gesetzt sein. Das lange Video muss dafür schon hochgeladen sein (auch geplant geht).
 Nie zwei Abläufe gleichzeitig im selben Browser laufen lassen. Vor dem Start prüfen, ob in der Videos Liste das Video schon existiert (Titel), dann nicht erneut hochladen, sondern QUEUE.json nachziehen.
+
+## Mehrere Kanäle (seit 2026-12-21)
+Alle Kanäle stehen in youtube/kanaele.json (slug, name, channel_id, slots, shorts_per_video). Jeder Kanal hat seine eigene Warteschlange youtube/<slug>/QUEUE.json. Top 10 Kurios nutzt weiter youtube/top10kurios/QUEUE.json.
+Pro Kanal: Studio öffnen (https://studio.youtube.com/?authuser=support@fasttrackfreedom.de), Helfer einfügen, switchChannel('<name>') ausführen, warten bis die URL die channel_id enthält, Helfer erneut einfügen, dann Warteschlange wie oben abarbeiten. Bei neuen Kanälen ist v in der Warteschlange schon "slug/vNN", runSet und upThumb nehmen das direkt.
+Reihenfolge: Top 10 Kurios zuerst, dann die übrigen Kanäle in der Reihenfolge von kanaele.json.

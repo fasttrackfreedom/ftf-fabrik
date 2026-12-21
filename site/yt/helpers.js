@@ -39,7 +39,7 @@ window.runSet=async(v,y,m,d,longTime,shortTimes,doLong=true,start=0)=>{ window.J
 'helpers loaded';
 
 // Thumbnail: auf https://studio.youtube.com/video/<ID>/edit?authuser=support@fasttrackfreedom.de ausführen
-window.upThumb=async(v)=>{ const r=await fetch('https://claudeweg.vercel.app/yt/thumbs/'+v+'.jpg',{cache:'no-store'}); if(!r.ok) return 'fetch '+r.status; const b=await r.blob(); const f=new File([b],'thumb_'+v+'.jpg',{type:'image/jpeg'}); const inp=document.querySelector('input[type=file][accept*=image]'); if(!inp) return 'noinput'; const dt=new DataTransfer(); dt.items.add(f); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true})); await new Promise(r=>setTimeout(r,6000)); document.querySelector('#save').click(); await new Promise(r=>setTimeout(r,5000)); return (document.body.innerText.match(/Änderungen gespeichert|Bestätigung deiner Identität erforderlich/)||['?'])[0]; };
+window.upThumb=async(v)=>{ let url='https://claudeweg.vercel.app/yt/thumbs/'+v+'.jpg'; if(v.includes('/')) url='https://claudeweg.vercel.app/yt/'+v+'.thumb.jpg'; const r=await fetch(url,{cache:'no-store'}); if(!r.ok) return 'fetch '+r.status; const b=await r.blob(); const f=new File([b],'thumb_'+v+'.jpg',{type:'image/jpeg'}); const inp=document.querySelector('input[type=file][accept*=image]'); if(!inp) return 'noinput'; const dt=new DataTransfer(); dt.items.add(f); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true})); await new Promise(r=>setTimeout(r,6000)); document.querySelector('#save').click(); await new Promise(r=>setTimeout(r,5000)); return (document.body.innerText.match(/Änderungen gespeichert|Bestätigung deiner Identität erforderlich/)||['?'])[0]; };
 
 // Verknüpftes Video (Ähnliches Video) für Shorts setzen. Auf der Shorts Liste ausführen:
 // linkAll('10 Rätsel der Geschichte') verknüpft alle Shorts, deren Beschreibung "Ausschnitt aus: <Titel>" enthält und die noch kein ähnliches Video haben.
@@ -55,3 +55,9 @@ window.linkShort=async(row)=>{ await go('/video/'+row.id+'/edit'); let ok=false;
 window.linkAll=async(longTitlePrefix)=>{ window.LINKJOB={log:[],done:false};
  const rows=[...document.querySelectorAll('ytcp-video-row')].map(r=>{ const a=r.querySelector('a[href*="/video/"]'); const id=a&&a.href.match(/video\/([^/]+)/)[1]; const title=(r.querySelector('#video-title')||{textContent:''}).textContent.trim(); const m=r.innerText.match(/Ausschnitt aus: (10 [^.]*)/); return {id,title,want:(m&&m[1].startsWith(longTitlePrefix))?longTitlePrefix:null}; }).filter(x=>x.id&&x.want);
  for(const r of rows){ let x; try{x=await linkShort(r);}catch(e){x='err '+e;} LINKJOB.log.push(r.id+' '+x); } LINKJOB.done=true; };
+
+// Kanal wechseln in Studio (alle Kanäle liegen unter support@fasttrackfreedom.de). Danach lädt die Seite neu, Helfer erneut einfügen.
+// Prüfen: location.pathname enthält die channel_id aus youtube/kanaele.json.
+window.switchChannel=async(name)=>{ document.querySelector('#avatar-btn')?.click(); await sleep(1500);
+ const sw=[...document.querySelectorAll('tp-yt-paper-item, [role=menuitem], ytd-compact-link-renderer')].find(e=>e.getBoundingClientRect().width>0&&/Kanal wechseln|Konto wechseln/.test(e.textContent)); if(!sw) return 'nomenu'; sw.click(); await sleep(2500);
+ const p=[...document.querySelectorAll('ytd-account-item-renderer, tp-yt-paper-item')].find(e=>e.getBoundingClientRect().width>0&&e.textContent.includes(name)); if(!p) return 'nochannel'; p.click(); return 'switching'; };

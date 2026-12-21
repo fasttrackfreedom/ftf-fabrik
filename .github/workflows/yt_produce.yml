@@ -2,13 +2,13 @@ name: YouTube Top 10 Kurios produzieren
 on:
   push:
     branches: [main]
-    paths: ["youtube/top10kurios/v*/script.json"]
+    paths: ["youtube/*/v*/script.json"]
   schedule:
     - cron: "17 3 * * *"   # 04:17 Berlin, holt alles nach, was noch nicht produziert ist
   workflow_dispatch:
     inputs:
       v:
-        description: "Video Ordner, z.B. v09 (leer = alle offenen, max 2)"
+        description: "kanal:vNN, z.B. psychofakten:v01 (leer = alle offenen, max 4)"
         required: false
 permissions:
   contents: write
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,13 +42,14 @@ jobs:
         id: todo
         run: |
           if [ -n "${{ github.event.inputs.v }}" ]; then L="${{ github.event.inputs.v }}"; else
-            L=$(for d in youtube/top10kurios/v*/; do n=$(basename $d); [ -f $d/script.json ] && [ ! -f $d/produced.json ] && echo $n; done | sort | head -2 | tr '\n' ' '); fi
+            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); [ -f $d/script.json ] && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -4 | tr '\n' ' '); fi
           echo "list=$L" >> $GITHUB_OUTPUT; echo "Offen: $L"
       - name: Produzieren
         if: steps.todo.outputs.list != ''
         run: |
           for v in ${{ steps.todo.outputs.list }}; do
-            python3 youtube/top10kurios/tools/yt_produce.py . $v || echo "FEHLER bei $v"
+            case $v in *:*) k=${v%%:*}; n=${v#*:};; *) k=top10kurios; n=$v;; esac
+            python3 youtube/top10kurios/tools/yt_produce.py . $k $n || echo "FEHLER bei $v"
           done
       - name: Commit
         if: steps.todo.outputs.list != ''

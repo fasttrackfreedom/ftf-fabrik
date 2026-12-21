@@ -1,0 +1,35 @@
+[
+ {
+  "slug": "top10kurios",
+  "name": "Top 10 Kurios",
+  "brand": "TOP 10 KURIOS",
+  "channel_id": "UCHZ2sOWW_i9nH7xCwvhjrAQ",
+  "handle": "@top10kurios",
+  "sprache": "de",
+  "nische": "Top 10 Fakten gemischt: Tiere, Orte, Körper, Geschichte, Weltall, Erfindungen",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#fakten #top10 #wissen",
+  "start": "2026-12-14",
+  "aktiv": true
+ },
+ {
+  "slug": "psychofakten",
+  "name": "Psychofakten",
+  "brand": "PSYCHOFAKTEN",
+  "channel_id": "UC-tdcdP-UA3vAwjCNVyYMfw",
+  "handle": "@diepsychofakten",
+  "sprache": "de",
+  "nische": "Psychologie: Gehirn, Verhalten, Denkfehler, Psychotricks, Experimente, Gewohnheiten, Gefühle, Träume. Keine Diagnosen, keine Ratschläge zu psychischen Erkrankungen, keine Themen zu Selbstverletzung",
+  "slots": [
+   "17:00"
+  ],
+  "shorts_per_video": 4,
+  "hashtags": "#psychologie #fakten #wissen",
+  "start": "2026-12-21",
+  "aktiv": true
+ }
+]

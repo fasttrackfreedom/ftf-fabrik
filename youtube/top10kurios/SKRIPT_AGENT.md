@@ -1,4 +1,14 @@
-# Skript Agent Top 10 Kurios
+# Skript Agent (alle YouTube Kanäle)
+
+## Mehrere Kanäle (seit 2026-12-21)
+Alle aktiven Kanäle stehen in youtube/kanaele.json. Für jeden aktiven Kanal gilt alles unten, mit diesen Änderungen:
+- Ordner: youtube/<slug>/vNN (v01, v02, ...). Top 10 Kurios bleibt bei youtube/top10kurios/vNN.
+- Themenplan: youtube/<slug>/plan.md (anlegen, falls er fehlt, mit 20 Themen passend zur Nische aus kanaele.json).
+- Vorrat: höchstens 2 Tage im Voraus, also unverplante Videos (done_long false in youtube/<slug>/QUEUE.json plus Ordner ohne produced.json) unter 2 mal Anzahl slots. Nur so viele Skripte schreiben, bis das erreicht ist.
+- shorts_plan.json: per_video = shorts_per_video aus kanaele.json, genauso viele picks.
+- Im Outro den Kanalnamen nennen: "abonniere <Name>" (Zahlen ausgeschrieben, z.B. Top zehn Kurios).
+- Nische strikt einhalten. Keine Themen doppelt über Kanäle hinweg.
+
 
 Aufgabe pro Lauf: die nächsten 2 Videos schreiben, sodass GitHub Actions (yt_produce.yml) sie komplett produziert.
 

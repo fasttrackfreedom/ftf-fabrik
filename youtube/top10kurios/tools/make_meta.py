@@ -25,14 +25,15 @@ Dieser Kanal läuft zu 100 % automatisch. Jedes Video wird von KI Agenten recher
 Kapitel
 {chr(10).join(ch)}
 
-#fakten #top10 #wissen
+{S.get("hashtags", "#fakten #top10 #wissen")}
 
 Bildnachweise (vollständige Liste: CREDITS_URL)
 {chr(10).join(cred)}
 """
-sdesc = f"Ausschnitt aus: {S['title']}. Das ganze Video findest du auf dem Kanal.\n\nDieser Kanal läuft zu 100 % automatisch. Du willst genauso einen Kanal? https://fasttrackfreedom.de\n\n#shorts #fakten #wissen"
+sdesc = f"Ausschnitt aus: {S['title']}. Das ganze Video findest du auf dem Kanal.\n\nDieser Kanal läuft zu 100 % automatisch. Du willst genauso einen Kanal? https://fasttrackfreedom.de\n\n#shorts " + S.get("hashtags", "#fakten #wissen")
 VN = os.path.basename(os.path.abspath(D))
-desc = desc.replace("CREDITS_URL", f"https://claudeweg.vercel.app/yt/credits/{VN}.txt")
+CRED_NAME = os.environ.get("YT_CRED_NAME", VN)
+desc = desc.replace("CREDITS_URL", f"https://claudeweg.vercel.app/yt/credits/{CRED_NAME}.txt")
 if len(desc) > 4900: desc = desc[:4900].rsplit("\n", 1)[0]
 open(f"{D}/credits.txt", "w").write(f"Bildnachweise: {S['title']}\n\n" + "\n".join(cred) + "\n")
 json.dump({"title": S["title"], "description": desc, "seconds": round(t),
