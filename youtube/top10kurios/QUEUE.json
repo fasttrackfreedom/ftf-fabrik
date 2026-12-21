@@ -126,8 +126,11 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 2,
+  "done_thumb": false,
+  "id": "fypBWkLk-Xc",
+  "done_link": false,
+  "note": "short3 (11:45) Status unklar, Mac Verbindung brach beim Abschluss ab. Vor dem Weitermachen in der Shorts Liste pruefen, ob \"Ein Wasserfall, der wie Lava aussieht\" schon geplant ist."
  }
 ]
