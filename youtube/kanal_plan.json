@@ -1,0 +1,185 @@
+[
+ {
+  "slug": "akteversessen",
+  "name": "Akte Vergessen",
+  "brand": "AKTE VERGESSEN",
+  "alias_wunsch": [
+   "akte.vergessen",
+   "akteversessen.tv",
+   "dieaktevergessen"
+  ],
+  "nische": "Mysterien, ungelöste Rätsel der Geschichte, verschwundene Orte und Schiffe, ungeklärte Phänomene. Keine echten Kriminalfälle mit lebenden Opfern, keine Gewaltdetails",
+  "slots": [
+   "16:00"
+  ],
+  "hashtags": "#mysterien #raetsel #wissen"
+ },
+ {
+  "slug": "geldkraftwerk",
+  "name": "Das Geldkraftwerk",
+  "brand": "GELDKRAFTWERK",
+  "alias_wunsch": [
+   "dasgeldkraftwerk",
+   "geldkraftwerk.tv"
+  ],
+  "nische": "Geschichte des Geldes, reichste Menschen und Familien der Geschichte, berühmte Firmen, Wirtschaftsfakten. Keine Anlageberatung, keine Kaufempfehlungen, keine Krypto Tipps",
+  "slots": [
+   "15:00"
+  ],
+  "hashtags": "#geld #wirtschaft #fakten"
+ },
+ {
+  "slug": "techfakten",
+  "name": "Techfakten",
+  "brand": "TECHFAKTEN",
+  "alias_wunsch": [
+   "dietechfakten",
+   "techfakten.tv"
+  ],
+  "nische": "Erfindungen, Technikgeschichte, Zukunftstechnik, Raumfahrttechnik, KI erklärt",
+  "slots": [
+   "14:00"
+  ],
+  "hashtags": "#technik #erfindungen #wissen"
+ },
+ {
+  "slug": "tierweltextrem",
+  "name": "Tierwelt Extrem",
+  "brand": "TIERWELT EXTREM",
+  "alias_wunsch": [
+   "tierweltextrem",
+   "tierwelt.extrem"
+  ],
+  "nische": "Extreme Tiere, Ozean, Insekten, Rekorde der Natur",
+  "slots": [
+   "13:00"
+  ],
+  "hashtags": "#tiere #natur #fakten"
+ },
+ {
+  "slug": "weltallwissen",
+  "name": "Weltall Wissen",
+  "brand": "WELTALL WISSEN",
+  "alias_wunsch": [
+   "weltallwissen",
+   "weltall.wissen"
+  ],
+  "nische": "Planeten, Sterne, Raumfahrt, Universum, Was wäre wenn Szenarien",
+  "slots": [
+   "20:00"
+  ],
+  "hashtags": "#weltall #astronomie #wissen"
+ },
+ {
+  "slug": "geschichtekompakt",
+  "name": "Geschichte Kompakt",
+  "brand": "GESCHICHTE KOMPAKT",
+  "alias_wunsch": [
+   "geschichtekompakt",
+   "geschichte.kompakt"
+  ],
+  "nische": "Imperien, Herrscher, historische Wendepunkte, Alltag in früheren Zeiten. Sachlich, keine Verherrlichung, keine Gewaltdetails",
+  "slots": [
+   "19:00"
+  ],
+  "hashtags": "#geschichte #history #wissen"
+ },
+ {
+  "slug": "koerperwunder",
+  "name": "Körperwunder",
+  "brand": "KÖRPERWUNDER",
+  "alias_wunsch": [
+   "koerperwunder",
+   "koerper.wunder"
+  ],
+  "nische": "Erstaunliche Fakten über den menschlichen Körper, Sinne, Organe, Rekorde. Keine medizinischen Ratschläge, keine Diagnosen",
+  "slots": [
+   "12:00"
+  ],
+  "hashtags": "#körper #biologie #fakten"
+ },
+ {
+  "slug": "erdeextrem",
+  "name": "Erde Extrem",
+  "brand": "ERDE EXTREM",
+  "alias_wunsch": [
+   "erdeextrem",
+   "erde.extrem"
+  ],
+  "nische": "Extreme Orte, Naturphänomene, Wetter, Vulkane, Länder Rekorde",
+  "slots": [
+   "21:00"
+  ],
+  "hashtags": "#natur #erde #fakten"
+ },
+ {
+  "slug": "waswaerewenn",
+  "name": "Was wäre wenn",
+  "brand": "WAS WÄRE WENN",
+  "alias_wunsch": [
+   "waswaerewenn.de",
+   "waswaerewenn.kanal"
+  ],
+  "nische": "Wissenschaftliche Was wäre wenn Szenarien, sauber erklärt mit echter Physik und Biologie",
+  "slots": [
+   "10:00"
+  ],
+  "hashtags": "#waswaerewenn #wissenschaft #wissen"
+ },
+ {
+  "slug": "essenfakten",
+  "name": "Essen Fakten",
+  "brand": "ESSEN FAKTEN",
+  "alias_wunsch": [
+   "essenfakten",
+   "essen.fakten"
+  ],
+  "nische": "Herkunft von Lebensmitteln, Essensgeschichte, kuriose Gerichte weltweit. Keine Diät oder Abnehmratschläge",
+  "slots": [
+   "09:00"
+  ],
+  "hashtags": "#essen #food #fakten"
+ },
+ {
+  "slug": "sprachfakten",
+  "name": "Sprachfakten",
+  "brand": "SPRACHFAKTEN",
+  "alias_wunsch": [
+   "sprachfakten",
+   "sprach.fakten"
+  ],
+  "nische": "Herkunft von Wörtern, Sprachen der Welt, Redewendungen erklärt",
+  "slots": [
+   "08:00"
+  ],
+  "hashtags": "#sprache #deutsch #wissen"
+ },
+ {
+  "slug": "sportrekorde",
+  "name": "Sport Rekorde",
+  "brand": "SPORT REKORDE",
+  "alias_wunsch": [
+   "sportrekorde.de",
+   "sport.rekorde"
+  ],
+  "nische": "Kuriose Sportgeschichte, Rekorde, Olympia Fakten, keine aktuellen Spielerbilder von Personen ohne freie Lizenz",
+  "slots": [
+   "22:00"
+  ],
+  "hashtags": "#sport #rekorde #fakten"
+ },
+ {
+  "slug": "zukunftsfakten",
+  "name": "Zukunft Kompakt",
+  "brand": "ZUKUNFT KOMPAKT",
+  "alias_wunsch": [
+   "zukunftkompakt",
+   "zukunft.kompakt"
+  ],
+  "nische": "Zukunftsforschung, Städte der Zukunft, Energie, Mobilität, Wissenschaft von morgen, ohne Spekulation als Fakt",
+  "slots": [
+   "07:00"
+  ],
+  "hashtags": "#zukunft #wissenschaft #technik"
+ }
+]
