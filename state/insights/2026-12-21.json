@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:35:34.184557+00:00",
+ "generated": "2026-12-21T23:06:09.852089+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -87,10 +87,10 @@
      "permalink": "https://www.instagram.com/reel/DhNArshIW9r/",
      "timestamp": "2026-12-21T08:07:19+0000",
      "insights": {
-      "reach": 48,
+      "reach": 58,
       "saved": 0,
       "shares": 0,
-      "views": 50,
+      "views": 63,
       "total_interactions": 0
      }
     },
@@ -695,10 +695,44 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 64,
+    "media_count": 65,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18123832847009277",
+     "caption": "I can't code. I can't design.\n\nAll the details are behind the link in my bio.\n\nFollow @the.ai.freeway and let AI work fo",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhOFXIwhs7a/",
+     "timestamp": "2026-12-21T18:07:26+0000",
+     "insights": {
+      "reach": 94,
+      "saved": 0,
+      "shares": 0,
+      "views": 113,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18109600538385469",
+     "caption": "You want to build a digital product but have no idea what about? Here's how to find your topic.\n\nIn 6 steps:\n\nSave this ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhOFUnqjI0i/",
+     "timestamp": "2026-12-21T18:06:47+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18122664428119033",
      "caption": "Time is the one thing you never get back. Don't waste it on excuses.\n\nSave this for the days when it gets hard.\n\nFollow ",
@@ -709,10 +743,10 @@
      "permalink": "https://www.instagram.com/reel/DhNp7QVTCw2/",
      "timestamp": "2026-12-21T14:07:32+0000",
      "insights": {
-      "reach": 75,
+      "reach": 99,
       "saved": 0,
       "shares": 0,
-      "views": 90,
+      "views": 108,
       "total_interactions": 2
      }
     },
@@ -743,7 +777,7 @@
      "permalink": "https://www.instagram.com/reel/DhMGVnOtnoG/",
      "timestamp": "2026-12-20T23:37:26+0000",
      "insights": {
-      "reach": 105,
+      "reach": 106,
       "saved": 0,
       "shares": 0,
       "views": 120,
@@ -1337,40 +1371,6 @@
      "media_type": "CAROUSEL_ALBUM",
      "permalink": "https://www.instagram.com/p/Dg-M7JXD5Dm/",
      "timestamp": "2026-12-15T14:05:23+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18101920583394642",
-     "caption": "Comment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#artificialintelligenc",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/Dg8pVA3uacF/",
-     "timestamp": "2026-12-14T23:35:25+0000",
-     "insights": {
-      "reach": 72,
-      "saved": 0,
-      "shares": 0,
-      "views": 87,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18367569850216576",
-     "caption": "Faceless pages are one of the most underrated online models in 2026. Here's why.\n\nThe 6 reasons:\n\nSave this post so you ",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/Dg8pTn-lzyY/",
-     "timestamp": "2026-12-14T23:34:45+0000",
      "insights": {
       "reach": 0,
       "saved": 0,
