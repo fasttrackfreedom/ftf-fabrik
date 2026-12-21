@@ -133,5 +133,39 @@
   "id": "fypBWkLk-Xc",
   "done_link": false,
   "note": "short3 (11:45) Status unklar, Mac Verbindung brach beim Abschluss ab. Vor dem Weitermachen in der Shorts Liste pruefen, ob \"Ein Wasserfall, der wie Lava aussieht\" schon geplant ist."
+ },
+ {
+  "v": "v10",
+  "kanal": "top10kurios",
+  "date": "2026-12-24",
+  "long": "18:00",
+  "shorts": [
+   "18:15",
+   "18:30",
+   "18:45",
+   "19:00",
+   "19:15",
+   "19:30"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "v11",
+  "kanal": "top10kurios",
+  "date": "2026-12-25",
+  "long": "11:00",
+  "shorts": [
+   "11:15",
+   "11:30",
+   "11:45",
+   "12:00",
+   "12:15",
+   "12:30"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]

@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "v": "psychofakten/v01",
+  "kanal": "psychofakten",
+  "date": "2026-12-23",
+  "long": "17:00",
+  "shorts": [
+   "17:15",
+   "17:30",
+   "17:45",
+   "18:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "psychofakten/v02",
+  "kanal": "psychofakten",
+  "date": "2026-12-24",
+  "long": "17:00",
+  "shorts": [
+   "17:15",
+   "17:30",
+   "17:45",
+   "18:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ }
+]
