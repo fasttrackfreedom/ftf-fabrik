@@ -14,19 +14,28 @@
   "done_long": true,
   "done_shorts": 6,
   "done_thumb": true,
-  "id": "acCvJDwwJ_I"
+  "id": "acCvJDwwJ_I",
+  "duplikat_zum_loeschen": [
+   "rMgz2WBZ_F0",
+   "VAaKabFPAO4",
+   "LvJQbYOFvp4",
+   "4NMc-hsx89w",
+   "neMrNgWVjbY",
+   "WWbg5qakZTk",
+   "UNDD4cnLUtQ"
+  ]
  },
  {
   "v": "v05",
   "date": "2026-12-22",
-  "long": "18:00",
+  "long": "11:00",
   "shorts": [
-   "18:15",
-   "18:30",
-   "18:45",
-   "19:00",
-   "19:15",
-   "19:30"
+   "11:15",
+   "11:30",
+   "11:45",
+   "12:00",
+   "12:15",
+   "12:30"
   ],
   "done_long": false,
   "done_shorts": 0,
@@ -51,15 +60,15 @@
  },
  {
   "v": "v06",
-  "date": "2026-12-23",
-  "long": "11:00",
+  "date": "2026-12-22",
+  "long": "18:00",
   "shorts": [
-   "11:15",
-   "11:30",
-   "11:45",
-   "12:00",
-   "12:15",
-   "12:30"
+   "18:15",
+   "18:30",
+   "18:45",
+   "19:00",
+   "19:15",
+   "19:30"
   ],
   "done_long": false,
   "done_shorts": 0,
@@ -68,22 +77,6 @@
  {
   "v": "v07",
   "date": "2026-12-23",
-  "long": "18:00",
-  "shorts": [
-   "18:15",
-   "18:30",
-   "18:45",
-   "19:00",
-   "19:15",
-   "19:30"
-  ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
- },
- {
-  "v": "v08",
-  "date": "2026-12-24",
   "long": "11:00",
   "shorts": [
    "11:15",
@@ -98,8 +91,8 @@
   "done_thumb": false
  },
  {
-  "v": "v09",
-  "date": "2026-12-24",
+  "v": "v08",
+  "date": "2026-12-23",
   "long": "18:00",
   "shorts": [
    "18:15",
@@ -108,6 +101,22 @@
    "19:00",
    "19:15",
    "19:30"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "v09",
+  "date": "2026-12-24",
+  "long": "11:00",
+  "shorts": [
+   "11:15",
+   "11:30",
+   "11:45",
+   "12:00",
+   "12:15",
+   "12:30"
   ],
   "done_long": false,
   "done_shorts": 0,

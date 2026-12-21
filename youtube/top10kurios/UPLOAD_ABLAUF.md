@@ -23,3 +23,7 @@ Fertig eingeplante Ordner site/yt/<vNN> erst löschen, wenn das Video und alle 6
 Thumbnails liegen unter https://claudeweg.vercel.app/yt/thumbs/<vNN>.jpg (Generator tools/thumb.py).
 Nach dem Einplanen eines langen Videos die Video ID aus dem Link in JOB.log nehmen, https://studio.youtube.com/video/<ID>/edit?authuser=support@fasttrackfreedom.de öffnen, Helfer erneut einfügen und upThumb('<vNN>') ausführen. Ergebnis muss "Änderungen gespeichert" sein. Shorts bekommen kein eigenes Thumbnail.
 Seit der Bestätigung sollten mehr als 10 Uploads pro Tag möglich sein.
+
+## Shorts mit dem langen Video verknüpfen (Pflicht, seit 2026-12-21)
+Nach dem Einplanen eines Videos samt Shorts: Shorts Liste öffnen (https://studio.youtube.com/channel/UCHZ2sOWW_i9nH7xCwvhjrAQ/videos/short?authuser=support@fasttrackfreedom.de), Helfer einfügen, linkAll('<Anfang des Titels des langen Videos>') ohne await starten, LINKJOB pollen bis done. Jeder Eintrag muss ok oder gesetzt sein. Das lange Video muss dafür schon hochgeladen sein (auch geplant geht).
+Nie zwei Abläufe gleichzeitig im selben Browser laufen lassen. Vor dem Start prüfen, ob in der Videos Liste das Video schon existiert (Titel), dann nicht erneut hochladen, sondern QUEUE.json nachziehen.
