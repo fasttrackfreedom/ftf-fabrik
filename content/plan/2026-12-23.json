@@ -1,0 +1,240 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Ein langes PDF und *keine Zeit*? So liest die KI es mit dir und du verstehst *das Wichtigste in Minuten*.",
+    "sub": "Die *7 Prompts*:",
+    "img": "documents desk",
+    "slides": [
+     [
+      "1. Der Überblick",
+      "\"Worum geht es in diesem Dokument? Antworte in 3 Sätzen, ohne Fachwörter.\""
+     ],
+     [
+      "2. Die Gliederung",
+      "\"Zeig mir die Struktur als Liste: Abschnitte und je ein Satz, was darin steht.\""
+     ],
+     [
+      "3. Nur was dich betrifft",
+      "\"Ich bin [deine Rolle]. Welche Stellen sind für mich wichtig und warum?\""
+     ],
+     [
+      "4. Fristen und Pflichten",
+      "\"Liste alle Termine, Fristen und Pflichten, die im Text genannt werden, mit Seitenangabe.\""
+     ],
+     [
+      "5. Schwierige Stellen",
+      "\"Erklär mir diesen Absatz so, als hätte ich keine Vorkenntnisse. Mit einem Beispiel.\""
+     ],
+     [
+      "6. Fragen an den Text",
+      "\"Welche 5 Fragen sollte ich nach dem Lesen beantworten können? Beantworte sie mit Verweis auf die Stelle.\""
+     ],
+     [
+      "7. Gegenprüfen",
+      "\"Zitiere die Originalstelle zu jeder Aussage.\" So siehst du sofort, ob die KI etwas hinzugedichtet hat."
+     ],
+     [
+      "Merke",
+      "Verträge und Bescheide liest am Ende immer ein Mensch. Vertrauliche Dokumente gehören nicht in den Chat."
+     ]
+    ]
+   },
+   {
+    "title": "Dein erstes digitales Produkt muss *kein Kurs* sein. Ein *kurzer Ratgeber* reicht. So entsteht er mit KI.",
+    "sub": "In *7 Schritten*:",
+    "img": "notebook pen",
+    "slides": [
+     [
+      "1. Ein Problem",
+      "Wähle ein Problem, das du selbst gelöst hast. Je enger, desto besser. Nicht \"Fitness\", sondern \"Rücken im Homeoffice\"."
+     ],
+     [
+      "2. Die Gliederung",
+      "\"Erstelle eine Gliederung für einen Ratgeber mit 5 Kapiteln zu [Problem]. Jedes Kapitel endet mit einer Übung.\""
+     ],
+     [
+      "3. Kapitel für Kapitel",
+      "Lass die KI immer nur ein Kapitel schreiben. Dann prüfst du es, ergänzt deine Erfahrung und erst dann kommt das nächste."
+     ],
+     [
+      "4. Deine Beispiele",
+      "\"Hier sind 3 Erlebnisse von mir. Bau sie an passender Stelle ein.\" Das macht den Ratgeber zu deinem."
+     ],
+     [
+      "5. Checkliste dazu",
+      "\"Mach aus jedem Kapitel 3 Punkte zum Abhaken.\" Eine Checkliste am Ende macht den Nutzen greifbar."
+     ],
+     [
+      "6. Titel und Untertitel",
+      "\"Gib mir 10 Titel, die das Ergebnis klar sagen. Keine Übertreibungen.\" Wähle den verständlichsten."
+     ],
+     [
+      "7. Gestalten und speichern",
+      "Text in eine Vorlage in Canva oder Google Docs, Inhaltsverzeichnis rein, als PDF exportieren. Fertig ist Version 1."
+     ],
+     [
+      "Merke",
+      "Lies jedes Kapitel selbst. Alles, was drinsteht, muss stimmen. Version 1 darf schlicht sein, Hauptsache hilfreich."
+     ]
+    ]
+   },
+   {
+    "title": "Wie kommen Beiträge online, *ohne dass jemand* auf *Posten* drückt? Der Ablauf hinter dieser Seite.",
+    "sub": "In *6 Schritten*:",
+    "img": "gears machine",
+    "slides": [
+     [
+      "1. Der Plan",
+      "Jeden Tag entsteht ein Plan für übermorgen: welche Karussells, welche Reels, welche Storys. Gespeichert als einfache Datei."
+     ],
+     [
+      "2. Die Bänke",
+      "Fehlt etwas im Plan, greift das System auf Vorräte zurück: eine Bank mit Karussells, eine mit Reel Texten. Nichts wird doppelt genutzt."
+     ],
+     [
+      "3. Die Produktion",
+      "Ein Skript baut aus Text und Bild die fertigen Folien und Videos. Immer im selben Design, damit die Seite einheitlich aussieht."
+     ],
+     [
+      "4. Der Zeitplan",
+      "Jeder Beitrag bekommt eine feste Uhrzeit. Reels und Karussells laufen zu den Zeiten, an denen die Seite am besten ankommt."
+     ],
+     [
+      "5. Die Veröffentlichung",
+      "Zur geplanten Zeit lädt ein Programm den Beitrag über die offizielle Schnittstelle von Instagram hoch. Kein Handy nötig."
+     ],
+     [
+      "6. Die Auswertung",
+      "Abends werden Reichweite, Speicherungen und Shares gelesen. Was gut läuft, fließt in den nächsten Plan ein."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Ich bin kein Texter. / Ich bin kein Designer. || Trotzdem habe ich mit Claude / ein digitales Produkt gebaut. / Es kostet 27 €. || Das kannst du auch.|desk night",
+   "Du tauschst Zeit gegen Geld. / Jeden Monat neu. || Ich habe mit Claude einmal etwas gebaut, / das ich für 27 € verkaufe. || Das kannst du auch.|clock city",
+   "Kein Programmieren. / Kein Design Studium. || Nur Claude und ein Problem, / das ich selbst gelöst habe. / Daraus wurde ein Produkt für 27 €. || Fang mit einem an.|laptop window"
+  ],
+  "tip": "Bitte die KI am Ende jeder Antwort: Welche 3 Fragen hätte ich dir noch stellen sollen?"
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "A long PDF and *no time*? Here's how AI reads it with you so you get *the key points in minutes*.",
+    "sub": "The *7 prompts*:",
+    "img": "documents desk",
+    "slides": [
+     [
+      "1. The overview",
+      "\"What is this document about? Answer in 3 sentences, no jargon.\""
+     ],
+     [
+      "2. The outline",
+      "\"Show me the structure as a list: sections and one sentence on what each contains.\""
+     ],
+     [
+      "3. Only what matters to you",
+      "\"I'm a [your role]. Which parts matter to me and why?\""
+     ],
+     [
+      "4. Deadlines and duties",
+      "\"List every date, deadline and obligation mentioned in the text, with page numbers.\""
+     ],
+     [
+      "5. The hard parts",
+      "\"Explain this paragraph as if I had no background. Add one example.\""
+     ],
+     [
+      "6. Questions to the text",
+      "\"Which 5 questions should I be able to answer after reading? Answer them and point to the passage.\""
+     ],
+     [
+      "7. Double check",
+      "\"Quote the original passage for every claim.\" That way you instantly see if the AI made something up."
+     ],
+     [
+      "Remember",
+      "Contracts and official letters always get a final human read. Confidential documents don't belong in the chat."
+     ]
+    ]
+   },
+   {
+    "title": "Your first digital product doesn't have to be *a course*. A *short guide* is enough. Here's how AI helps you make it.",
+    "sub": "In *7 steps*:",
+    "img": "notebook pen",
+    "slides": [
+     [
+      "1. One problem",
+      "Pick a problem you solved yourself. The narrower, the better. Not \"fitness\", but \"back pain from working at home\"."
+     ],
+     [
+      "2. The outline",
+      "\"Create an outline for a guide with 5 chapters on [problem]. Each chapter ends with an exercise.\""
+     ],
+     [
+      "3. Chapter by chapter",
+      "Have AI write one chapter at a time. You check it, add your experience, and only then move on."
+     ],
+     [
+      "4. Your examples",
+      "\"Here are 3 things that happened to me. Work them in where they fit.\" That makes the guide yours."
+     ],
+     [
+      "5. Add a checklist",
+      "\"Turn each chapter into 3 points to tick off.\" A checklist at the end makes the value tangible."
+     ],
+     [
+      "6. Title and subtitle",
+      "\"Give me 10 titles that state the result clearly. No hype.\" Pick the clearest one."
+     ],
+     [
+      "7. Design and save",
+      "Put the text into a Canva or Google Docs template, add a table of contents, export as PDF. Version 1 is done."
+     ],
+     [
+      "Remember",
+      "Read every chapter yourself. Everything in it has to be true. Version 1 can be simple, as long as it helps."
+     ]
+    ]
+   },
+   {
+    "title": "How do posts go live *without anyone* hitting *post*? The process behind this page.",
+    "sub": "In *6 steps*:",
+    "img": "gears machine",
+    "slides": [
+     [
+      "1. The plan",
+      "Every day a plan is written for the day after tomorrow: which carousels, reels and stories. Saved as a simple file."
+     ],
+     [
+      "2. The banks",
+      "If the plan is missing something, the system pulls from stock: one bank of carousels, one of reel texts. Nothing is used twice."
+     ],
+     [
+      "3. Production",
+      "A script turns text and images into finished slides and videos. Always the same design, so the page looks consistent."
+     ],
+     [
+      "4. The schedule",
+      "Every post gets a fixed time. Reels and carousels go out when the page performs best."
+     ],
+     [
+      "5. Publishing",
+      "At the planned time a program uploads the post through Instagram's official interface. No phone needed."
+     ],
+     [
+      "6. Review",
+      "In the evening reach, saves and shares are read. What works goes into the next plan."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "I'm not a writer. / I'm not a designer. || Still, I built a digital product / with Claude. / It costs $27. || You can do it too.|desk night",
+   "You trade time for money. / Every month, from scratch. || With Claude I built something once / that I sell for $27. || You can do it too.|clock city",
+   "No coding. / No design degree. || Just Claude and a problem / I solved myself. / It became a $27 product. || Start with one.|laptop window"
+  ],
+  "tip": "End every AI chat with: Which 3 questions should I have asked you?"
+ }
+}
