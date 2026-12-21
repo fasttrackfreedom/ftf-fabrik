@@ -72,9 +72,11 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "8I9zBf9pOFM",
+  "done_link": false
  },
  {
   "v": "v07",
