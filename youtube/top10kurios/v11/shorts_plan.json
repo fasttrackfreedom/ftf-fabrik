@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p4",
+   "hook": "DIESER HAI IST 390 JAHRE ALT",
+   "title": "Der Hai, der Jahrhunderte alt wird"
+  },
+  {
+   "seg": "p5",
+   "hook": "EIN SEE UNTER DEM MEER",
+   "title": "Seen am Grund des Meeres"
+  },
+  {
+   "seg": "p2",
+   "hook": "DAS RÄTSEL UM DEN BLOOP",
+   "title": "Was war der Bloop wirklich?"
+  },
+  {
+   "seg": "p9",
+   "hook": "DIESER FISCH ANGELT",
+   "title": "Der Fisch mit der leuchtenden Angel"
+  },
+  {
+   "seg": "p3",
+   "hook": "EIN KRAKE MIT OHREN",
+   "title": "Der Dumbo Oktopus aus der Tiefe"
+  },
+  {
+   "seg": "p10",
+   "hook": "FAST 11 KILOMETER TIEF",
+   "title": "Der tiefste Punkt der Erde"
+  }
+ ]
+}

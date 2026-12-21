@@ -1,0 +1,128 @@
+{
+ "title": "10 Mythen, die fast ALLE glauben (und die falsch sind)",
+ "title_card": "10 MYTHEN, DIE FAST ALLE GLAUBEN",
+ "min_seconds": 630,
+ "thumb": {
+  "lines": [
+   "FAST ALLE",
+   "LIEGEN FALSCH"
+  ],
+  "badge": "TOP 10"
+ },
+ "segments": [
+  {
+   "id": "intro",
+   "label": "",
+   "q": [
+    "myths facts"
+   ],
+   "text": "Manche Dinge hörst du so oft, dass du sie einfach glaubst. In der Schule, im Fernsehen, beim Essen mit der Familie. Sie klingen logisch, jeder erzählt sie weiter, und kaum jemand prüft nach, ob sie überhaupt stimmen. Genau das machen wir heute. Ich zeige dir zehn Mythen, die fast alle glauben, und erkläre dir, was wirklich dahintersteckt. Bei einigen wirst du überrascht sein, wie alt der Irrtum ist und wer ihn in die Welt gesetzt hat. Bleib bis zum Schluss, denn Platz eins ist ein Irrtum über das Mittelalter, den sogar Schulbücher lange Zeit verbreitet haben. Fangen wir an mit Platz zehn."
+  },
+  {
+   "id": "p10",
+   "label": "10",
+   "name": "Das Gedächtnis der Goldfische",
+   "q": [
+    "goldfish aquarium"
+   ],
+   "text": "Platz zehn. Goldfische vergessen alles nach drei Sekunden. Diesen Satz kennt wohl jeder. Er wird gern als Witz benutzt, und manche Leute rechtfertigen damit sogar winzige Aquarien. Der Gedanke dahinter: Ein Fisch, der sich nichts merken kann, langweilt sich auch nicht. Doch das stimmt nicht. Forscher haben in verschiedenen Versuchen gezeigt, dass Goldfische ein erstaunlich gutes Gedächtnis haben. Man kann sie trainieren, auf ein bestimmtes Geräusch oder ein Licht zu reagieren, weil es danach Futter gibt. In manchen Experimenten lernten Fische sogar, einen kleinen Hebel zu drücken, um Futter zu bekommen, und zwar nur zu einer bestimmten Tageszeit. Andere Versuche zeigten, dass Fische sich solche Dinge über Wochen und sogar Monate merken können. Wer einen Goldfisch hält, kennt das vielleicht auch selbst. Viele Fische schwimmen schon zur Futterstelle, sobald jemand ans Becken tritt. Das ist kein Zufall, sondern Erinnerung. Woher der Mythos genau stammt, weiß niemand sicher. Vermutlich klang er einfach zu gut, um ihn zu hinterfragen. Der Goldfisch jedenfalls ist deutlich schlauer als sein Ruf, und er braucht deshalb auch ein Zuhause, in dem es etwas zu entdecken gibt."
+  },
+  {
+   "id": "p9",
+   "label": "9",
+   "name": "Die Chinesische Mauer im All",
+   "q": [
+    "Great Wall of China",
+    "earth from space"
+   ],
+   "text": "Platz neun. Die Chinesische Mauer ist das einzige Bauwerk, das man vom Weltall aus mit bloßem Auge sehen kann. Diese Behauptung steht in Quizbüchern, auf Postkarten und wurde jahrzehntelang weitererzählt. Sie ist sogar älter als die Raumfahrt selbst, denn schon lange bevor ein Mensch ins All flog, wurde sie in Büchern behauptet. Das Problem ist die Breite. Die Mauer ist zwar extrem lang, aber meist nur wenige Meter breit. Außerdem besteht sie aus Stein und Erde, die farblich kaum von der Landschaft um sie herum zu unterscheiden sind. Aus großer Höhe verschwindet sie deshalb fast vollständig. Als China im Jahr zweitausenddrei seinen ersten Raumfahrer ins All schickte, wurde Yang Liwei natürlich gefragt, ob er die Mauer gesehen habe. Seine Antwort war ernüchternd. Er habe sie nicht erkennen können. Auch viele andere Astronauten berichten dasselbe. Was man aus der Umlaufbahn dagegen gut sieht, sind große Städte bei Nacht, Flughäfen, Autobahnen und riesige Gewächshausflächen, weil sie sich farblich stark von der Umgebung abheben. Die Mauer bleibt ein gewaltiges Bauwerk. Nur eben eines, das man am besten von der Erde aus bewundert."
+  },
+  {
+   "id": "p8",
+   "label": "8",
+   "name": "Der Höcker der Kamele",
+   "q": [
+    "camel desert",
+    "dromedary"
+   ],
+   "text": "Platz acht. Kamele speichern Wasser in ihrem Höcker. Das klingt so logisch, dass es fast jeder glaubt. Ein Tier, das tagelang durch die Wüste läuft, braucht ja irgendwo einen Tank. Doch im Höcker ist kein Wasser, sondern Fett. Dieses Fett dient als Energievorrat. Wenn das Kamel längere Zeit nichts zu fressen findet, greift der Körper darauf zurück. Ist das Tier hungrig und erschöpft, kann der Höcker sogar schlaff werden und zur Seite kippen. Dass das Fett auf dem Rücken sitzt und nicht wie bei anderen Tieren am ganzen Körper verteilt ist, hat noch einen Vorteil. Der Rest des Körpers bleibt schlanker und kann Wärme leichter abgeben. Wo bleibt also das Wasser? Das Geheimnis liegt woanders. Kamele verlieren sehr wenig Flüssigkeit, ihr Urin ist stark konzentriert und ihr Kot sehr trocken. Ihre Körpertemperatur darf im Laufe des Tages deutlich schwanken, sodass sie weniger schwitzen müssen. Und wenn sie dann Wasser finden, können sie in wenigen Minuten über hundert Liter trinken. Ein Wassertank auf dem Rücken ist es also nicht, aber ein Wunder der Anpassung ist das Kamel trotzdem."
+  },
+  {
+   "id": "p7",
+   "label": "7",
+   "name": "Wikinger mit Hörnerhelmen",
+   "q": [
+    "Viking helmet",
+    "Viking ship"
+   ],
+   "text": "Platz sieben. Wikinger trugen Helme mit Hörnern. Das Bild kennt jeder aus Comics, Filmen und vom Fasching. Ein wilder Krieger mit Bart, Axt und zwei großen Hörnern auf dem Kopf. Historiker sind sich aber einig, dass Wikinger im Kampf keine Hörnerhelme trugen. Es gibt dafür keinen einzigen archäologischen Beleg aus der Wikingerzeit. Tatsächlich ist bis heute nur ein einziger annähernd vollständiger Wikingerhelm bekannt. Er wurde neunzehnhundertdreiundvierzig in Norwegen gefunden, an einem Ort namens Gjermundbu. Dieser Helm ist rund, aus Eisen und hat einen Schutz für Augen und Nase. Hörner hat er keine. Das wäre im Kampf auch ziemlich unpraktisch, denn ein Gegner könnte daran den Kopf greifen oder einen Schlag abfangen. Woher kommt also das berühmte Bild? Eine große Rolle spielte die Oper. Bei der ersten Aufführung von Richard Wagners Ring des Nibelungen in Bayreuth im Jahr achtzehnhundertsechsundsiebzig entwarf der Kostümbildner Carl Emil Doepler Helme mit Hörnern und Flügeln. Das Bild prägte sich ein und wurde später von Malern, Zeichnern und Filmemachern übernommen. So wurde aus einem Bühnenkostüm ein Geschichtsbild."
+  },
+  {
+   "id": "p6",
+   "label": "6",
+   "name": "Der Strauß und der Sand",
+   "q": [
+    "ostrich",
+    "ostrich nest"
+   ],
+   "text": "Platz sechs. Der Strauß steckt bei Gefahr den Kopf in den Sand. Daraus ist sogar eine Redewendung geworden. Wer Probleme nicht sehen will, betreibt Vogel Strauß Politik. Doch kein Strauß macht das wirklich. Würde er den Kopf in den Sand stecken, könnte er nicht mehr atmen. Wie kommt der Mythos dann zustande? Eine Spur führt zurück in die Antike. Der römische Gelehrte Plinius der Ältere schrieb in seiner Naturgeschichte, Strauße würden glauben, sie seien versteckt, wenn sie nur Kopf und Hals in ein Gebüsch stecken. Dazu kommt das echte Verhalten der Vögel. Strauße legen ihre Eier in eine flache Grube im Boden. Mehrmals am Tag senken sie den Kopf in diese Grube, um die Eier mit dem Schnabel zu wenden. Aus der Ferne sieht das aus, als würde der Kopf im Boden verschwinden. Außerdem legen sich Strauße bei Gefahr manchmal flach auf den Boden und strecken den Hals aus. So sind sie in der Landschaft schwerer zu erkennen. Meistens aber tun sie das Naheliegende. Sie rennen weg, und zwar sehr schnell. Ein Strauß kann kurzzeitig rund siebzig Kilometer pro Stunde erreichen."
+  },
+  {
+   "id": "p5",
+   "label": "5",
+   "name": "Der Stier und die Farbe Rot",
+   "q": [
+    "bull",
+    "cattle eye"
+   ],
+   "text": "Platz fünf. Stiere werden wütend, wenn sie die Farbe Rot sehen. Das Bild vom roten Tuch ist so bekannt, dass wir sogar sagen, etwas wirkt wie ein rotes Tuch. Doch ausgerechnet die Farbe spielt für den Stier kaum eine Rolle. Rinder sehen Farben anders als wir. Ihnen fehlt die Art von Sehzellen, mit der wir Rot gut erkennen. Ein Stier kann Rot daher nicht so leuchtend wahrnehmen wie ein Mensch. Was ihn tatsächlich reizt, ist die Bewegung. Das Tuch wird hin und her geschwungen, und genau darauf reagiert das Tier. Versuche haben gezeigt, dass Stiere ein Tuch genauso angreifen, wenn es eine andere Farbe hat, solange es sich bewegt. Ein stillstehender Mensch in Rot ist für einen Stier dagegen weit weniger interessant als ein flatterndes Tuch in Blau. Warum ist das Tuch dann überhaupt rot? Vermutlich vor allem wegen der Zuschauer. Die kräftige Farbe wirkt dramatisch und sieht von den Rängen aus gut aus. Der Stier selbst hat davon nichts. Für ihn zählt nur, was sich vor ihm bewegt. Der Satz vom roten Tuch ist also ein Mythos, den wir Menschen uns selbst ausgedacht haben."
+  },
+  {
+   "id": "p4",
+   "label": "4",
+   "name": "Der kleine Napoleon",
+   "q": [
+    "Napoleon portrait"
+   ],
+   "text": "Platz vier. Napoleon Bonaparte war ungewöhnlich klein. Nach ihm ist sogar ein Begriff benannt, der Napoleon Komplex, für kleine Männer, die angeblich besonders machthungrig sind. Doch Napoleon war gar nicht klein. Nach seinem Tod wurde seine Größe mit fünf Fuß und zwei Zoll angegeben. Das Problem: Gemeint waren französische Maße, und die waren länger als die englischen. Umgerechnet ergibt das etwa ein Meter neunundsechzig. Für einen Franzosen seiner Zeit war das ganz normaler Durchschnitt, vielleicht sogar etwas darüber. Wie konnte der Mythos also entstehen? Dafür gibt es mehrere Gründe. Zum einen die Verwechslung der Maßeinheiten. Zum anderen die britische Propaganda. Englische Karikaturisten wie James Gillray zeichneten Napoleon gern als winzigen, wütenden Mann, der mit den Füßen stampft. Diese Bilder verbreiteten sich in ganz Europa. Dazu kommt, dass Napoleon oft von seiner Garde umgeben war, für die besonders große Soldaten ausgewählt wurden. Neben ihnen wirkte er kleiner, als er war. Und dann war da noch sein Spitzname, der kleine Korporal. Der war allerdings liebevoll gemeint und hatte mit seiner Körpergröße wenig zu tun."
+  },
+  {
+   "id": "p3",
+   "label": "3",
+   "name": "Der Blitz und die gleiche Stelle",
+   "q": [
+    "lightning",
+    "Empire State Building lightning"
+   ],
+   "text": "Platz drei. Ein Blitz schlägt nie zweimal an derselben Stelle ein. Das Sprichwort klingt beruhigend, ist aber falsch. Blitze suchen sich meist den kürzesten Weg zum Boden, und das sind oft hohe, spitze Punkte. Ein hoher Turm, ein Mast oder ein einzelner Baum auf einem Hügel werden deshalb immer wieder getroffen. Das bekannteste Beispiel ist das Empire State Building in New York. Der Wolkenkratzer wird im Durchschnitt etwa zwanzig Mal pro Jahr vom Blitz getroffen. Manchmal sogar mehrmals während eines einzigen Gewitters. Genau dafür haben solche Gebäude Blitzableiter, die den Strom sicher in die Erde leiten. Auch Menschen können mehrfach getroffen werden. Der amerikanische Parkranger Roy Sullivan aus Virginia steht im Guinness Buch der Rekorde, weil er zwischen neunzehnhundertzweiundvierzig und neunzehnhundertsiebenundsiebzig sieben Blitzeinschläge überlebt hat. Er arbeitete viel im Freien, in einer Gegend mit vielen Gewittern, was sein Pech zumindest teilweise erklärt. Die wichtigste Lektion aus diesem Mythos lautet also: Wenn ein Blitz irgendwo eingeschlagen hat, ist diese Stelle danach keineswegs sicher. Bei Gewitter gilt immer, Schutz in einem Gebäude oder Auto zu suchen."
+  },
+  {
+   "id": "p2",
+   "label": "2",
+   "name": "Einstein und die Mathematik",
+   "q": [
+    "Albert Einstein",
+    "ETH Zurich"
+   ],
+   "text": "Platz zwei. Albert Einstein war in der Schule schlecht in Mathe. Diese Geschichte wird gern erzählt, um schlechten Schülern Mut zu machen. Leider stimmt sie nicht. Einstein war in Mathematik sogar außergewöhnlich gut. Er selbst stellte später klar, dass er schon vor seinem fünfzehnten Geburtstag Differential und Integralrechnung beherrschte. Seine Zeugnisse aus der Schweiz zeigen in Mathematik und Physik Bestnoten. Woher kommt also das Gerücht? Eine mögliche Erklärung liegt im Notensystem. In der Schweizer Schule, die Einstein besuchte, war die Sechs die beste Note. Wer das nicht wusste und an das deutsche System dachte, hielt seine Sechsen womöglich für Katastrophen. Dazu kommt eine andere Geschichte. Einstein bestand mit sechzehn Jahren die Aufnahmeprüfung für die Hochschule in Zürich nicht beim ersten Versuch. Er war allerdings rund zwei Jahre jünger als üblich. Im mathematischen und naturwissenschaftlichen Teil schnitt er hervorragend ab, Schwächen hatte er vor allem in Fächern wie Französisch. Als eine amerikanische Zeitungsrubrik in den neunzehnhundertdreißiger Jahren behauptete, er sei in Mathe durchgefallen, soll Einstein darüber gelacht haben. Mathe war nie sein Problem."
+  },
+  {
+   "id": "p1",
+   "label": "1",
+   "name": "Die Erde als Scheibe",
+   "q": [
+    "medieval globe",
+    "Earth globe"
+   ],
+   "text": "Und Platz eins. Die Menschen im Mittelalter glaubten, die Erde sei eine Scheibe. Viele von uns haben das so gelernt. Erst Christoph Kolumbus habe bewiesen, dass man nicht vom Rand der Welt fällt. Doch das ist ein Mythos. Gebildete Menschen wussten schon seit der Antike, dass die Erde eine Kugel ist. Der griechische Gelehrte Eratosthenes berechnete bereits vor über zweitausend Jahren ihren Umfang, und zwar erstaunlich genau. Im Mittelalter ging dieses Wissen nicht verloren. Gelehrte wie Beda Venerabilis oder Thomas von Aquin schrieben ganz selbstverständlich von der Kugelgestalt der Erde. Könige wurden mit dem Reichsapfel dargestellt, einer Kugel als Symbol für die Welt. Auch der Streit um Kolumbus drehte sich nicht um die Form der Erde, sondern um ihre Größe. Seine Kritiker hielten die Strecke nach Asien für viel zu lang, und sie hatten recht. Woher kommt dann der Mythos? Er entstand vor allem im neunzehnten Jahrhundert. Der amerikanische Autor Washington Irving schrieb achtzehnhundertachtundzwanzig eine teils ausgeschmückte Biografie über Kolumbus, in der Gelehrte an einer flachen Erde festhalten. Andere Autoren griffen das auf, und so landete der Irrtum über das Mittelalter sogar in Schulbüchern."
+  },
+  {
+   "id": "outro",
+   "label": "",
+   "q": [
+    "library books"
+   ],
+   "text": "Das waren zehn Mythen, die fast alle glauben. Welchen davon hast du selbst bis heute für wahr gehalten? Schreib es in die Kommentare. Und wenn du jeden Tag neue kuriose Fakten willst, abonniere Top zehn Kurios. Bis zum nächsten Mal."
+  }
+ ]
+}

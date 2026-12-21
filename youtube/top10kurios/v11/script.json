@@ -1,0 +1,130 @@
+{
+ "title": "10 Geheimnisse der Tiefsee, die dich sprachlos machen",
+ "title_card": "10 GEHEIMNISSE DER TIEFSEE",
+ "min_seconds": 630,
+ "thumb": {
+  "lines": [
+   "GEHEIMNISSE",
+   "DER TIEFSEE"
+  ],
+  "badge": "TOP 10"
+ },
+ "segments": [
+  {
+   "id": "intro",
+   "label": "",
+   "q": [
+    "deep sea",
+    "underwater dark ocean"
+   ],
+   "text": "Unter der Oberfläche der Ozeane liegt die größte Wildnis unseres Planeten. Je tiefer du hinabsteigst, desto dunkler, kälter und seltsamer wird es. Kein Sonnenlicht, ein Druck, der alles zerquetschen würde, und trotzdem wimmelt es dort von Leben. Tiere, die selbst leuchten, Seen am Meeresgrund und Haie, die älter sind als so manches Schloss. Heute zeige ich dir zehn Geheimnisse der Tiefsee, die zeigen, wie wenig wir über unseren eigenen Planeten wissen. Bleib bis zum Schluss, denn Platz eins zeigt dir, wie viel vom Meeresboden bis heute noch nie genau vermessen wurde. Fangen wir an mit Platz zehn."
+  },
+  {
+   "id": "p10",
+   "label": "10",
+   "name": "Der tiefste Punkt der Erde",
+   "q": [
+    "Mariana Trench",
+    "submarine deep sea"
+   ],
+   "text": "Platz zehn. Der tiefste Punkt der Erde. Im westlichen Pazifik liegt der Marianengraben, und an seiner tiefsten Stelle, dem Challengertief, geht es fast elftausend Meter hinab. Würdest du den Mount Everest dort hineinstellen, wäre sein Gipfel noch immer mehr als zwei Kilometer unter Wasser. Der Druck am Grund ist gewaltig. Er ist mehr als tausend Mal so hoch wie an der Oberfläche. Das entspricht ungefähr dem Gewicht von mehreren Autos, das auf jedem Quadratzentimeter lastet. Trotzdem haben Menschen es dorthin geschafft. Im Januar neunzehnhundertsechzig tauchten Jacques Piccard und Don Walsh mit dem Tauchboot Trieste bis zum Grund. Sie blieben nur rund zwanzig Minuten unten, und aufgewirbelter Schlamm nahm ihnen fast jede Sicht. Danach war über fünfzig Jahre lang niemand mehr dort. Erst zweitausendzwölf tauchte der Filmregisseur James Cameron allein in einem speziellen Tauchboot hinab. Seit zweitausendneunzehn waren dann mehrere Expeditionen unten, angefangen mit dem Amerikaner Victor Vescovo. Zum Vergleich: Auf dem Mond waren zwölf Menschen. Der tiefste Punkt unseres eigenen Planeten ist also kaum öfter besucht worden als ein anderer Himmelskörper."
+  },
+  {
+   "id": "p9",
+   "label": "9",
+   "name": "Der Anglerfisch",
+   "q": [
+    "anglerfish",
+    "deep sea fish"
+   ],
+   "text": "Platz neun. Der Anglerfisch. In der ewigen Dunkelheit der Tiefsee ist Futter selten. Der Anglerfisch hat dafür eine besonders listige Lösung gefunden. Bei vielen Arten trägt das Weibchen eine Art Angel auf dem Kopf, einen umgebauten Flossenstrahl. An dessen Ende sitzt ein kleines Organ, in dem leuchtende Bakterien leben. Dieses Licht lockt kleine Fische und Krebse an, die glauben, sie hätten etwas zu fressen gefunden. Kommen sie nah genug, schnappt das riesige Maul blitzschnell zu. Manche Anglerfische können Beute verschlucken, die fast so groß ist wie sie selbst. Noch seltsamer ist das Liebesleben einiger Arten. Die Männchen sind winzig, oft nur einen Bruchteil so groß wie das Weibchen. Haben sie eine Partnerin gefunden, beißen sie sich an ihr fest. Bei manchen Arten verwachsen sie danach regelrecht mit ihr und teilen sogar ihren Blutkreislauf. Ein Weibchen kann so mehrere Männchen ein Leben lang mit sich tragen. In einer Welt, in der man jahrelang keinem Artgenossen begegnet, ist das eine erstaunliche Strategie. Lebende Anglerfische in der Tiefsee zu filmen ist bis heute selten gelungen."
+  },
+  {
+   "id": "p8",
+   "label": "8",
+   "name": "Der Riesenkalmar",
+   "q": [
+    "giant squid",
+    "colossal squid"
+   ],
+   "text": "Platz acht. Der Riesenkalmar. Jahrhundertelang erzählten Seeleute von gewaltigen Meeresungeheuern mit langen Armen, die Schiffe angreifen. Der berühmte Krake aus nordischen Sagen könnte von solchen Begegnungen inspiriert sein. Heute wissen wir, dass es den Riesenkalmar tatsächlich gibt. Mit seinen langen Fangarmen kann er insgesamt über zehn Meter lang werden. Lange Zeit kannte man ihn aber nur von toten Tieren, die an Strände gespült wurden oder sich in Fischernetzen verfangen hatten. Lebend in seinem natürlichen Lebensraum hatte ihn niemand gesehen. Das änderte sich erst im Jahr zweitausendzwölf. Ein japanisches Team um den Forscher Tsunemi Kubodera filmte einen Riesenkalmar in großer Tiefe bei den Ogasawara Inseln südlich von Tokio. Die Bilder gingen um die Welt. Besonders beeindruckend sind seine Augen. Riesenkalmare und ihre Verwandten, die Koloss Kalmare, haben die größten Augen im ganzen Tierreich, ungefähr so groß wie ein Teller. Forscher vermuten, dass sie damit in der Dunkelheit selbst schwaches Leuchten wahrnehmen, das ein heranschwimmender Pottwal aufwirbelt, ihr gefährlichster Feind. Wie viele Riesenkalmare es gibt und wie alt sie werden, weiß bis heute niemand genau."
+  },
+  {
+   "id": "p7",
+   "label": "7",
+   "name": "Die Schwarzen Raucher",
+   "q": [
+    "hydrothermal vent",
+    "giant tube worms"
+   ],
+   "text": "Platz sieben. Die Schwarzen Raucher. Neunzehnhundertsiebenundsiebzig machten Forscher mit dem Tauchboot Alvin am Grund des Pazifiks nahe den Galapagosinseln eine Entdeckung, die die Biologie verändert hat. Sie fanden heiße Quellen am Meeresboden. Dort strömt Wasser aus dem Untergrund, das von Magma aufgeheizt wurde und voller gelöster Mineralien steckt. Kurz darauf entdeckte man im östlichen Pazifik Quellen, aus denen dunkle Wolken aufsteigen wie Rauch aus einem Schornstein. Man nannte sie Schwarze Raucher. Das Wasser dort kann rund vierhundert Grad heiß sein und kocht trotzdem nicht, weil der enorme Druck das verhindert. Das eigentliche Wunder war aber das Leben drumherum. Riesige Röhrenwürmer, Muscheln, Krebse und Fische drängten sich um die Quellen. Und das ohne einen einzigen Sonnenstrahl. Die Grundlage bilden Bakterien, die ihre Energie aus chemischen Stoffen im Quellwasser gewinnen statt aus Licht. Die Röhrenwürmer haben nicht einmal einen Mund oder Darm. Sie tragen diese Bakterien in ihrem Körper und werden von ihnen versorgt. Manche Forscher vermuten sogar, dass das Leben auf der Erde an solchen Orten entstanden sein könnte."
+  },
+  {
+   "id": "p6",
+   "label": "6",
+   "name": "Das Licht der Tiefsee",
+   "q": [
+    "bioluminescence",
+    "jellyfish glowing"
+   ],
+   "text": "Platz sechs. Die Tiefsee leuchtet. Ab etwa tausend Metern Tiefe kommt kein Sonnenlicht mehr an. Man könnte meinen, dort herrsche völlige Finsternis. Doch viele Tiere erzeugen ihr eigenes Licht. Dieses Phänomen heißt Biolumineszenz. Dabei entsteht in einer chemischen Reaktion Licht, meist in Blau, weil sich blaues Licht im Wasser am weitesten ausbreitet. Wie verbreitet das ist, zeigte zweitausendsiebzehn eine Studie des Meeresforschungsinstituts am Monterey Bay Aquarium in Kalifornien. Die Forscher werteten Videoaufnahmen von der Oberfläche bis in rund viertausend Meter Tiefe aus. Ergebnis: Etwa drei Viertel der beobachteten Tiere konnten leuchten. Die Gründe sind vielfältig. Manche locken Beute an, andere finden so Partner. Einige Tintenfische und Garnelen stoßen bei Gefahr eine leuchtende Wolke aus, um Angreifer zu verwirren. Und manche Tiere leuchten an der Unterseite genauso hell wie das schwache Licht von oben, damit sie von unten keinen Schatten werfen. Es gibt sogar Quallen, die bei einem Angriff wild aufblinken, wie eine Alarmanlage. Die Idee dahinter: Das Licht lockt größere Räuber an, die dann den Angreifer fressen. Die Tiefsee ist also nicht dunkel, sie leuchtet nur anders."
+  },
+  {
+   "id": "p5",
+   "label": "5",
+   "name": "Seen am Meeresgrund",
+   "q": [
+    "brine pool",
+    "Gulf of Mexico seafloor"
+   ],
+   "text": "Platz fünf. Seen unter dem Meer. Es klingt unmöglich, aber am Grund mancher Meere gibt es Seen mit eigenem Ufer. Forscher nennen sie Salzlaken oder Brine Pools. Sie entstehen dort, wo uralte Salzschichten im Meeresboden liegen. Wasser löst das Salz, und es bildet sich eine extrem salzige Flüssigkeit. Weil sie viel schwerer ist als normales Meerwasser, sammelt sie sich in Senken am Boden und vermischt sich kaum mit dem Wasser darüber. So entsteht ein See mit einer sichtbaren Oberfläche. Wenn ein Tauchroboter darüber fährt, schlägt diese Oberfläche sogar kleine Wellen. Solche Seen wurden unter anderem im Golf von Mexiko, im Roten Meer und im Mittelmeer gefunden. Für die meisten Tiere sind sie tödlich. Das Wasser enthält kaum Sauerstoff, dafür aber oft giftige Gase. Fische oder Krebse, die hineingeraten, sterben schnell. Einer dieser Seen im Golf von Mexiko bekam deshalb von Forschern den Spitznamen Whirlpool der Verzweiflung. Am Rand dagegen leben oft dichte Muschelbänke, die sich mit Hilfe von Bakterien von den Stoffen im Wasser ernähren. Für Wissenschaftler sind diese Seen spannend, weil sie zeigen, unter welch harten Bedingungen Leben noch möglich ist."
+  },
+  {
+   "id": "p4",
+   "label": "4",
+   "name": "Der uralte Grönlandhai",
+   "q": [
+    "Greenland shark"
+   ],
+   "text": "Platz vier. Der Grönlandhai. In den kalten Tiefen des Nordatlantiks und des Arktischen Ozeans lebt ein Hai, der langsamer ist als fast jeder andere. Er schwimmt gemächlich durch eiskaltes Wasser, oft in mehreren hundert Metern Tiefe. Lange wusste niemand, wie alt diese Tiere werden. Haie haben keine Knochen mit Jahresringen, an denen man das Alter ablesen könnte. Zweitausendsechzehn fand ein Forscherteam um den Dänen Julius Nielsen eine geniale Lösung. Sie untersuchten den Kern der Augenlinse. Dieser entsteht schon vor der Geburt und verändert sich danach nicht mehr. Mit einer Methode, die auf radioaktivem Kohlenstoff beruht, konnten sie so das Alter abschätzen. Das Ergebnis war eine Sensation. Das größte untersuchte Weibchen war etwa fünf Meter lang und wurde auf rund dreihundertneunzig Jahre geschätzt, wenn auch mit einer großen Unsicherheit von über hundert Jahren in beide Richtungen. Damit gilt der Grönlandhai als das langlebigste bekannte Wirbeltier der Welt. Manche dieser Haie könnten also schon geschwommen sein, als in Europa noch Kutschen fuhren. Erwachsen werden sie vermutlich erst mit rund einhundertfünfzig Jahren."
+  },
+  {
+   "id": "p3",
+   "label": "3",
+   "name": "Der Dumbo Oktopus",
+   "q": [
+    "dumbo octopus",
+    "Grimpoteuthis"
+   ],
+   "text": "Platz drei. Der Dumbo Oktopus. Er sieht aus wie eine Figur aus einem Zeichentrickfilm. Auf seinem Kopf sitzen zwei Flossen, die an große Ohren erinnern. Deshalb wurde er nach dem fliegenden Elefanten Dumbo benannt. Mit diesen Flossen gleitet er langsam durch das Wasser, als würde er fliegen. Die Tiere sind meist nur etwa zwanzig bis dreißig Zentimeter groß und leben in großer Tiefe, wo sie nach kleinen Krebsen und Würmern suchen. Sie verschlucken ihre Beute im Ganzen. Das Erstaunliche ist, wie tief sie vorkommen. Zweitausendzwanzig veröffentlichte ein Team um den britischen Tiefseeforscher Alan Jamieson Aufnahmen aus dem Javagraben im Indischen Ozean. Dort filmte eine Kamera einen Dumbo Oktopus in fast siebentausend Metern Tiefe. Das ist die tiefste bekannte Sichtung eines Kraken überhaupt. Vorher hatte man nicht gedacht, dass Kraken so weit hinabsteigen können. Weil Dumbo Oktopusse so tief leben, bekommt sie kaum jemand zu sehen. Fast alles, was wir über sie wissen, stammt von Tauchrobotern und Kameras. Wie viele Arten es gibt und wie sie genau leben, ist bis heute zu großen Teilen unerforscht."
+  },
+  {
+   "id": "p2",
+   "label": "2",
+   "name": "Das Rätsel um den Bloop",
+   "q": [
+    "underwater microphone hydrophone",
+    "Antarctic iceberg"
+   ],
+   "text": "Platz zwei. Der Bloop. Im Jahr neunzehnhundertsiebenundneunzig zeichneten Unterwassermikrofone der amerikanischen Wetter und Ozeanbehörde im südlichen Pazifik ein seltsames Geräusch auf. Es war extrem laut und tief, und es wurde von Mikrofonen registriert, die tausende Kilometer voneinander entfernt waren. Die Forscher gaben ihm den Namen Bloop. Weil der Ton klang, als könnte er von einem Lebewesen stammen, begannen sofort die Spekulationen. War da unten ein riesiges unbekanntes Tier? Im Internet wurde der Bloop schnell zur Legende. Manche brachten ihn sogar mit dem erfundenen Monster Cthulhu aus den Geschichten von Howard Phillips Lovecraft in Verbindung, denn der Ort lag nicht weit von der Stelle, an der Lovecraft seine versunkene Stadt angesiedelt hatte. Die Wahrheit ist weniger gruselig, aber trotzdem spannend. Jahre später hörten die Forscher ähnliche Geräusche in der Nähe der Antarktis. Sie kamen von riesigen Eisbergen, die brechen und auseinanderreißen. Solche Eisbeben erzeugen tiefe Töne, die sich im Wasser über enorme Strecken ausbreiten. Heute erklärt die Behörde den Bloop deshalb mit genau so einem Eisbeben. Ein Monster war es also nicht. Aber der Bloop zeigt, wie weit Geräusche im Ozean reisen können."
+  },
+  {
+   "id": "p1",
+   "label": "1",
+   "name": "Der unbekannte Meeresboden",
+   "q": [
+    "ocean floor map",
+    "seafloor bathymetry"
+   ],
+   "text": "Und Platz eins. Wir kennen den Meeresboden schlechter als die Oberfläche des Mondes. Das klingt übertrieben, ist aber in gewisser Weise wahr. Die Oberflächen von Mond und Mars sind dank Raumsonden vollständig kartiert. Den Grund unserer eigenen Ozeane dagegen haben wir lange nur grob gekannt. Das Problem ist das Wasser. Satelliten können nicht hindurchsehen. Um den Meeresboden genau zu vermessen, müssen Schiffe mit Echolot darüberfahren und Schallwellen zum Grund schicken. Bei einer Fläche, die rund siebzig Prozent der Erde bedeckt, ist das eine gewaltige Aufgabe. Deshalb gibt es seit zweitausendsiebzehn das internationale Projekt Seabed zweitausenddreißig. Sein Ziel ist es, bis zum Jahr zweitausenddreißig den gesamten Meeresboden genau zu kartieren. Laut dem Projekt war im Jahr zweitausendfünfundzwanzig erst gut ein Viertel des Meeresbodens in hoher Auflösung vermessen. Fast drei Viertel sind also noch nie genau erfasst worden. Was dort unten liegt, wissen wir nur ungefähr. Unbekannte Berge, Schluchten und vermutlich zahllose Arten, die noch kein Mensch gesehen hat. Forscher entdecken bei Expeditionen regelmäßig neue Tiere. Das größte Geheimnis der Tiefsee ist also, wie viel wir noch gar nicht kennen."
+  },
+  {
+   "id": "outro",
+   "label": "",
+   "q": [
+    "ocean surface sunset"
+   ],
+   "text": "Das waren zehn Geheimnisse der Tiefsee. Welches davon findest du am unheimlichsten? Schreib es in die Kommentare. Und wenn du jeden Tag neue kuriose Fakten willst, abonniere Top zehn Kurios. Bis zum nächsten Mal."
+  }
+ ]
+}

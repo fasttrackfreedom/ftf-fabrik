@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "DIE ERDE ALS SCHEIBE?",
+   "title": "Glaubte das Mittelalter an eine flache Erde?"
+  },
+  {
+   "seg": "p2",
+   "hook": "EINSTEIN SCHLECHT IN MATHE?",
+   "title": "War Einstein wirklich schlecht in Mathe?"
+  },
+  {
+   "seg": "p7",
+   "hook": "WIKINGER OHNE HÖRNER",
+   "title": "Woher die Hörnerhelme wirklich kommen"
+  },
+  {
+   "seg": "p4",
+   "hook": "NAPOLEON WAR NICHT KLEIN",
+   "title": "Napoleon war gar nicht klein"
+  },
+  {
+   "seg": "p8",
+   "hook": "KEIN WASSER IM HÖCKER",
+   "title": "Was wirklich im Kamelhöcker steckt"
+  },
+  {
+   "seg": "p3",
+   "hook": "SIEBEN MAL VOM BLITZ GETROFFEN",
+   "title": "Ein Blitz schlägt doch zweimal ein"
+  }
+ ]
+}
