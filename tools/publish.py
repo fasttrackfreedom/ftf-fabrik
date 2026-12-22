@@ -120,6 +120,17 @@ def main():
             print("SEITE", pg.get("name"), pg.get("id"), (pg.get("instagram_business_account") or {}).get("id"),
                   (pg.get("instagram_business_account") or {}).get("username"))
         return
+    if TOKEN and mode == "igpruef":
+        r = call("GET", "me/accounts", {"fields": "id,name,access_token", "limit": 100})
+        for pg in r.get("data", []):
+            try:
+                x = requests.get(f"https://graph.facebook.com/v21.0/{pg['id']}", params={
+                    "fields": "instagram_business_account{id,username},connected_instagram_account{id,username}",
+                    "access_token": pg.get("access_token") or TOKEN}, timeout=30).json()
+            except Exception as e:
+                x = {"err": str(e)}
+            print("IGP", pg.get("name"), pg.get("id"), json.dumps(x)[:300])
+        return
     if TOKEN and mode == "pruefen":
         check(accounts)
         return
