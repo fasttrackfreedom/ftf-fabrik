@@ -124,9 +124,13 @@ def main():
         r = call("GET", "me/accounts", {"fields": "id,name,access_token", "limit": 100})
         for pg in r.get("data", []):
             try:
-                x = requests.get(f"https://graph.facebook.com/v21.0/{pg['id']}", params={
+                q = urllib.parse.urlencode({
                     "fields": "instagram_business_account{id,username},connected_instagram_account{id,username}",
-                    "access_token": pg.get("access_token") or TOKEN}, timeout=30).json()
+                    "access_token": pg.get("access_token") or TOKEN})
+                try:
+                    x = json.loads(urllib.request.urlopen(f"https://graph.facebook.com/v21.0/{pg['id']}?{q}", timeout=30).read())
+                except urllib.error.HTTPError as he:
+                    x = json.loads(he.read() or b"{}")
             except Exception as e:
                 x = {"err": str(e)}
             print("IGP", pg.get("name"), pg.get("id"), json.dumps(x)[:300])
