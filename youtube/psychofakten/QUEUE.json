@@ -10,9 +10,12 @@
    "17:45",
    "18:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 4,
+  "done_thumb": false,
+  "id": "E7CfglxNoHA",
+  "done_link": false,
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal"
  },
  {
   "v": "psychofakten/v02",
@@ -25,8 +28,12 @@
    "17:45",
    "18:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 3,
+  "done_thumb": false,
+  "id": "DCjhi58VUOg",
+  "done_link": false,
+  "note": "short4 (18:00) wegen Upload Limit abgebrochen, liegt evtl. als Entwurf. Zusaetzlich Entwurf \"short2\" vom Verbindungsabbruch. Beide nicht geloescht.",
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal"
  }
 ]
