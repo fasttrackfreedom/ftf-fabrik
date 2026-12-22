@@ -1,0 +1,248 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Das Jahr ist fast vorbei. Mit diesen Fragen machst du in *20 Minuten* einen *ehrlichen Rückblick* und einen Plan, der hält.",
+    "sub": "Die *7 Prompts*:",
+    "img": "notebook candle",
+    "slides": [
+     [
+      "1. Sammeln",
+      "\"Ich liste dir alles auf, was ich dieses Jahr gemacht habe. Sortiere es in: hat funktioniert, hat nicht funktioniert, weiß ich nicht.\""
+     ],
+     [
+      "2. Muster finden",
+      "\"Was haben die Dinge gemeinsam, die funktioniert haben? Nenne mir 3 Muster.\""
+     ],
+     [
+      "3. Zeitfresser",
+      "\"Welche Aufgaben aus meiner Liste haben viel Zeit gekostet und wenig gebracht?\""
+     ],
+     [
+      "4. Eine Sache streichen",
+      "\"Wenn ich nächstes Jahr nur eine Gewohnheit aufgebe, welche bringt mir am meisten Zeit zurück?\""
+     ],
+     [
+      "5. Ein Ziel, nicht zehn",
+      "\"Hilf mir, aus diesen Wünschen ein einziges Ziel zu machen, das ich in 90 Tagen prüfen kann.\""
+     ],
+     [
+      "6. Erster Schritt",
+      "\"Was ist der kleinste Schritt, den ich in der ersten Januarwoche dafür machen kann?\""
+     ],
+     [
+      "7. Der Prüftermin",
+      "\"Schreib mir 5 Fragen, die ich mir am 31. März stelle, um zu sehen, ob ich auf Kurs bin.\""
+     ],
+     [
+      "Merke",
+      "Die KI kennt nur, was du ihr erzählst. Je ehrlicher deine Liste, desto brauchbarer der Plan."
+     ]
+    ]
+   },
+   {
+    "title": "Besucher kaufen nicht, wenn *eine Frage* offen bleibt. So prüft die KI deine *Verkaufsseite* in 10 Minuten.",
+    "sub": "Die *7 Fragen*, die jede Seite beantworten muss:",
+    "img": "laptop checklist",
+    "slides": [
+     [
+      "1. Für wen ist das?",
+      "Prompt: \"Lies meine Seite. Beschreibe in einem Satz, für wen das Angebot ist. Wenn du raten musst, sag es.\""
+     ],
+     [
+      "2. Welches Problem?",
+      "\"Welches Problem löst das Angebot laut Seite? Steht es in den ersten 3 Zeilen?\""
+     ],
+     [
+      "3. Was bekomme ich genau?",
+      "\"Liste alles auf, was der Käufer bekommt. Was ist unklar beschrieben?\""
+     ],
+     [
+      "4. Warum jetzt?",
+      "\"Gibt es einen ehrlichen Grund, heute zu kaufen statt nächste Woche? Ohne künstliche Knappheit.\""
+     ],
+     [
+      "5. Was kostet es?",
+      "\"Ist der Preis leicht zu finden? Steht dabei, was im Preis enthalten ist?\""
+     ],
+     [
+      "6. Was, wenn es nicht passt?",
+      "\"Findet ein Besucher Infos zu Rückgabe, Support oder Kontakt?\""
+     ],
+     [
+      "7. Was ist der nächste Klick?",
+      "\"Gibt es genau einen klaren Knopf? Oder lenken mehrere Links ab?\""
+     ],
+     [
+      "Tipp",
+      "Lass die KI die Seite aus Sicht eines skeptischen Käufers lesen: \"Welche 3 Einwände hättest du?\" Dann beantworte jeden auf der Seite."
+     ]
+    ]
+   },
+   {
+    "title": "Heute ist Heiligabend. Diese Seite postet trotzdem. Weil alles *zwei Tage vorher* geplant wird.",
+    "sub": "Der *Ablauf* dahinter:",
+    "img": "calendar winter",
+    "slides": [
+     [
+      "1. Planen",
+      "Ein KI Agent liest jeden Abend die Zahlen der Seite und schreibt den Plan für übermorgen: Themen, Karussells, Reel Texte."
+     ],
+     [
+      "2. Vorrat",
+      "Daneben liegt eine Bank mit fertigen Inhalten. Fehlt etwas im Plan, wird aus der Bank genommen. Wird sie knapp, füllt der Agent nach."
+     ],
+     [
+      "3. Produzieren",
+      "Am Vortag baut ein Programm daraus Bilder, Folien und Videos. Alles liegt danach fertig bereit."
+     ],
+     [
+      "4. Taktgeber",
+      "Zu festen Uhrzeiten startet ein Auftrag, der fällige Beiträge veröffentlicht. Kein Mensch muss dabei sein."
+     ],
+     [
+      "5. Kontrolle",
+      "Jeder Beitrag wird als veröffentlicht oder fehlerhaft vermerkt. Fehler werden am nächsten Abend geprüft."
+     ],
+     [
+      "6. Antworten",
+      "Wer AUTOPILOT kommentiert, bekommt automatisch eine Nachricht mit dem Bauplan."
+     ],
+     [
+      "Das Prinzip",
+      "Arbeit, die sich wiederholt, wird einmal sauber gebaut. Danach läuft sie, auch an Feiertagen."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Ich kann nicht programmieren. / Ich habe keine Agentur. || Trotzdem habe ich mit Claude / ein digitales Produkt gebaut. / Es kostet 27 €. || Das kannst du auch.|desk lamp",
+   "Du verkaufst deine Stunden. / Jede Woche aufs Neue. || Ich habe mit Claude einmal etwas gebaut, / das ich für 27 € verkaufe. || Das geht auch für dich.|city night",
+   "Kein Büro. / Kein Team. || Nur Claude und eine Idee, / aus der ein Produkt für 27 € wurde. || Fang mit einer an.|window rain"
+  ],
+  "tip": "Lass die KI deinen Text als skeptischer Leser prüfen: Welche 3 Einwände hättest du?"
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "The year is almost over. These questions give you an *honest review* in *20 minutes* and a plan that actually holds.",
+    "sub": "The *7 prompts*:",
+    "img": "notebook candle",
+    "slides": [
+     [
+      "1. Collect",
+      "\"Here's everything I did this year. Sort it into: worked, didn't work, not sure.\""
+     ],
+     [
+      "2. Find patterns",
+      "\"What do the things that worked have in common? Give me 3 patterns.\""
+     ],
+     [
+      "3. Time drains",
+      "\"Which tasks on my list took a lot of time and gave little back?\""
+     ],
+     [
+      "4. Drop one thing",
+      "\"If I quit just one habit next year, which one gives me the most time back?\""
+     ],
+     [
+      "5. One goal, not ten",
+      "\"Help me turn these wishes into a single goal I can check in 90 days.\""
+     ],
+     [
+      "6. First step",
+      "\"What's the smallest step I can take toward it in the first week of January?\""
+     ],
+     [
+      "7. Check-in date",
+      "\"Write 5 questions I'll ask myself on March 31 to see if I'm on track.\""
+     ],
+     [
+      "Remember",
+      "AI only knows what you tell it. The more honest your list, the more useful the plan."
+     ]
+    ]
+   },
+   {
+    "title": "Visitors don't buy when *one question* is left open. Here's how AI checks your *sales page* in 10 minutes.",
+    "sub": "The *7 questions* every page must answer:",
+    "img": "laptop checklist",
+    "slides": [
+     [
+      "1. Who is it for?",
+      "Prompt: \"Read my page. Describe in one sentence who this offer is for. If you have to guess, say so.\""
+     ],
+     [
+      "2. Which problem?",
+      "\"What problem does this offer solve according to the page? Is it in the first 3 lines?\""
+     ],
+     [
+      "3. What exactly do I get?",
+      "\"List everything the buyer gets. What is described unclearly?\""
+     ],
+     [
+      "4. Why now?",
+      "\"Is there an honest reason to buy today instead of next week? No fake scarcity.\""
+     ],
+     [
+      "5. What does it cost?",
+      "\"Is the price easy to find? Does it say what's included?\""
+     ],
+     [
+      "6. What if it's not right?",
+      "\"Can a visitor find info on refunds, support or contact?\""
+     ],
+     [
+      "7. What's the next click?",
+      "\"Is there exactly one clear button? Or do several links distract?\""
+     ],
+     [
+      "Tip",
+      "Have AI read the page as a skeptical buyer: \"What 3 objections would you have?\" Then answer each one on the page."
+     ]
+    ]
+   },
+   {
+    "title": "It's Christmas Eve. This page still posts. Because everything is planned *two days ahead*.",
+    "sub": "The *process* behind it:",
+    "img": "calendar winter",
+    "slides": [
+     [
+      "1. Plan",
+      "Every evening an AI agent reads the page's numbers and writes the plan for the day after tomorrow: topics, carousels, reel texts."
+     ],
+     [
+      "2. Stock",
+      "Next to it sits a bank of finished content. If the plan is missing something, it pulls from the bank. When it runs low, the agent refills it."
+     ],
+     [
+      "3. Produce",
+      "The day before, a program turns it all into images, slides and videos. Everything is ready to go."
+     ],
+     [
+      "4. Clock",
+      "At fixed times a job starts and publishes whatever is due. No human needs to be there."
+     ],
+     [
+      "5. Check",
+      "Every post is logged as published or failed. Failures get reviewed the next evening."
+     ],
+     [
+      "6. Replies",
+      "Anyone who comments AUTOPILOT automatically gets a message with the blueprint."
+     ],
+     [
+      "The principle",
+      "Work that repeats gets built properly once. After that it runs, even on holidays."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "I can't code. / I don't have an agency. || Still, I built a digital product / with Claude. / It costs $27. || You can do it too.|desk lamp",
+   "You sell your hours. / Every week, from scratch. || With Claude I built something once / that I sell for $27. || It works for you too.|city night",
+   "No office. / No team. || Just Claude and one idea / that became a $27 product. || Start with one.|window rain"
+  ],
+  "tip": "Have AI read your text as a skeptical reader: What 3 objections would you have?"
+ }
+}
