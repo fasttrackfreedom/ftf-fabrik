@@ -51,5 +51,275 @@
     "youtube": false,
     "page_id": "61596777611628",
     "funnel_url": "https://theaifreeway.vercel.app/en/autopilot/"
+  },
+  "wissenin60sek": {
+    "lang": "de",
+    "handle": "@wissen.in.60.sek",
+    "ig_user_id": "17841474341237864",
+    "page_id": "1526806460516054",
+    "tz": "Europe/Berlin",
+    "times": {
+      "story": [
+        "08:30",
+        "14:30",
+        "20:00"
+      ],
+      "post": [
+        "09:00",
+        "13:00",
+        "14:30"
+      ],
+      "reel": [
+        "09:00",
+        "13:00",
+        "14:30"
+      ]
+    },
+    "niche": "wissenin60sek",
+    "mono": "60",
+    "per_day": {
+      "car": 1,
+      "reel": 1,
+      "story": 1
+    },
+    "funnel_url": "https://fasttrackfreedom.de",
+    "product_url": "claudeweg.vercel.app",
+    "tags": [
+      "#wissen",
+      "#fakten",
+      "#funfacts",
+      "#wusstestdu",
+      "#allgemeinwissen",
+      "#lernen",
+      "#geschichte",
+      "#wissenschaft",
+      "#interessant",
+      "#faktencheck",
+      "#bildung",
+      "#neugierig"
+    ],
+    "ramp_days": 7,
+    "ramp_after": {
+      "car": 3,
+      "reel": 3,
+      "story": 3
+    },
+    "live_since": "2026-12-22"
+  },
+  "mindsetfabrik": {
+    "lang": "de",
+    "handle": "@die.mindsetfabrik",
+    "ig_user_id": "17841409929305056",
+    "page_id": "1543172175545859",
+    "tz": "Europe/Berlin",
+    "times": {
+      "story": [
+        "08:30",
+        "14:30",
+        "20:00"
+      ],
+      "post": [
+        "09:00",
+        "13:00",
+        "14:30"
+      ],
+      "reel": [
+        "09:00",
+        "13:00",
+        "14:30"
+      ]
+    },
+    "niche": "mindsetfabrik",
+    "mono": "MF",
+    "per_day": {
+      "car": 1,
+      "reel": 1,
+      "story": 1
+    },
+    "funnel_url": "https://fasttrackfreedom.de",
+    "product_url": "claudeweg.vercel.app",
+    "tags": [
+      "#mindset",
+      "#motivation",
+      "#disziplin",
+      "#erfolg",
+      "#selbstbewusstsein",
+      "#gewohnheiten",
+      "#stoizismus",
+      "#persönlichkeitsentwicklung",
+      "#ziele",
+      "#fokus",
+      "#selbstliebe",
+      "#erfolgsmindset"
+    ],
+    "ramp_days": 7,
+    "ramp_after": {
+      "car": 3,
+      "reel": 3,
+      "story": 3
+    },
+    "live_since": "2026-12-22"
+  },
+  "dasgeldkraftwerk": {
+    "lang": "de",
+    "handle": "@dasgeldkraftwerk",
+    "ig_user_id": "17841411120905728",
+    "page_id": "1588132921041537",
+    "tz": "Europe/Berlin",
+    "times": {
+      "story": [
+        "08:30",
+        "14:30",
+        "20:00"
+      ],
+      "post": [
+        "09:00",
+        "13:00",
+        "14:30"
+      ],
+      "reel": [
+        "09:00",
+        "13:00",
+        "14:30"
+      ]
+    },
+    "niche": "dasgeldkraftwerk",
+    "mono": "GK",
+    "per_day": {
+      "car": 1,
+      "reel": 1,
+      "story": 1
+    },
+    "funnel_url": "https://fasttrackfreedom.de",
+    "product_url": "claudeweg.vercel.app",
+    "tags": [
+      "#geld",
+      "#finanzen",
+      "#sparen",
+      "#geldsparen",
+      "#budget",
+      "#vermögen",
+      "#finanzielleFreiheit",
+      "#zinseszins",
+      "#geldtipps",
+      "#finanzwissen",
+      "#money",
+      "#sparplan"
+    ],
+    "ramp_days": 7,
+    "ramp_after": {
+      "car": 3,
+      "reel": 3,
+      "story": 3
+    },
+    "live_since": "2026-12-22"
+  },
+  "geldwissenkompakt": {
+    "lang": "de",
+    "handle": "@geld.wissenkompakt",
+    "ig_user_id": "17841449805897142",
+    "page_id": "1531381580053994",
+    "tz": "Europe/Berlin",
+    "times": {
+      "story": [
+        "08:30",
+        "14:30",
+        "20:00"
+      ],
+      "post": [
+        "09:00",
+        "13:00",
+        "14:30"
+      ],
+      "reel": [
+        "09:00",
+        "13:00",
+        "14:30"
+      ]
+    },
+    "niche": "geldwissenkompakt",
+    "mono": "GW",
+    "per_day": {
+      "car": 1,
+      "reel": 1,
+      "story": 1
+    },
+    "funnel_url": "https://fasttrackfreedom.de",
+    "product_url": "claudeweg.vercel.app",
+    "tags": [
+      "#finanzwissen",
+      "#finanzen",
+      "#etf",
+      "#inflation",
+      "#schufa",
+      "#geld",
+      "#börse",
+      "#aktien",
+      "#steuern",
+      "#geldanlage",
+      "#wissen",
+      "#finanzbildung"
+    ],
+    "ramp_days": 7,
+    "ramp_after": {
+      "car": 3,
+      "reel": 3,
+      "story": 3
+    },
+    "live_since": "2026-12-22"
+  },
+  "psychofakten": {
+    "lang": "de",
+    "handle": "@psychofaktende",
+    "ig_user_id": "17841457367965804",
+    "page_id": "1475298105674478",
+    "tz": "Europe/Berlin",
+    "times": {
+      "story": [
+        "08:30",
+        "14:30",
+        "20:00"
+      ],
+      "post": [
+        "09:00",
+        "13:00",
+        "14:30"
+      ],
+      "reel": [
+        "09:00",
+        "13:00",
+        "14:30"
+      ]
+    },
+    "niche": "psychofakten",
+    "mono": "PF",
+    "per_day": {
+      "car": 1,
+      "reel": 1,
+      "story": 1
+    },
+    "funnel_url": "https://fasttrackfreedom.de",
+    "product_url": "claudeweg.vercel.app",
+    "tags": [
+      "#psychologie",
+      "#psychologiefakten",
+      "#fakten",
+      "#wissen",
+      "#mindset",
+      "#verhalten",
+      "#kommunikation",
+      "#menschenkenntnis",
+      "#denkfehler",
+      "#lernen",
+      "#psyche",
+      "#interessant"
+    ],
+    "ramp_days": 7,
+    "ramp_after": {
+      "car": 3,
+      "reel": 3,
+      "story": 3
+    },
+    "live_since": "2026-12-22"
   }
 }

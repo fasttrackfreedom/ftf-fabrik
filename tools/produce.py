@@ -144,7 +144,7 @@ def produce(date, offline=False):
             mark(acct, "hook", hooks)
         n_pitch = kinds.count("pitch")
         if len(hooks) < n_pitch:
-            bank = [l.strip() for l in open(bank_path(cfg, "hooks.txt"), encoding="utf-8") if "|" in l]
+            bank = [l.strip() for l in open(os.path.join(ROOT, f"content/v2/hooks_{lang}.txt"), encoding="utf-8") if "|" in l]  # Produkt Reel: immer 27 EUR Story
             hooks += take(acct, "hook", bank, lambda h: h, n_pitch - len(hooks))
         qbank = [l.strip() for l in open(os.path.join(ROOT, f"content/v2/quotes_{lang}.txt"), encoding="utf-8") if l.strip()]
         quotes = take(acct, "quote", qbank, lambda q: q, kinds.count("quote"))
