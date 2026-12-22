@@ -11,3 +11,6 @@ Vergiss mehr Stunden. || Ich habe mit Claude ein Produkt gebaut, / das ich für 
 Ich bin kein Texter. / Ich bin kein Designer. || Trotzdem habe ich mit Claude / ein digitales Produkt gebaut. / Es kostet 27 €. || Das kannst du auch.|desk night
 Du tauschst Zeit gegen Geld. / Jeden Monat neu. || Ich habe mit Claude einmal etwas gebaut, / das ich für 27 € verkaufe. || Das kannst du auch.|clock city
 Kein Programmieren. / Kein Design Studium. || Nur Claude und ein Problem, / das ich selbst gelöst habe. / Daraus wurde ein Produkt für 27 €. || Fang mit einem an.|laptop window
+Du verkaufst deine Stunden. / Jede Woche aufs Neue. || Ich habe mit Claude ein digitales Produkt gebaut / und verkaufe es für 27 €. || Das kannst du auch.|laptop night
+Kein Team. / Kein Budget. || Nur Claude und eine klare Idee. / Daraus wurde ein Produkt für 27 €. || Das kannst du auch.|desk lamp
+Vergiss mehr Stunden. || Ich habe mit Claude ein Produkt gebaut, / das ich für 27 € verkaufe. || Einmal gebaut. Jederzeit verfügbar.|city night
