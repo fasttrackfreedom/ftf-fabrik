@@ -35,5 +35,35 @@
   "done_link": false,
   "note": "short4 (18:00) wegen Upload Limit abgebrochen, liegt evtl. als Entwurf. Zusaetzlich Entwurf \"short2\" vom Verbindungsabbruch. Beide nicht geloescht.",
   "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal"
+ },
+ {
+  "v": "psychofakten/v03",
+  "kanal": "psychofakten",
+  "date": "2026-12-25",
+  "long": "17:00",
+  "shorts": [
+   "17:15",
+   "17:30",
+   "17:45",
+   "18:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "psychofakten/v04",
+  "kanal": "psychofakten",
+  "date": "2026-12-26",
+  "long": "17:00",
+  "shorts": [
+   "17:15",
+   "17:30",
+   "17:45",
+   "18:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]

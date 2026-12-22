@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "v": "akteversessen/v01",
+  "kanal": "akteversessen",
+  "date": "2026-12-24",
+  "long": "16:00",
+  "shorts": [
+   "16:15",
+   "16:30",
+   "16:45",
+   "17:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "akteversessen/v02",
+  "kanal": "akteversessen",
+  "date": "2026-12-25",
+  "long": "16:00",
+  "shorts": [
+   "16:15",
+   "16:30",
+   "16:45",
+   "17:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ }
+]
