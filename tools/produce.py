@@ -98,12 +98,14 @@ def to_utc(date, hhmm, tz):
     return local.astimezone(datetime.timezone.utc).isoformat()
 
 
-def produce(date, offline=False):
+def produce(date, offline=False, only=None, keep=None):
     accounts = json.load(open(os.path.join(ROOT, "config/accounts.json")))
+    if only:
+        accounts = {k: v for k, v in accounts.items() if k in only}
     base_url = os.environ.get("MEDIA_BASE_URL", "https://claudeweg.vercel.app")
     plan_path = os.path.join(ROOT, f"content/plan/{date.isoformat()}.json")
     plan = json.load(open(plan_path)) if os.path.exists(plan_path) else {}
-    schedule = []
+    schedule = list(keep or [])
     for acct, cfg in accounts.items():
         lang, handle, tz = cfg["lang"], cfg["handle"], cfg["tz"]
         mo = mono(handle, cfg)
@@ -255,7 +257,16 @@ if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     day = datetime.date.fromisoformat(args[0]) if args else \
         datetime.datetime.now(ZoneInfo("Europe/Berlin")).date() + datetime.timedelta(days=1)
-    if os.path.exists(os.path.join(ROOT, f"state/schedule/{day.isoformat()}.json")) and "--force" not in sys.argv:
-        print(f"{day} ist schon produziert, nichts zu tun (--force erzwingt)")
+    spath = os.path.join(ROOT, f"state/schedule/{day.isoformat()}.json")
+    if os.path.exists(spath) and "--force" not in sys.argv:
+        # Tag schon produziert: nur Konten ergänzen, die im Plan noch fehlen (z. B. neu live gegangene Seiten)
+        old = json.load(open(spath, encoding="utf-8"))
+        have = {e["acct"] for e in old}
+        missing = [a for a in json.load(open(os.path.join(ROOT, "config/accounts.json"))) if a not in have]
+        if not missing:
+            print(f"{day} ist schon produziert, nichts zu tun (--force erzwingt)")
+            sys.exit(0)
+        print(f"{day} ergänzt fehlende Konten: {missing}")
+        produce(day, offline="--offline" in sys.argv, only=set(missing), keep=old)
         sys.exit(0)
     produce(day, offline="--offline" in sys.argv)
