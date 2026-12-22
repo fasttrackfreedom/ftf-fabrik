@@ -2,8 +2,8 @@
 
 1. 10 Denkfehler, die dein Gehirn jeden Tag macht (v01)
 2. 10 psychologische Experimente, die die Welt schockiert haben (v02)
-3. 10 Psychotricks, die Werbung jeden Tag bei dir benutzt
-4. 10 Fakten über Träume, die du noch nicht kanntest
+3. 10 Psychotricks, die Werbung jeden Tag bei dir benutzt (v03)
+4. 10 Fakten über Träume, die du noch nicht kanntest (v04)
 5. 10 Dinge, die dein Gehirn heimlich ohne dich erledigt
 6. 10 Gründe, warum wir Dinge aufschieben
 7. 10 Fakten über Erinnerungen, die dich verunsichern werden

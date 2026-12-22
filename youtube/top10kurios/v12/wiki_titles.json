@@ -1,0 +1,14 @@
+{
+ "intro": ["Christmas tree", "Christmas market"],
+ "p10": ["Gemini 6A", "Jingle Bells"],
+ "p9": ["Christmas tree", "Strasbourg"],
+ "p8": ["Puritans", "Massachusetts Bay Colony"],
+ "p7": ["Christmas truce"],
+ "p6": ["Christmas in Japan", "KFC"],
+ "p5": ["Silent Night", "Oberndorf bei Salzburg"],
+ "p4": ["Santa Claus", "Thomas Nast"],
+ "p3": ["NORAD Tracks Santa", "NORAD"],
+ "p2": ["Rudolph the Red-Nosed Reindeer", "Reindeer"],
+ "p1": ["Nativity of Jesus", "Christmas"],
+ "outro": ["Christmas decoration"]
+}

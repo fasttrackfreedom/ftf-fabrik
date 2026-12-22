@@ -1,0 +1,14 @@
+{
+ "intro": ["Spice", "Marketplace"],
+ "p10": ["Kiwifruit", "Actinidia deliciosa"],
+ "p9": ["Croissant", "Kipferl"],
+ "p8": ["Fortune cookie", "Japanese Tea Garden (San Francisco)"],
+ "p7": ["Doner kebab", "Berlin Zoologischer Garten station"],
+ "p6": ["Ketchup", "Fish sauce"],
+ "p5": ["Tomato", "Spaghetti"],
+ "p4": ["Carrot", "Daucus carota"],
+ "p3": ["Hawaiian pizza", "Pineapple"],
+ "p2": ["Chili pepper", "Capsicum annuum"],
+ "p1": ["Chocolate", "Theobroma cacao", "Cocoa bean"],
+ "outro": ["Food"]
+}

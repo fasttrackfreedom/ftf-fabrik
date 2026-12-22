@@ -1,0 +1,12 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {"seg": "p3", "hook": "PIZZA HAWAII AUS KANADA", "title": "Die Pizza Hawaii kommt aus Kanada"},
+  {"seg": "p7", "hook": "DER DÖNER IST AUS BERLIN", "title": "Wo der Döner im Brot erfunden wurde"},
+  {"seg": "p1", "hook": "SCHOKOLADE WAR EIN GETRÄNK", "title": "Schokolade war jahrtausendelang bitter"},
+  {"seg": "p8", "hook": "GLÜCKSKEKSE AUS JAPAN", "title": "Glückskekse sind gar nicht chinesisch"},
+  {"seg": "p4", "hook": "KAROTTEN WAREN VIOLETT", "title": "Warum Karotten orange sind"},
+  {"seg": "p6", "hook": "KETCHUP AUS FISCH", "title": "Ketchup war einmal eine Fischsoße"}
+ ]
+}

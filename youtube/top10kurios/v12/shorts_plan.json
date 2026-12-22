@@ -1,0 +1,12 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {"seg": "p3", "hook": "FALSCHE NUMMER BEIM MILITÄR", "title": "Wie ein Druckfehler den Weihnachtsmann zum Militär brachte"},
+  {"seg": "p6", "hook": "BRATHÄHNCHEN ZU WEIHNACHTEN", "title": "Warum Japan an Weihnachten Hähnchen isst"},
+  {"seg": "p1", "hook": "DAS DATUM IST UNSICHER", "title": "Wann wurde Jesus wirklich geboren?"},
+  {"seg": "p8", "hook": "WEIHNACHTEN WAR VERBOTEN", "title": "Als Weihnachten unter Strafe stand"},
+  {"seg": "p10", "hook": "JINGLE BELLS IM WELTALL", "title": "Das erste Lied im Weltall"},
+  {"seg": "p4", "hook": "HAT COCA COLA IHN ERFUNDEN?", "title": "Woher der rote Weihnachtsmann kommt"}
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "title": "10 Lebensmittel mit einer völlig ÜBERRASCHENDEN Herkunft",
+ "title_card": "10 LEBENSMITTEL MIT GEHEIMER HERKUNFT",
+ "min_seconds": 630,
+ "thumb": {
+  "lines": [
+   "WOHER KOMMT",
+   "DAS ESSEN?"
+  ],
+  "badge": "TOP 10"
+ },
+ "segments": [
+  {
+   "id": "intro",
+   "label": "",
+   "q": [
+    "food market stall",
+    "spices market"
+   ],
+   "text": "Pizza ist italienisch, das Croissant ist französisch und die Kiwi kommt aus Neuseeland. Das glauben die meisten Menschen. Doch die Geschichte vieler Lebensmittel ist viel verwickelter, als du denkst. Manche Speisen, die wir für typisch für ein Land halten, wurden ganz woanders erfunden. Andere haben eine Reise über mehrere Kontinente hinter sich, bevor sie auf unserem Teller gelandet sind. Heute zeige ich dir zehn Lebensmittel mit einer völlig überraschenden Herkunft. Bleib bis zum Schluss, denn Platz eins ist etwas, das du wahrscheinlich jede Woche isst, das aber jahrtausendelang ganz anders aussah und schmeckte als heute. Fangen wir an mit Platz zehn."
+  },
+  {
+   "id": "p10",
+   "label": "10",
+   "name": "Die Kiwi",
+   "q": [
+    "kiwifruit",
+    "kiwi orchard"
+   ],
+   "text": "Platz zehn. Die Kiwi. Die meisten Menschen verbinden die Kiwi mit Neuseeland. Kein Wunder, denn das Land ist bis heute einer der größten Erzeuger der Welt, und die Frucht ist nach dem Nationalvogel benannt. Doch ursprünglich stammt sie aus China. Dort wuchs sie seit Jahrhunderten wild in den Wäldern am Jangtse. Anfang des zwanzigsten Jahrhunderts brachte eine neuseeländische Lehrerin namens Isabel Fraser Samen von einer Reise nach China mit nach Hause. Aus diesen Samen wuchsen die ersten Pflanzen in Neuseeland. Die Neuseeländer nannten die Frucht lange chinesische Stachelbeere. Als sie in den fünfziger Jahren die Frucht in die Vereinigten Staaten verkaufen wollten, gab es ein Problem. Der Name klang wenig verlockend, und mitten im Kalten Krieg war alles, was nach China klang, schwer zu vermarkten. Ein Exportunternehmen suchte deshalb einen neuen Namen. Zuerst war von Melonette die Rede, doch Melonen hatten bei den Zöllnern hohe Abgaben. Im Jahr neunzehnhundertneunundfünfzig entschied man sich schließlich für Kiwifrucht. Der braune, pelzige Vogel und die braune, pelzige Frucht passten einfach gut zusammen. Der Name setzte sich weltweit durch. In China selbst ist die Frucht dagegen unter ganz anderen Namen bekannt."
+  },
+  {
+   "id": "p9",
+   "label": "9",
+   "name": "Das Croissant",
+   "q": [
+    "croissant bakery",
+    "vienna coffee house"
+   ],
+   "text": "Platz neun. Das Croissant. Kaum etwas wirkt französischer als ein Croissant zum Morgenkaffee in Paris. Doch seine Wurzeln liegen in Österreich. Dort gab es schon lange ein Gebäck in Halbmondform, das Kipferl. Eine bekannte Geschichte erzählt, Wiener Bäcker hätten es nach der Belagerung Wiens durch die Osmanen im Jahr sechzehnhundertdreiundachtzig erfunden, als Anspielung auf den Halbmond der osmanischen Flagge. Das ist allerdings eine Legende, denn Kipferl sind schon aus deutlich früherer Zeit belegt. Sicher ist dagegen, wie das Gebäck nach Frankreich kam. Um achtzehnhundertachtunddreißig eröffnete der österreichische Offizier und Unternehmer August Zang in Paris eine Wiener Bäckerei. Seine Brötchen und Kipferl wurden schnell beliebt, und viele französische Bäcker begannen, sie nachzuahmen. Daraus entwickelte sich mit der Zeit das Croissant, wie wir es kennen. Der typische Blätterteig mit vielen dünnen Butterschichten kam aber erst später dazu. Französische Rezepte für das Croissant aus Blätterteig tauchen erst im frühen zwanzigsten Jahrhundert auf. In Frankreich zählt das Croissant bis heute zur Viennoiserie, also zum Wiener Gebäck. Der Name erinnert damit noch immer an seine Herkunft aus der österreichischen Hauptstadt."
+  },
+  {
+   "id": "p8",
+   "label": "8",
+   "name": "Die Glückskekse",
+   "q": [
+    "fortune cookie",
+    "Japanese Tea Garden San Francisco"
+   ],
+   "text": "Platz acht. Die Glückskekse. Nach dem Essen im chinesischen Restaurant bekommst du oft einen knusprigen Keks mit einem kleinen Zettel darin. Viele halten das für einen alten chinesischen Brauch. Doch in China selbst sind Glückskekse kaum bekannt. Die Spur führt stattdessen nach Japan. In der Gegend um Kyoto backt man seit langer Zeit ein ähnliches Gebäck, in das ein kleiner Zettel mit einem Spruch gesteckt wird. Diese Kekse sind etwas größer, dunkler und werden mit Sesam und Miso gebacken statt mit Vanille. Japanische Einwanderer brachten die Idee nach Kalifornien. Als einer der Ersten soll Makoto Hagiwara sie im Japanischen Teegarten im Golden Gate Park von San Francisco angeboten haben, um neunzehnhundert. Auch Bäckereien in Los Angeles beanspruchen die Erfindung für sich. Später übernahmen vor allem chinesische Restaurants in den Vereinigten Staaten die Kekse, und so entstand die Verbindung zu China. Als viele japanischstämmige Amerikaner im Zweiten Weltkrieg in Lager gebracht wurden, übernahmen chinesischstämmige Bäcker die Herstellung endgültig. Heute werden in den Vereinigten Staaten jedes Jahr riesige Mengen davon gebacken. Ein typisch chinesisches Dessert ist also eigentlich eine japanisch amerikanische Erfindung."
+  },
+  {
+   "id": "p7",
+   "label": "7",
+   "name": "Der Döner im Brot",
+   "q": [
+    "doner kebab",
+    "Berlin street food"
+   ],
+   "text": "Platz sieben. Der Döner im Brot. Gegrilltes Fleisch vom senkrechten Drehspieß gibt es in der Türkei schon lange. Im osmanischen Reich wurde es vor allem auf dem Teller serviert, mit Reis oder Fladenbrot daneben. Doch der Döner, wie ihn Millionen Menschen in Deutschland kennen, mit Fleisch, Salat und Soße in einem aufgeschnittenen Fladenbrot, ist eine Berliner Erfindung. Als Erfinder gilt häufig Kadir Nurman, ein Einwanderer aus der Türkei. Er erzählte, er habe neunzehnhundertzweiundsiebzig an einem Imbissstand am Bahnhof Zoo in Berlin damit begonnen, Fleisch und Salat ins Brot zu packen. Die Berliner wollten etwas, das sie schnell im Gehen essen konnten, und genau das bot der Döner im Brot. Andere Einwanderer erheben ebenfalls Anspruch auf die Idee, deshalb ist nicht ganz sicher, wer wirklich der Erste war. Sicher ist aber, dass der Döner in dieser Form in Deutschland entstanden ist und von hier aus seinen Siegeszug angetreten hat. Heute gibt es in Deutschland viele tausend Dönerläden, und die Branche setzt jedes Jahr Milliarden um. Kadir Nurman starb im Jahr zweitausenddreizehn in Berlin. Von seiner Idee wurde er nie reich, denn er ließ sie nicht schützen."
+  },
+  {
+   "id": "p6",
+   "label": "6",
+   "name": "Der Ketchup",
+   "q": [
+    "fish sauce",
+    "tomato ketchup bottle"
+   ],
+   "text": "Platz sechs. Der Ketchup. Heute denkt jeder bei Ketchup an eine süße rote Tomatensoße aus Amerika. Doch der Name und die ursprüngliche Idee stammen aus Südostasien. In Südchina und in der Region um das heutige Vietnam und Malaysia gab es eine Soße aus fermentiertem Fisch. In einer südchinesischen Sprache klang ihr Name ungefähr wie Ketsiap. Britische Seefahrer und Händler lernten diese würzige Soße im siebzehnten Jahrhundert kennen und brachten die Idee mit nach Europa. Zu Hause versuchten sie, sie nachzukochen. Weil sie die Zutaten aus Asien nicht hatten, nahmen sie andere Dinge. In alten englischen Kochbüchern findest du deshalb Ketchup aus Pilzen, aus Walnüssen oder sogar aus Austern. Tomaten kamen erst Anfang des neunzehnten Jahrhunderts dazu, vor allem in Amerika. Die frühen Tomatenketchups waren aber oft dünn und hielten nicht lange. Achtzehnhundertsechsundsiebzig brachte die Firma Heinz ihren Tomatenketchup auf den Markt. Er enthielt viel Zucker und Essig, war dadurch lange haltbar und schmeckte süß. Dieses Rezept setzte sich durch. Aus einer asiatischen Fischsoße wurde so über Umwege die bekannteste Tomatensoße der Welt."
+  },
+  {
+   "id": "p5",
+   "label": "5",
+   "name": "Die Tomate in Italien",
+   "q": [
+    "tomatoes on vine",
+    "Italian pasta tomato sauce"
+   ],
+   "text": "Platz fünf. Die Tomate in Italien. Pizza, Spaghetti mit Tomatensoße und Caprese, ohne Tomaten ist die italienische Küche kaum vorstellbar. Doch die Tomate ist gar keine europäische Pflanze. Sie stammt aus Südamerika und wurde in Mittelamerika von den Azteken und anderen Völkern angebaut. Spanische Eroberer brachten sie im sechzehnten Jahrhundert nach Europa. In der Mitte des sechzehnten Jahrhunderts beschrieb der italienische Arzt und Botaniker Pietro Andrea Mattioli die Tomate und nannte sie goldene Äpfel. Daher kommt das italienische Wort pomodoro. Doch gegessen wurde sie lange kaum. Die Tomate gehört zur Familie der Nachtschattengewächse, zu der auch giftige Pflanzen wie die Tollkirsche zählen. Viele Europäer hielten sie deshalb für verdächtig und zogen sie nur als hübsche Zierpflanze im Garten. Erst gegen Ende des siebzehnten Jahrhunderts erschien in einem Kochbuch aus Neapel ein Rezept für eine Tomatensoße. Pasta mit Tomaten wurde noch später populär, im achtzehnten und neunzehnten Jahrhundert. Die berühmte Pizza mit Tomate und Käse ist also vergleichsweise jung. Die Zutat, die wir heute für den Kern der italienischen Küche halten, wurde dort also jahrhundertelang kaum gegessen."
+  },
+  {
+   "id": "p4",
+   "label": "4",
+   "name": "Die orange Karotte",
+   "q": [
+    "purple carrots",
+    "colorful carrots"
+   ],
+   "text": "Platz vier. Die orange Karotte. Eine Karotte ist orange, das weiß jedes Kind. Doch das war nicht immer so. Die ersten angebauten Karotten stammen vermutlich aus der Gegend des heutigen Afghanistan und Iran. Sie waren nicht orange, sondern meist violett oder gelb. Außerdem waren sie oft dünn, verzweigt und schmeckten bitterer als heute. Über den Nahen Osten und Nordafrika gelangten diese Karotten nach Europa. Orange Karotten tauchen erst später auf. Besonders Bauern in den Niederlanden haben im siebzehnten Jahrhundert orange Sorten gezüchtet, die süßer und gleichmäßiger waren. Viele unserer heutigen Karotten gehen auf diese niederländischen Züchtungen zurück. Eine beliebte Geschichte behauptet, die Holländer hätten die Karotten zu Ehren ihres Königshauses Oranien orange gemacht. Dafür gibt es aber keine echten Belege. Die Farbe setzte sich wohl eher durch, weil die Sorten gut wuchsen und gut schmeckten. Die orange Farbe stammt übrigens vom Stoff Betacarotin, den der Körper zu Vitamin A umwandeln kann. Heute kannst du violette, gelbe und sogar weiße Karotten wieder im Supermarkt finden. Sie sind also keine neue Modeerscheinung, sondern eigentlich die ursprünglichen Farben dieses Gemüses."
+  },
+  {
+   "id": "p3",
+   "label": "3",
+   "name": "Die Pizza Hawaii",
+   "q": [
+    "Hawaiian pizza",
+    "pineapple slices"
+   ],
+   "text": "Platz drei. Die Pizza Hawaii. Kaum ein Essen spaltet die Welt so sehr wie Pizza mit Ananas. Die einen lieben sie, die anderen finden sie schrecklich. Doch mit Hawaii hat sie fast nichts zu tun, und mit Italien schon gar nicht. Erfunden wurde sie in Kanada. Im Jahr neunzehnhundertzweiundsechzig betrieb der griechische Einwanderer Sam Panopoulos mit seinen Brüdern ein Restaurant in der Stadt Chatham in der Provinz Ontario. Pizza war damals in Kanada noch etwas recht Neues. Panopoulos experimentierte gern mit Belägen. Eines Tages kam er auf die Idee, Ananas aus der Dose auf eine Pizza mit Schinken zu legen. Die Mischung aus süß und salzig war damals ungewöhnlich, kam aber bei vielen Gästen gut an. Den Namen Hawaii wählte er angeblich einfach nach der Marke der Ananasdose. Die Idee verbreitete sich schnell in ganz Nordamerika und später um die Welt. In Deutschland gab es schon früher den Toast Hawaii, ebenfalls mit Schinken, Ananas und Käse. Panopoulos starb im Jahr zweitausendsiebzehn. Bis zuletzt verteidigte er seine Erfindung. Selbst ein isländischer Präsident sorgte mit einem Scherz über ein Ananasverbot einmal für Schlagzeilen."
+  },
+  {
+   "id": "p2",
+   "label": "2",
+   "name": "Die Chili",
+   "q": [
+    "chili peppers",
+    "Thai curry"
+   ],
+   "text": "Platz zwei. Die Chili. Scharfe Currys aus Indien, feurige Gerichte aus Thailand und Sichuan, Paprika aus Ungarn. Viele Küchen der Welt sind ohne Chili kaum vorstellbar. Doch bis vor gut fünfhundert Jahren kannte man Chili in Asien und Europa überhaupt nicht. Die Pflanze stammt aus Amerika. Dort wurde sie schon vor Tausenden von Jahren angebaut, etwa im heutigen Mexiko. Christoph Kolumbus brachte sie nach seiner Reise im Jahr vierzehnhundertzweiundneunzig mit nach Spanien. Er suchte eigentlich einen Seeweg zu den Gewürzen Indiens, vor allem zum teuren Pfeffer. Weil die Schoten auch scharf waren, nannte man sie ebenfalls Pfeffer, und dieser Name hält sich in vielen Sprachen bis heute. Portugiesische Händler verbreiteten die Chili dann rasend schnell über ihre Handelswege nach Afrika, Indien und Südostasien. Die Pflanze wuchs dort hervorragend und war viel billiger als echter Pfeffer. Innerhalb weniger Generationen wurde sie fester Bestandteil der Küchen dieser Länder. Auch der ungarische Paprika geht auf diese Pflanzen aus Amerika zurück. Wenn du also das nächste Mal ein scharfes Curry isst, denk daran, dass seine Schärfe ursprünglich vom anderen Ende der Welt stammt."
+  },
+  {
+   "id": "p1",
+   "label": "1",
+   "name": "Die Schokolade",
+   "q": [
+    "cacao pods",
+    "chocolate bar"
+   ],
+   "text": "Und Platz eins. Die Schokolade. Heute denkst du bei Schokolade an eine süße Tafel. Doch die meiste Zeit ihrer Geschichte war Schokolade ein bitteres Getränk. Der Kakaobaum stammt aus dem tropischen Amerika. Spuren an alten Gefäßen zeigen, dass Menschen in Mittelamerika schon vor über dreitausend Jahren Kakao nutzten. Die Maya und später die Azteken bereiteten daraus ein Getränk zu, oft mit Wasser, Mais und Chili. Es war schaumig, würzig und gar nicht süß. Kakaobohnen waren so wertvoll, dass die Azteken sie sogar als Zahlungsmittel benutzten. Im sechzehnten Jahrhundert brachten die Spanier den Kakao nach Europa. Dort mischte man ihn mit Zucker und Gewürzen, und die Trinkschokolade wurde an den Fürstenhöfen zum Luxus. Feste Schokolade zum Essen gibt es erst seit dem neunzehnten Jahrhundert. Achtzehnhundertsiebenundvierzig stellte die englische Firma Fry eine der ersten Tafeln her. Milchschokolade entwickelte der Schweizer Daniel Peter in den achtzehnhundertsiebziger Jahren, mit der Kondensmilch seines Nachbarn Henri Nestlé. Später erfand Rodolphe Lindt ein Verfahren, das die Schokolade zart schmelzend machte. Die süße Tafel in deinem Schrank ist also eine junge Erfindung. Ihre Wurzeln reichen aber Tausende Jahre zurück."
+  },
+  {
+   "id": "outro",
+   "label": "",
+   "q": [
+    "family dinner table",
+    "food market"
+   ],
+   "text": "Das waren zehn Lebensmittel mit einer überraschenden Herkunft. Welches hat dich am meisten erstaunt? Schreib es in die Kommentare. Und wenn du jeden Tag neue kuriose Fakten willst, abonniere Top zehn Kurios. Bis zum nächsten Mal."
+  }
+ ]
+}
