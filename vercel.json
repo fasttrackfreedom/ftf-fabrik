@@ -8,6 +8,17 @@
       "has": [
         {
           "type": "host",
+          "value": "fasttrackfreedom.vercel.app"
+        }
+      ],
+      "destination": "/en/landing-page/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "theaifreeway.vercel.app"
         }
       ],
