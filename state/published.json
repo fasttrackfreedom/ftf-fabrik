@@ -2213,5 +2213,65 @@
   "tries": 0,
   "media_id": "18156990703553954",
   "published_at": "2026-12-23T07:33:42.779907+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/claudeweg/car1/s01.jpg": {
+  "tries": 1,
+  "media_id": "18028813499714057",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/claudeweg/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18032827136700266",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/wissenin60sek/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18114913958632611",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/wissenin60sek/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18375285265301382",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/mindsetfabrik/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "17950849068376486",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/mindsetfabrik/reel1.mp4": {
+  "tries": 0,
+  "media_id": "17904907842390667",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/dasgeldkraftwerk/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18141272981508922",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/dasgeldkraftwerk/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18062253011813247",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/geldwissenkompakt/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18025013519955546",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/geldwissenkompakt/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18658404646043349",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/psychofakten/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18182501656490785",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-23/psychofakten/reel1.mp4": {
+  "tries": 0,
+  "media_id": "17948533845400372",
+  "published_at": "2026-12-23T08:03:36.802400+00:00"
  }
 }
