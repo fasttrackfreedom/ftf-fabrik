@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:34:48.297364+00:00",
+ "generated": "2026-12-23T21:24:46.826911+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -10,6 +10,23 @@
    },
    "media": [
     {
+     "id": "18668083789053384",
+     "caption": "Du erklärst dein Angebot in jeder DM neu?\n\nGib drei Infos ein, in 24 Stunden steht deine Landingpage. Mit KI gebaut, fer",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhTLzzUqTM5/",
+     "timestamp": "2026-12-23T17:39:59+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
      "id": "18608230003069466",
      "caption": "Investiere zuerst in dich selbst. Das wirft die höchste Rendite ab.\n\nSpeicher dir das für die Tage, an denen es schwer w",
      "comments_count": 0,
@@ -19,10 +36,10 @@
      "permalink": "https://www.instagram.com/reel/DhSv4DAAPHr/",
      "timestamp": "2026-12-23T13:35:48+0000",
      "insights": {
-      "reach": 95,
+      "reach": 104,
       "saved": 0,
       "shares": 0,
-      "views": 102,
+      "views": 110,
       "total_interactions": 0
      }
     },
@@ -671,23 +688,6 @@
       "views": 16,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18134246464847066",
-     "caption": "5 Aufgaben einer Themenseite, die du heute schon automatisieren kannst.\n\nUnd was ein Mensch trotzdem entscheidet:\n\nSpeic",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DhDS5-AkfEN/",
-     "timestamp": "2026-12-17T13:33:41+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
     }
    ]
   },
@@ -695,10 +695,61 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 70,
+    "media_count": 71,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18512270590102141",
+     "caption": "Still explaining your offer in every DM?\n\nAnswer three questions and get your landing page within 24 hours. Built with A",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhTVrlmMd6a/",
+     "timestamp": "2026-12-23T19:06:15+0000",
+     "insights": {
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "views": 2,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18225904351347776",
+     "caption": "I'm not a writer. I'm not a designer.\n\nAll the details are behind the link in my bio.\n\nFollow @the.ai.freeway and let AI",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhTO4PZBYM2/",
+     "timestamp": "2026-12-23T18:06:49+0000",
+     "insights": {
+      "reach": 19,
+      "saved": 0,
+      "shares": 0,
+      "views": 22,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18363742369172851",
+     "caption": "Your first digital product doesn't have to be a course. A short guide is enough. Here's how AI helps you make it.\n\nIn 7 ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhTO3BgDAIk/",
+     "timestamp": "2026-12-23T18:06:11+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17979360363188143",
      "caption": "Invest in yourself first. It pays the highest return.\n\nSave this for the days when it gets hard.\n\nFollow @the.ai.freeway",
@@ -709,10 +760,10 @@
      "permalink": "https://www.instagram.com/reel/DhSzkCcvKJz/",
      "timestamp": "2026-12-23T14:08:03+0000",
      "insights": {
-      "reach": 107,
+      "reach": 109,
       "saved": 0,
       "shares": 0,
-      "views": 126,
+      "views": 127,
       "total_interactions": 5
      }
     },
@@ -1327,57 +1378,6 @@
       "views": 58,
       "total_interactions": 2
      }
-    },
-    {
-     "id": "17981754624175095",
-     "caption": "One topic becomes 30 posts. How to plan a month of content with AI.\n\nThe process in 6 steps:\n\nSave this post so you can ",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DhDyAf8Hi2A/",
-     "timestamp": "2026-12-17T18:05:38+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18135283925491418",
-     "caption": "You're selling your hours. Every single day.\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway an",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DhDWbl8K40l/",
-     "timestamp": "2026-12-17T14:04:55+0000",
-     "insights": {
-      "reach": 7,
-      "saved": 0,
-      "shares": 0,
-      "views": 9,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18005072928042880",
-     "caption": "Selling your hours? Here's how your knowledge becomes a product that runs without you.\n\nThe 7 steps:\n\nSave this post so ",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DhDWXkpDIEb/",
-     "timestamp": "2026-12-17T14:03:56+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
     }
    ]
   },
@@ -1399,10 +1399,10 @@
      "permalink": "https://www.instagram.com/reel/DhSKTNMhvF4/",
      "timestamp": "2026-12-23T08:07:28+0000",
      "insights": {
-      "reach": 39,
+      "reach": 40,
       "saved": 0,
       "shares": 0,
-      "views": 39,
+      "views": 40,
       "total_interactions": 0
      }
     },
@@ -1511,10 +1511,10 @@
      "permalink": "https://www.instagram.com/reel/DhSKdKyhBCn/",
      "timestamp": "2026-12-23T08:08:53+0000",
      "insights": {
-      "reach": 40,
+      "reach": 43,
       "saved": 0,
       "shares": 0,
-      "views": 43,
+      "views": 47,
       "total_interactions": 0
      }
     },
