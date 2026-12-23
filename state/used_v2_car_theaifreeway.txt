@@ -58,3 +58,6 @@ A page that posts on its own needs a content bank first. Here's how to build you
 The year is almost over. These questions give you an honest review in 20 minutes and a plan that actually holds.
 Visitors don't buy when one question is left open. Here's how AI checks your sales page in 10 minutes.
 It's Christmas Eve. This page still posts. Because everything is planned two days ahead.
+The days between the holidays are quiet. Use one hour and let AI sort your admin.
+Most people build the product first and look for buyers later. Test it before. With 7 prompts.
+A lot of a theme page runs on its own. But not everything should.

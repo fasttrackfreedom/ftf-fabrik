@@ -20,3 +20,6 @@ Forget more hours. || I built a product with Claude / that I sell for $27. || Bu
 I can't code. / I don't have an agency. || Still, I built a digital product / with Claude. / It costs $27. || You can do it too.|desk lamp
 You sell your hours. / Every week, from scratch. || With Claude I built something once / that I sell for $27. || It works for you too.|city night
 No office. / No team. || Just Claude and one idea / that became a $27 product. || Start with one.|window rain
+I'm not a programmer. / I'm not a marketer. || Still, I built a digital product / with Claude. / It costs $27. || You can do it too.|desk night
+No office. / No team. / No agency. || With Claude I wrote a blueprint / that I sell for $27. || Start with one idea.|coffee laptop
+You trade hours for money. / Every week, from scratch. || With Claude I built a product once. / It costs $27. || It works for you too.|wall clock

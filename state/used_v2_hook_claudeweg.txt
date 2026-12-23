@@ -20,3 +20,6 @@ Vergiss mehr Stunden. || Ich habe mit Claude ein Produkt gebaut, / das ich für 
 Ich kann nicht programmieren. / Ich habe keine Agentur. || Trotzdem habe ich mit Claude / ein digitales Produkt gebaut. / Es kostet 27 €. || Das kannst du auch.|desk lamp
 Du verkaufst deine Stunden. / Jede Woche aufs Neue. || Ich habe mit Claude einmal etwas gebaut, / das ich für 27 € verkaufe. || Das geht auch für dich.|city night
 Kein Büro. / Kein Team. || Nur Claude und eine Idee, / aus der ein Produkt für 27 € wurde. || Fang mit einer an.|window rain
+Ich bin kein Programmierer. / Ich bin kein Marketer. || Trotzdem habe ich mit Claude / ein digitales Produkt gebaut. / Es kostet 27 €. || Das kannst du auch.|desk night
+Kein Büro. / Kein Team. / Keine Agentur. || Mit Claude habe ich / einen Bauplan geschrieben, / den ich für 27 € verkaufe. || Fang mit einer Idee an.|coffee laptop
+Du tauschst Stunden gegen Geld. / Jede Woche neu. || Ich habe mit Claude / einmal ein Produkt gebaut. / Es kostet 27 €. || Das geht auch bei dir.|wall clock
