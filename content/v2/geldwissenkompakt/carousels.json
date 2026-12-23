@@ -180,5 +180,206 @@
     "Du schaust auf die Zahlen und entscheidest. Den Rest erledigt das System."
    ]
   ]
+ },
+ {
+  "title": "*Sollzins* oder *Effektivzins*? Der Unterschied einfach erklärt.",
+  "sub": "Wichtig bei *jedem Kredit*:",
+  "img": "contract signing",
+  "slides": [
+   [
+    "1. Sollzins",
+    "Der Zinssatz, den du auf den geliehenen Betrag zahlst. Ohne weitere Kosten."
+   ],
+   [
+    "2. Effektiver Jahreszins",
+    "Enthält neben dem Zins auch weitere Kosten des Kredits, die in die Berechnung einfließen müssen."
+   ],
+   [
+    "3. Warum wichtig?",
+    "Er macht Angebote besser vergleichbar. In Deutschland muss er bei Krediten angegeben werden."
+   ],
+   [
+    "4. Vorsicht bei Werbung",
+    "Ein niedriger Sollzins sagt allein wenig. Vergleiche den effektiven Jahreszins."
+   ],
+   [
+    "5. Was fehlt oft?",
+    "Manche Zusatzprodukte wie Versicherungen sind nicht immer enthalten. Lies das Angebot genau."
+   ]
+  ]
+ },
+ {
+  "title": "Der *Dispo*: *5 Fakten* zum Überziehungskredit.",
+  "sub": "Was viele *nicht wissen*:",
+  "img": "bank card",
+  "slides": [
+   [
+    "1. Was ist das?",
+    "Ein Kreditrahmen auf dem Girokonto. Du kannst ins Minus gehen, bis zu einer festgelegten Grenze."
+   ],
+   [
+    "2. Teuer",
+    "Die Zinsen für den Dispo sind meist deutlich höher als bei einem normalen Ratenkredit."
+   ],
+   [
+    "3. Geduldete Überziehung",
+    "Gehst du über den Rahmen hinaus, wird es oft noch teurer."
+   ],
+   [
+    "4. Für kurze Zeit gedacht",
+    "Der Dispo ist für kurzfristige Engpässe gedacht, nicht als Dauerlösung."
+   ],
+   [
+    "5. Kein Recht darauf",
+    "Die Bank kann den Rahmen anpassen oder kündigen."
+   ]
+  ]
+ },
+ {
+  "title": "Was ist *Diversifikation*? *In 6 Folien* erklärt.",
+  "sub": "Ein Grundbegriff der *Geldanlage*:",
+  "img": "basket eggs",
+  "slides": [
+   [
+    "1. Die Idee",
+    "Nicht alle Eier in einen Korb legen. Geld wird auf verschiedene Anlagen verteilt."
+   ],
+   [
+    "2. Warum?",
+    "Fällt eine einzelne Anlage stark, trifft es nur einen Teil des Geldes."
+   ],
+   [
+    "3. Wie streut man?",
+    "Zum Beispiel über verschiedene Unternehmen, Branchen, Länder oder Anlageklassen."
+   ],
+   [
+    "4. Was sie nicht kann",
+    "Streuung senkt das Risiko einzelner Anlagen. Wenn der ganze Markt fällt, schützt sie nur begrenzt."
+   ],
+   [
+    "5. Kein Garant",
+    "Auch eine breit gestreute Anlage kann an Wert verlieren."
+   ],
+   [
+    "Hinweis",
+    "Das ist eine Erklärung, keine Anlageempfehlung."
+   ]
+  ]
+ },
+ {
+  "title": "*Kalte Progression* einfach erklärt.",
+  "sub": "Warum eine Erhöhung *weniger bringt*, als sie scheint:",
+  "img": "payslip office",
+  "slides": [
+   [
+    "1. Der Steuertarif",
+    "In Deutschland steigt der Steuersatz mit dem Einkommen. Das nennt man progressiv."
+   ],
+   [
+    "2. Die Lohnerhöhung",
+    "Gleicht eine Erhöhung nur die Inflation aus, kannst du dir davon nicht mehr kaufen als vorher."
+   ],
+   [
+    "3. Der Effekt",
+    "Trotzdem rutschst du in einen höheren Steuersatz. Real bleibt dir dann weniger."
+   ],
+   [
+    "4. Kalt",
+    "Kalt heißt es, weil der Effekt ohne Gesetzesänderung entsteht."
+   ],
+   [
+    "5. Gegenmaßnahme",
+    "Der Gesetzgeber verschiebt die Tarifgrenzen regelmäßig, um den Effekt abzumildern."
+   ]
+  ]
+ },
+ {
+  "title": "Das *magische Dreieck* der Geldanlage.",
+  "sub": "*3 Ziele*, die sich gegenseitig bremsen:",
+  "img": "triangle geometry",
+  "slides": [
+   [
+    "1. Rendite",
+    "Wie viel Ertrag bringt eine Anlage?"
+   ],
+   [
+    "2. Sicherheit",
+    "Wie groß ist das Risiko, Geld zu verlieren?"
+   ],
+   [
+    "3. Liquidität",
+    "Wie schnell kommst du an dein Geld?"
+   ],
+   [
+    "4. Der Haken",
+    "Keine Anlage erfüllt alle drei Ziele gleichzeitig optimal. Mehr von einem bedeutet meist weniger von einem anderen."
+   ],
+   [
+    "5. Die Frage",
+    "Was ist dir wichtig? Die Antwort hängt von Ziel, Zeitraum und Lage ab."
+   ],
+   [
+    "Hinweis",
+    "Das ist eine Erklärung, keine Anlageempfehlung."
+   ]
+  ]
+ },
+ {
+  "title": "*Brutto, Netto, Steuerklasse*: *5 Begriffe* auf deiner Lohnabrechnung.",
+  "sub": "Kurz *erklärt*:",
+  "img": "documents desk",
+  "slides": [
+   [
+    "1. Brutto",
+    "Dein Gehalt vor allen Abzügen."
+   ],
+   [
+    "2. Lohnsteuer",
+    "Wird direkt vom Arbeitgeber einbehalten und ans Finanzamt abgeführt."
+   ],
+   [
+    "3. Sozialabgaben",
+    "Beiträge zu Renten, Kranken, Pflege und Arbeitslosenversicherung."
+   ],
+   [
+    "4. Steuerklasse",
+    "Bestimmt, wie viel Lohnsteuer monatlich abgezogen wird. Die endgültige Steuer ergibt sich erst mit der Jahressteuer."
+   ],
+   [
+    "5. Netto",
+    "Das, was auf deinem Konto ankommt."
+   ]
+  ]
+ },
+ {
+  "title": "Wie diese Seite *ohne Handy* jeden Tag postet. Der *Ablauf* dahinter.",
+  "sub": "In *6 Schritten*:",
+  "img": "server room lights",
+  "slides": [
+   [
+    "1. Themen planen",
+    "Ein KI Agent liest jeden Abend die Zahlen und plant die Beiträge für übermorgen."
+   ],
+   [
+    "2. Vorrat",
+    "Fertige Inhalte liegen in einer Bank bereit. Wird sie knapp, wird nachgefüllt."
+   ],
+   [
+    "3. Produzieren",
+    "Ein Programm baut am Vortag Folien, Bilder und Videos."
+   ],
+   [
+    "4. Veröffentlichen",
+    "Zu festen Uhrzeiten geht ein Auftrag los und postet, was fällig ist."
+   ],
+   [
+    "5. Kontrolle",
+    "Jeder Beitrag wird als online oder fehlerhaft vermerkt und am Abend geprüft."
+   ],
+   [
+    "6. Der Mensch",
+    "Richtung, Fakten und echte Fragen bleiben bei einem Menschen. Wer wissen will, wie das System aufgebaut ist: Link in der Bio."
+   ]
+  ]
  }
 ]

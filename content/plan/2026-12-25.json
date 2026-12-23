@@ -1,0 +1,248 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Zwischen den Jahren ist es ruhig. Nutze *eine Stunde* und lass die KI deinen *Papierkram* sortieren.",
+    "sub": "Die *7 Aufgaben* mit Prompt:",
+    "img": "desk paperwork",
+    "slides": [
+     [
+      "1. Postfach entrümpeln",
+      "\"Hier sind die Absender meiner letzten 50 Mails. Welche davon sind Newsletter, die ich abbestellen kann?\""
+     ],
+     [
+      "2. Abos finden",
+      "Kopiere die Abbuchungen eines Monats hinein: \"Liste alle wiederkehrenden Zahlungen auf und sortiere sie nach Betrag.\""
+     ],
+     [
+      "3. Ordner planen",
+      "\"Schlag mir eine einfache Ordnerstruktur für meine Dokumente vor. Höchstens 6 Hauptordner.\""
+     ],
+     [
+      "4. Vorlagen bauen",
+      "\"Schreib mir eine kurze Vorlage für Antworten, die ich ständig gleich tippe.\" Einmal bauen, ab Januar nur noch einfügen."
+     ],
+     [
+      "5. Fristen sammeln",
+      "\"Ich nenne dir meine Verträge. Erstelle eine Liste mit Kündigungsfristen, die ich prüfen sollte.\" Die Daten selbst im Vertrag nachsehen."
+     ],
+     [
+      "6. Wochenplan",
+      "\"Mach aus diesen Aufgaben einen Plan für die erste Januarwoche. Maximal 3 Aufgaben pro Tag.\""
+     ],
+     [
+      "7. Checkliste fürs Jahr",
+      "\"Welche Dinge erledige ich einmal im Jahr? Erstelle eine Liste mit passendem Monat.\""
+     ],
+     [
+      "Wichtig",
+      "Keine Passwörter, Kontonummern oder Ausweisdaten in einen Chat kopieren. Für die Sortierung reichen Namen und Beträge."
+     ]
+    ]
+   },
+   {
+    "title": "Die meisten bauen zuerst das Produkt und suchen dann Käufer. Prüfe es *vorher*. Mit *7 Prompts*.",
+    "sub": "So testest du eine *Produktidee* mit KI:",
+    "img": "lightbulb notebook",
+    "slides": [
+     [
+      "1. Das Problem",
+      "\"Beschreibe das Problem, das meine Idee löst, in einem Satz aus Sicht der Person, die es hat.\""
+     ],
+     [
+      "2. Die Zielgruppe",
+      "\"Wer genau hat dieses Problem am stärksten? Nenne 3 konkrete Gruppen.\""
+     ],
+     [
+      "3. Bisherige Lösungen",
+      "\"Wie lösen diese Menschen das Problem heute? Was nervt sie daran?\""
+     ],
+     [
+      "4. Einwände",
+      "\"Welche 5 Gründe hätte jemand, mein Produkt nicht zu kaufen?\""
+     ],
+     [
+      "5. Die kleinste Version",
+      "\"Was ist die kleinste Version, die das Problem schon löst? Etwas, das ich an einem Wochenende bauen kann.\""
+     ],
+     [
+      "6. Echte Fragen sammeln",
+      "\"Schreib mir 5 Fragen, die ich echten Menschen aus der Zielgruppe stellen kann, ohne mein Produkt zu erwähnen.\""
+     ],
+     [
+      "7. Entscheidung",
+      "\"Fasse zusammen: Was spricht für die Idee, was dagegen, und was muss ich noch herausfinden?\""
+     ],
+     [
+      "Merke",
+      "Die KI hilft beim Denken. Ob jemand kauft, zeigen nur echte Gespräche."
+     ]
+    ]
+   },
+   {
+    "title": "Viel an einer Themenseite läuft automatisch. Aber *nicht alles* sollte es.",
+    "sub": "Die *6 Dinge*, die bei uns ein Mensch macht:",
+    "img": "hands keyboard",
+    "slides": [
+     [
+      "1. Die Richtung",
+      "Welche Themen, welcher Ton, welches Angebot. Das legt ein Mensch fest. Die KI arbeitet innerhalb dieser Regeln."
+     ],
+     [
+      "2. Fakten prüfen",
+      "Zahlen und Aussagen müssen stimmen. Was nicht sicher ist, wird nicht gepostet."
+     ],
+     [
+      "3. Echte Fragen",
+      "Ein Stichwort wie AUTOPILOT beantwortet das System. Echte Fragen von Menschen beantwortet ein Mensch."
+     ],
+     [
+      "4. Konten und Zugänge",
+      "Verknüpfungen, Rechte und Sicherheit richtet ein Mensch ein. Zugangsdaten liegen nie im Inhalt."
+     ],
+     [
+      "5. Plattformregeln",
+      "Kein Spam, keine Massennachrichten, keine fremden Inhalte. Das gilt auch, wenn es technisch ginge."
+     ],
+     [
+      "6. Auswerten",
+      "Ein Agent liest jeden Abend die Zahlen. Ob ein Kurs geändert wird, bleibt eine bewusste Entscheidung."
+     ],
+     [
+      "Das Prinzip",
+      "Automatisiere das, was sich wiederholt. Behalte das, was Urteil braucht."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Ich bin kein Programmierer. / Ich bin kein Marketer. || Trotzdem habe ich mit Claude / ein digitales Produkt gebaut. / Es kostet 27 €. || Das kannst du auch.|desk night",
+   "Kein Büro. / Kein Team. / Keine Agentur. || Mit Claude habe ich / einen Bauplan geschrieben, / den ich für 27 € verkaufe. || Fang mit einer Idee an.|coffee laptop",
+   "Du tauschst Stunden gegen Geld. / Jede Woche neu. || Ich habe mit Claude / einmal ein Produkt gebaut. / Es kostet 27 €. || Das geht auch bei dir.|wall clock"
+  ],
+  "tip": "Gib der KI immer ein Beispiel mit. Ein gutes Beispiel erklärt mehr als drei Absätze Beschreibung."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "The days between the holidays are quiet. Use *one hour* and let AI sort your *admin*.",
+    "sub": "The *7 tasks* with prompts:",
+    "img": "desk paperwork",
+    "slides": [
+     [
+      "1. Clean your inbox",
+      "\"Here are the senders of my last 50 emails. Which ones are newsletters I can unsubscribe from?\""
+     ],
+     [
+      "2. Find subscriptions",
+      "Paste one month of card payments: \"List every recurring payment and sort them by amount.\""
+     ],
+     [
+      "3. Plan your folders",
+      "\"Suggest a simple folder structure for my documents. 6 main folders at most.\""
+     ],
+     [
+      "4. Build templates",
+      "\"Write a short template for replies I keep typing the same way.\" Build it once, paste it all year."
+     ],
+     [
+      "5. Collect deadlines",
+      "\"I'll name my contracts. Make a list of cancellation deadlines I should check.\" Check the dates in the contract yourself."
+     ],
+     [
+      "6. Weekly plan",
+      "\"Turn these tasks into a plan for the first week of January. 3 tasks per day at most.\""
+     ],
+     [
+      "7. Yearly checklist",
+      "\"What do I only do once a year? Make a list with the right month for each.\""
+     ],
+     [
+      "Important",
+      "Never paste passwords, account numbers or ID details into a chat. Names and amounts are enough for sorting."
+     ]
+    ]
+   },
+   {
+    "title": "Most people build the product first and look for buyers later. Test it *before*. With *7 prompts*.",
+    "sub": "How to test a *product idea* with AI:",
+    "img": "lightbulb notebook",
+    "slides": [
+     [
+      "1. The problem",
+      "\"Describe the problem my idea solves in one sentence, from the view of the person who has it.\""
+     ],
+     [
+      "2. The audience",
+      "\"Who has this problem the most? Name 3 specific groups.\""
+     ],
+     [
+      "3. Current solutions",
+      "\"How do these people solve the problem today? What annoys them about it?\""
+     ],
+     [
+      "4. Objections",
+      "\"What are 5 reasons someone would not buy my product?\""
+     ],
+     [
+      "5. The smallest version",
+      "\"What is the smallest version that already solves the problem? Something I can build in a weekend.\""
+     ],
+     [
+      "6. Real questions",
+      "\"Write 5 questions I can ask real people in this audience without mentioning my product.\""
+     ],
+     [
+      "7. Decision",
+      "\"Summarize: what speaks for the idea, what against it, and what do I still need to find out?\""
+     ],
+     [
+      "Remember",
+      "AI helps you think. Only real conversations show whether someone buys."
+     ]
+    ]
+   },
+   {
+    "title": "A lot of a theme page runs on its own. But *not everything* should.",
+    "sub": "The *6 things* a human still does here:",
+    "img": "hands keyboard",
+    "slides": [
+     [
+      "1. Direction",
+      "Topics, tone and offer are set by a human. The AI works inside those rules."
+     ],
+     [
+      "2. Checking facts",
+      "Numbers and claims have to be true. If it is not certain, it does not get posted."
+     ],
+     [
+      "3. Real questions",
+      "The system answers a keyword like AUTOPILOT. Real questions from real people get a human reply."
+     ],
+     [
+      "4. Accounts and access",
+      "Connections, permissions and security are set up by a human. Login details never live in the content."
+     ],
+     [
+      "5. Platform rules",
+      "No spam, no mass messages, no stolen content. Even when it would be technically possible."
+     ],
+     [
+      "6. Reviewing",
+      "An agent reads the numbers every evening. Changing course stays a conscious decision."
+     ],
+     [
+      "The principle",
+      "Automate what repeats. Keep what needs judgment."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "I'm not a programmer. / I'm not a marketer. || Still, I built a digital product / with Claude. / It costs $27. || You can do it too.|desk night",
+   "No office. / No team. / No agency. || With Claude I wrote a blueprint / that I sell for $27. || Start with one idea.|coffee laptop",
+   "You trade hours for money. / Every week, from scratch. || With Claude I built a product once. / It costs $27. || It works for you too.|wall clock"
+  ],
+  "tip": "Always give AI one example. A good example explains more than three paragraphs of description."
+ }
+}
