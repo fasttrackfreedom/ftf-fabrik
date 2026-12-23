@@ -204,5 +204,39 @@
   "done_long": false,
   "done_shorts": 0,
   "done_thumb": false
+ },
+ {
+  "v": "v14",
+  "kanal": "top10kurios",
+  "date": "2026-12-26",
+  "long": "18:00",
+  "shorts": [
+   "18:15",
+   "18:30",
+   "18:45",
+   "19:00",
+   "19:15",
+   "19:30"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "v15",
+  "kanal": "top10kurios",
+  "date": "2026-12-27",
+  "long": "11:00",
+  "shorts": [
+   "11:15",
+   "11:30",
+   "11:45",
+   "12:00",
+   "12:15",
+   "12:30"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
