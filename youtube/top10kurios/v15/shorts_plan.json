@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "DER EINSAMSTE ORT DER ERDE",
+   "title": "Point Nemo, wo Astronauten deine Nachbarn sind"
+  },
+  {
+   "seg": "p7",
+   "hook": "MINUS SIEBENUNDSECHZIG GRAD",
+   "title": "So lebt man im kältesten Dorf der Welt"
+  },
+  {
+   "seg": "p3",
+   "hook": "ELF KILOMETER TIEF",
+   "title": "Am Grund des Marianengrabens"
+  },
+  {
+   "seg": "p5",
+   "hook": "EIN ORT WIE EIN ANDERER PLANET",
+   "title": "Dallol, die bunteste Hölle der Erde"
+  },
+  {
+   "seg": "p10",
+   "hook": "HIER REGNET ES AM MEISTEN",
+   "title": "Das nasseste Dorf der Welt"
+  },
+  {
+   "seg": "p6",
+   "hook": "SIEBZIG GRAD HEISSER BODEN",
+   "title": "Der heißeste Boden der Erde"
+  }
+ ]
+}

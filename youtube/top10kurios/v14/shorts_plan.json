@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "PFLANZE AUS DER EISZEIT",
+   "title": "Diese Pflanze war zweiunddreißigtausend Jahre im Eis"
+  },
+  {
+   "seg": "p9",
+   "hook": "DIESE PFLANZE KANN ZÄHLEN",
+   "title": "Die Venusfliegenfalle zählt bis fünf"
+  },
+  {
+   "seg": "p3",
+   "hook": "EIN WALD IST EIN LEBEWESEN",
+   "title": "Pando, der Wald aus einem einzigen Baum"
+  },
+  {
+   "seg": "p10",
+   "hook": "EINE PFLANZE MIT GEDÄCHTNIS",
+   "title": "Die Mimose erinnert sich"
+  },
+  {
+   "seg": "p4",
+   "hook": "MAIS RUFT UM HILFE",
+   "title": "Wie Mais Wespen zu Hilfe ruft"
+  },
+  {
+   "seg": "p6",
+   "hook": "DIE STINKENDSTE BLÜTE",
+   "title": "Die Titanwurz riecht nach Verwesung"
+  }
+ ]
+}
