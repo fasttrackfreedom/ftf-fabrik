@@ -1,0 +1,4808 @@
+{
+ "title": "Warum kommen manche Flugzeuge nie an?",
+ "thumb": {
+  "lines": [
+   "NIE",
+   "ANGEKOMMEN"
+  ],
+  "badge": "?"
+ },
+ "hook": "Ein Funkspruch mit einem Wort, das niemand kennt. Ein Bomber, der allein in der Wüste landet. Sechzehn Rätsel um Flugzeuge, die nie ankamen.",
+ "sources": [
+  "National Archives: Radio Log of the Last Communications of Amelia Earhart",
+  "Naval History and Heritage Command H-Gram 057: The Disappearance of Flight 19 and Training 49",
+  "Wikipedia: 1947 BSAA Avro Lancastrian Star Dust accident",
+  "PBS NOVA: Vanished, Star Dust",
+  "National Museum of the US Air Force: Lady Be Good",
+  "Wikipedia: L'Oiseau Blanc",
+  "Smithsonian Air and Space: Fishing for Saint-Ex",
+  "Ministère de la Culture: P38 piloté par Saint-Exupéry",
+  "The Guardian 2001: Glenn Miller died under hail of British bombs",
+  "Wikipedia: BSAA Star Tiger disappearance und Star Ariel disappearance",
+  "Wikipedia: Charles Kingsford Smith",
+  "Wikipedia: Flying Tiger Line Flight 739",
+  "ICAO Annex 6: Unterwasser Ortungssender 90 Tage",
+  "NOAA Ocean Service: What is the Bermuda Triangle"
+ ],
+ "props": {
+  "radio": "<g><line x1=\"70\" y1=\"-60\" x2=\"120\" y2=\"-170\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-170\" r=\"12\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"-70\" width=\"240\" height=\"150\" rx=\"20\" fill=\"#b06a3b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"5\" r=\"45\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"5\" r=\"16\" fill=\"#2a0f22\"/><rect x=\"15\" y=\"-40\" width=\"80\" height=\"34\" rx=\"8\" fill=\"#121d33\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"35\" cy=\"40\" r=\"16\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"40\" r=\"16\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "waves": "<g fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"14\" stroke-linecap=\"round\"><path d=\"M-40 -60 a70 70 0 0 1 0 120\"/><path d=\"M0 -100 a115 115 0 0 1 0 200\"/><path d=\"M40 -140 a160 160 0 0 1 0 280\"/></g>",
+  "mountain": "<g><path d=\"M-260 160 L-40 -170 L60 -40 L120 -110 L280 160Z\" fill=\"#6b5b7a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -170 L-110 -65 L-70 -80 L-40 -50 L0 -85 L30 -78Z\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 -110 L80 -55 L110 -62 L140 -45 L160 -60Z\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "compass": "<g><circle r=\"120\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"95\" fill=\"none\" stroke=\"#c9bfa8\" stroke-width=\"6\"/><text y=\"-60\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a0f22\">N</text></g>",
+  "needle": "<g><path d=\"M0 -80 L20 0 L0 80 L-20 0Z\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0 L20 0 L0 80 L-20 0Z\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#2a0f22\"/></g>",
+  "wreck": "<g><path d=\"M-200 10 L-40 -25 L-30 40 L-190 50Z\" fill=\"#b9b9b9\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-200 10 L-250 -70 L-215 -72 L-170 5Z\" fill=\"#9a9a9a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M10 -30 L190 -40 Q230 -10 200 30 L20 45Z\" fill=\"#c9c9c9\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -30 L20 -120 L70 -120 L120 -35Z\" fill=\"#9a9a9a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"0\" r=\"10\" fill=\"#2a0f22\"/><circle cx=\"110\" cy=\"2\" r=\"10\" fill=\"#2a0f22\"/></g>",
+  "bracelet": "<g><ellipse rx=\"130\" ry=\"70\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"44\"/><ellipse rx=\"130\" ry=\"70\" fill=\"none\" stroke=\"#d8dde3\" stroke-width=\"28\"/><rect x=\"-60\" y=\"44\" width=\"120\" height=\"44\" rx=\"12\" fill=\"#d8dde3\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"-38\" y1=\"66\" x2=\"38\" y2=\"66\" stroke=\"#7a8590\" stroke-width=\"8\"/></g>",
+  "wheel": "<g><path d=\"M-14 -170 L14 -170 L14 -40 L-14 -40Z\" fill=\"#8a8a8a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"95\" fill=\"#3a3a3a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"45\" fill=\"#b9b9b9\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"12\" fill=\"#2a0f22\"/></g>",
+  "book": "<g><path d=\"M-150 -100 Q-75 -130 0 -100 L0 110 Q-75 80 -150 110Z\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 -100 Q75 -130 0 -100 L0 110 Q75 80 150 110Z\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-125 -60 L-25 -70 M-125 -25 L-25 -35 M-125 10 L-25 0 M25 -70 L125 -60 M25 -35 L125 -25 M25 0 L125 10\" stroke=\"#9a8f7a\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>",
+  "thermos": "<g><rect x=\"-50\" y=\"-110\" width=\"100\" height=\"230\" rx=\"30\" fill=\"#5a8f5a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-38\" y=\"-150\" width=\"76\" height=\"45\" rx=\"10\" fill=\"#3d6b3d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-50\" y=\"-30\" width=\"100\" height=\"30\" fill=\"#7fb37f\"/></g>",
+  "blackbox": "<g><rect x=\"-130\" y=\"-80\" width=\"260\" height=\"160\" rx=\"14\" fill=\"#ff8a1f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -20 L130 -20 M-130 20 L130 20\" stroke=\"#ffffff\" stroke-width=\"16\"/><circle cx=\"-150\" cy=\"0\" r=\"26\" fill=\"#ff8a1f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "net": "<g><path d=\"M-200 -120 Q0 -170 200 -120 L150 140 Q0 180 -150 140Z\" fill=\"#3b6f8f\" opacity=\"0.35\"/><path d=\"M-200 -120 Q0 -170 200 -120 M-180 -40 Q0 -80 180 -40 M-165 40 Q0 10 165 40 M-150 140 Q0 180 150 140 M-200 -120 L-150 140 M-100 -140 L-75 160 M0 -145 L0 165 M100 -140 L75 160 M200 -120 L150 140\" fill=\"none\" stroke=\"#e8d9b0\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>",
+  "fish": "<g><path d=\"M-80 0 Q-20 -55 60 0 Q-20 55 -80 0Z\" fill=\"#f4a261\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 0 L110 -40 L110 40Z\" fill=\"#f4a261\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-45\" cy=\"-8\" r=\"7\" fill=\"#2a0f22\"/></g>",
+  "paper": "<g><rect x=\"-150\" y=\"-190\" width=\"300\" height=\"380\" rx=\"8\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-115\" y=\"-150\" width=\"230\" height=\"56\" fill=\"#2a0f22\"/><path d=\"M-115 -50 L115 -50 M-115 -10 L115 -10 M-115 30 L60 30 M-115 70 L115 70 M-115 110 L30 110\" stroke=\"#9a8f7a\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>",
+  "wind": "<g fill=\"none\" stroke=\"#ffffff\" stroke-width=\"12\" stroke-linecap=\"round\" opacity=\"0.85\"><path d=\"M150 -60 L-90 -60 q-40 0 -40 -30 q0 -25 30 -25\"/><path d=\"M180 0 L-150 0\"/><path d=\"M150 60 L-60 60 q-40 0 -40 30 q0 25 30 25\"/></g>",
+  "sun": "<g><circle r=\"80\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g stroke=\"#ffd23f\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M0 -110 L0 -150 M0 110 L0 150 M-110 0 L-150 0 M110 0 L150 0 M78 78 L106 106 M-78 -78 L-106 -106 M78 -78 L106 -106 M-78 78 L-106 106\"/></g></g>",
+  "flash": "<g><path d=\"M0 -150 L35 -45 L140 -60 L55 15 L120 110 L10 60 L-40 150 L-45 45 L-150 40 L-60 -20 L-110 -110 L-15 -60Z\" fill=\"#fff3a0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "drop": "<g><path d=\"M-26 -60 Q0 -90 26 -60 L26 50 Q0 75 -26 50Z\" fill=\"#4a4a5a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -60 L-44 -95 L44 -95 L26 -60\" fill=\"#4a4a5a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "bigship": "<g><path d=\"M-250 0 L250 0 L210 70 L-220 70Z\" fill=\"#7a3b2e\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-200\" y=\"-40\" width=\"390\" height=\"40\" fill=\"#d0d0d0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"-120\" width=\"90\" height=\"80\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"120\" y=\"-170\" width=\"30\" height=\"50\" fill=\"#333\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "dune": "<g><path d=\"M-300 120 Q-150 -80 20 60 Q150 -40 300 120Z\" fill=\"#e3b26b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "footprints": "<g fill=\"#a87a3e\"><ellipse cx=\"-120\" cy=\"40\" rx=\"18\" ry=\"30\"/><ellipse cx=\"-60\" cy=\"0\" rx=\"18\" ry=\"30\"/><ellipse cx=\"0\" cy=\"40\" rx=\"18\" ry=\"30\"/><ellipse cx=\"60\" cy=\"0\" rx=\"18\" ry=\"30\"/><ellipse cx=\"120\" cy=\"40\" rx=\"18\" ry=\"30\"/></g>",
+  "flag": "<g><line x1=\"0\" y1=\"150\" x2=\"0\" y2=\"-150\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4 -150 L150 -110 L4 -70Z\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "tent": "<g><path d=\"M-170 110 L0 -150 L170 110Z\" fill=\"#e9a23b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -150 L-50 110 L50 110Z\" fill=\"#b5741f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "sledge": "<g><rect x=\"-150\" y=\"-60\" width=\"300\" height=\"70\" rx=\"10\" fill=\"#b06a3b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-170 40 L150 40 Q190 40 190 0\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"-120\" y1=\"10\" x2=\"-120\" y2=\"40\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"40\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "balloon": "<g><path d=\"M0 -190 C120 -190 160 -80 110 10 L35 90 L-35 90 L-110 10 C-160 -80 -120 -190 0 -190Z\" fill=\"#d9c9a3\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -190 C50 -150 50 40 20 90 M0 -190 C-50 -150 -50 40 -20 90\" fill=\"none\" stroke=\"#a8946a\" stroke-width=\"6\"/><path d=\"M-35 90 L-30 140 M35 90 L30 140\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"140\" width=\"80\" height=\"55\" rx=\"8\" fill=\"#8a5a33\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "airship": "<g><ellipse rx=\"230\" ry=\"70\" fill=\"#cfd4da\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-200 -20 L-260 -80 L-230 0 L-260 80 L-200 20\" fill=\"#b0b7bf\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-160 -30 L160 -30 M-180 15 L180 15\" stroke=\"#a3abb4\" stroke-width=\"6\"/><rect x=\"-40\" y=\"62\" width=\"90\" height=\"38\" rx=\"10\" fill=\"#8a8f96\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "icefloe": "<g><path d=\"M-260 0 L-200 -40 L-60 -50 L40 -35 L200 -45 L260 0 L220 30 L-230 30Z\" fill=\"#eaf6ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "boot": "<g><path d=\"M-60 -150 L40 -150 L40 40 L140 60 Q170 70 160 110 L-60 110Z\" fill=\"#6b4a2e\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-70\" y=\"100\" width=\"240\" height=\"30\" rx=\"8\" fill=\"#3a2a1a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "chute": "<g><path d=\"M-120 -40 Q0 -170 120 -40Z\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 -40 L-10 70 M120 -40 L10 70 M-40 -40 L-5 70 M40 -40 L5 70\" stroke=\"#2a0f22\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"85\" r=\"18\" fill=\"#f2c9a0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-14\" y=\"100\" width=\"28\" height=\"50\" rx=\"8\" fill=\"#6b7a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "triangle": "<g><path d=\"M-200 150 L0 -200 L200 150Z\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"14\" stroke-dasharray=\"40 25\" stroke-linejoin=\"round\"/></g>",
+  "redlight": "<g><circle r=\"22\" fill=\"#ff4b4b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"40\" fill=\"#ff4b4b\" opacity=\"0.3\"/></g>"
+ },
+ "parts": [
+  {
+   "title": "Amelia Earhart",
+   "scenes": [
+    {
+     "say": "Ein Flugzeug sucht mitten im Pazifik eine winzige Insel.",
+     "cap": [
+      "Mitten im Pazifik:",
+      "eine winzige Insel."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(500 760) scale(0.5)\">{{island}}</g><g id=\"fly3\"><g transform=\"translate(500 380) scale(1.1)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly3",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly3",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Am Steuer sitzt Amelia Earhart. Es ist der zweite Juli neunzehnhundertsiebenunddreißig.",
+     "cap": [
+      "Amelia Earhart",
+      "2. Juli 1937"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(200 200) scale(0.8)\">{{cloud}}</g><g transform=\"translate(780 300) scale(0.6)\">{{cloud}}</g><g id=\"p4\"><g transform=\"translate(360 560) scale(1.2)\">{{plane}}</g></g><g id=\"p5\"><g transform=\"translate(760 330)\">{{calendar}}</g></g>",
+     "anim": [
+      {
+       "id": "p4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 360,
+       "oy": 560
+      },
+      {
+       "id": "p5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 760,
+       "oy": 330
+      },
+      {
+       "id": "p5",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Sie will als erste Frau einmal um die ganze Welt fliegen. Fast alles hat sie geschafft.",
+     "cap": [
+      "Einmal um die Welt.",
+      "Fast geschafft."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g id=\"g1\"><g transform=\"translate(500 560) scale(2.0)\">{{globe}}</g></g><g id=\"pl0\"><g transform=\"translate(500 260) scale(0.6)\">{{plane}}</g></g><g id=\"c2\"><g transform=\"translate(800 800) scale(0.8)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "pl0",
+       "p": "r",
+       "f": -40,
+       "t": 40,
+       "a": 0,
+       "b": 1,
+       "e": "io",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "g1",
+       "p": "spin",
+       "f": 12,
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "c2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 800,
+       "oy": 800
+      }
+     ]
+    },
+    {
+     "say": "Doch wie verfehlt man eine Insel, auf die man genau zufliegt?",
+     "cap": [
+      "Wie verfehlt man",
+      "eine Insel?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(500 780) scale(0.5)\">{{island}}</g><g id=\"q6\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q6",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Vor der Insel wartet ein Schiff der Küstenwache. Es hört sie über Funk.",
+     "cap": [
+      "Ein Schiff wartet.",
+      "Es hört sie über Funk."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(420 690) scale(1.1)\">{{bigship}}</g><g id=\"w7\"><g transform=\"translate(720 450) scale(0.9)\">{{waves}}</g></g>",
+     "anim": [
+      {
+       "id": "w7",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.15
+      }
+     ]
+    },
+    {
+     "say": "Sie meldet: Wir müssten über euch sein, aber wir sehen euch nicht.",
+     "cap": [
+      "Wir müssten über euch sein,",
+      "sehen euch aber nicht."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8a97a6\"/><rect y=\"0\" width=\"1000\" height=\"1000\" fill=\"#d6dde3\" opacity=\"0.45\"/><g transform=\"translate(500 860) scale(0.8)\">{{bigship}}</g><g id=\"fly8\"><g transform=\"translate(500 420) scale(1.2)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly8",
+       "p": "x",
+       "f": -250,
+       "t": 250,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly8",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Das Problem: Ihre Funkpeilung klappt nicht. Sie bekommt keine Richtung zum Schiff.",
+     "cap": [
+      "Die Peilung klappt nicht.",
+      "Keine Richtung zum Schiff."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"rd10\"><g transform=\"translate(420 600) scale(1.3)\">{{radio}}</g></g><g id=\"wv9\"><g transform=\"translate(620 480) scale(1.1700000000000002)\">{{waves}}</g></g><g id=\"cx1\"><g transform=\"translate(760 330) scale(0.9)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "wv9",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.15
+      },
+      {
+       "id": "rd10",
+       "p": "shake",
+       "f": 3,
+       "t": 9,
+       "a": 0.1,
+       "b": 0.9
+      },
+      {
+       "id": "cx1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 760,
+       "oy": 330
+      }
+     ]
+    },
+    {
+     "say": "Ihr letzter Funkspruch nennt nur eine Linie, keine Position.",
+     "cap": [
+      "Letzter Funkspruch:",
+      "Linie 157 337"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g transform=\"translate(500 800) scale(0.9)\">{{radio}}</g><g id=\"w11\"><g transform=\"rotate(-4 500 420)\"><text x=\"500\" y=\"420\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"170\" text-anchor=\"middle\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">157 337</text></g></g>",
+     "anim": [
+      {
+       "id": "w11",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      }
+     ]
+    },
+    {
+     "say": "Auf dieser Linie liegt aber noch eine andere Insel. Sie heißt heute Nikumaroro.",
+     "cap": [
+      "Auf der Linie liegt",
+      "auch Nikumaroro."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><line x1=\"180\" y1=\"820\" x2=\"800\" y2=\"220\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-dasharray=\"30 22\" opacity=\"0.6\"/><line id=\"l12\" x1=\"180\" y1=\"820\" x2=\"800\" y2=\"220\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><g transform=\"translate(180 760) scale(0.6)\">{{pin}}</g><g id=\"m14\"><g transform=\"translate(800 160) scale(0.6)\">{{island}}</g></g><g id=\"pl13\"><g transform=\"translate(180 820) scale(0.5) rotate(-44)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "l12",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 872,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl13",
+       "p": "x",
+       "f": 0,
+       "t": 620,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl13",
+       "p": "y",
+       "f": 0,
+       "t": -600,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "m14",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.0,
+       "b": 0.25,
+       "e": "back",
+       "ox": 800,
+       "oy": 160
+      }
+     ]
+    },
+    {
+     "say": "Ob sie dort notlandete, ist bis heute nicht bewiesen. Gefunden wurde sie nie.",
+     "cap": [
+      "Nicht bewiesen.",
+      "Nie gefunden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p15\"><g transform=\"translate(500 470) scale(1.6)\">{{folder}}</g></g><g id=\"p16\"><g transform=\"translate(760 280) scale(0.8)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "p15",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 470
+      },
+      {
+       "id": "p16",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 760,
+       "oy": 280
+      },
+      {
+       "id": "p16",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Wie verfehlt man eine ganze Insel?"
+  },
+  {
+   "title": "Flug 19",
+   "scenes": [
+    {
+     "say": "Fünf Bomber starten in Florida zu einem Übungsflug.",
+     "cap": [
+      "Fünf Bomber starten",
+      "zum Übungsflug."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p17\"><g transform=\"translate(250 300) scale(0.55)\">{{plane}}</g></g><g id=\"p18\"><g transform=\"translate(520 260) scale(0.55)\">{{plane}}</g></g><g id=\"p19\"><g transform=\"translate(780 330) scale(0.55)\">{{plane}}</g></g><g id=\"p20\"><g transform=\"translate(360 520) scale(0.55)\">{{plane}}</g></g><g id=\"p21\"><g transform=\"translate(660 560) scale(0.55)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "p17",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 250,
+       "oy": 300
+      },
+      {
+       "id": "p18",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15000000000000002,
+       "b": 0.35,
+       "e": "back",
+       "ox": 520,
+       "oy": 260
+      },
+      {
+       "id": "p19",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.45,
+       "e": "back",
+       "ox": 780,
+       "oy": 330
+      },
+      {
+       "id": "p20",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35000000000000003,
+       "b": 0.55,
+       "e": "back",
+       "ox": 360,
+       "oy": 520
+      },
+      {
+       "id": "p21",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.65,
+       "e": "back",
+       "ox": 660,
+       "oy": 560
+      },
+      {
+       "id": "p21",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Es ist der fünfte Dezember neunzehnhundertfünfundvierzig. An Bord sind vierzehn Männer.",
+     "cap": [
+      "5. Dezember 1945",
+      "14 Männer an Bord"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"b23\"><rect x=\"200\" y=\"240\" width=\"600\" height=\"300\" rx=\"36\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"10\"/></g><text id=\"n22\" x=\"500\" y=\"390\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"140\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"495\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"64\" text-anchor=\"middle\" fill=\"#ffffff\">Männer</text>",
+     "anim": [
+      {
+       "id": "n22",
+       "p": "num",
+       "f": 0,
+       "t": 14,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "b23",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.2,
+       "e": "back",
+       "ox": 500,
+       "oy": 345
+      }
+     ]
+    },
+    {
+     "say": "Dann funkt der Anführer: Meine beiden Kompasse sind ausgefallen.",
+     "cap": [
+      "Beide Kompasse",
+      "ausgefallen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g transform=\"translate(500 540) scale(2.4)\">{{compass}}</g><g id=\"nd24\"><g transform=\"translate(500 540) scale(2.4)\">{{needle}}</g></g>",
+     "anim": [
+      {
+       "id": "nd24",
+       "p": "spin",
+       "f": 260,
+       "ox": 500,
+       "oy": 540
+      }
+     ]
+    },
+    {
+     "say": "Er glaubt, er sei über den Inseln südlich von Florida.",
+     "cap": [
+      "Er glaubt: Wir sind",
+      "südlich von Florida."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><g id=\"p25\"><g transform=\"translate(300 660) scale(0.9)\">{{pin}}</g></g><g id=\"p26\"><g transform=\"translate(300 420) scale(0.7)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "p25",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 660
+      },
+      {
+       "id": "p26",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 300,
+       "oy": 420
+      },
+      {
+       "id": "p26",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Eine Peilung zeigt sie aber nördlich der Bahamas, weit draußen über dem Atlantik.",
+     "cap": [
+      "Die Peilung sagt:",
+      "nördlich der Bahamas."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><line x1=\"300\" y1=\"700\" x2=\"760\" y2=\"300\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-dasharray=\"30 22\" opacity=\"0.6\"/><line id=\"l27\" x1=\"300\" y1=\"700\" x2=\"760\" y2=\"300\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><g transform=\"translate(300 640) scale(0.6)\">{{pin}}</g><g id=\"m29\"><g transform=\"translate(760 240) scale(0.6)\">{{pin}}</g></g><g id=\"pl28\"><g transform=\"translate(300 700) scale(0.5) rotate(-40)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "l27",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 619,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl28",
+       "p": "x",
+       "f": 0,
+       "t": 460,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl28",
+       "p": "y",
+       "f": 0,
+       "t": -400,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "m29",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.0,
+       "b": 0.25,
+       "e": "back",
+       "ox": 760,
+       "oy": 240
+      }
+     ]
+    },
+    {
+     "say": "Also kann er Florida nicht finden. Jede Richtung, die er wählt, führt über offenes Meer.",
+     "cap": [
+      "Florida? Nicht zu finden.",
+      "Überall nur Meer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(820 300) scale(0.6) rotate(90)\">{{arrow}}</g><g id=\"fly30\"><g transform=\"translate(500 420) scale(0.9)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly30",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly30",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Aber warum folgen ihm die anderen? Er ist ihr Fluglehrer.",
+     "cap": [
+      "Warum folgen sie ihm?",
+      "Er ist ihr Fluglehrer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(200 200) scale(0.8)\">{{cloud}}</g><g transform=\"translate(780 300) scale(0.6)\">{{cloud}}</g><g id=\"p31\"><g transform=\"translate(500 620) scale(1.4)\">{{person}}</g></g><g id=\"p32\"><g transform=\"translate(220 300) scale(0.4)\">{{plane}}</g></g><g id=\"p33\"><g transform=\"translate(780 300) scale(0.4)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "p31",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "p32",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 220,
+       "oy": 300
+      },
+      {
+       "id": "p33",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.49,
+       "e": "back",
+       "ox": 780,
+       "oy": 300
+      },
+      {
+       "id": "p33",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Der Treibstoff reicht nur bis zum Abend. Dann wird die See stürmisch.",
+     "cap": [
+      "Treibstoff bis zum Abend.",
+      "Dann wird es stürmisch."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p34\"><g transform=\"translate(300 400)\">{{gauge}}</g></g><g id=\"p35\"><g transform=\"translate(680 330) scale(1.2)\">{{storm}}</g></g>",
+     "anim": [
+      {
+       "id": "p34",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 400
+      },
+      {
+       "id": "p35",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 680,
+       "oy": 330
+      },
+      {
+       "id": "p35",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Die Navy schrieb zuerst, der Anführer sei verwirrt gewesen. Später nahm sie das zurück.",
+     "cap": [
+      "Erst hieß es: verwirrt.",
+      "Später zurückgenommen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"p36\"><g transform=\"translate(450 460) scale(1.3)\">{{paper}}</g></g><g id=\"p37\"><g transform=\"translate(650 330) scale(0.8)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "p36",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 450,
+       "oy": 460
+      },
+      {
+       "id": "p37",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 650,
+       "oy": 330
+      },
+      {
+       "id": "p37",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Offiziell heißt es heute: Ursache unbekannt. Ein Wrack wurde nie gefunden.",
+     "cap": [
+      "Ursache unbekannt.",
+      "Kein Wrack gefunden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"w38\"><g transform=\"rotate(-4 500 420)\"><text x=\"500\" y=\"420\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">UNBEKANNT</text></g></g>",
+     "anim": [
+      {
+       "id": "w38",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Wie verschwinden fünf Bomber zugleich?"
+  },
+  {
+   "title": "Das Flugboot Training 49",
+   "scenes": [
+    {
+     "say": "Noch am selben Abend startet ein großes Flugboot, um die fünf Bomber zu suchen.",
+     "cap": [
+      "Ein Flugboot startet",
+      "zur Suche."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"fly39\"><g transform=\"translate(500 420) scale(1.2)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly39",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly39",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "An Bord sind dreizehn Männer. Kurz nach dem Start bricht der Kontakt ab.",
+     "cap": [
+      "13 Männer an Bord.",
+      "Dann Funkstille."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"b41\"><rect x=\"200\" y=\"240\" width=\"600\" height=\"300\" rx=\"36\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"10\"/></g><text id=\"n40\" x=\"500\" y=\"390\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"140\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"495\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"64\" text-anchor=\"middle\" fill=\"#ffffff\">Männer</text>",
+     "anim": [
+      {
+       "id": "n40",
+       "p": "num",
+       "f": 0,
+       "t": 13,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "b41",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.2,
+       "e": "back",
+       "ox": 500,
+       "oy": 345
+      }
+     ]
+    },
+    {
+     "say": "Jetzt fehlen nicht mehr fünf Flugzeuge, sondern sechs. Wie kann auch der Retter verschwinden?",
+     "cap": [
+      "Jetzt fehlen sechs.",
+      "Auch der Retter?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"q42\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q42",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q42",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Ein Tanker sieht zur selben Zeit Flammen über dem Meer, rund dreißig Meter hoch.",
+     "cap": [
+      "Ein Tanker sieht Flammen,",
+      "30 Meter hoch."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(300 700) scale(0.9)\">{{bigship}}</g><g id=\"f43\"><g transform=\"translate(700 560) scale(1.8)\">{{flame}}</g></g>",
+     "anim": [
+      {
+       "id": "f43",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.45,
+       "e": "back",
+       "ox": 700,
+       "oy": 640
+      },
+      {
+       "id": "f43",
+       "p": "shake",
+       "f": 4,
+       "t": 6,
+       "a": 0.45,
+       "b": 1
+      }
+     ]
+    },
+    {
+     "say": "Der Kapitän meldet, ein Flugzeug habe Feuer gefangen und sei abgestürzt.",
+     "cap": [
+      "Ein Flugzeug fängt Feuer",
+      "und stürzt ab."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p44\"><g transform=\"translate(500 300) scale(0.9) rotate(25)\">{{plane}}</g></g><g transform=\"translate(260 760) scale(0.6)\">{{bigship}}</g>",
+     "anim": [
+      {
+       "id": "p44",
+       "p": "y",
+       "f": -100,
+       "t": 300,
+       "a": 0,
+       "b": 1,
+       "e": "i"
+      },
+      {
+       "id": "p44",
+       "p": "x",
+       "f": -200,
+       "t": 150,
+       "a": 0,
+       "b": 1,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Dieses Flugboot hat einen bekannten Haken. Es trägt riesige Mengen Treibstoff.",
+     "cap": [
+      "Riesige Tanks",
+      "voller Treibstoff."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#dfe8ea\"/><rect y=\"760\" width=\"1000\" height=\"240\" fill=\"#9fb3b8\"/><g id=\"p45\"><g transform=\"translate(300 620) scale(1.1)\">{{barrel}}</g></g><g id=\"p46\"><g transform=\"translate(500 620) scale(1.1)\">{{barrel}}</g></g><g id=\"p47\"><g transform=\"translate(700 620) scale(1.1)\">{{barrel}}</g></g>",
+     "anim": [
+      {
+       "id": "p45",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 620
+      },
+      {
+       "id": "p46",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "p47",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.49,
+       "e": "back",
+       "ox": 700,
+       "oy": 620
+      },
+      {
+       "id": "p47",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Piloten nennen es fliegender Benzintank. Dämpfe können sich im Rumpf sammeln.",
+     "cap": [
+      "Spitzname:",
+      "fliegender Benzintank."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#dfe8ea\"/><rect y=\"760\" width=\"1000\" height=\"240\" fill=\"#9fb3b8\"/><g transform=\"translate(500 640) scale(1.3)\">{{barrel}}</g><g id=\"v48\"><g transform=\"translate(500 380) scale(1.6)\">{{vapor}}</g></g>",
+     "anim": [
+      {
+       "id": "v48",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.5
+      },
+      {
+       "id": "v48",
+       "p": "y",
+       "f": 40,
+       "t": -40,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Dann könnte schon ein einziger Funke reichen.",
+     "cap": [
+      "Ein Funke",
+      "könnte reichen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"s49\"><g transform=\"translate(500 480) scale(2.2)\">{{spark}}</g></g>",
+     "anim": [
+      {
+       "id": "s49",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 480
+      },
+      {
+       "id": "s49",
+       "p": "shake",
+       "f": 6,
+       "t": 9,
+       "a": 0.5,
+       "b": 1
+      }
+     ]
+    },
+    {
+     "say": "Die Navy hält eine Explosion für wahrscheinlich. Beweise gibt es nicht, denn auch hier fand man kein Wrack.",
+     "cap": [
+      "Explosion wahrscheinlich.",
+      "Kein Wrack gefunden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(760 260) scale(0.7)\">{{question}}</g><g id=\"x50\"><g transform=\"translate(450 480) scale(1.5)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "x50",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.4,
+       "e": "back",
+       "ox": 450,
+       "oy": 480
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Star Dust und das Wort STENDEC",
+   "scenes": [
+    {
+     "say": "Ein Passagierflugzeug überquert die Anden. Es ist das Jahr neunzehnhundertsiebenundvierzig.",
+     "cap": [
+      "Flug über die Anden",
+      "1947"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#9cc6e6\"/><g transform=\"translate(500 700) scale(1.8)\">{{mountain}}</g><rect y=\"880\" width=\"1000\" height=\"120\" fill=\"#ffffff\"/><g id=\"fly51\"><g transform=\"translate(500 260)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly51",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly51",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "An Bord sind elf Menschen. Das Ziel ist Santiago de Chile.",
+     "cap": [
+      "11 Menschen an Bord.",
+      "Ziel: Santiago."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><line x1=\"180\" y1=\"300\" x2=\"780\" y2=\"720\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-dasharray=\"30 22\" opacity=\"0.6\"/><line id=\"l52\" x1=\"180\" y1=\"300\" x2=\"780\" y2=\"720\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><g transform=\"translate(180 240) scale(0.6)\">{{pin}}</g><g id=\"m54\"><g transform=\"translate(780 660) scale(0.6)\">{{pin}}</g></g><g id=\"pl53\"><g transform=\"translate(180 300) scale(0.5) rotate(35)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "l52",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 742,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl53",
+       "p": "x",
+       "f": 0,
+       "t": 600,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl53",
+       "p": "y",
+       "f": 0,
+       "t": 420,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "m54",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.0,
+       "b": 0.25,
+       "e": "back",
+       "ox": 780,
+       "oy": 660
+      }
+     ]
+    },
+    {
+     "say": "Vier Minuten vor der geplanten Landung kommt ein letzter Funkspruch in Morsezeichen.",
+     "cap": [
+      "4 Minuten vor der Landung:",
+      "ein letzter Funkspruch."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"rd56\"><g transform=\"translate(420 600) scale(1.3)\">{{radio}}</g></g><g id=\"wv55\"><g transform=\"translate(620 480) scale(1.1700000000000002)\">{{waves}}</g></g>",
+     "anim": [
+      {
+       "id": "wv55",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.15
+      },
+      {
+       "id": "rd56",
+       "p": "shake",
+       "f": 3,
+       "t": 9,
+       "a": 0.1,
+       "b": 0.9
+      }
+     ]
+    },
+    {
+     "say": "Am Ende steht ein Wort, das niemand kennt: Stendec.",
+     "cap": [
+      "Das letzte Wort:",
+      "STENDEC"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"w57\"><g transform=\"rotate(-4 500 520)\"><text x=\"500\" y=\"520\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"170\" text-anchor=\"middle\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">STENDEC</text></g></g>",
+     "anim": [
+      {
+       "id": "w57",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 480
+      }
+     ]
+    },
+    {
+     "say": "Der Funker in Santiago fragt nach. Er hört das Wort noch zweimal.",
+     "cap": [
+      "Santiago fragt nach.",
+      "Zweimal: STENDEC."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><text x=\"500\" y=\"220\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">STENDEC</text><g id=\"rd59\"><g transform=\"translate(420 620) scale(1.3)\">{{radio}}</g></g><g id=\"wv58\"><g transform=\"translate(620 500) scale(1.1700000000000002)\">{{waves}}</g></g>",
+     "anim": [
+      {
+       "id": "wv58",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.15
+      },
+      {
+       "id": "rd59",
+       "p": "shake",
+       "f": 3,
+       "t": 9,
+       "a": 0.1,
+       "b": 0.9
+      }
+     ]
+    },
+    {
+     "say": "Dann ist Stille. Das Flugzeug kommt nie an.",
+     "cap": [
+      "Dann Stille.",
+      "Es kommt nie an."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#9cc6e6\"/><g transform=\"translate(500 700) scale(1.8)\">{{mountain}}</g><rect y=\"880\" width=\"1000\" height=\"120\" fill=\"#ffffff\"/><g id=\"x60\"><g transform=\"translate(500 300) scale(1.4)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "x60",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      }
+     ]
+    },
+    {
+     "say": "Was bedeutet Stendec? Bis heute gibt es Hunderte Deutungen.",
+     "cap": [
+      "Was heißt STENDEC?",
+      "Hunderte Deutungen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><text x=\"500\" y=\"720\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">STENDEC</text><g id=\"q61\"><g transform=\"translate(500 380) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q61",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      },
+      {
+       "id": "q61",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Eine einfache Erklärung: Schnell gemorst sieht ein Kürzel für Santiago fast gleich aus.",
+     "cap": [
+      "Gleiche Punkte und Striche",
+      "wie SCTI AR"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><text x=\"500\" y=\"330\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">STENDEC</text><g id=\"w62\"><text x=\"500\" y=\"640\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"130\" text-anchor=\"middle\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">SCTI AR</text></g><text x=\"500\" y=\"490\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"80\" text-anchor=\"middle\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">= ?</text>",
+     "anim": [
+      {
+       "id": "w62",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.55,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      }
+     ]
+    },
+    {
+     "say": "Sicher ist das aber nicht. Das Rätsel um das Wort bleibt offen.",
+     "cap": [
+      "Sicher ist das nicht.",
+      "Das Wort bleibt offen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"p63\"><g transform=\"translate(500 500) scale(1.7)\">{{folder}}</g></g><g id=\"p64\"><g transform=\"translate(780 290) scale(0.7)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "p63",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "p64",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 780,
+       "oy": 290
+      },
+      {
+       "id": "p64",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Was bedeutet das Wort STENDEC?"
+  },
+  {
+   "title": "Das Flugzeug im Gletscher",
+   "scenes": [
+    {
+     "say": "Neunzehnhundertachtundneunzig steigen zwei Bergsteiger in den Anden auf einen Gletscher.",
+     "cap": [
+      "1998: zwei Bergsteiger",
+      "auf einem Gletscher."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#9cc6e6\"/><g transform=\"translate(500 700) scale(1.8)\">{{mountain}}</g><rect y=\"880\" width=\"1000\" height=\"120\" fill=\"#ffffff\"/><g id=\"pa65\"><g transform=\"translate(380 800) scale(0.9)\">{{person}}</g></g><g id=\"pb66\"><g transform=\"translate(560 820) scale(0.9)\">{{person}}</g></g>",
+     "anim": [
+      {
+       "id": "pa65",
+       "p": "x",
+       "f": -100,
+       "t": 40,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "pb66",
+       "p": "x",
+       "f": -100,
+       "t": 40,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "pa65",
+       "p": "float",
+       "f": 6,
+       "t": 0.9
+      },
+      {
+       "id": "pb66",
+       "p": "float",
+       "f": 6,
+       "t": 1.0
+      }
+     ]
+    },
+    {
+     "say": "Im Eis entdecken sie einen Motor. Er gehört zur verschollenen Star Dust.",
+     "cap": [
+      "Im Eis: ein Motor.",
+      "Von der Star Dust."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b9dcf0\"/><path d=\"M0 700 L1000 700 L1000 1000 L0 1000Z\" fill=\"#eef8ff\"/><path d=\"M0 700 Q300 670 600 710 T1000 690\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"p67\"><g transform=\"translate(500 760) scale(1.2)\">{{wreck}}</g></g><g id=\"p68\"><g transform=\"translate(700 450)\">{{magnifier}}</g></g>",
+     "anim": [
+      {
+       "id": "p67",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 760
+      },
+      {
+       "id": "p68",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 700,
+       "oy": 450
+      },
+      {
+       "id": "p68",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Einundfünfzig Jahre war das Flugzeug verschwunden. Wie kommt es plötzlich ans Licht?",
+     "cap": [
+      "51 Jahre verschwunden.",
+      "Warum jetzt?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b9dcf0\"/><path d=\"M0 700 L1000 700 L1000 1000 L0 1000Z\" fill=\"#eef8ff\"/><path d=\"M0 700 Q300 670 600 710 T1000 690\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"b70\"><rect x=\"200\" y=\"240\" width=\"600\" height=\"300\" rx=\"36\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"10\"/></g><text id=\"n69\" x=\"500\" y=\"390\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"140\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"495\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"64\" text-anchor=\"middle\" fill=\"#ffffff\">Jahre</text>",
+     "anim": [
+      {
+       "id": "n69",
+       "p": "num",
+       "f": 0,
+       "t": 51,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "b70",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.2,
+       "e": "back",
+       "ox": 500,
+       "oy": 345
+      }
+     ]
+    },
+    {
+     "say": "Die Maschine prallte wohl gegen den Berg Tupungato. Danach rutschte Schnee über die Stelle.",
+     "cap": [
+      "Aufprall am Tupungato,",
+      "dann rutscht Schnee nach."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#9cc6e6\"/><g transform=\"translate(500 700) scale(1.8)\">{{mountain}}</g><rect y=\"880\" width=\"1000\" height=\"120\" fill=\"#ffffff\"/><g id=\"sdp\"><g transform=\"translate(160 300) scale(0.6) rotate(20)\">{{plane}}</g></g><rect id=\"snow1\" x=\"0\" y=\"0\" width=\"1000\" height=\"1000\" fill=\"#ffffff\" opacity=\"0\"/>",
+     "anim": [
+      {
+       "id": "sdp",
+       "p": "x",
+       "f": 0,
+       "t": 300,
+       "a": 0,
+       "b": 0.6,
+       "e": "i"
+      },
+      {
+       "id": "sdp",
+       "p": "y",
+       "f": 0,
+       "t": 150,
+       "a": 0,
+       "b": 0.6,
+       "e": "i"
+      },
+      {
+       "id": "snow1",
+       "p": "o",
+       "f": 0,
+       "t": 0.8,
+       "a": 0.55,
+       "b": 0.9
+      }
+     ]
+    },
+    {
+     "say": "Der Schnee begrub alles. Mit den Jahren wurde er zu hartem Eis.",
+     "cap": [
+      "Schnee begräbt alles.",
+      "Er wird zu Eis."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b9dcf0\"/><path d=\"M0 700 L1000 700 L1000 1000 L0 1000Z\" fill=\"#eef8ff\"/><path d=\"M0 700 Q300 670 600 710 T1000 690\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(500 820) scale(0.8)\">{{wreck}}</g><rect id=\"lay1\" x=\"0\" y=\"560\" width=\"1000\" height=\"440\" fill=\"#d6ecfa\" opacity=\"0.85\"/><path id=\"lay2\" d=\"M0 650 L1000 650 M0 760 L1000 760 M0 880 L1000 880\" stroke=\"#9cc6e6\" stroke-width=\"10\"/>",
+     "anim": [
+      {
+       "id": "lay1",
+       "p": "y",
+       "f": -440,
+       "t": 0,
+       "a": 0.05,
+       "b": 0.6,
+       "e": "o"
+      },
+      {
+       "id": "lay2",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.8
+      }
+     ]
+    },
+    {
+     "say": "Aber ein Gletscher ist kein starres Eis. Er fließt ganz langsam bergab.",
+     "cap": [
+      "Ein Gletscher fließt",
+      "langsam bergab."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#9cc6e6\"/><g transform=\"translate(500 700) scale(1.8)\">{{mountain}}</g><rect y=\"880\" width=\"1000\" height=\"120\" fill=\"#ffffff\"/><g id=\"ga1\"><g transform=\"translate(380 400) scale(0.8) rotate(150)\">{{arrow}}</g></g><g id=\"ga2\"><g transform=\"translate(640 520) scale(0.8) rotate(150)\">{{arrow}}</g></g>",
+     "anim": [
+      {
+       "id": "ga1",
+       "p": "y",
+       "f": -40,
+       "t": 60,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "ga2",
+       "p": "y",
+       "f": -40,
+       "t": 60,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "ga1",
+       "p": "x",
+       "f": 30,
+       "t": -30,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Weiter unten schmilzt er und gibt frei, was er oben verschluckt hat.",
+     "cap": [
+      "Unten schmilzt er",
+      "und gibt alles frei."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b9dcf0\"/><path d=\"M0 700 L1000 700 L1000 1000 L0 1000Z\" fill=\"#eef8ff\"/><path d=\"M0 700 Q300 670 600 710 T1000 690\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"s72\"><g transform=\"translate(800 200)\">{{sun}}</g></g><g id=\"w71\"><g transform=\"translate(450 760)\">{{wreck}}</g></g>",
+     "anim": [
+      {
+       "id": "w71",
+       "p": "y",
+       "f": 120,
+       "t": 0,
+       "a": 0.2,
+       "b": 0.9,
+       "e": "o"
+      },
+      {
+       "id": "s72",
+       "p": "spin",
+       "f": 20,
+       "ox": 800,
+       "oy": 200
+      }
+     ]
+    },
+    {
+     "say": "Doch warum flog die Crew überhaupt in den Berg?",
+     "cap": [
+      "Aber warum",
+      "in den Berg?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#9cc6e6\"/><g transform=\"translate(500 700) scale(1.8)\">{{mountain}}</g><rect y=\"880\" width=\"1000\" height=\"120\" fill=\"#ffffff\"/><g id=\"q73\"><g transform=\"translate(500 260) scale(1.1)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q73",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 260
+      },
+      {
+       "id": "q73",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Ein starker Höhenwind bremste die Maschine aus. Diesen Jetstream kannte damals kaum jemand.",
+     "cap": [
+      "Der Jetstream bremst.",
+      "Damals kaum bekannt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(200 200) scale(0.8)\">{{cloud}}</g><g transform=\"translate(780 300) scale(0.6)\">{{cloud}}</g><g id=\"w74\"><g transform=\"translate(700 480) scale(1.4)\">{{wind}}</g></g><g id=\"p75\"><g transform=\"translate(300 480)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "w74",
+       "p": "x",
+       "f": 120,
+       "t": -120,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "p75",
+       "p": "shake",
+       "f": 5,
+       "t": 7,
+       "a": 0,
+       "b": 1
+      }
+     ]
+    },
+    {
+     "say": "Die Crew glaubte, die Berge schon überquert zu haben. Also ging sie zu früh in den Sinkflug.",
+     "cap": [
+      "Sie glaubten: geschafft.",
+      "Sinkflug zu früh."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#9cc6e6\"/><g transform=\"translate(500 700) scale(1.8)\">{{mountain}}</g><rect y=\"880\" width=\"1000\" height=\"120\" fill=\"#ffffff\"/><g id=\"p76\"><g transform=\"translate(200 220) scale(0.6) rotate(18)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "p76",
+       "p": "x",
+       "f": 0,
+       "t": 280,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "p76",
+       "p": "y",
+       "f": 0,
+       "t": 160,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Warum tauchte das Flugzeug wieder auf?"
+  },
+  {
+   "title": "Lady Be Good",
+   "scenes": [
+    {
+     "say": "April neunzehnhundertdreiundvierzig. Ein Bomber fliegt nachts zurück zu seiner Basis in Libyen.",
+     "cap": [
+      "April 1943:",
+      "nachts zurück nach Libyen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g id=\"fly77\"><g transform=\"translate(500 420) scale(1.3)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly77",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly77",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Er heißt Lady Be Good. Für die neun Männer an Bord ist es der erste Einsatz.",
+     "cap": [
+      "Lady Be Good.",
+      "9 Männer, erster Einsatz."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g id=\"p78\"><g transform=\"translate(140 700) scale(0.5)\">{{person}}</g></g><g id=\"p79\"><g transform=\"translate(230 700) scale(0.5)\">{{person}}</g></g><g id=\"p80\"><g transform=\"translate(320 700) scale(0.5)\">{{person}}</g></g><g id=\"p81\"><g transform=\"translate(410 700) scale(0.5)\">{{person}}</g></g><g id=\"p82\"><g transform=\"translate(500 700) scale(0.5)\">{{person}}</g></g><g id=\"p83\"><g transform=\"translate(590 700) scale(0.5)\">{{person}}</g></g><g id=\"p84\"><g transform=\"translate(680 700) scale(0.5)\">{{person}}</g></g><g id=\"p85\"><g transform=\"translate(770 700) scale(0.5)\">{{person}}</g></g><g id=\"p86\"><g transform=\"translate(860 700) scale(0.5)\">{{person}}</g></g>",
+     "anim": [
+      {
+       "id": "p78",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 140,
+       "oy": 700
+      },
+      {
+       "id": "p79",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.12000000000000001,
+       "b": 0.32,
+       "e": "back",
+       "ox": 230,
+       "oy": 700
+      },
+      {
+       "id": "p80",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.19,
+       "b": 0.39,
+       "e": "back",
+       "ox": 320,
+       "oy": 700
+      },
+      {
+       "id": "p81",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.46,
+       "e": "back",
+       "ox": 410,
+       "oy": 700
+      },
+      {
+       "id": "p82",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.33,
+       "b": 0.53,
+       "e": "back",
+       "ox": 500,
+       "oy": 700
+      },
+      {
+       "id": "p83",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 590,
+       "oy": 700
+      },
+      {
+       "id": "p84",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.47000000000000003,
+       "b": 0.67,
+       "e": "back",
+       "ox": 680,
+       "oy": 700
+      },
+      {
+       "id": "p85",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.54,
+       "b": 0.74,
+       "e": "back",
+       "ox": 770,
+       "oy": 700
+      },
+      {
+       "id": "p86",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6100000000000001,
+       "b": 0.81,
+       "e": "back",
+       "ox": 860,
+       "oy": 700
+      },
+      {
+       "id": "p86",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Unter ihnen liegt die Basis. Aber die Crew erkennt sie nicht und fliegt weiter.",
+     "cap": [
+      "Die Basis liegt unten.",
+      "Sie fliegen vorbei."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(500 760) scale(0.7)\">{{house}}</g><g transform=\"translate(500 600) scale(0.6)\">{{pin}}</g><g id=\"fly87\"><g transform=\"translate(500 300)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly87",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly87",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Wie fliegt eine Crew einfach über ihr eigenes Ziel hinweg?",
+     "cap": [
+      "Wie fliegt man",
+      "am Ziel vorbei?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g id=\"q88\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q88",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q88",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Die Funkpeilung zeigt nur eine Linie. Ob das Flugzeug kommt oder schon vorbei ist, verrät sie nicht.",
+     "cap": [
+      "Die Peilung zeigt eine Linie.",
+      "Kommen oder gehen?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"a89\"><g transform=\"translate(360 500) rotate(-90)\">{{arrow}}</g></g><g id=\"b90\"><g transform=\"translate(640 500) rotate(90)\">{{arrow}}</g></g><text x=\"500\" y=\"300\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"160\" text-anchor=\"middle\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">?</text>",
+     "anim": [
+      {
+       "id": "a89",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.3,
+       "e": "back",
+       "ox": 360,
+       "oy": 500
+      },
+      {
+       "id": "b90",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.55,
+       "e": "back",
+       "ox": 640,
+       "oy": 500
+      }
+     ]
+    },
+    {
+     "say": "Also fliegt die Crew weiter nach Süden, tief hinein in die Wüste.",
+     "cap": [
+      "Weiter nach Süden,",
+      "tief in die Wüste."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"500\" y1=\"160\" x2=\"520\" y2=\"860\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-dasharray=\"30 22\" opacity=\"0.6\"/><line id=\"l91\" x1=\"500\" y1=\"160\" x2=\"520\" y2=\"860\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><g transform=\"translate(500 100) scale(0.6)\">{{pin}}</g><g id=\"pl92\"><g transform=\"translate(500 160) scale(0.5) rotate(90)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "l91",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 710,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl92",
+       "p": "x",
+       "f": 0,
+       "t": 20,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl92",
+       "p": "y",
+       "f": 0,
+       "t": 700,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Sie glaubt, unter ihr sei das Meer. Nachts sieht die Wüste fast genauso dunkel aus.",
+     "cap": [
+      "Unten das Meer?",
+      "Nein, dunkle Wüste."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect id=\"d94\" width=\"1000\" height=\"1000\" fill=\"#0f1830\" opacity=\"0.8\"/><g transform=\"translate(500 300) scale(0.9)\">{{plane}}</g>",
+     "anim": [
+      {
+       "id": "d94",
+       "p": "o",
+       "f": 0.8,
+       "t": 0.2,
+       "a": 0.3,
+       "b": 0.9
+      }
+     ]
+    },
+    {
+     "say": "Als der Treibstoff ausgeht, springen alle mit dem Fallschirm ab.",
+     "cap": [
+      "Kein Treibstoff mehr.",
+      "Alle springen ab."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(500 220) scale(0.8)\">{{plane}}</g><g id=\"ch1\"><g transform=\"translate(300 400) scale(0.7)\">{{chute}}</g></g><g id=\"ch2\"><g transform=\"translate(520 380) scale(0.7)\">{{chute}}</g></g><g id=\"ch3\"><g transform=\"translate(720 420) scale(0.7)\">{{chute}}</g></g>",
+     "anim": [
+      {
+       "id": "ch1",
+       "p": "y",
+       "f": -150,
+       "t": 250,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "ch2",
+       "p": "y",
+       "f": -150,
+       "t": 220,
+       "a": 0.1,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "ch3",
+       "p": "y",
+       "f": -150,
+       "t": 240,
+       "a": 0.2,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Das Flugzeug fliegt allein weiter. Es geht rund siebenhundert Kilometer von der Basis entfernt nieder.",
+     "cap": [
+      "Es fliegt allein weiter.",
+      "700 km von der Basis."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"b96\"><rect x=\"200\" y=\"240\" width=\"600\" height=\"300\" rx=\"36\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"10\"/></g><text id=\"n95\" x=\"500\" y=\"390\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"140\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"495\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"64\" text-anchor=\"middle\" fill=\"#ffffff\">Kilometer</text>",
+     "anim": [
+      {
+       "id": "n95",
+       "p": "num",
+       "f": 0,
+       "t": 700,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "b96",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.2,
+       "e": "back",
+       "ox": 500,
+       "oy": 345
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Der Fund in der Sahara",
+   "scenes": [
+    {
+     "say": "Neunzehnhundertachtundfünfzig suchen Ölsucher in der Wüste Libyens nach Öl.",
+     "cap": [
+      "1958: Ölsucher",
+      "in Libyens Wüste."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"fly97\"><g transform=\"translate(500 260) scale(0.8)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly97",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly97",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Aus der Luft entdecken sie einen Bomber im Sand. In zwei Teile zerbrochen, aber erstaunlich gut erhalten.",
+     "cap": [
+      "Ein Bomber im Sand.",
+      "Erstaunlich gut erhalten."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"p98\"><g transform=\"translate(500 760) scale(1.5)\">{{wreck}}</g></g><g id=\"p99\"><g transform=\"translate(760 380) scale(0.9)\">{{magnifier}}</g></g>",
+     "anim": [
+      {
+       "id": "p98",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 760
+      },
+      {
+       "id": "p99",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 760,
+       "oy": 380
+      },
+      {
+       "id": "p99",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Das Funkgerät funktioniert noch.",
+     "cap": [
+      "Das Funkgerät",
+      "funktioniert noch."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"rd101\"><g transform=\"translate(420 640) scale(1.3)\">{{radio}}</g></g><g id=\"wv100\"><g transform=\"translate(620 520) scale(1.1700000000000002)\">{{waves}}</g></g>",
+     "anim": [
+      {
+       "id": "wv100",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.15
+      },
+      {
+       "id": "rd101",
+       "p": "shake",
+       "f": 3,
+       "t": 9,
+       "a": 0.1,
+       "b": 0.9
+      }
+     ]
+    },
+    {
+     "say": "In einer Thermoskanne ist sogar noch Tee. Man kann ihn trinken.",
+     "cap": [
+      "In der Thermoskanne:",
+      "trinkbarer Tee."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"p102\"><g transform=\"translate(420 640) scale(1.5)\">{{thermos}}</g></g><g id=\"p103\"><g transform=\"translate(680 420) scale(0.8)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "p102",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 420,
+       "oy": 640
+      },
+      {
+       "id": "p103",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 680,
+       "oy": 420
+      },
+      {
+       "id": "p103",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Fünfzehn Jahre in der Sahara. Wie bleibt ein Flugzeug so gut erhalten?",
+     "cap": [
+      "15 Jahre in der Wüste.",
+      "Wie geht das?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(500 820) scale(0.9)\">{{wreck}}</g><g id=\"q104\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q104",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q104",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Die Luft dort ist extrem trocken. Ohne Feuchtigkeit rostet Metall kaum.",
+     "cap": [
+      "Extrem trockene Luft.",
+      "Metall rostet kaum."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"s105\"><g transform=\"translate(500 320) scale(1.6)\">{{sun}}</g></g><g transform=\"translate(500 820) scale(0.8)\">{{wreck}}</g>",
+     "anim": [
+      {
+       "id": "s105",
+       "p": "spin",
+       "f": 25,
+       "ox": 500,
+       "oy": 320
+      },
+      {
+       "id": "s105",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 320
+      }
+     ]
+    },
+    {
+     "say": "Aber an Bord ist niemand. Wo ist die Crew?",
+     "cap": [
+      "An Bord ist niemand.",
+      "Wo ist die Crew?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(500 780) scale(1.2)\">{{wreck}}</g><g id=\"q106\"><g transform=\"translate(500 330)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q106",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q106",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Ein Tagebuch erzählt es später. Die Männer liefen nach Norden, weil sie die Küste nah glaubten.",
+     "cap": [
+      "Ein Tagebuch erzählt:",
+      "Sie liefen nach Norden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"p107\"><g transform=\"translate(500 520) scale(1.8)\">{{book}}</g></g>",
+     "anim": [
+      {
+       "id": "p107",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "p107",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Mit einer einzigen Feldflasche Wasser schafften sie mehr als hundert Kilometer zu Fuß.",
+     "cap": [
+      "Eine Feldflasche Wasser.",
+      "Über 100 km zu Fuß."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"f108\"><g transform=\"translate(300 800)\">{{footprints}}</g><g transform=\"translate(650 740)\">{{footprints}}</g></g><g transform=\"translate(820 180) scale(0.8)\">{{sun}}</g>",
+     "anim": [
+      {
+       "id": "f108",
+       "p": "x",
+       "f": -300,
+       "t": 0,
+       "a": 0,
+       "b": 1,
+       "e": "o"
+      },
+      {
+       "id": "f108",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.4
+      }
+     ]
+    },
+    {
+     "say": "Sie ahnten nie, dass die Küste Hunderte Kilometer entfernt lag.",
+     "cap": [
+      "Die Küste lag",
+      "Hunderte km entfernt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f6c97a\"/><rect y=\"650\" width=\"1000\" height=\"350\" fill=\"#e3b26b\"/><path d=\"M0 680 Q250 600 520 670 T1000 650 L1000 1000 L0 1000Z\" fill=\"#d9a35a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect width=\"1000\" height=\"150\" fill=\"#2f7fb5\"/><path d=\"M0 150 Q125 130 250 150 T500 150 T750 150 T1000 150\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\"/><line x1=\"500\" y1=\"860\" x2=\"500\" y2=\"230\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-dasharray=\"30 22\" opacity=\"0.6\"/><line id=\"l109\" x1=\"500\" y1=\"860\" x2=\"500\" y2=\"230\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><g transform=\"translate(500 800) scale(0.6)\">{{pin}}</g><g id=\"pl110\"><g transform=\"translate(500 860) scale(0.5)\">{{person}}</g></g>",
+     "anim": [
+      {
+       "id": "l109",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 640,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl110",
+       "p": "x",
+       "f": 0,
+       "t": 0,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl110",
+       "p": "y",
+       "f": 0,
+       "t": -630,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Warum war dieser Tee noch trinkbar?"
+  },
+  {
+   "title": "Der weiße Vogel",
+   "scenes": [
+    {
+     "say": "Paris, achter Mai neunzehnhundertsiebenundzwanzig. Ein weißes Flugzeug startet nach New York.",
+     "cap": [
+      "Paris, 8. Mai 1927:",
+      "Start nach New York."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(200 200) scale(0.8)\">{{cloud}}</g><g transform=\"translate(780 300) scale(0.6)\">{{cloud}}</g><g id=\"fly113\"><g transform=\"translate(500 460) scale(1.3)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly113",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly113",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Es heißt Der weiße Vogel. Noch nie ist jemand ohne Halt von Paris nach New York geflogen.",
+     "cap": [
+      "Der weiße Vogel.",
+      "Ohne Halt nach New York?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><line x1=\"220\" y1=\"300\" x2=\"800\" y2=\"640\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-dasharray=\"30 22\" opacity=\"0.6\"/><line id=\"l114\" x1=\"220\" y1=\"300\" x2=\"800\" y2=\"640\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><g transform=\"translate(220 240) scale(0.6)\">{{pin}}</g><g id=\"m116\"><g transform=\"translate(800 580) scale(0.6)\">{{pin}}</g></g><g id=\"pl115\"><g transform=\"translate(220 300) scale(0.5) rotate(30)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "l114",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 682,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl115",
+       "p": "x",
+       "f": 0,
+       "t": 580,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl115",
+       "p": "y",
+       "f": 0,
+       "t": 340,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "m116",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.0,
+       "b": 0.25,
+       "e": "back",
+       "ox": 800,
+       "oy": 580
+      }
+     ]
+    },
+    {
+     "say": "Kurz nach dem Start werfen die beiden Piloten ihr Fahrwerk ab.",
+     "cap": [
+      "Kurz nach dem Start:",
+      "Fahrwerk abgeworfen!"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(200 200) scale(0.8)\">{{cloud}}</g><g transform=\"translate(780 300) scale(0.6)\">{{cloud}}</g><g transform=\"translate(500 300) scale(1.1)\">{{plane}}</g><g id=\"wh112\"><g transform=\"translate(500 400) scale(0.6)\">{{wheel}}</g></g>",
+     "anim": [
+      {
+       "id": "wh112",
+       "p": "y",
+       "f": 0,
+       "t": 520,
+       "a": 0.15,
+       "b": 0.9,
+       "e": "i"
+      },
+      {
+       "id": "wh112",
+       "p": "r",
+       "f": 0,
+       "t": 120,
+       "a": 0.15,
+       "b": 0.9,
+       "e": "io",
+       "ox": 500,
+       "oy": 400
+      }
+     ]
+    },
+    {
+     "say": "Warum wirft man freiwillig seine Räder weg?",
+     "cap": [
+      "Warum wirft man",
+      "die Räder weg?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(200 200) scale(0.8)\">{{cloud}}</g><g transform=\"translate(780 300) scale(0.6)\">{{cloud}}</g><g transform=\"translate(500 760) scale(0.8)\">{{wheel}}</g><g id=\"q117\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q117",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q117",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Jedes Kilo zählt. Ohne Räder ist der Vogel leichter und kommt weiter.",
+     "cap": [
+      "Jedes Kilo zählt.",
+      "Leichter fliegt weiter."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(200 200) scale(0.8)\">{{cloud}}</g><g transform=\"translate(780 300) scale(0.6)\">{{cloud}}</g><g id=\"p118\"><g transform=\"translate(380 520) scale(1.3)\">{{gauge}}</g></g><g id=\"p119\"><g transform=\"translate(700 520) scale(0.9)\">{{arrow}}</g></g>",
+     "anim": [
+      {
+       "id": "p118",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 380,
+       "oy": 520
+      },
+      {
+       "id": "p119",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 700,
+       "oy": 520
+      },
+      {
+       "id": "p119",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Landen wollen die beiden trotzdem, nämlich auf dem Wasser vor New York.",
+     "cap": [
+      "Landung auf dem Wasser",
+      "vor New York."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"fly120\"><g transform=\"translate(500 560) scale(1.1)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly120",
+       "p": "x",
+       "f": -300,
+       "t": 100,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly120",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Zuletzt sieht man das Flugzeug an der Küste Frankreichs. Dann vielleicht noch über Irland.",
+     "cap": [
+      "Zuletzt gesehen: Frankreich,",
+      "vielleicht Irland."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><g id=\"p121\"><g transform=\"translate(260 240) scale(0.8)\">{{pin}}</g></g><g id=\"p122\"><g transform=\"translate(540 300) scale(0.6)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "p121",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 260,
+       "oy": 240
+      },
+      {
+       "id": "p122",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 540,
+       "oy": 300
+      },
+      {
+       "id": "p122",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Zwölf Tage später fliegt Charles Lindbergh die Strecke andersherum und wird weltberühmt.",
+     "cap": [
+      "12 Tage später:",
+      "Lindbergh schafft es."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(200 200) scale(0.8)\">{{cloud}}</g><g transform=\"translate(780 300) scale(0.6)\">{{cloud}}</g><g id=\"p123\"><g transform=\"translate(330 500) scale(1.1)\">{{calendar}}</g></g><g id=\"p124\"><g transform=\"translate(680 500) scale(1.1)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "p123",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 330,
+       "oy": 500
+      },
+      {
+       "id": "p124",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 680,
+       "oy": 500
+      },
+      {
+       "id": "p124",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Vom weißen Vogel bleibt nur eines sicher: das abgeworfene Fahrwerk. Es steht heute in einem Museum.",
+     "cap": [
+      "Was bleibt:",
+      "das Fahrwerk im Museum."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"p125\"><g transform=\"translate(500 620) scale(1.4)\">{{wheel}}</g></g>",
+     "anim": [
+      {
+       "id": "p125",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "p125",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Saint-Exupéry",
+   "scenes": [
+    {
+     "say": "Neunzehnhundertachtundneunzig zieht ein Fischer vor Marseille sein Netz an Bord.",
+     "cap": [
+      "1998 vor Marseille:",
+      "ein Fischer zieht sein Netz."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(500 640) scale(1.2)\">{{ship}}</g><g id=\"nt1\"><g transform=\"translate(500 860) scale(0.8)\">{{net}}</g></g>",
+     "anim": [
+      {
+       "id": "nt1",
+       "p": "y",
+       "f": 120,
+       "t": -60,
+       "a": 0,
+       "b": 1,
+       "e": "o"
+      },
+      {
+       "id": "nt1",
+       "p": "float",
+       "f": 6,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Darin glänzt etwas Silbernes. Es ist ein Armband.",
+     "cap": [
+      "Im Netz glänzt etwas.",
+      "Ein Armband."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g id=\"p126\"><g transform=\"translate(500 520) scale(1.6)\">{{net}}</g></g><g id=\"p127\"><g transform=\"translate(500 520) scale(1.2)\">{{bracelet}}</g></g><g id=\"p128\"><g transform=\"translate(200 300) scale(0.8)\">{{fish}}</g></g>",
+     "anim": [
+      {
+       "id": "p126",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "p127",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "p128",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.49,
+       "e": "back",
+       "ox": 200,
+       "oy": 300
+      },
+      {
+       "id": "p128",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Eingraviert ist ein berühmter Name: Antoine de Saint-Exupéry.",
+     "cap": [
+      "Eingraviert:",
+      "Saint-Exupéry"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g transform=\"translate(500 650) scale(1.6)\">{{bracelet}}</g><g id=\"w129\"><g transform=\"rotate(-4 500 330)\"><text x=\"500\" y=\"330\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"130\" text-anchor=\"middle\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">SAINT-EX</text></g></g>",
+     "anim": [
+      {
+       "id": "w129",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 290
+      }
+     ]
+    },
+    {
+     "say": "Er schrieb Der kleine Prinz. Neunzehnhundertvierundvierzig verschwand er auf einem Erkundungsflug.",
+     "cap": [
+      "Autor von Der kleine Prinz.",
+      "Verschwunden 1944."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(500 800) scale(0.6)\">{{book}}</g><g id=\"fly130\"><g transform=\"translate(500 480) scale(1.1)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly130",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly130",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Wie kommt sein Armband nach vierundfünfzig Jahren in ein Fischernetz?",
+     "cap": [
+      "Nach 54 Jahren",
+      "im Fischernetz?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g transform=\"translate(500 760) scale(0.9)\">{{bracelet}}</g><g id=\"q131\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q131",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q131",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Taucher suchen das Gebiet ab. Im Jahr zweitausend finden sie Wrackteile am Meeresgrund.",
+     "cap": [
+      "Taucher suchen.",
+      "2000: Wrackteile!"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g id=\"p132\"><g transform=\"translate(500 720) scale(1.4)\">{{wreck}}</g></g><g id=\"p133\"><g transform=\"translate(700 380)\">{{magnifier}}</g></g>",
+     "anim": [
+      {
+       "id": "p132",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 720
+      },
+      {
+       "id": "p133",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 700,
+       "oy": 380
+      },
+      {
+       "id": "p133",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Zweitausendvier ist es sicher. Eine Seriennummer passt zu seinem Flugzeug.",
+     "cap": [
+      "2004 ist es sicher:",
+      "Die Nummer passt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g transform=\"translate(780 260) scale(0.9)\">{{check}}</g><g transform=\"translate(500 800) scale(0.9)\">{{wreck}}</g><g id=\"w134\"><g transform=\"rotate(-4 500 480)\"><text x=\"500\" y=\"480\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"170\" text-anchor=\"middle\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">2734</text></g></g>",
+     "anim": [
+      {
+       "id": "w134",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 440
+      }
+     ]
+    },
+    {
+     "say": "Damit ist das Rätsel aber nur halb gelöst. Warum stürzte er ab?",
+     "cap": [
+      "Nur halb gelöst.",
+      "Warum der Absturz?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g transform=\"translate(500 800) scale(0.9)\">{{wreck}}</g><g id=\"q135\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q135",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q135",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Ein Defekt, ein Unwohlsein oder etwas ganz anderes. Bewiesen ist bis heute nichts.",
+     "cap": [
+      "Defekt? Unwohlsein?",
+      "Nichts bewiesen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"p136\"><g transform=\"translate(500 500) scale(1.7)\">{{folder}}</g></g><g id=\"p137\"><g transform=\"translate(780 280) scale(0.7)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "p136",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "p137",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 780,
+       "oy": 280
+      },
+      {
+       "id": "p137",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Wie kam sein Armband ins Fischernetz?"
+  },
+  {
+   "title": "Glenn Miller",
+   "scenes": [
+    {
+     "say": "Dezember neunzehnhundertvierundvierzig. Glenn Miller, ein weltberühmter Bandleader, steigt in ein kleines Flugzeug.",
+     "cap": [
+      "Dezember 1944:",
+      "Glenn Miller steigt ein."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8a97a6\"/><rect y=\"0\" width=\"1000\" height=\"1000\" fill=\"#d6dde3\" opacity=\"0.45\"/><g id=\"p138\"><g transform=\"translate(560 600) scale(1.2)\">{{plane}}</g></g><g id=\"p139\"><g transform=\"translate(230 680) scale(0.9)\">{{person}}</g></g>",
+     "anim": [
+      {
+       "id": "p138",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 560,
+       "oy": 600
+      },
+      {
+       "id": "p139",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 230,
+       "oy": 680
+      },
+      {
+       "id": "p139",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Er will nach Paris, um dort für Soldaten zu spielen.",
+     "cap": [
+      "Ziel: Paris.",
+      "Konzerte für Soldaten."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><line x1=\"300\" y1=\"220\" x2=\"620\" y2=\"700\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-dasharray=\"30 22\" opacity=\"0.6\"/><line id=\"l140\" x1=\"300\" y1=\"220\" x2=\"620\" y2=\"700\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><g transform=\"translate(300 160) scale(0.6)\">{{pin}}</g><g id=\"m142\"><g transform=\"translate(620 640) scale(0.6)\">{{pin}}</g></g><g id=\"pl141\"><g transform=\"translate(300 220) scale(0.5) rotate(55)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "l140",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 586,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl141",
+       "p": "x",
+       "f": 0,
+       "t": 320,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl141",
+       "p": "y",
+       "f": 0,
+       "t": 480,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "m142",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.0,
+       "b": 0.25,
+       "e": "back",
+       "ox": 620,
+       "oy": 640
+      }
+     ]
+    },
+    {
+     "say": "Über dem Ärmelkanal verschwindet die Maschine. Es ist neblig und kalt.",
+     "cap": [
+      "Über dem Ärmelkanal:",
+      "verschwunden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p143\"><g transform=\"translate(500 420) scale(1.1)\">{{plane}}</g></g><rect width=\"1000\" height=\"1000\" fill=\"#d6dde3\" opacity=\"0.45\"/>",
+     "anim": [
+      {
+       "id": "p143",
+       "p": "x",
+       "f": -300,
+       "t": 200,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "p143",
+       "p": "o",
+       "f": 1,
+       "t": 0,
+       "a": 0.4,
+       "b": 0.95
+      }
+     ]
+    },
+    {
+     "say": "Wie verschwindet einer der berühmtesten Musiker der Welt spurlos?",
+     "cap": [
+      "Ein Weltstar",
+      "spurlos weg?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8a97a6\"/><rect y=\"0\" width=\"1000\" height=\"1000\" fill=\"#d6dde3\" opacity=\"0.45\"/><g id=\"q144\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q144",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q144",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Jahrzehnte später meldet sich ein Navigator eines britischen Bombers.",
+     "cap": [
+      "Jahrzehnte später",
+      "meldet sich ein Navigator."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"p145\"><g transform=\"translate(380 640) scale(1.3)\">{{person}}</g></g><g id=\"p146\"><g transform=\"translate(680 500) scale(0.9)\">{{paper}}</g></g>",
+     "anim": [
+      {
+       "id": "p145",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 380,
+       "oy": 640
+      },
+      {
+       "id": "p146",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 680,
+       "oy": 500
+      },
+      {
+       "id": "p146",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Seine Bomber hätten an dem Tag überzählige Bomben über dem Kanal abgeworfen.",
+     "cap": [
+      "Bomber werfen Ladung",
+      "über dem Kanal ab."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(500 200)\">{{plane}}</g><g id=\"dr1\"><g transform=\"translate(450 300) scale(0.5)\">{{drop}}</g></g><g id=\"dr2\"><g transform=\"translate(540 300) scale(0.5)\">{{drop}}</g></g>",
+     "anim": [
+      {
+       "id": "dr1",
+       "p": "y",
+       "f": 0,
+       "t": 380,
+       "a": 0.1,
+       "b": 0.9,
+       "e": "i"
+      },
+      {
+       "id": "dr2",
+       "p": "y",
+       "f": 0,
+       "t": 380,
+       "a": 0.25,
+       "b": 1,
+       "e": "i"
+      }
+     ]
+    },
+    {
+     "say": "Darunter habe er ein kleines Flugzeug gesehen, so wie das von Miller.",
+     "cap": [
+      "Darunter:",
+      "ein kleines Flugzeug?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p147\"><g transform=\"translate(500 220)\">{{plane}}</g></g><g id=\"p148\"><g transform=\"translate(480 560) scale(0.45)\">{{plane}}</g></g><g id=\"p149\"><g transform=\"translate(720 500) scale(0.6)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "p147",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 220
+      },
+      {
+       "id": "p148",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 480,
+       "oy": 560
+      },
+      {
+       "id": "p149",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.49,
+       "e": "back",
+       "ox": 720,
+       "oy": 500
+      },
+      {
+       "id": "p149",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Andere halten Vereisung oder einen Motorschaden für wahrscheinlicher.",
+     "cap": [
+      "Oder Vereisung?",
+      "Oder Motorschaden?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8a97a6\"/><rect y=\"0\" width=\"1000\" height=\"1000\" fill=\"#d6dde3\" opacity=\"0.45\"/><g id=\"p150\"><g transform=\"translate(330 430) scale(1.2)\">{{cloud}}</g></g><g id=\"p151\"><g transform=\"translate(680 520)\">{{gauge}}</g></g>",
+     "anim": [
+      {
+       "id": "p150",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 330,
+       "oy": 430
+      },
+      {
+       "id": "p151",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 680,
+       "oy": 520
+      },
+      {
+       "id": "p151",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Ein Wrack wurde bis heute nie sicher zugeordnet. Der Fall des berühmten Musikers bleibt offen.",
+     "cap": [
+      "Kein sicheres Wrack.",
+      "Der Fall bleibt offen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"p152\"><g transform=\"translate(500 500) scale(1.7)\">{{folder}}</g></g>",
+     "anim": [
+      {
+       "id": "p152",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "p152",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Star Tiger",
+   "scenes": [
+    {
+     "say": "Januar neunzehnhundertachtundvierzig. Ein Passagierflugzeug fliegt von den Azoren nach Bermuda.",
+     "cap": [
+      "Januar 1948:",
+      "Azoren nach Bermuda."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><line x1=\"800\" y1=\"300\" x2=\"220\" y2=\"700\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-dasharray=\"30 22\" opacity=\"0.6\"/><line id=\"l153\" x1=\"800\" y1=\"300\" x2=\"220\" y2=\"700\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><g transform=\"translate(800 240) scale(0.6)\">{{pin}}</g><g id=\"m155\"><g transform=\"translate(220 640) scale(0.6)\">{{pin}}</g></g><g id=\"pl154\"><g transform=\"translate(800 300) scale(0.5) rotate(-145)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "l153",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 714,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl154",
+       "p": "x",
+       "f": 0,
+       "t": -580,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl154",
+       "p": "y",
+       "f": 0,
+       "t": 400,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "m155",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.0,
+       "b": 0.25,
+       "e": "back",
+       "ox": 220,
+       "oy": 640
+      }
+     ]
+    },
+    {
+     "say": "Es heißt Star Tiger. Einunddreißig Menschen sind an Bord.",
+     "cap": [
+      "Star Tiger.",
+      "31 Menschen an Bord."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"b157\"><rect x=\"200\" y=\"240\" width=\"600\" height=\"300\" rx=\"36\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"10\"/></g><text id=\"n156\" x=\"500\" y=\"390\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"140\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"495\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"64\" text-anchor=\"middle\" fill=\"#ffffff\">Menschen</text>",
+     "anim": [
+      {
+       "id": "n156",
+       "p": "num",
+       "f": 0,
+       "t": 31,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "b157",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.2,
+       "e": "back",
+       "ox": 500,
+       "oy": 345
+      }
+     ]
+    },
+    {
+     "say": "Der Gegenwind ist stark. Also fliegt der Pilot sehr tief, nur rund sechshundert Meter über dem Meer.",
+     "cap": [
+      "Starker Gegenwind.",
+      "Nur 600 m hoch."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(400 560) scale(0.9)\">{{plane}}</g><g id=\"w158\"><g transform=\"translate(780 420) scale(0.9)\">{{wind}}</g></g>",
+     "anim": [
+      {
+       "id": "w158",
+       "p": "x",
+       "f": 100,
+       "t": -150,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Warum so tief? Weiter unten weht der Wind schwächer, das spart Treibstoff.",
+     "cap": [
+      "Unten weniger Wind.",
+      "Das spart Treibstoff."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p159\"><g transform=\"translate(500 450) scale(1.4)\">{{gauge}}</g></g>",
+     "anim": [
+      {
+       "id": "p159",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 450
+      },
+      {
+       "id": "p159",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Kurz vor Bermuda meldet der Funker die geplante Ankunft. Alles klingt normal.",
+     "cap": [
+      "Kurz vor Bermuda:",
+      "alles klingt normal."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"rd161\"><g transform=\"translate(420 600) scale(1.3)\">{{radio}}</g></g><g id=\"wv160\"><g transform=\"translate(620 480) scale(1.1700000000000002)\">{{waves}}</g></g><g id=\"ck11\"><g transform=\"translate(780 300) scale(0.8)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "wv160",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.15
+      },
+      {
+       "id": "rd161",
+       "p": "shake",
+       "f": 3,
+       "t": 9,
+       "a": 0.1,
+       "b": 0.9
+      },
+      {
+       "id": "ck11",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 780,
+       "oy": 300
+      }
+     ]
+    },
+    {
+     "say": "Danach kommt nichts mehr. Kein Notruf, kein Wrack, keine einzige Spur.",
+     "cap": [
+      "Danach nichts mehr.",
+      "Kein Notruf."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g transform=\"translate(500 700)\">{{radio}}</g><g id=\"x162\"><g transform=\"translate(500 360) scale(1.3)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "x162",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 360
+      }
+     ]
+    },
+    {
+     "say": "Warum sendet niemand um Hilfe?",
+     "cap": [
+      "Warum kein",
+      "Hilferuf?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"q163\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q163",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q163",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Vermutlich blieb so knapp über dem Wasser kaum Zeit für einen Notruf.",
+     "cap": [
+      "So tief über dem Wasser",
+      "bleibt kaum Zeit."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"fly164\"><g transform=\"translate(500 640) scale(0.9)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly164",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly164",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Der Bericht schreibt, nie sei ein rätselhafterer Fall untersucht worden.",
+     "cap": [
+      "Der Bericht:",
+      "kein Fall war rätselhafter."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"p165\"><g transform=\"translate(500 500) scale(1.5)\">{{paper}}</g></g><g id=\"p166\"><g transform=\"translate(760 280) scale(0.6)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "p165",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "p166",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 760,
+       "oy": 280
+      },
+      {
+       "id": "p166",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Star Ariel",
+   "scenes": [
+    {
+     "say": "Ein Jahr später, im Januar neunzehnhundertneunundvierzig, startet ein Schwesterflugzeug auf Bermuda.",
+     "cap": [
+      "Ein Jahr später:",
+      "das Schwesterflugzeug."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"fly167\"><g transform=\"translate(500 420) scale(1.2)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly167",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly167",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Die Star Ariel fliegt nach Jamaika. Das Wetter ist perfekt.",
+     "cap": [
+      "Ziel: Jamaika.",
+      "Perfektes Wetter."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"s168\"><g transform=\"translate(500 380) scale(1.6)\">{{sun}}</g></g>",
+     "anim": [
+      {
+       "id": "s168",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      },
+      {
+       "id": "s168",
+       "p": "spin",
+       "f": 20,
+       "ox": 500,
+       "oy": 380
+      }
+     ]
+    },
+    {
+     "say": "Nach knapp einer Stunde meldet der Pilot, er wechsle jetzt die Funkfrequenz.",
+     "cap": [
+      "Letzter Funkspruch:",
+      "Ich wechsle die Frequenz."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"rd170\"><g transform=\"translate(420 600) scale(1.3)\">{{radio}}</g></g><g id=\"wv169\"><g transform=\"translate(620 480) scale(1.1700000000000002)\">{{waves}}</g></g>",
+     "anim": [
+      {
+       "id": "wv169",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.15
+      },
+      {
+       "id": "rd170",
+       "p": "shake",
+       "f": 3,
+       "t": 9,
+       "a": 0.1,
+       "b": 0.9
+      }
+     ]
+    },
+    {
+     "say": "Danach meldet sich niemand mehr. Weder bei Bermuda noch in Jamaika.",
+     "cap": [
+      "Danach Stille.",
+      "Für immer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"x171\"><g transform=\"translate(500 400) scale(1.5)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "x171",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 400
+      }
+     ]
+    },
+    {
+     "say": "Zwanzig Menschen, klare Sicht, keine Notmeldung. Wie ist das möglich?",
+     "cap": [
+      "20 Menschen, klare Sicht.",
+      "Wie ist das möglich?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"q172\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q172",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q172",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Schiffe und Flugzeuge suchen tagelang. Sie finden nichts.",
+     "cap": [
+      "Tagelange Suche.",
+      "Nichts gefunden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"mg173\"><g transform=\"translate(300 500) scale(1.3)\">{{magnifier}}</g></g>",
+     "anim": [
+      {
+       "id": "mg173",
+       "p": "x",
+       "f": -50,
+       "t": 400,
+       "a": 0,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "mg173",
+       "p": "float",
+       "f": 15,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Der Flugzeugtyp hatte einen schlechten Ruf. Manche vermuten einen technischen Defekt.",
+     "cap": [
+      "Der Typ hatte einen",
+      "schlechten Ruf."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#dfe8ea\"/><rect y=\"760\" width=\"1000\" height=\"240\" fill=\"#9fb3b8\"/><g id=\"p174\"><g transform=\"translate(360 500) scale(1.2)\">{{gauge}}</g></g><g id=\"p175\"><g transform=\"translate(680 360) scale(0.8)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "p174",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 360,
+       "oy": 500
+      },
+      {
+       "id": "p175",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 680,
+       "oy": 360
+      },
+      {
+       "id": "p175",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Nach dem zweiten Verlust durfte der Typ keine Passagiere mehr befördern.",
+     "cap": [
+      "Danach: keine Passagiere",
+      "mehr für diesen Typ."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(200 200) scale(0.8)\">{{cloud}}</g><g transform=\"translate(780 300) scale(0.6)\">{{cloud}}</g><g transform=\"translate(500 500) scale(1.4)\">{{plane}}</g><g id=\"x176\"><g transform=\"translate(500 500) scale(1.3)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "x176",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      }
+     ]
+    },
+    {
+     "say": "Was genau an diesem sonnigen Tag passiert ist, weiß bis heute niemand.",
+     "cap": [
+      "Was geschah?",
+      "Bis heute unbekannt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"p177\"><g transform=\"translate(500 500) scale(1.7)\">{{folder}}</g></g><g id=\"p178\"><g transform=\"translate(780 280) scale(0.7)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "p177",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "p178",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 780,
+       "oy": 280
+      },
+      {
+       "id": "p178",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Das Rad am Strand",
+   "scenes": [
+    {
+     "say": "Neunzehnhundertfünfunddreißig fliegt einer der berühmtesten Flieger Australiens nachts über das Meer.",
+     "cap": [
+      "1935: Kingsford Smith",
+      "fliegt nachts übers Meer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"fly179\"><g transform=\"translate(500 420) scale(1.2)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly179",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly179",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Charles Kingsford Smith will einen Rekord von England nach Australien aufstellen.",
+     "cap": [
+      "Rekordflug:",
+      "England nach Australien."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><line x1=\"200\" y1=\"220\" x2=\"800\" y2=\"780\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-dasharray=\"30 22\" opacity=\"0.6\"/><line id=\"l180\" x1=\"200\" y1=\"220\" x2=\"800\" y2=\"780\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><g transform=\"translate(200 160) scale(0.6)\">{{pin}}</g><g id=\"m182\"><g transform=\"translate(800 720) scale(0.6)\">{{pin}}</g></g><g id=\"pl181\"><g transform=\"translate(200 220) scale(0.5) rotate(43)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "l180",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 830,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl181",
+       "p": "x",
+       "f": 0,
+       "t": 600,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "pl181",
+       "p": "y",
+       "f": 0,
+       "t": 560,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      },
+      {
+       "id": "m182",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.0,
+       "b": 0.25,
+       "e": "back",
+       "ox": 800,
+       "oy": 720
+      }
+     ]
+    },
+    {
+     "say": "Über der Andamanensee verschwinden er und sein Kopilot.",
+     "cap": [
+      "Über der Andamanensee:",
+      "verschwunden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p183\"><g transform=\"translate(500 400) scale(1.1)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "p183",
+       "p": "o",
+       "f": 1,
+       "t": 0,
+       "a": 0.3,
+       "b": 0.9
+      },
+      {
+       "id": "p183",
+       "p": "x",
+       "f": -200,
+       "t": 150,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Achtzehn Monate später finden Fischer etwas an einer kleinen Insel vor Burma.",
+     "cap": [
+      "18 Monate später:",
+      "ein Fund an einer Insel."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p184\"><g transform=\"translate(500 720)\">{{island}}</g></g><g id=\"p185\"><g transform=\"translate(300 640) scale(0.7)\">{{person}}</g></g>",
+     "anim": [
+      {
+       "id": "p184",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 720
+      },
+      {
+       "id": "p185",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 300,
+       "oy": 640
+      },
+      {
+       "id": "p185",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Es ist ein Flugzeugrad mit einem Stück Fahrwerk.",
+     "cap": [
+      "Ein Rad",
+      "mit Fahrwerk."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p186\"><g transform=\"translate(500 560) scale(1.5)\">{{wheel}}</g></g>",
+     "anim": [
+      {
+       "id": "p186",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "p186",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Doch wie erkennt man, zu welchem Flugzeug ein einzelnes Rad gehört?",
+     "cap": [
+      "Zu welchem Flugzeug",
+      "gehört das Rad?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g transform=\"translate(500 760) scale(0.8)\">{{wheel}}</g><g id=\"q187\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q187",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q187",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Experten prüfen das Teil. Es stammt von seinem Flugzeug, der Lady Southern Cross.",
+     "cap": [
+      "Die Prüfung ergibt:",
+      "Es ist sein Flugzeug."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"p188\"><g transform=\"translate(420 620) scale(1.2)\">{{wheel}}</g></g><g id=\"p189\"><g transform=\"translate(720 380)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "p188",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 420,
+       "oy": 620
+      },
+      {
+       "id": "p189",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 720,
+       "oy": 380
+      },
+      {
+       "id": "p189",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Das Fahrwerk liegt heute in einem Museum in Sydney.",
+     "cap": [
+      "Heute im Museum",
+      "in Sydney."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"p190\"><g transform=\"translate(500 600) scale(1.4)\">{{wheel}}</g></g><g id=\"p191\"><g transform=\"translate(780 300) scale(0.7)\">{{pin}}</g></g>",
+     "anim": [
+      {
+       "id": "p190",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "p191",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 780,
+       "oy": 300
+      },
+      {
+       "id": "p191",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Der Rest des Flugzeugs liegt wohl irgendwo am Meeresgrund. Gefunden wurde er nie.",
+     "cap": [
+      "Der Rest?",
+      "Bis heute verschollen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g id=\"q192\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q192",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q192",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Flug 739",
+   "scenes": [
+    {
+     "say": "März neunzehnhundertzweiundsechzig. Ein großes Propellerflugzeug startet auf der Insel Guam.",
+     "cap": [
+      "März 1962:",
+      "Start auf Guam."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(760 760) scale(0.6)\">{{island}}</g><g id=\"fly193\"><g transform=\"translate(500 400) scale(1.3)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "fly193",
+       "p": "x",
+       "f": -350,
+       "t": 350,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "fly193",
+       "p": "float",
+       "f": 8,
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "say": "Hundertsieben Menschen sind an Bord, die meisten von ihnen Soldaten.",
+     "cap": [
+      "107 Menschen an Bord,",
+      "die meisten Soldaten."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"b195\"><rect x=\"200\" y=\"240\" width=\"600\" height=\"300\" rx=\"36\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"10\"/></g><text id=\"n194\" x=\"500\" y=\"390\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"140\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"495\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"64\" text-anchor=\"middle\" fill=\"#ffffff\">Menschen</text>",
+     "anim": [
+      {
+       "id": "n194",
+       "p": "num",
+       "f": 0,
+       "t": 107,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "b195",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.2,
+       "e": "back",
+       "ox": 500,
+       "oy": 345
+      }
+     ]
+    },
+    {
+     "say": "Der Treibstoff reicht für neun Stunden. Der Flug zu den Philippinen dauert gut sechs.",
+     "cap": [
+      "Treibstoff für 9 Stunden.",
+      "Flug: gut 6 Stunden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(200 200) scale(0.8)\">{{cloud}}</g><g transform=\"translate(780 300) scale(0.6)\">{{cloud}}</g><g id=\"p196\"><g transform=\"translate(330 520) scale(1.1)\">{{gauge}}</g></g><g id=\"p197\"><g transform=\"translate(680 520) scale(1.1)\">{{clock}}</g></g>",
+     "anim": [
+      {
+       "id": "p196",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 330,
+       "oy": 520
+      },
+      {
+       "id": "p197",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 680,
+       "oy": 520
+      },
+      {
+       "id": "p197",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Unterwegs sieht die Crew eines Tankers einen hellen Blitz am Himmel.",
+     "cap": [
+      "Ein Tanker sieht",
+      "einen hellen Blitz."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g transform=\"translate(320 720) scale(0.8)\">{{bigship}}</g><g id=\"f198\"><g transform=\"translate(680 300) scale(1.2)\">{{flash}}</g></g>",
+     "anim": [
+      {
+       "id": "f198",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 680,
+       "oy": 300
+      },
+      {
+       "id": "f198",
+       "p": "blink",
+       "t": 0.3,
+       "f": 0.5
+      }
+     ]
+    },
+    {
+     "say": "Danach fallen zwei rote Lichter ins Meer, unterschiedlich schnell.",
+     "cap": [
+      "Zwei rote Lichter",
+      "fallen ins Meer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"rl1\"><g transform=\"translate(420 250)\">{{redlight}}</g></g><g id=\"rl2\"><g transform=\"translate(600 250)\">{{redlight}}</g></g>",
+     "anim": [
+      {
+       "id": "rl1",
+       "p": "y",
+       "f": 0,
+       "t": 450,
+       "a": 0,
+       "b": 0.6,
+       "e": "i"
+      },
+      {
+       "id": "rl2",
+       "p": "y",
+       "f": 0,
+       "t": 450,
+       "a": 0,
+       "b": 1,
+       "e": "i"
+      }
+     ]
+    },
+    {
+     "say": "Schiffe und Flugzeuge suchen tagelang. Sie finden kein einziges Teil.",
+     "cap": [
+      "Tagelange Suche.",
+      "Kein einziges Teil."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"mg199\"><g transform=\"translate(300 480) scale(1.3)\">{{magnifier}}</g></g>",
+     "anim": [
+      {
+       "id": "mg199",
+       "p": "x",
+       "f": -50,
+       "t": 400,
+       "a": 0,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "mg199",
+       "p": "float",
+       "f": 15,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "War es ein Defekt oder Sabotage? Wie soll man das ohne Wrack herausfinden?",
+     "cap": [
+      "Defekt? Sabotage?",
+      "Ohne Wrack kein Beweis."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"q200\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q200",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q200",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Genau das ist das Problem. Ohne Trümmer gibt es keine Spuren.",
+     "cap": [
+      "Ohne Trümmer",
+      "keine Spuren."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g transform=\"translate(500 500) scale(1.2)\">{{magnifier}}</g><g id=\"x201\"><g transform=\"translate(650 380)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "x201",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.4,
+       "e": "back",
+       "ox": 650,
+       "oy": 380
+      }
+     ]
+    },
+    {
+     "say": "Die Ermittler konnten die Ursache nie bestimmen. Hundertsieben Menschen bleiben verschollen.",
+     "cap": [
+      "Ursache:",
+      "nie bestimmt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"p202\"><g transform=\"translate(500 500) scale(1.7)\">{{folder}}</g></g>",
+     "anim": [
+      {
+       "id": "p202",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "p202",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die Black Box",
+   "scenes": [
+    {
+     "say": "Heute hat jedes große Flugzeug einen Flugschreiber an Bord.",
+     "cap": [
+      "Jedes große Flugzeug",
+      "hat einen Flugschreiber."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#dfe8ea\"/><rect y=\"760\" width=\"1000\" height=\"240\" fill=\"#9fb3b8\"/><g id=\"p203\"><g transform=\"translate(500 560) scale(1.6)\">{{blackbox}}</g></g>",
+     "anim": [
+      {
+       "id": "p203",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "p203",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Man nennt ihn Black Box. Dabei ist er knallorange.",
+     "cap": [
+      "Black Box?",
+      "Er ist knallorange!"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#dfe8ea\"/><rect y=\"760\" width=\"1000\" height=\"240\" fill=\"#9fb3b8\"/><g transform=\"translate(500 720) scale(1.2)\">{{blackbox}}</g><g id=\"w204\"><g transform=\"rotate(-4 500 300)\"><text x=\"500\" y=\"300\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"140\" text-anchor=\"middle\" fill=\"#ff8a1f\" stroke=\"#2a0f22\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\">ORANGE</text></g></g>",
+     "anim": [
+      {
+       "id": "w204",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 260
+      }
+     ]
+    },
+    {
+     "say": "Warum orange? Damit man ihn zwischen Trümmern schneller findet.",
+     "cap": [
+      "Orange, damit man ihn",
+      "schneller findet."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#dfe8ea\"/><rect y=\"760\" width=\"1000\" height=\"240\" fill=\"#9fb3b8\"/><g transform=\"translate(600 520)\">{{blackbox}}</g><g id=\"mg205\"><g transform=\"translate(300 520) scale(1.3)\">{{magnifier}}</g></g>",
+     "anim": [
+      {
+       "id": "mg205",
+       "p": "x",
+       "f": -50,
+       "t": 400,
+       "a": 0,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "mg205",
+       "p": "float",
+       "f": 15,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Aber wie findet man ihn tief im Meer, wo kein Licht mehr hinkommt?",
+     "cap": [
+      "Wie findet man ihn",
+      "tief im Meer?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g transform=\"translate(500 780) scale(0.8)\">{{blackbox}}</g><g id=\"q206\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q206",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q206",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Er sendet unter Wasser Pieptöne, wie ein kleiner Leuchtturm aus Schall.",
+     "cap": [
+      "Unter Wasser:",
+      "Pieptöne."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g transform=\"translate(400 760) scale(0.9)\">{{blackbox}}</g><g id=\"w207\"><g transform=\"translate(620 620)\">{{waves}}</g></g>",
+     "anim": [
+      {
+       "id": "w207",
+       "p": "blink",
+       "t": 0.4,
+       "f": 0.15
+      }
+     ]
+    },
+    {
+     "say": "Das Problem: Die Batterie hielt früher nur dreißig Tage.",
+     "cap": [
+      "Batterie früher:",
+      "nur 30 Tage."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g id=\"b209\"><rect x=\"200\" y=\"240\" width=\"600\" height=\"300\" rx=\"36\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"10\"/></g><text id=\"n208\" x=\"500\" y=\"390\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"140\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"495\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"64\" text-anchor=\"middle\" fill=\"#ffffff\">Tage</text>",
+     "anim": [
+      {
+       "id": "n208",
+       "p": "num",
+       "f": 0,
+       "t": 30,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "b209",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.2,
+       "e": "back",
+       "ox": 500,
+       "oy": 345
+      }
+     ]
+    },
+    {
+     "say": "Danach schweigt er. Und der Ozean ist an vielen Stellen mehr als vier Kilometer tief.",
+     "cap": [
+      "Danach Stille.",
+      "Oft über 4 km tief."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g id=\"b210\"><g transform=\"translate(500 300) scale(0.8)\">{{blackbox}}</g></g>",
+     "anim": [
+      {
+       "id": "b210",
+       "p": "y",
+       "f": 0,
+       "t": 420,
+       "a": 0,
+       "b": 1,
+       "e": "o"
+      }
+     ]
+    },
+    {
+     "say": "Deshalb gilt inzwischen eine neue Regel: neunzig Tage.",
+     "cap": [
+      "Neue Regel:",
+      "90 Tage Signal."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g id=\"b212\"><rect x=\"200\" y=\"240\" width=\"600\" height=\"300\" rx=\"36\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"10\"/></g><text id=\"n211\" x=\"500\" y=\"390\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"140\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"495\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"64\" text-anchor=\"middle\" fill=\"#ffffff\">Tage</text>",
+     "anim": [
+      {
+       "id": "n211",
+       "p": "num",
+       "f": 0,
+       "t": 90,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "b212",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.2,
+       "e": "back",
+       "ox": 500,
+       "oy": 345
+      }
+     ]
+    },
+    {
+     "say": "Für die alten Fälle kommt das zu spät. Ihre Flugzeuge hatten noch gar keine Black Box.",
+     "cap": [
+      "Die alten Flugzeuge",
+      "hatten noch keine."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#dfe8ea\"/><rect y=\"760\" width=\"1000\" height=\"240\" fill=\"#9fb3b8\"/><g transform=\"translate(500 500) scale(1.3)\">{{blackbox}}</g><g id=\"x213\"><g transform=\"translate(500 500) scale(1.4)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "x213",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Das Bermuda Dreieck",
+   "scenes": [
+    {
+     "say": "Drei dieser Fälle spielen im selben Meer, im sogenannten Bermuda Dreieck.",
+     "cap": [
+      "Drei Fälle spielen",
+      "im Bermuda Dreieck."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><path id=\"tri\" d=\"M300 760 L520 220 L800 700Z\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"14\" stroke-linejoin=\"round\"/>",
+     "anim": [
+      {
+       "id": "tri",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 1700,
+       "a": 0.05,
+       "b": 0.85,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Flug neunzehn, Star Tiger und Star Ariel. Alle verschwanden hier.",
+     "cap": [
+      "Flug 19, Star Tiger,",
+      "Star Ariel"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M60 80 Q200 40 330 120 Q380 260 250 300 Q120 340 70 230Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M700 640 Q860 600 940 700 Q960 860 820 900 Q700 880 680 760Z\" fill=\"#e8d9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 500 L1000 500 M500 0 L500 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.35\"/><g id=\"p214\"><g transform=\"translate(520 520) scale(1.3)\">{{triangle}}</g></g><g id=\"p215\"><g transform=\"translate(330 300) scale(0.4)\">{{plane}}</g></g><g id=\"p216\"><g transform=\"translate(680 300) scale(0.4)\">{{plane}}</g></g><g id=\"p217\"><g transform=\"translate(520 800) scale(0.4)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "p214",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 520,
+       "oy": 520
+      },
+      {
+       "id": "p215",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 330,
+       "oy": 300
+      },
+      {
+       "id": "p216",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.49,
+       "e": "back",
+       "ox": 680,
+       "oy": 300
+      },
+      {
+       "id": "p217",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.41,
+       "b": 0.61,
+       "e": "back",
+       "ox": 520,
+       "oy": 800
+      },
+      {
+       "id": "p217",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Ist dieses Meer also verflucht?",
+     "cap": [
+      "Ist das Meer",
+      "verflucht?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<circle cx=\"820\" cy=\"170\" r=\"60\" fill=\"#f4ead5\" opacity=\"0.9\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"q218\"><g transform=\"translate(500 330) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "q218",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "q218",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Versicherungen sehen das nüchtern. Für Schiffe hier verlangen sie keine höheren Preise.",
+     "cap": [
+      "Versicherungen:",
+      "keine höheren Preise."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"p219\"><g transform=\"translate(350 560) scale(1.2)\">{{coin}}</g></g><g id=\"p220\"><g transform=\"translate(680 520) scale(1.1)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "p219",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 350,
+       "oy": 560
+      },
+      {
+       "id": "p220",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 680,
+       "oy": 520
+      },
+      {
+       "id": "p220",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Auch die Küstenwache der USA sagt: Hier passiert nicht mehr als anderswo.",
+     "cap": [
+      "Die Küstenwache:",
+      "nicht mehr als anderswo."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p221\"><g transform=\"translate(500 700) scale(1.2)\">{{bigship}}</g></g><g id=\"p222\"><g transform=\"translate(760 330) scale(0.9)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "p221",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 700
+      },
+      {
+       "id": "p222",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 760,
+       "oy": 330
+      },
+      {
+       "id": "p222",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Aber hier herrscht besonders viel Verkehr. Und das Wetter schlägt oft schnell um.",
+     "cap": [
+      "Viel Verkehr.",
+      "Schneller Wetterwechsel."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 220) scale(0.6)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"p223\"><g transform=\"translate(250 260) scale(0.5)\">{{plane}}</g></g><g id=\"p224\"><g transform=\"translate(520 200) scale(0.5)\">{{plane}}</g></g><g id=\"p225\"><g transform=\"translate(760 680) scale(0.6)\">{{ship}}</g></g><g id=\"p226\"><g transform=\"translate(700 330) scale(0.9)\">{{storm}}</g></g>",
+     "anim": [
+      {
+       "id": "p223",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 250,
+       "oy": 260
+      },
+      {
+       "id": "p224",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 520,
+       "oy": 200
+      },
+      {
+       "id": "p225",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.49,
+       "e": "back",
+       "ox": 760,
+       "oy": 680
+      },
+      {
+       "id": "p226",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.41,
+       "b": 0.61,
+       "e": "back",
+       "ox": 700,
+       "oy": 330
+      },
+      {
+       "id": "p226",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Wo viele fliegen, verschwinden auch mehr. Das Dreieck ist eher eine Geschichte als ein Fluch.",
+     "cap": [
+      "Mehr Verkehr,",
+      "mehr Unglücke."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"p227\"><g transform=\"translate(500 520) scale(1.6)\">{{chart}}</g></g>",
+     "anim": [
+      {
+       "id": "p227",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "p227",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Die echten Rätsel bleiben trotzdem. Ihre Wracks liegen noch irgendwo da draußen.",
+     "cap": [
+      "Die Wracks liegen",
+      "noch da draußen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1d5d86\"/><rect y=\"700\" width=\"1000\" height=\"300\" fill=\"#c9a96b\"/><path d=\"M0 700 Q250 660 500 700 T1000 700 L1000 720 L0 720Z\" fill=\"#b8955a\"/><g id=\"w228\" opacity=\"0.7\"><g transform=\"translate(500 760) scale(1.2)\">{{wreck}}</g></g>",
+     "anim": [
+      {
+       "id": "w228",
+       "p": "float",
+       "f": 6,
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "say": "Und solange sie niemand findet, bleiben es Fälle für die Akte Vergessen.",
+     "cap": [
+      "Fälle für die",
+      "Akte Vergessen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/><g id=\"p229\"><g transform=\"translate(500 520) scale(2.0)\">{{folder}}</g></g>",
+     "anim": [
+      {
+       "id": "p229",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "p229",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
