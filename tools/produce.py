@@ -141,7 +141,8 @@ def produce(date, offline=False, only=None, keep=None):
                              "caption": f"{cap}\n\n{tags}", "at": to_utc(date, cfg["times"]["post"][i], tz)})
 
         # Reels: Wechsel aus Erfolgszitat und Pitch (2 Zitate, 1 Pitch bei 3 am Tag)
-        kinds = (["quote", "pitch", "quote"] * 3)[:n_reel] if n_reel >= 2 else [["quote", "pitch", "quote"][date.toordinal() % 3]]
+        # Ab 2026-12-24: alle Reels sind Reichweite (Kettenfrage), verkauft wird über Beiträge und Storys
+        kinds = ["quote"] * n_reel
         hooks = list(p.get("hooks") or [])
         if hooks:
             mark(acct, "hook", hooks)
