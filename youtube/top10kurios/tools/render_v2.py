@@ -30,6 +30,20 @@ def clip(img, d, out, w, h, idx):
          "-crf", "20", "-an", out])
 
 
+PROMO = os.environ.get("YT_PROMO", "Übrigens, dieser Kanal läuft komplett automatisch mit KI. Wie du mit deinem eigenen YouTube Kanal Geld verdienen kannst, erfährst du über den Link in der Bio.")
+
+
+def promo():
+    """Gesprochener Hinweis auf den KI Kanal, wird an jedes Video angehaengt."""
+    import wave
+    f = f"{D}/audio/promo.wav"
+    if not os.path.exists(f):
+        voice = os.environ.get("YT_VOICE", os.path.expanduser("~/voices/de_DE-thorsten-high.onnx"))
+        subprocess.run([sys.executable, "-m", "piper", "-m", voice, "-f", f, "--length-scale", "0.95"], input=PROMO.encode(), check=True, capture_output=True)
+    with wave.open(f) as w:
+        return {"file": "promo.wav", "text": PROMO, "dur": round(w.getnframes() / w.getframerate(), 3), "promo": True}
+
+
 def words(text, n):
     w = text.split(); return [" ".join(w[i:i + n]) for i in range(0, len(w), n)]
 
@@ -42,6 +56,8 @@ def render(name, parts, W, H, title=None, styles=None, capw=6):
     for k, (sid, sents, imgs, label, disp) in enumerate(parts):
         start = t
         for s in sents:
+            if s.get("promo"):
+                ev.append(("Promo", t, t + s["dur"] + GAP, "Dieser Kanal läuft mit KI\\NEigener Kanal? Link in der Bio"))
             ch = words(s["text"], capw); tot = sum(len(c) for c in ch)
             a = t
             for c in ch:
@@ -63,7 +79,7 @@ def render(name, parts, W, H, title=None, styles=None, capw=6):
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding"]
     lines = hdr + styles + ["", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     for st, a, b, txt in ev:
-        fx = "{\\fad(250,200)}" if st in ("Num", "Name", "Title") else ""
+        fx = "{\\fad(250,200)}" if st in ("Num", "Name", "Title", "Promo") else ""
         lines.append(f"Dialogue: 0,{ts(a)},{ts(b)},{st},,0,0,0,,{fx}{txt}")
     open(f"{TMP}/{name}.ass", "w").write("\n".join(lines))
     open(f"{TMP}/{name}_v.txt", "w").write("".join(f"file '{c}'\n" for c in clips))
@@ -83,13 +99,15 @@ def sty(n, size, col, bold, bs, ol, sh, al, ml, mv, back="&H96000000"):
 
 LONG = [sty("Cap", 66, "&H00FFFFFF", -1, 1, 4, 1, 2, 140, 70), sty("Num", 150, "&H0000CCFF", -1, 1, 7, 2, 7, 70, 50),
         sty("Name", 64, "&H00FFFFFF", -1, 3, 14, 0, 7, 80, 230, "&HC0000000"), sty("Title", 100, "&H00FFFFFF", -1, 1, 7, 3, 5, 120, 0),
-        sty("Mark", 30, "&H80FFFFFF", -1, 1, 2, 0, 9, 40, 30)]
+        sty("Mark", 30, "&H80FFFFFF", -1, 1, 2, 0, 9, 40, 30), sty("Promo", 64, "&H0000D7FF", -1, 3, 18, 0, 8, 120, 90, "&HD0000000")]
 SHORT = [sty("Cap", 104, "&H00FFFFFF", -1, 1, 6, 2, 5, 70, 0), sty("Num", 1, "&H00FFFFFF", 0, 1, 0, 0, 7, 0, 0),
          sty("Name", 1, "&H00FFFFFF", 0, 1, 0, 0, 7, 0, 0), sty("Title", 84, "&H0000CCFF", -1, 3, 22, 0, 8, 60, 230, "&HC0000000"),
-         sty("Mark", 40, "&H90FFFFFF", -1, 1, 2, 0, 2, 40, 180)]
+         sty("Mark", 40, "&H90FFFFFF", -1, 1, 2, 0, 2, 40, 180), sty("Promo", 70, "&H0000D7FF", -1, 3, 20, 0, 2, 60, 300, "&HD0000000")]
 
 if __name__ == "__main__":
     parts = [(s["id"], T[s["id"]], PICK[s["id"]], s.get("label"), s.get("name", "")) for s in S["segments"]]
+    PR = promo()
+    parts[-1] = (parts[-1][0], parts[-1][1] + [PR], parts[-1][2], parts[-1][3], parts[-1][4])
     out, length = render("long", parts, 1920, 1080, S.get("title_card"), LONG, 6)
     print(out, round(length))
     if length < S.get("min_seconds", 630):
@@ -100,4 +118,4 @@ if __name__ == "__main__":
             if tot + s["dur"] + GAP > PLAN["max_seconds"]: break
             sents.append(s); tot += s["dur"] + GAP
         imgs = PICK.get("short_" + p["seg"], PICK[p["seg"]])
-        print(render(f"short{n}", [(p["seg"], sents, imgs, None, "")], 1080, 1920, p["hook"], SHORT, 3))
+        print(render(f"short{n}", [(p["seg"], sents + [PR], imgs, None, "")], 1080, 1920, p["hook"], SHORT, 3))

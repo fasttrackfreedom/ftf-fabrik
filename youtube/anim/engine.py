@@ -330,6 +330,9 @@ def build_track(scenes_with_wav, sr, out):
 
 def main():
     A = json.load(open(sys.argv[1]))
+    sys.path.insert(0, HERE)
+    from outro import add_outro
+    add_outro(A)
     OUT = os.path.abspath(sys.argv[2]); os.makedirs(OUT + "/audio", exist_ok=True)
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
     pal = dict(DEFAULT_PAL, **A.get("palette", {}))
@@ -430,6 +433,7 @@ def main():
         if only and only not in (name, "shorts"):
             continue
         its = [dict(x) for x in flat if x["part"] == pi]
+        its += [dict(x) for x in flat if A["parts"][x["part"]].get("outro")]
         its[0]["keep"] = False; its[0]["capnew"] = True
         items, total = seq(its)
         build_track(items, sr, f"{OUT}/{name}.f32")

@@ -106,7 +106,7 @@ def main():
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out], check=True)
     for f in (vid, out + ".f32", ev):
         os.remove(f)
-    end = {1: "Did it make it? Watch till the end.", 2: "Did it escape? Watch till the end.", 3: "Did it fill the circle?"}[mode]
+    end = {1: "Did it make it? Watch till the end.", 2: "Did it escape? Watch till the end.", 3: "Did it fill the circle?"}[mode] + "\n\nThis channel runs 100% on AI. Want to earn money with your own YouTube channel? Link in bio: https://fasttrackfreedom.de"
     meta = {"title": f"{title} #shorts", "description": f"{end}\n\nThis channel runs 100% automatically. Every video is simulated and uploaded by AI agents. Want your own automated channel? https://fasttrackfreedom.de\n\n#shorts #satisfying #physics #simulation",
             "seconds": round(total, 1), "mode": mode, "seed": seed, "param": p, "color": col, "max": maxc}
     json.dump(meta, open(out[:-4] + ".json", "w"), ensure_ascii=False, indent=1)

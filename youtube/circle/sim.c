@@ -133,7 +133,10 @@ static void draw(cairo_t *c, const char *title, const char *sub){
   text(c, mx, 30, 552, 0.7, 0.72, 0.8, 0.9);
   if (done){ double k = fmin(1, (T - done_t)/0.4);
     const char *m = (mode == 1 && counter == 0) ? "ALL GONE" : (mode == 2 ? "ESCAPED!" : (mode == 1 ? "FULL!" : "FILLED!"));
-    text(c, m, 110, 1640, col2[0], col2[1], col2[2], k); }
+    text(c, m, 110, 1640, col2[0], col2[1], col2[2], k);
+    double k2 = fmin(1, fmax(0, (T - done_t - 0.8)/0.5));
+    text(c, "This channel runs 100% on AI", 40, 1745, 1, 1, 1, k2*0.95);
+    text(c, "Your own AI channel? Link in bio", 40, 1800, col[0], col[1], col[2], k2); }
   if (flash > 0){ cairo_set_source_rgba(c, 1, 1, 1, flash*0.08); cairo_paint(c); }
 }
 int main(int argc, char **argv){
@@ -153,7 +156,7 @@ int main(int argc, char **argv){
     for (int s = 0; s < SUB; s++){ step(1.0/FPS/SUB); T += 1.0/FPS/SUB; }
     flash *= 0.9;
     if (render){ draw(c, argv[6], argv[7]); cairo_surface_flush(sf); fwrite(cairo_image_surface_get_data(sf), 1, W*H*4, stdout); }
-    if (done && T - done_t > 2.6) break;
+    if (done && T - done_t > 4.2) break;
   }
   fprintf(stderr, "ende %.2f done %d zaehler %d\n", T, done, counter);
   if (EV) fclose(EV); return 0;
