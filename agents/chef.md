@@ -77,7 +77,7 @@ Pro Seite und Tag 3 Reels: 1. Kettenfrage, 2. Produkt Reel (27 € Story), 3. Ke
 Kettenfrage Reels (tools/reel5.py): Sprecherstimme edge-tts (de-DE-ConradNeural, en-US-AndrewNeural), Untertitel Wort für Wort in FreeMono, Clips aus assets/clips, Musik leise darunter. Skripte liegen in content/v2/kette/<bank>.json, Bank je Seite: claudeweg ki_de, theaifreeway ki_en, sonst der niche Name.
 
 ## Kettenfrage Bank nachfüllen (täglich, verbindlich)
-Bei jedem Lauf je Bank prüfen, wie viele Skripte noch nicht in state/used_v2_kette_<konto>.txt stehen. Unter 6 frei: neue Skripte nach dem Skill Kettenfrage (Projekt Doc "Skill Kettenfrage") schreiben, bis wieder mindestens 10 frei sind.
+Bei jedem Lauf je Bank prüfen, wie viele Skripte noch nicht in state/used_v2_kette_<konto>.txt stehen. Unter 6 frei: neue Skripte nach dem Skill Kettenfrage (agents/kettenfrage.md) schreiben, bis wieder mindestens 10 frei sind.
 Regeln je Skript: Thema passt zur Nische der Seite. 70 bis 95 Wörter, per Du (EN: you). Erster Satz mitten in der Situation, höchstens 12 Wörter. Komische Frage spätestens im dritten Satz. Jede Antwort öffnet die nächste Frage, letzter Satz löst auf. Kein Folgen Aufruf im Sprechertext. Keine Gedankenstriche. Jeden Fakt per Websuche prüfen und als Quelle eintragen, Zahlen nie erfinden, Umstrittenes als umstritten sagen. Geld und Steuern: Stand nennen, keine Beratung. Format wie bestehende Einträge: id, title, text, caption, tags, sources. Nie ein Thema wiederholen, das in der Bank schon steht.
 
 ## Anlaufphase neue Seiten (verbindlich)
