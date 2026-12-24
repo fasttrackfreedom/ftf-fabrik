@@ -113,7 +113,7 @@
   "done_shorts": 6,
   "done_thumb": true,
   "id": "KvT02KR7h4k",
-  "done_link": false
+  "done_link": true
  },
  {
   "v": "v09",
@@ -131,7 +131,7 @@
   "done_shorts": 6,
   "done_thumb": true,
   "id": "fypBWkLk-Xc",
-  "done_link": false
+  "done_link": true
  },
  {
   "v": "v10",
@@ -184,9 +184,12 @@
    "19:15",
    "19:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "ESFJxXsemhA",
+  "done_link": false,
+  "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist"
  },
  {
   "v": "v13",
@@ -201,9 +204,12 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "XoSs2aQWAvo",
+  "done_link": false,
+  "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist"
  },
  {
   "v": "v14",
@@ -218,9 +224,12 @@
    "19:15",
    "19:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "Y8XH1SWefEw",
+  "done_link": false,
+  "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist"
  },
  {
   "v": "v15",
@@ -235,8 +244,11 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "done_link": false,
+  "id": "c98z6JuPcfs",
+  "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist"
  }
 ]
