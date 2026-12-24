@@ -162,5 +162,62 @@
   },
   "live_since": null,
   "status": "deaktiviert"
+ },
+ "wissenin60sek": {
+  "lang": "de",
+  "handle": "@wissen.in.60.sek",
+  "ig_user_id": "17841474341237864",
+  "page_id": "1526806460516054",
+  "tz": "Europe/Berlin",
+  "times": {
+   "story": [
+    "08:30",
+    "14:30",
+    "20:00"
+   ],
+   "post": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ],
+   "reel": [
+    "09:00",
+    "13:00",
+    "14:30"
+   ]
+  },
+  "niche": "wissenin60sek",
+  "mono": "60",
+  "per_day": {
+   "car": 1,
+   "reel": 1,
+   "story": 1
+  },
+  "funnel_url": "https://fasttrackfreedom.de",
+  "product_url": "claudeweg.vercel.app",
+  "tags": [
+   "#wissen",
+   "#fakten",
+   "#funfacts",
+   "#wusstestdu",
+   "#allgemeinwissen",
+   "#lernen",
+   "#geschichte",
+   "#wissenschaft",
+   "#interessant",
+   "#faktencheck",
+   "#bildung",
+   "#neugierig"
+  ],
+  "ramp_days": 7,
+  "ramp_after": {
+   "car": 3,
+   "reel": 3,
+   "story": 3
+  },
+  "live_since": "2026-12-22",
+  "status": "gesperrt",
+  "gesperrt_seit": "2026-12-24",
+  "hinweis": "Instagram Sperre, Einspruch am 24.12.2026 eingelegt. Bei Freischaltung zurück nach accounts.json."
  }
 }

@@ -148,6 +148,8 @@ def main():
             st = done.get(key, {})
             if st.get("media_id") or st.get("tries", 0) >= MAX_TRIES:
                 continue
+            if it.get("acct") not in accounts:  # Konto pausiert oder gesperrt (config/accounts_pending.json)
+                continue
             at = datetime.datetime.fromisoformat(it["at"])
             if mode == "yt_jetzt" and it["kind"] == "yt" and youtube.enabled() and not any(d["kind"] == "yt" for d in due):
                 due.append(it)
