@@ -79,8 +79,63 @@ def strawberry(lang):
     return S
 
 
+
+
+
+def halluzination(lang):
+    de = lang == "de"
+    T = (["Eine KI erfindet manchmal Fakten und klingt dabei total sicher.", "Warum lügt sie? Sie lügt nicht.",
+          "Sie sagt das wahrscheinlichste nächste Wort voraus.",
+          "Aber warum sagt sie dann nicht einfach, dass sie es nicht weiß?", "OpenAI hat 2025 genau das untersucht.",
+          "Viele Tests bewerten Antworten wie eine Prüfung.", "Raten bringt manchmal Punkte.",
+          "Ich weiß es nicht bringt nie Punkte.", "Also lernt das Modell zu raten.",
+          "Ehrlichkeit muss man ihm extra beibringen."] if de else
+         ["An AI sometimes invents facts and sounds completely sure.", "Why does it lie? It doesn't.",
+          "It predicts the most likely next word.", "But then why doesn't it just say it doesn't know?",
+          "OpenAI studied exactly that in 2025.", "Many benchmarks grade answers like an exam.",
+          "A guess sometimes earns points.", "I don't know never does.", "So the model learns to guess.",
+          "Honesty has to be trained in on purpose."])
+    C = ([["KI erfindet Fakten", "und klingt sicher"], ["Lügt sie?", "Nein."], ["Sie sagt das wahrscheinlichste", "nächste Wort"],
+          ["Warum nicht einfach:", "Ich weiß es nicht?"], ["Studie von OpenAI", "2025"], ["Tests bewerten", "wie eine Prüfung"],
+          ["Raten:", "manchmal Punkte"], ["Ich weiß es nicht:", "nie Punkte"], ["Also lernt sie", "zu raten"],
+          ["Ehrlichkeit muss", "man extra trainieren"]] if de else
+         [["AI invents facts", "and sounds sure"], ["Is it lying?", "No."], ["It predicts the", "most likely next word"],
+          ["Why not just say:", "I don't know?"], ["OpenAI study", "2025"], ["Tests grade answers", "like an exam"],
+          ["Guessing:", "sometimes points"], ["I don't know:", "never points"], ["So it learns", "to guess"],
+          ["Honesty has to", "be trained in"]])
+    sky = "Der Himmel ist" if de else "The sky is"
+    w1 = [("blau" if de else "blue", 0.92, "#8fd3ff"), ("grau" if de else "grey", 0.06, "#c9c9d6"), ("grün" if de else "green", 0.02, "#a6e3a1")]
+    idk = "Weiß ich nicht" if de else "I don't know"
+    sv = [
+        bg() + robot(330, 660, 0.95) + g("b", bubble(380, 110, 560, 200) + txt(660, 240, "100% sicher!" if de else "100% sure!", 76, "#2a0f22")),
+        bg() + robot(500, 680, 1.0) + g("q", place("question", 760, 260, 0.9)) + g("x", txt(300, 300, "LÜGE?" if de else "LIE?", 110, "#ffffff")) + g("c", place("cross", 300, 270, 1.3)),
+        bg() + g("b", bubble(130, 90, 740, 170) + txt(500, 205, sky + " ...", 80, "#2a0f22")) + bars(330, 420, w1, 440, pct=False),
+        bg() + robot(300, 660, 0.9) + g("b", bubble(380, 160, 560, 180) + txt(660, 275, idk, 66, "#2a0f22", op=0.35)) + g("q", place("question", 760, 520, 0.9)),
+        bg() + place("calendar", 330, 470, 1.6) + g("y", txt(330, 530, "2025", 90, "#2a0f22")) + g("m", place("magnifier", 680, 520, 1.5)),
+        bg() + g("s", sheet(220, 150, 560, 640)) + g("pen", txt(500, 900, "A  B  C  D", 80, "#ffd23f")),
+        bg() + g("s", sheet(120, 200, 420, 520, 3)) + dice(330, 460, 0.8) + g("p", txt(760, 520, "+1", 230, "#59b85c")),
+        bg() + g("s", sheet(120, 200, 420, 520, 3)) + txt(330, 480, "?", 200, "#2a0f22") + g("p", txt(760, 520, "0", 260, "#e94b3c")),
+        bg() + robot(320, 660, 0.9) + g("d", dice(720, 480, 1.3)),
+        bg() + robot(320, 660, 0.9) + g("b", place("bulb", 720, 380, 1.4)) + g("c", place("check", 720, 700, 0.9)),
+    ]
+    an = [
+        [a_pop("b", 0.05, 0.35, 660, 210)], [a_pop("q", 0.05, 0.3, 760, 260), a_pop("c", 0.5, 0.7, 300, 270)],
+        [a_pop("b", 0.02, 0.25, 500, 175)] + [{"id": f"bar{i}", "p": "s", "f": 0.02, "t": 1, "a": 0.2 + i * 0.1, "b": 0.6 + i * 0.1, "e": "o", "ox": 330, "oy": 460 + i * 120} for i in range(3)],
+        [a_pop("b", 0.05, 0.3, 660, 250), a_pop("q", 0.4, 0.65, 760, 520), a_shake("q", 0.7, 1, 5, 6)],
+        [a_pop("y", 0.1, 0.35, 330, 500), a_x("m", 200, 0, 0.2, 0.7, "back")],
+        [a_pop("s", 0.02, 0.3, 500, 470), a_float("s", 6, 2.6)],
+        [a_pop("p", 0.4, 0.65, 760, 450), {"id": "p", "p": "y", "f": 0, "t": -30, "a": 0.65, "b": 1}],
+        [a_pop("p", 0.4, 0.65, 760, 430), a_shake("p", 0.7, 1, 4, 8)],
+        [{"id": "d", "p": "spin", "f": 160, "ox": 720, "oy": 480}],
+        [a_pop("b", 0.05, 0.35, 720, 380), a_pop("c", 0.55, 0.8, 720, 700)],
+    ]
+    return [(T[i], C[i], sv[i], an[i]) for i in range(10)]
+
+
 if __name__ == "__main__":
     for lang in ("de", "en"):
         save(f"ki_{lang}_strawberry", "Warum KI nicht zählen kann" if lang == "de" else "Why AI can't count letters",
              BR[lang], strawberry(lang))
+        save(f"ki_{lang}_" + ("halluzination" if lang == "de" else "hallucination"),
+             "Warum KI Fakten erfindet" if lang == "de" else "Why AI makes things up", BR[lang], halluzination(lang))
     print("ok")

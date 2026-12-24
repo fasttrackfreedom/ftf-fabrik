@@ -87,3 +87,31 @@ def save(bid, title, brand, scenes, palette=None, props=None):
          "props": props or {}, "parts": [{"title": title, "short": True, "short_title": title, "scenes": sc}]}
     json.dump(A, open(os.path.join(D, f"{bid}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return A
+
+
+def sheet(x, y, w, h, rows=4, boxes=True):
+    out = box(x, y, w, h, "#f4ead5", 20)
+    for i in range(rows):
+        yy = y + 70 + i * (h - 100) / rows
+        if boxes:
+            out += f'<rect x="{x + 40}" y="{yy - 28}" width="44" height="44" rx="8" fill="#ffffff" {K}/>'
+        out += f'<rect x="{x + 110}" y="{yy - 14}" width="{w - 170}" height="22" rx="11" fill="#c9b9a6"/>'
+    return out
+
+
+def bars(x, y, items, w=520, h=80, gap=40, pct=True):
+    """items: (label, anteil 0..1, farbe)"""
+    out = ""
+    for i, (lab, v, c) in enumerate(items):
+        yy = y + i * (h + gap)
+        out += txt(x - 20, yy + h * 0.7, lab, 56, "#ffffff", "end")
+        out += f'<rect x="{x}" y="{yy}" width="{w}" height="{h}" rx="18" fill="#5a2a4c" {K}/>'
+        out += g(f"bar{i}", f'<rect x="{x}" y="{yy}" width="{max(30, w * v)}" height="{h}" rx="18" fill="{c}" {K}/>')
+        if pct:
+            out += txt(x + w + 20, yy + h * 0.7, f"{round(v * 100)}%", 52, "#ffd23f", "start")
+    return out
+
+
+def dice(x, y, s=1.0):
+    pip = "".join(f'<circle cx="{a}" cy="{b}" r="16" fill="#2a0f22"/>' for a, b in [(-45, -45), (0, 0), (45, 45), (45, -45), (-45, 45)])
+    return f'<g transform="translate({x} {y}) scale({s})"><rect x="-90" y="-90" width="180" height="180" rx="30" fill="#ffffff" {K}/>{pip}</g>'
