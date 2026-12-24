@@ -1,3 +1,6 @@
 ki_de_strawberry
 ki_de_halluzination
 ki_de_stichtag
+ki_de_turing
+ki_de_captcha
+ki_de_bug

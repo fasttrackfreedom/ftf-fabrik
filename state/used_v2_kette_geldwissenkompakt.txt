@@ -1,1 +1,2 @@
 geldwissenkompakt_inflation
+geldwissenkompakt_einlagen

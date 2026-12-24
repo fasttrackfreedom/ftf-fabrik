@@ -1,3 +1,6 @@
 ki_en_strawberry
 ki_en_hallucination
 ki_en_cutoff
+ki_en_turing
+ki_en_captcha
+ki_en_bug
