@@ -2,7 +2,7 @@ name: YouTube Top 10 Kurios produzieren
 on:
   push:
     branches: [main]
-    paths: ["youtube/*/v*/script.json"]
+    paths: ["youtube/*/v*/script.json", "youtube/*/v*/anim.json"]
   schedule:
     - cron: "17 3 * * *"   # 04:17 Berlin, holt alles nach, was noch nicht produziert ist
   workflow_dispatch:
@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig
-      - run: pip install -q piper-tts pillow numpy
+      - run: pip install -q piper-tts pillow numpy cairosvg cairocffi lxml
       - name: Schriften
         run: mkdir -p ~/.fonts && cp assets/fonts/Poppins-Bold.ttf assets/fonts/Anton-Regular.ttf ~/.fonts/ && fc-cache -f >/dev/null
       - name: Stimme laden
@@ -42,14 +42,18 @@ jobs:
         id: todo
         run: |
           if [ -n "${{ github.event.inputs.v }}" ]; then L="${{ github.event.inputs.v }}"; else
-            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); [ -f $d/script.json ] && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -4 | tr '\n' ' '); fi
+            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); { [ -f $d/script.json ] || [ -f $d/anim.json ]; } && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -4 | tr '\n' ' '); fi
           echo "list=$L" >> $GITHUB_OUTPUT; echo "Offen: $L"
       - name: Produzieren
         if: steps.todo.outputs.list != ''
         run: |
           for v in ${{ steps.todo.outputs.list }}; do
             case $v in *:*) k=${v%%:*}; n=${v#*:};; *) k=top10kurios; n=$v;; esac
-            python3 youtube/top10kurios/tools/yt_produce.py . $k $n || echo "FEHLER bei $v"
+            if [ -f youtube/$k/$n/anim.json ]; then
+              python3 youtube/anim/anim_produce.py . $k $n || echo "FEHLER bei $v"
+            else
+              python3 youtube/top10kurios/tools/yt_produce.py . $k $n || echo "FEHLER bei $v"
+            fi
           done
       - name: Commit
         if: steps.todo.outputs.list != ''
