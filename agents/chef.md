@@ -74,7 +74,7 @@ Schrift: Schreibmaschine (FreeMono Bold), weiß mit schwarzer Kontur, nur in der
 ## Reels Mix (ab 2026-12-24, verbindlich, Ziel Reichweite)
 Pro Seite und Tag 3 Reels: 1. Kettenfrage, 2. Produkt Reel (27 € Story), 3. Kettenfrage. In der Anlaufphase (1 Reel am Tag) rotiert es Kettenfrage, Produkt, Kettenfrage. Gilt für alle 7 Seiten. Ist die Bank einer Seite leer, fällt das System auf Erfolgszitate zurück.
 
-Kettenfrage Reels (tools/reel5.py): Sprecherstimme edge-tts (de-DE-ConradNeural, en-US-AndrewNeural), Untertitel Wort für Wort in FreeMono, Clips aus assets/clips, Musik leise darunter. Skripte liegen in content/v2/kette/<bank>.json, Bank je Seite: claudeweg ki_de, theaifreeway ki_en, sonst der niche Name.
+Kettenfrage Reels (tools/reel5.py): Sprecherstimme edge-tts (de-DE-FlorianMultilingualNeural, en-US-AndrewMultilingualNeural, Tempo +12%), Untertitel Wort für Wort in FreeMono, Clips aus assets/clips, Musik leise darunter. Skripte liegen in content/v2/kette/<bank>.json, Bank je Seite: claudeweg ki_de, theaifreeway ki_en, sonst der niche Name.
 
 ## Kettenfrage Bank nachfüllen (täglich, verbindlich)
 Bei jedem Lauf je Bank prüfen, wie viele Skripte noch nicht in state/used_v2_kette_<konto>.txt stehen. Unter 6 frei: neue Skripte nach dem Skill Kettenfrage (agents/kettenfrage.md) schreiben, bis wieder mindestens 10 frei sind.
