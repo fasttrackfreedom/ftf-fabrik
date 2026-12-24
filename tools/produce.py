@@ -135,8 +135,6 @@ def produce(date, offline=False, only=None, keep=None):
             os.makedirs(cdir, exist_ok=True)
             files = design.carousel(item, mo, handle, cdir, lang, seed=rng.randint(1, 10**6), offline=offline)
             tags = " ".join(rng.sample(tagpool, 7))
-            if kind == "kette" and kscript.get("tags"):
-                tags = " ".join(kscript["tags"][:5])
             cap = item.get("caption") or CAP[lang]["car"].format(t=plain(item["title"]), s=plain(item.get("sub", "")), h=handle)
             schedule.append({"acct": acct, "kind": "carousel", "url": f"{base_url}/m/{date}/{acct}/car{i+1}/{files[0]}",
                              "urls": [f"{base_url}/m/{date}/{acct}/car{i+1}/{fn}" for fn in files],
