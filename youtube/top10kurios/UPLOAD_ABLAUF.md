@@ -22,6 +22,7 @@ Fertig eingeplante Ordner site/yt/<vNN> erst löschen, wenn das Video und alle 6
 ## Thumbnails (seit 2026-12-20, Telefonnummer bestätigt)
 Thumbnails liegen unter https://claudeweg.vercel.app/yt/thumbs/<vNN>.jpg (Generator tools/thumb.py).
 Nach dem Einplanen eines langen Videos die Video ID aus dem Link in JOB.log nehmen, https://studio.youtube.com/video/<ID>/edit?authuser=support@fasttrackfreedom.de öffnen, Helfer erneut einfügen und upThumb('<vNN>') ausführen. Ergebnis muss "Änderungen gespeichert" sein. Shorts bekommen kein eigenes Thumbnail.
+Nachholen (Pflicht bei jedem Lauf, alle Kanäle): Für jeden Eintrag mit done_long true, einer id und done_thumb false das Thumbnail erneut mit upThumb setzen, solange die Thumbnail Datei noch unter site/yt existiert. Klappt es nicht, weil der Kanal noch nicht per Telefon bestätigt ist, done_thumb false lassen und in der Zusammenfassung an Alexander nennen, welcher Kanal die Bestätigung braucht. Ordner site/yt/<v> und das Thumbnail erst löschen, wenn done_thumb true ist.
 Seit der Bestätigung sollten mehr als 10 Uploads pro Tag möglich sein.
 
 ## Shorts mit dem langen Video verknüpfen (Pflicht, seit 2026-12-21)
