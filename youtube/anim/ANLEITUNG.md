@@ -1,6 +1,7 @@
 # Animierte Kettenfrage Kanäle (Stil wie Zack D. Films)
 
 Gilt für alle Kanäle mit `"stil": "anim"` in youtube/kanaele.json (zurzeit Akte Vergessen und Das Geldkraftwerk).
+Takt wie Top 10 Kurios: 2 lange Videos am Tag (11:00 und 18:00) mit je 6 Shorts, also 12 Shorts am Tag. Vorrat je Kanal: 4 Videos.
 Statt script.json schreibt der Skript Agent pro Video eine Datei `youtube/<slug>/vNN/anim.json`.
 Die Produktion (GitHub Workflow) erkennt anim.json, zeichnet jedes Bild selbst (keine fremden Bilder, keine Lizenzen),
 spricht den Text mit der Stimme ein und baut daraus das lange Video im Querformat und die Shorts im Hochformat.
@@ -26,7 +27,7 @@ Vorlage ist der Skill Kettenfrage (Projekt A.R FTF LTD, Datei claude/Skill Kette
   30 bis 45 Sekunden, 7 bis 11 Szenen. So funktioniert jeder Teil allein als Short
 - Der letzte Satz eines Teils darf eine Brücke zum nächsten Teil sein, aber nur, wenn der Teil vorher aufgelöst ist
 - Gesamtlänge mindestens 10 Minuten 30: rund 1650 bis 1850 Wörter Sprechertext insgesamt. Die Produktion bricht unter 615 Sekunden ab
-- Markiere die 4 stärksten Teile mit `"short": true` und gib ihnen einen `short_title` (höchstens 6 Wörter, eine Frage)
+- Markiere die 6 stärksten Teile mit `"short": true` (Anzahl = shorts_per_video des Kanals) und gib ihnen einen `short_title` (höchstens 6 Wörter, eine Frage)
 
 ## Format anim.json
 

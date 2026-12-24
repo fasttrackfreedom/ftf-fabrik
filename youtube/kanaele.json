@@ -41,9 +41,10 @@
   "sprache": "de",
   "nische": "Mysterien, ungelöste Rätsel der Geschichte, verschwundene Orte und Schiffe, ungeklärte Phänomene. Keine echten Kriminalfälle mit lebenden Opfern, keine Gewaltdetails",
   "slots": [
-   "16:00"
+   "11:00",
+   "18:00"
   ],
-  "shorts_per_video": 4,
+  "shorts_per_video": 6,
   "hashtags": "#mysterien #raetsel #wissen",
   "start": "2026-12-22",
   "aktiv": true,
@@ -63,9 +64,10 @@
   "sprache": "de",
   "nische": "Geschichte des Geldes, reichste Menschen und Familien der Geschichte, berühmte Firmen, Wirtschaftsfakten. Keine Anlageberatung, keine Kaufempfehlungen, keine Krypto Tipps",
   "slots": [
-   "15:00"
+   "11:00",
+   "18:00"
   ],
-  "shorts_per_video": 4,
+  "shorts_per_video": 6,
   "hashtags": "#geld #wirtschaft #fakten",
   "start": "2026-12-24",
   "aktiv": true,
