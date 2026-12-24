@@ -33,3 +33,8 @@ Nie zwei Abläufe gleichzeitig im selben Browser laufen lassen. Vor dem Start pr
 Alle Kanäle stehen in youtube/kanaele.json (slug, name, channel_id, slots, shorts_per_video). Jeder Kanal hat seine eigene Warteschlange youtube/<slug>/QUEUE.json. Top 10 Kurios nutzt weiter youtube/top10kurios/QUEUE.json.
 Pro Kanal: Studio öffnen (https://studio.youtube.com/?authuser=support@fasttrackfreedom.de), Helfer einfügen, switchChannel('<name>') ausführen, warten bis die URL die channel_id enthält, Helfer erneut einfügen, dann Warteschlange wie oben abarbeiten. Bei neuen Kanälen ist v in der Warteschlange schon "slug/vNN", runSet und upThumb nehmen das direkt.
 Reihenfolge: Top 10 Kurios zuerst, dann die übrigen Kanäle in der Reihenfolge von kanaele.json.
+
+
+## Kanäle nur mit Shorts (stil "sim", z. B. Circle)
+Die Warteschlange youtube/<slug>/QUEUE.json hat pro Tag einen Eintrag mit nur_shorts true, v = <slug>/dJJJJ-MM-TT, long null und 12 Shorts Zeiten.
+Aufruf: runSet('<slug>/dJJJJ-MM-TT', Jahr, Monat, Tag, null, shorts, false, done_shorts). Kein Thumbnail, kein Verknüpfen. Titel und Beschreibungen sind auf Englisch und stehen in meta.json.

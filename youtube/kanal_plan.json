@@ -1,5 +1,48 @@
 [
  {
+  "slug": "circle",
+  "name": "Circle",
+  "brand": "CIRCLE",
+  "alias_wunsch": [
+   "circle.sim",
+   "circlesim",
+   "thecirclesim",
+   "circle.physics",
+   "circlesim.tv"
+  ],
+  "nische": "Satisfying physics simulations in a circle: balls multiplying, escaping rotating rings, growing balls. No voice, English titles, worldwide audience. Shorts only",
+  "stil": "sim",
+  "sprache": "en",
+  "slots": [],
+  "shorts_per_video": 0,
+  "shorts_per_day": 12,
+  "short_slots": [
+   "08:00",
+   "09:15",
+   "10:30",
+   "11:45",
+   "13:00",
+   "14:15",
+   "15:30",
+   "16:45",
+   "18:00",
+   "19:15",
+   "20:30",
+   "21:45"
+  ],
+  "hashtags": "#shorts #satisfying #physics #simulation",
+  "palette": {
+   "bg": "#05060a",
+   "band": "#05060a",
+   "accent": "#ff3fbf"
+  },
+  "claim": "One ball. One circle. Endless outcomes.",
+  "profil_lines": [
+   "CIRCLE"
+  ],
+  "beschreibung_en": "Satisfying physics simulations. One ball, one circle, a different outcome every time. New shorts every day."
+ },
+ {
   "slug": "akteversessen",
   "name": "Akte Vergessen",
   "brand": "AKTE VERGESSEN",

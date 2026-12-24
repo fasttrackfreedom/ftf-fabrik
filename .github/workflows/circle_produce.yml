@@ -1,0 +1,32 @@
+name: Circle Shorts produzieren
+on:
+  push:
+    branches: [main]
+    paths: ["youtube/kanaele.json", "youtube/circle/*.c", "youtube/circle/*.py"]
+  schedule:
+    - cron: "23 2,14 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: circle-produce
+  cancel-in-progress: false
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          if ! grep -q '"stil": "sim"' youtube/kanaele.json; then echo "kein sim Kanal"; echo "skip=1" >> $GITHUB_ENV; fi
+      - if: env.skip != '1'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fontconfig
+      - if: env.skip != '1'
+        run: pip install -q numpy && mkdir -p ~/.fonts && cp assets/fonts/Poppins-Bold.ttf ~/.fonts/ && fc-cache -f >/dev/null
+      - if: env.skip != '1'
+        run: python3 youtube/circle/circle_day.py .
+      - if: env.skip != '1'
+        run: |
+          git config user.name "FTF Fabrik"; git config user.email "fabrik@users.noreply.github.com"
+          git add -A site/yt youtube; git commit -m "Circle Shorts produziert" || exit 0
+          for i in 1 2 3; do git pull --rebase --autostash -q && git push && break; sleep 5; done
