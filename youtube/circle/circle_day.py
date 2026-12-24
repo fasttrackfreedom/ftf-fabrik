@@ -14,13 +14,14 @@ for K in json.load(open(f"{ROOT}/youtube/kanaele.json")):
     have = {e["date"] for e in Q}
     open_days = [e for e in Q if e.get("done_shorts", 0) < len(e.get("shorts", []))]
     day = now.date()
-    made = 0
-    while len(open_days) + made < 2 and made < 3:
+    made = 0; guard = 0
+    while len(open_days) + made < 2 and made < 3 and guard < 10:
+        guard += 1
         ds = day.isoformat()
         if ds in have:
             day += dt.timedelta(days=1); continue
         slots = [t for t in times if dt.datetime.combine(day, dt.time.fromisoformat(t)) > now + dt.timedelta(hours=2)]
-        if len(slots) < 4:
+        if len(slots) < min(4, len(times)):
             day += dt.timedelta(days=1); continue
         v = f"d{ds}"; OUT = f"{ROOT}/site/yt/{slug}/{v}"; os.makedirs(OUT, exist_ok=True)
         rnd = random.Random(f"{slug}-{ds}")
