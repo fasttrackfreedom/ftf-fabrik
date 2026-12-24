@@ -80,6 +80,9 @@ Kettenfrage Reels (tools/reel5.py): Sprecherstimme edge-tts (de-DE-FlorianMultil
 Bei jedem Lauf je Bank prüfen, wie viele Skripte noch nicht in state/used_v2_kette_<konto>.txt stehen. Unter 6 frei: neue Skripte nach dem Skill Kettenfrage (agents/kettenfrage.md) schreiben, bis wieder mindestens 10 frei sind.
 Regeln je Skript: Thema passt zur Nische der Seite. 70 bis 95 Wörter, per Du (EN: you). Erster Satz mitten in der Situation, höchstens 12 Wörter. Komische Frage spätestens im dritten Satz. Jede Antwort öffnet die nächste Frage, letzter Satz löst auf. Kein Folgen Aufruf im Sprechertext. Keine Gedankenstriche. Jeden Fakt per Websuche prüfen und als Quelle eintragen, Zahlen nie erfinden, Umstrittenes als umstritten sagen. Geld und Steuern: Stand nennen, keine Beratung. Format wie bestehende Einträge: id, title, text, caption, tags, sources. Nie ein Thema wiederholen, das in der Bank schon steht.
 
+## Kettenfrage Animationen (ab 2026-12-24, verbindlich, Stil wie das Finger Video)
+Jedes neue Kettenfrage Skript bekommt zusätzlich eine Animation: content/v2/kette/anim/<id>.json im Format youtube/anim/ANLEITUNG.md, ein Teil mit short true. Bausteine in content/v2/kette/anim/_lib.py, Beispiele in ki.py und nische.py. Sprechertext Satz für Satz wie im Bank Text, je Szene ein Bild, in jeder Szene Bewegung. Keine erfundenen Zahlen in Grafiken, keine echten Personen, keine Logos, keine Gesten, die falsch verstanden werden können. Vor dem Commit Kontaktbogen prüfen (engine.py --sheet). Der Push startet den Workflow "Kettenfrage Animationen rendern" (etwa 8 Minuten je Reel, Stimme A), produce nimmt dann site/m/kette/<id>.mp4. Skripte ohne Animation laufen im einfachen Stil (reel5).
+
 ## Anlaufphase neue Seiten (verbindlich)
 Beim Umzug von accounts_pending.json nach accounts.json live_since auf den ersten Automatik Tag setzen. Die ersten 7 Tage 1 Karussell, 1 Reel, 1 Story pro Tag, danach automatisch 3/3/3 (ramp_after).
 
