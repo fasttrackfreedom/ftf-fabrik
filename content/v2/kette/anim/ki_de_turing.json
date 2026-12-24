@@ -1,0 +1,242 @@
+{
+ "title": "Der Test, den KI 2025 bestanden hat",
+ "brand": "CLAUDEWEG",
+ "palette": {
+  "bg": "#3a1230",
+  "band": "#3a1230",
+  "accent": "#ffd23f"
+ },
+ "props": {},
+ "parts": [
+  {
+   "title": "Der Test, den KI 2025 bestanden hat",
+   "short": true,
+   "short_title": "Der Test, den KI 2025 bestanden hat",
+   "scenes": [
+    {
+     "say": "1950 stellte Alan Turing eine einfache Frage.",
+     "cap": [
+      "1950:",
+      "eine einfache Frage"
+     ],
+     "anim": [
+      {
+       "id": "cal",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 430
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"cal\"><g transform=\"translate(500 430) scale(1.8)\">{{calendar}}</g></g><g id=\"y\"><text x=\"500\" y=\"500\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">1950</text></g>"
+    },
+    {
+     "say": "Kann eine Maschine denken?",
+     "cap": [
+      "Kann eine Maschine",
+      "denken?"
+     ],
+     "anim": [
+      {
+       "id": "b",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.5,
+       "e": "back",
+       "ox": 760,
+       "oy": 330
+      },
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 780,
+       "oy": 600
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(380 660) scale(1.0)\"><line x1=\"0\" y1=\"-230\" x2=\"0\" y2=\"-180\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-240\" r=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-170\" y=\"-180\" width=\"340\" height=\"260\" rx=\"50\" fill=\"#d9dde8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"-140\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><circle cx=\"55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><path d=\"M-45 -5 Q0 25 45 -5\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"90\" width=\"240\" height=\"150\" rx=\"30\" fill=\"#b8bfd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"b\"><g transform=\"translate(760 330) scale(1.1)\">{{bulb}}</g></g><g id=\"q\"><g transform=\"translate(780 600) scale(0.6)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Weil das niemand messen konnte, erfand er ein Spiel.",
+     "cap": [
+      "Statt messen:",
+      "ein Spiel"
+     ],
+     "anim": [
+      {
+       "id": "d",
+       "p": "spin",
+       "f": 140,
+       "ox": 330,
+       "oy": 500
+      },
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.6,
+       "e": "back",
+       "ox": 700,
+       "oy": 500
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"d\"><g transform=\"translate(330 500) scale(1.2)\"><rect x=\"-90\" y=\"-90\" width=\"180\" height=\"180\" rx=\"30\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-45\" cy=\"-45\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"45\" cy=\"45\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"45\" cy=\"-45\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"-45\" cy=\"45\" r=\"16\" fill=\"#2a0f22\"/></g></g><g id=\"q\"><g transform=\"translate(700 500) scale(1.1)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Ein Mensch chattet mit zwei Unbekannten und soll erraten, wer die Maschine ist.",
+     "cap": [
+      "Wer von beiden",
+      "ist die Maschine?"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.55,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      },
+      {
+       "id": "q",
+       "p": "shake",
+       "f": 4,
+       "t": 6,
+       "a": 0.6,
+       "b": 1
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 700) scale(1.0)\">{{person}}</g><rect x=\"60\" y=\"250\" width=\"300\" height=\"420\" rx=\"30\" fill=\"#5a2a4c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"640\" y=\"250\" width=\"300\" height=\"420\" rx=\"30\" fill=\"#5a2a4c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"210\" y=\"500\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"160\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">A</text><text x=\"790\" y=\"500\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"160\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">B</text><g id=\"q\"><g transform=\"translate(500 300) scale(0.7)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Aber hat das je eine Maschine geschafft?",
+     "cap": [
+      "Hat es je eine",
+      "Maschine geschafft?"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 210
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 660) scale(1.0)\"><line x1=\"0\" y1=\"-230\" x2=\"0\" y2=\"-180\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-240\" r=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-170\" y=\"-180\" width=\"340\" height=\"260\" rx=\"50\" fill=\"#d9dde8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"-140\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><circle cx=\"55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><path d=\"M-45 -5 Q0 25 45 -5\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"90\" width=\"240\" height=\"150\" rx=\"30\" fill=\"#b8bfd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"q\"><g transform=\"translate(500 210) scale(0.9)\">{{question}}</g></g>"
+    },
+    {
+     "say": "2025 testeten Forscher aus San Diego moderne Sprachmodelle genau so.",
+     "cap": [
+      "2025:",
+      "der Test mit moderner KI"
+     ],
+     "anim": [
+      {
+       "id": "cal",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 300,
+       "oy": 430
+      },
+      {
+       "id": "r",
+       "p": "x",
+       "f": 300,
+       "t": 0,
+       "a": 0.2,
+       "b": 0.6,
+       "e": "back"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"cal\"><g transform=\"translate(300 430) scale(1.3)\">{{calendar}}</g></g><text x=\"300\" y=\"480\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"80\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">2025</text><g id=\"r\"><g transform=\"translate(720 620) scale(0.8)\"><line x1=\"0\" y1=\"-230\" x2=\"0\" y2=\"-180\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-240\" r=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-170\" y=\"-180\" width=\"340\" height=\"260\" rx=\"50\" fill=\"#d9dde8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"-140\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><circle cx=\"55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><path d=\"M-45 -5 Q0 25 45 -5\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"90\" width=\"240\" height=\"150\" rx=\"30\" fill=\"#b8bfd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g>"
+    },
+    {
+     "say": "GPT 4.5 mit einer vorgegebenen Rolle wurde in 73 Prozent der Fälle für den Menschen gehalten.",
+     "cap": [
+      "73 Prozent hielten",
+      "die KI für den Menschen"
+     ],
+     "anim": [
+      {
+       "id": "n",
+       "p": "num",
+       "f": 0,
+       "t": 73,
+       "a": 0.1,
+       "b": 0.8,
+       "fmt": "{:.0f}%"
+      },
+      {
+       "id": "r",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.85,
+       "e": "back",
+       "ox": 500,
+       "oy": 850
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><text id=\"n\" x=\"500\" y=\"560\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"300\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">0%</text><g id=\"r\"><g transform=\"translate(500 850) scale(0.45)\"><line x1=\"0\" y1=\"-230\" x2=\"0\" y2=\"-180\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-240\" r=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-170\" y=\"-180\" width=\"340\" height=\"260\" rx=\"50\" fill=\"#d9dde8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"-140\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><circle cx=\"55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><path d=\"M-45 -5 Q0 25 45 -5\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"90\" width=\"240\" height=\"150\" rx=\"30\" fill=\"#b8bfd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g>"
+    },
+    {
+     "say": "Öfter als der echte Mensch daneben.",
+     "cap": [
+      "Öfter als den",
+      "echten Menschen"
+     ],
+     "anim": [
+      {
+       "id": "bar0",
+       "p": "s",
+       "f": 0.05,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.6,
+       "e": "o",
+       "ox": 330,
+       "oy": 435
+      },
+      {
+       "id": "bar1",
+       "p": "s",
+       "f": 0.05,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.6,
+       "e": "o",
+       "ox": 330,
+       "oy": 615
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"ai\"><text x=\"310\" y=\"457.0\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"56\" fill=\"#ffffff\" text-anchor=\"end\" fill-opacity=\"1\">KI</text><rect x=\"330\" y=\"380\" width=\"460\" height=\"110\" rx=\"18\" fill=\"#5a2a4c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"bar0\"><rect x=\"330\" y=\"380\" width=\"335.8\" height=\"110\" rx=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"810\" y=\"457.0\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#ffd23f\" text-anchor=\"start\" fill-opacity=\"1\">73%</text><text x=\"310\" y=\"637.0\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"56\" fill=\"#ffffff\" text-anchor=\"end\" fill-opacity=\"1\">Mensch</text><rect x=\"330\" y=\"560\" width=\"460\" height=\"110\" rx=\"18\" fill=\"#5a2a4c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"bar1\"><rect x=\"330\" y=\"560\" width=\"124.2\" height=\"110\" rx=\"18\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"810\" y=\"637.0\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#ffd23f\" text-anchor=\"start\" fill-opacity=\"1\">27%</text></g>"
+    }
+   ]
+  }
+ ]
+}

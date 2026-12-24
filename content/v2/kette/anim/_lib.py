@@ -10,9 +10,10 @@ def bg(c=BG):
     return f'<rect width="1000" height="1000" fill="{c}"/>'
 
 
-def txt(x, y, s, size=90, fill="#ffffff", anchor="middle", op=1):
+def txt(x, y, s, size=90, fill="#ffffff", anchor="middle", op=1, id_=""):
     s = s.replace("&", "&amp;")
-    return (f'<text x="{x}" y="{y}" font-family="Poppins" font-weight="bold" font-size="{size}" fill="{fill}" '
+    i = f' id="{id_}"' if id_ else ""
+    return (f'<text{i} x="{x}" y="{y}" font-family="Poppins" font-weight="bold" font-size="{size}" fill="{fill}" '
             f'text-anchor="{anchor}" fill-opacity="{op}">{s}</text>')
 
 
