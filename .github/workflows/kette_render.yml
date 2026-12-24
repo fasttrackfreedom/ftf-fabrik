@@ -17,6 +17,10 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,10 +33,10 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: qwen3-tts-base-1.7b-v1
-      - run: python3 tools/kette_render.py ${{ github.event.inputs.ids }}
+      - run: python3 tools/kette_render.py ${{ github.event.inputs.ids }} --shard=${{ matrix.shard }}/4
       - name: Commit
         if: always()
         run: |
           git config user.name "FTF Fabrik"; git config user.email "fabrik@users.noreply.github.com"
-          git add site/m/kette; git commit -m "Kettenfrage Animationen" || exit 0
+          git add site/m/kette; git commit -m "Kettenfrage Animationen (Teil ${{ matrix.shard }})" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 10; done

@@ -4,7 +4,12 @@ import glob, os, shutil, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "site/m/kette")
 os.makedirs(OUT, exist_ok=True)
-ids = sys.argv[1:] or [os.path.basename(p)[:-5] for p in sorted(glob.glob(os.path.join(ROOT, "content/v2/kette/anim/*.json")))]
+args = [a for a in sys.argv[1:] if not a.startswith("--shard=")]
+shard = [a for a in sys.argv[1:] if a.startswith("--shard=")]
+ids = args or [os.path.basename(p)[:-5] for p in sorted(glob.glob(os.path.join(ROOT, "content/v2/kette/anim/*.json")))]
+if shard:
+    k, n = map(int, shard[0].split("=")[1].split("/"))
+    ids = [x for j, x in enumerate(ids) if j % n == k]
 for i in ids:
     src = os.path.join(ROOT, f"content/v2/kette/anim/{i}.json")
     dst = os.path.join(OUT, f"{i}.mp4")
