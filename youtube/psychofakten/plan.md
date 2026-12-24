@@ -4,8 +4,8 @@
 2. 10 psychologische Experimente, die die Welt schockiert haben (v02)
 3. 10 Psychotricks, die Werbung jeden Tag bei dir benutzt (v03)
 4. 10 Fakten über Träume, die du noch nicht kanntest (v04)
-5. 10 Dinge, die dein Gehirn heimlich ohne dich erledigt
-6. 10 Gründe, warum wir Dinge aufschieben
+5. 10 Dinge, die dein Gehirn heimlich ohne dich erledigt (v05)
+6. 10 Gründe, warum wir Dinge aufschieben (v06)
 7. 10 Fakten über Erinnerungen, die dich verunsichern werden
 8. 10 Wege, wie Farben deine Stimmung beeinflussen
 9. 10 Fakten über Gewohnheiten und wie sie entstehen

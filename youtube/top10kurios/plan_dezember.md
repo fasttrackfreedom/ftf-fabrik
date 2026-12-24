@@ -18,10 +18,10 @@ Takt: täglich 2 lange Videos (über 10 Minuten), 11:00 und 18:00 Uhr. Je Video 
 | 12 | 21.12. | 18:00 | 10 Lebensmittel mit überraschender Herkunft |
 | 13 | 22.12. | 11:00 | 10 Pflanzen mit erstaunlichen Fähigkeiten |
 | 14 | 22.12. | 18:00 | 10 Fakten über Weihnachten, die kaum jemand kennt |
-| 15 | 23.12. | 11:00 | 10 Weihnachtsbräuche aus aller Welt |
+| 15 | 23.12. | 11:00 | 10 Weihnachtsbräuche aus aller Welt (übersprungen, Termin vorbei) |
 | 16 | 23.12. | 18:00 | 10 extremste Orte der Erde |
-| 17 | 24.12. | 11:00 | 10 der größten Zufälle der Geschichte |
-| 18 | 24.12. | 18:00 | Was wäre, wenn der Mond verschwindet? |
+| 17 | 24.12. | 11:00 | 10 der größten Zufälle der Geschichte (v16) |
+| 18 | 24.12. | 18:00 | Was wäre, wenn der Mond verschwindet? (v17) |
 | 19 | 25.12. | 11:00 | 10 Erfindungen aus der Antike, die ihrer Zeit voraus waren |
 | 20 | 25.12. | 18:00 | 10 Fakten über Haie |
 | 21 | 26.12. | 11:00 | 10 Geheimnisse der Pyramiden |

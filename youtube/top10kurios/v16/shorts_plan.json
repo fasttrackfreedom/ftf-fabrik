@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "SIE ÜBERLEBTE DREI SCHIFFSUNGLÜCKE",
+   "title": "Die Frau, die nicht untergehen konnte"
+  },
+  {
+   "seg": "p2",
+   "hook": "DIESES BUCH SAH DIE TITANIC VORAUS",
+   "title": "Der Roman vierzehn Jahre vor der Titanic"
+  },
+  {
+   "seg": "p3",
+   "hook": "GETRENNTE ZWILLINGE, GLEICHES LEBEN",
+   "title": "Die unglaublichen Jim Zwillinge"
+  },
+  {
+   "seg": "p4",
+   "hook": "DER GANZE CHOR KAM ZU SPÄT",
+   "title": "Wie Verspätung fünfzehn Menschen rettete"
+  },
+  {
+   "seg": "p8",
+   "hook": "DAS BUCH LAG AUF DER BANK",
+   "title": "Anthony Hopkins und das verlorene Buch"
+  },
+  {
+   "seg": "p9",
+   "hook": "ZWEI MÄDCHEN, EIN NAME, EIN BALLON",
+   "title": "Der Ballon von Laura Buxton"
+  }
+ ]
+}

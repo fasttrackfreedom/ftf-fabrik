@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "DIE ERDE KÖNNTE INS TAUMELN GERATEN",
+   "title": "Warum der Mond unsere Jahreszeiten rettet"
+  },
+  {
+   "seg": "p3",
+   "hook": "NIE WIEDER SONNENFINSTERNIS",
+   "title": "Der kosmische Zufall am Himmel"
+  },
+  {
+   "seg": "p2",
+   "hook": "DER MOND BREMST DIE ERDE",
+   "title": "Warum unsere Tage immer länger werden"
+  },
+  {
+   "seg": "p5",
+   "hook": "SCHLÄFST DU BEI VOLLMOND SCHLECHTER?",
+   "title": "Was eine Studie aus Basel herausfand"
+  },
+  {
+   "seg": "p7",
+   "hook": "KORALLEN RICHTEN SICH NACH DEM MOND",
+   "title": "Das Schneegestöber unter Wasser"
+  },
+  {
+   "seg": "p6",
+   "hook": "LÖWEN JAGEN AM LIEBSTEN OHNE MOND",
+   "title": "Warum dunkle Nächte gefährlich sind"
+  }
+ ]
+}
