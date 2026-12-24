@@ -36,7 +36,46 @@ async def _tts(text, voice, mp3):
     return words
 
 
+def _qwen(text, lang, mp3):
+    """Stimme A (Qwen3-TTS Klon aus youtube/anim/voice). Satzweise sprechen, Wortzeiten nach Zeichenlänge verteilen."""
+    import soundfile as sf
+    import numpy as np
+    sys.path.insert(0, os.path.join(ROOT, "youtube/anim/voice"))
+    import qwen_voice
+    m, pr = qwen_voice._load()
+    sents = [x.strip() for x in re.split(r"(?<=[.!?])\s+", text) if x.strip()]
+    speed = 1 + float(RATE.strip("%+")) / 100 if RATE else 1.0
+    parts, words, t, sr = [], [], 0.25, 24000
+    for snt in sents:
+        w, sr = m.generate_voice_clone(text=snt, language="German" if lang == "de" else "English", voice_clone_prompt=pr)
+        a = np.asarray(w[0], dtype=np.float32)
+        # Stille vorn und hinten kappen
+        nz = np.where(np.abs(a) > 0.01)[0]
+        if len(nz):
+            a = a[max(0, nz[0] - int(0.03 * sr)): nz[-1] + int(0.05 * sr)]
+        d = len(a) / sr / speed
+        toks = snt.split()
+        tot = sum(len(x) + 1 for x in toks)
+        c = t
+        for x in toks:
+            dd = d * (len(x) + 1) / tot
+            words.append((c, c + dd, re.sub(r"[^\wäöüÄÖÜß%€$,.]", "", x).strip(".,")))
+            c += dd
+        parts.append(a)
+        parts.append(np.zeros(int(0.22 * sr * speed), dtype=np.float32))
+        t += d + 0.22
+    tmpw = mp3 + ".wav"
+    sf.write(tmpw, np.concatenate([np.zeros(int(0.25 * sr * speed), dtype=np.float32)] + parts), sr, subtype="PCM_16")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmpw, "-af", f"atempo={speed:.3f}", "-b:a", "160k", mp3])
+    return words
+
+
 def tts(text, lang, mp3):
+    if _S.get("engine") == "qwen":
+        try:
+            return _qwen(text, lang, mp3)
+        except Exception as e:
+            print("Qwen Stimme fehlgeschlagen, nehme edge-tts:", e)
     return asyncio.run(_tts(text, VOICE[lang], mp3))
 
 

@@ -14,14 +14,18 @@ concurrency:
 jobs:
   sample:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q edge-tts
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-fmt-all
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: qwen3-tts-base-1.7b-v1
+      - run: pip install -q edge-tts soundfile numpy qwen-tts && pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu
       - run: |
           mkdir -p site/m/sample
           python3 - <<'P'

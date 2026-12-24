@@ -1,6 +1,7 @@
 {
- "hinweis": "Stimme für Kettenfrage Reels. Wird ersetzt, sobald die neue Stimme aus dem YouTube Chat fertig ist.",
+ "hinweis": "Stimme für Kettenfrage Reels. engine qwen = Stimme A aus youtube/anim/voice (Qwen3-TTS Klon, gewählt 24.12.2026). Fallback edge-tts.",
  "de": "de-DE-FlorianMultilingualNeural",
  "en": "en-US-AndrewMultilingualNeural",
- "rate": "+12%"
+ "rate": "+10%",
+ "engine": "qwen"
 }
