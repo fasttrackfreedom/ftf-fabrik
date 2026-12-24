@@ -10,9 +10,13 @@
    "16:45",
    "17:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 4,
+  "done_thumb": false,
+  "id": "SWG0iw83O_g",
+  "done_link": false,
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
+  "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist, evtl. Telefonbestaetigung noetig"
  },
  {
   "v": "akteversessen/v02",
@@ -25,8 +29,12 @@
    "16:45",
    "17:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 4,
+  "done_thumb": false,
+  "id": "QggCmT4eN-M",
+  "done_link": false,
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
+  "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist, evtl. Telefonbestaetigung noetig"
  }
 ]
