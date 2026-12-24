@@ -1,0 +1,89 @@
+"""Bausteine für Kettenfrage Animationen (Format youtube/anim/ANLEITUNG.md). Flach, dunkle Kontur, Poppins."""
+import json, os
+
+D = os.path.dirname(os.path.abspath(__file__))
+K = 'stroke="#2a0f22" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"'
+BG = "#3a1230"
+
+
+def bg(c=BG):
+    return f'<rect width="1000" height="1000" fill="{c}"/>'
+
+
+def txt(x, y, s, size=90, fill="#ffffff", anchor="middle", op=1):
+    s = s.replace("&", "&amp;")
+    return (f'<text x="{x}" y="{y}" font-family="Poppins" font-weight="bold" font-size="{size}" fill="{fill}" '
+            f'text-anchor="{anchor}" fill-opacity="{op}">{s}</text>')
+
+
+def g(id_, inner, tr=""):
+    t = f' transform="{tr}"' if tr else ""
+    return f'<g id="{id_}"{t}>{inner}</g>'
+
+
+def place(name, x, y, s=1.0):
+    return f'<g transform="translate({x} {y}) scale({s})">{{{{{name}}}}}</g>'
+
+
+def box(x, y, w, h, fill="#f4ead5", rx=26):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" {K}/>'
+
+
+def bubble(x, y, w, h, fill="#ffffff"):
+    return (f'<path d="M{x} {y + h} l40 0 l-20 60 l70 -60" fill="{fill}" {K}/>' + box(x, y, w, h, fill, 40))
+
+
+def tile(x, y, w, h, s, fill="#ffd23f", size=86):
+    return box(x, y, w, h, fill, 22) + txt(x + w / 2, y + h / 2 + size * 0.35, s, size, "#2a0f22")
+
+
+def robot(x, y, s=1.0, face="#8fd3ff"):
+    b = (f'<line x1="0" y1="-230" x2="0" y2="-180" {K}/><circle cy="-240" r="18" fill="#ffd23f" {K}/>'
+         f'<rect x="-170" y="-180" width="340" height="260" rx="50" fill="#d9dde8" {K}/>'
+         f'<rect x="-130" y="-140" width="260" height="170" rx="30" fill="{face}" {K}/>'
+         f'<circle cx="-55" cy="-60" r="22" fill="#2a0f22"/><circle cx="55" cy="-60" r="22" fill="#2a0f22"/>'
+         f'<path d="M-45 -5 Q0 25 45 -5" fill="none" {K}/>'
+         f'<rect x="-120" y="90" width="240" height="150" rx="30" fill="#b8bfd1" {K}/>')
+    return f'<g transform="translate({x} {y}) scale({s})">{b}</g>'
+
+
+def a_pop(id_, a=0.05, b=0.3, ox=500, oy=500):
+    return {"id": id_, "p": "s", "f": 0, "t": 1, "a": a, "b": b, "e": "back", "ox": ox, "oy": oy}
+
+
+def a_fade(id_, a=0.1, b=0.4):
+    return {"id": id_, "p": "o", "f": 0, "t": 1, "a": a, "b": b}
+
+
+def a_float(id_, f=8, t=2.4):
+    return {"id": id_, "p": "float", "f": f, "t": t}
+
+
+def a_x(id_, f, t, a=0.1, b=0.6, e="io"):
+    return {"id": id_, "p": "x", "f": f, "t": t, "a": a, "b": b, "e": e}
+
+
+def a_y(id_, f, t, a=0.1, b=0.6, e="io"):
+    return {"id": id_, "p": "y", "f": f, "t": t, "a": a, "b": b, "e": e}
+
+
+def a_shake(id_, a=0.3, b=0.6, f=6, t=8):
+    return {"id": id_, "p": "shake", "f": f, "t": t, "a": a, "b": b}
+
+
+def save(bid, title, brand, scenes, palette=None, props=None):
+    """scenes: Liste (say, cap, svg, anim, keep)."""
+    sc = []
+    for s in scenes:
+        say, cap, svg, anim = s[:4]
+        keep = s[4] if len(s) > 4 else False
+        d = {"say": say, "cap": cap, "anim": anim}
+        if svg:
+            d["svg"] = svg
+        if keep:
+            d["keep"] = True
+        sc.append(d)
+    A = {"title": title, "brand": brand, "palette": palette or {"bg": BG, "band": BG, "accent": "#ffd23f"},
+         "props": props or {}, "parts": [{"title": title, "short": True, "short_title": title, "scenes": sc}]}
+    json.dump(A, open(os.path.join(D, f"{bid}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return A

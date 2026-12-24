@@ -25,7 +25,7 @@ def synth(jobs):
     m, p = _load()
     t0 = time.time(); done = 0
     for text, path in jobs:
-        w, sr = m.generate_voice_clone(text=text, language="German", voice_clone_prompt=p)
+        w, sr = m.generate_voice_clone(text=text, language=os.environ.get("QWEN_LANG", "German"), voice_clone_prompt=p)
         sf.write(path, w[0], sr, subtype="PCM_16")
         done += 1
         if done % 10 == 0 or done == len(jobs):
