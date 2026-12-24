@@ -7,7 +7,9 @@ import asyncio, json, os, random, re, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = 1080, 1920, 30
-VOICE = {"de": "de-DE-FlorianMultilingualNeural", "en": "en-US-AndrewMultilingualNeural"}
+_S = json.load(open(os.path.join(ROOT, "config/stimme.json"), encoding="utf-8"))
+VOICE = {"de": _S["de"], "en": _S["en"]}
+RATE = _S.get("rate", "+12%")
 FONTS = os.path.join(ROOT, "assets/fonts")
 
 
@@ -24,7 +26,7 @@ def probe(path):
 async def _tts(text, voice, mp3):
     import edge_tts
     words = []
-    com = edge_tts.Communicate(text, voice, rate="+12%", boundary="WordBoundary")
+    com = edge_tts.Communicate(text, voice, rate=RATE, boundary="WordBoundary")
     with open(mp3, "wb") as f:
         async for ch in com.stream():
             if ch["type"] == "audio":
