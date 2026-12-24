@@ -1,0 +1,14 @@
+{
+ "A_tief_ruhig": {
+  "sek_rechnen": 103,
+  "sek_audio": 18.1
+ },
+ "B_kraeftig_spannend": {
+  "sek_rechnen": 102,
+  "sek_audio": 17.8
+ },
+ "C_rau_dramatisch": {
+  "sek_rechnen": 119,
+  "sek_audio": 20.7
+ }
+}
