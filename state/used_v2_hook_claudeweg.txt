@@ -23,3 +23,6 @@ Kein Büro. / Kein Team. || Nur Claude und eine Idee, / aus der ein Produkt für
 Ich bin kein Programmierer. / Ich bin kein Marketer. || Trotzdem habe ich mit Claude / ein digitales Produkt gebaut. / Es kostet 27 €. || Das kannst du auch.|desk night
 Kein Büro. / Kein Team. / Keine Agentur. || Mit Claude habe ich / einen Bauplan geschrieben, / den ich für 27 € verkaufe. || Fang mit einer Idee an.|coffee laptop
 Du tauschst Stunden gegen Geld. / Jede Woche neu. || Ich habe mit Claude / einmal ein Produkt gebaut. / Es kostet 27 €. || Das geht auch bei dir.|wall clock
+Ich bin kein Programmierer. / Ich bin kein Marketer. || Trotzdem habe ich mit Claude / ein digitales Produkt gebaut. / Es kostet 27 €. || Das kannst du auch.|desk night
+Kein Büro. / Kein Team. / Keine Agentur. || Mit Claude habe ich / einen Bauplan geschrieben, / den ich für 27 € verkaufe. || Fang mit einer Idee an.|coffee laptop
+Du tauschst Stunden gegen Geld. / Jede Woche neu. || Ich habe mit Claude / einmal ein Produkt gebaut. / Es kostet 27 €. || Das geht auch bei dir.|wall clock

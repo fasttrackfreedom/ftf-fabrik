@@ -23,3 +23,6 @@ No office. / No team. || Just Claude and one idea / that became a $27 product. |
 I'm not a programmer. / I'm not a marketer. || Still, I built a digital product / with Claude. / It costs $27. || You can do it too.|desk night
 No office. / No team. / No agency. || With Claude I wrote a blueprint / that I sell for $27. || Start with one idea.|coffee laptop
 You trade hours for money. / Every week, from scratch. || With Claude I built a product once. / It costs $27. || It works for you too.|wall clock
+I'm not a programmer. / I'm not a marketer. || Still, I built a digital product / with Claude. / It costs $27. || You can do it too.|desk night
+No office. / No team. / No agency. || With Claude I wrote a blueprint / that I sell for $27. || Start with one idea.|coffee laptop
+You trade hours for money. / Every week, from scratch. || With Claude I built a product once. / It costs $27. || It works for you too.|wall clock
