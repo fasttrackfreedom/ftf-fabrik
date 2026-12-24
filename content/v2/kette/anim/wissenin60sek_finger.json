@@ -1,0 +1,248 @@
+{
+ "title": "Warum knackt ein Finger nur einmal?",
+ "brand": "WISSEN IN 60 SEK",
+ "palette": {
+  "bg": "#3a1230",
+  "band": "#3a1230",
+  "accent": "#ffd23f"
+ },
+ "props": {},
+ "parts": [
+  {
+   "title": "Warum knackt ein Finger nur einmal?",
+   "short": true,
+   "short_title": "Warum knackt ein Finger nur einmal?",
+   "scenes": [
+    {
+     "say": "Zieh an deinem Finger und es knackt.",
+     "cap": [
+      "Zieh am Finger:",
+      "KNACK!"
+     ],
+     "anim": [
+      {
+       "id": "f",
+       "p": "y",
+       "f": 0,
+       "t": -40,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back"
+      },
+      {
+       "id": "k",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.65,
+       "e": "back",
+       "ox": 500,
+       "oy": 220
+      },
+      {
+       "id": "k",
+       "p": "shake",
+       "f": 6,
+       "t": 9,
+       "a": 0.65,
+       "b": 0.9
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"f\"><g transform=\"translate(560 560) rotate(90) scale(1.0)\"><rect x=\"-230\" y=\"100\" width=\"460\" height=\"300\" rx=\"70\" fill=\"#f0a77e\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-60\" y=\"-300\" width=\"120\" height=\"420\" rx=\"60\" fill=\"#f0a77e\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-290\" width=\"72\" height=\"80\" rx=\"30\" fill=\"#f7c9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -40 Q0 -30 30 -40 M-30 -20 Q0 -10 30 -20\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g id=\"k\"><text x=\"500\" y=\"260\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">KNACK!</text></g>"
+    },
+    {
+     "say": "Zieh sofort nochmal, und nichts passiert. Warum?",
+     "cap": [
+      "Nochmal ziehen:",
+      "nichts. Warum?"
+     ],
+     "anim": [
+      {
+       "id": "f",
+       "p": "y",
+       "f": 0,
+       "t": -40,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "io"
+      },
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.75,
+       "e": "back",
+       "ox": 760,
+       "oy": 260
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"f\"><g transform=\"translate(560 560) rotate(90) scale(1.0)\"><rect x=\"-230\" y=\"100\" width=\"460\" height=\"300\" rx=\"70\" fill=\"#f0a77e\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-60\" y=\"-300\" width=\"120\" height=\"420\" rx=\"60\" fill=\"#f0a77e\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-290\" width=\"72\" height=\"80\" rx=\"30\" fill=\"#f7c9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -40 Q0 -30 30 -40 M-30 -20 Q0 -10 30 -20\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g id=\"q\"><g transform=\"translate(760 260) scale(0.8)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Zwischen den Knochen liegt eine Flüssigkeit, in der Gas gelöst ist.",
+     "cap": [
+      "Im Gelenk steckt Flüssigkeit.",
+      "Darin ist Gas gelöst."
+     ],
+     "anim": [
+      {
+       "id": "j",
+       "p": "s",
+       "f": 1.08,
+       "t": 1,
+       "a": 0,
+       "b": 0.6,
+       "ox": 500,
+       "oy": 470
+      }
+     ],
+     "svg": "<g id=\"j\"><rect x=\"0\" y=\"0\" width=\"1000\" height=\"1000\" fill=\"#a8322d\"/><path d=\"M330 0 L330 330 Q330 410 400 430 L600 430 Q670 410 670 330 L670 0Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M330 1000 L330 600 Q330 520 400 500 L600 500 Q670 520 670 600 L670 1000Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M300 380 Q500 470.0 700 380 L700 560 Q500 470.0 300 560Z\" fill=\"#3d8fd1\" fill-opacity=\"0.85\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"350\" cy=\"465.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"380\" cy=\"473.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"410\" cy=\"481.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"440\" cy=\"465.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"470\" cy=\"473.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"500\" cy=\"481.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"530\" cy=\"465.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"560\" cy=\"473.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"590\" cy=\"481.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"620\" cy=\"465.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"650\" cy=\"473.0\" r=\"5\" fill=\"#ffffff\"/></g>"
+    },
+    {
+     "say": "Ziehst du, wird der Spalt größer und der Druck fällt.",
+     "cap": [
+      "Du ziehst: Der Spalt wächst,",
+      "der Druck fällt."
+     ],
+     "anim": [
+      {
+       "id": "ga",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 820
+      },
+      {
+       "id": "ar",
+       "p": "y",
+       "f": 30,
+       "t": -20,
+       "a": 0.1,
+       "b": 0.8
+      }
+     ],
+     "svg": "<rect x=\"0\" y=\"0\" width=\"1000\" height=\"1000\" fill=\"#a8322d\"/><path d=\"M330 0 L330 330 Q330 410 400 430 L600 430 Q670 410 670 330 L670 0Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M330 1000 L330 660 Q330 580 400 560 L600 560 Q670 580 670 660 L670 1000Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M300 380 Q500 500.0 700 380 L700 620 Q500 500.0 300 620Z\" fill=\"#3d8fd1\" fill-opacity=\"0.85\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"350\" cy=\"495.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"380\" cy=\"503.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"410\" cy=\"511.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"440\" cy=\"495.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"470\" cy=\"503.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"500\" cy=\"511.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"530\" cy=\"495.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"560\" cy=\"503.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"590\" cy=\"511.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"620\" cy=\"495.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"650\" cy=\"503.0\" r=\"5\" fill=\"#ffffff\"/><g id=\"ga\"><g transform=\"translate(500 820) scale(0.9)\">{{gauge}}</g></g><g id=\"ar\"><g transform=\"translate(500 180) scale(0.6)\">{{arrow}}</g></g>"
+    },
+    {
+     "say": "Aber wohin mit dem Gas?",
+     "cap": [
+      "Aber wohin",
+      "mit dem Gas?"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 820
+      }
+     ],
+     "svg": "<rect x=\"0\" y=\"0\" width=\"1000\" height=\"1000\" fill=\"#a8322d\"/><path d=\"M330 0 L330 330 Q330 410 400 430 L600 430 Q670 410 670 330 L670 0Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M330 1000 L330 660 Q330 580 400 560 L600 560 Q670 580 670 660 L670 1000Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M300 380 Q500 500.0 700 380 L700 620 Q500 500.0 300 620Z\" fill=\"#3d8fd1\" fill-opacity=\"0.85\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"350\" cy=\"495.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"380\" cy=\"503.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"410\" cy=\"511.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"440\" cy=\"495.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"470\" cy=\"503.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"500\" cy=\"511.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"530\" cy=\"495.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"560\" cy=\"503.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"590\" cy=\"511.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"620\" cy=\"495.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"650\" cy=\"503.0\" r=\"5\" fill=\"#ffffff\"/><g id=\"q\"><g transform=\"translate(500 820) scale(0.8)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Es springt schlagartig zu einer Blase zusammen, und genau das hörst du.",
+     "cap": [
+      "Es wird schlagartig zur Blase.",
+      "Genau das hörst du."
+     ],
+     "anim": [
+      {
+       "id": "k",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 200
+      },
+      {
+       "id": "k",
+       "p": "shake",
+       "f": 6,
+       "t": 9,
+       "a": 0.3,
+       "b": 0.6
+      }
+     ],
+     "svg": "<rect x=\"0\" y=\"0\" width=\"1000\" height=\"1000\" fill=\"#a8322d\"/><path d=\"M330 0 L330 330 Q330 410 400 430 L600 430 Q670 410 670 330 L670 0Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M330 1000 L330 660 Q330 580 400 560 L600 560 Q670 580 670 660 L670 1000Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M300 380 Q500 500.0 700 380 L700 620 Q500 500.0 300 620Z\" fill=\"#3d8fd1\" fill-opacity=\"0.85\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"bub\"><ellipse cx=\"500\" cy=\"495.0\" rx=\"150\" ry=\"48.0\" fill=\"#e8f4ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"k\"><text x=\"500\" y=\"240\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"140\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">KNACK!</text></g>"
+    },
+    {
+     "say": "Beim zweiten Zug ist die Blase noch da, also dehnt sie sich nur.",
+     "cap": [
+      "Zweiter Zug:",
+      "Die Blase dehnt sich nur."
+     ],
+     "anim": [
+      {
+       "id": "bub",
+       "p": "float",
+       "f": 6,
+       "t": 1.6
+      }
+     ],
+     "svg": "<rect x=\"0\" y=\"0\" width=\"1000\" height=\"1000\" fill=\"#a8322d\"/><path d=\"M330 0 L330 330 Q330 410 400 430 L600 430 Q670 410 670 330 L670 0Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M330 1000 L330 690 Q330 610 400 590 L600 590 Q670 610 670 690 L670 1000Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M300 380 Q500 515.0 700 380 L700 650 Q500 515.0 300 650Z\" fill=\"#3d8fd1\" fill-opacity=\"0.85\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"bub\"><ellipse cx=\"500\" cy=\"510.0\" rx=\"190\" ry=\"60.800000000000004\" fill=\"#e8f4ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "say": "Erst nach rund zwanzig Minuten ist das Gas wieder gelöst.",
+     "cap": [
+      "Nach rund 20 Minuten",
+      "ist das Gas wieder gelöst."
+     ],
+     "anim": [
+      {
+       "id": "cl",
+       "p": "shake",
+       "f": 2,
+       "t": 3
+      }
+     ],
+     "svg": "<rect x=\"0\" y=\"0\" width=\"1000\" height=\"1000\" fill=\"#a8322d\"/><path d=\"M330 0 L330 330 Q330 410 400 430 L600 430 Q670 410 670 330 L670 0Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M330 1000 L330 620 Q330 540 400 520 L600 520 Q670 540 670 620 L670 1000Z\" fill=\"#f7e6c4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M300 380 Q500 480.0 700 380 L700 580 Q500 480.0 300 580Z\" fill=\"#3d8fd1\" fill-opacity=\"0.85\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"350\" cy=\"475.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"380\" cy=\"483.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"410\" cy=\"491.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"440\" cy=\"475.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"470\" cy=\"483.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"500\" cy=\"491.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"530\" cy=\"475.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"560\" cy=\"483.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"590\" cy=\"491.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"620\" cy=\"475.0\" r=\"5\" fill=\"#ffffff\"/><circle cx=\"650\" cy=\"483.0\" r=\"5\" fill=\"#ffffff\"/><g id=\"cl\"><g transform=\"translate(500 760) scale(0.8)\">{{clock}}</g></g><text x=\"500\" y=\"950\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"60\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">20 Min.</text>"
+    },
+    {
+     "say": "Und dann knackt derselbe Finger wieder.",
+     "cap": [
+      "Dann knackt",
+      "er wieder."
+     ],
+     "anim": [
+      {
+       "id": "f",
+       "p": "y",
+       "f": 0,
+       "t": -40,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back"
+      },
+      {
+       "id": "k",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.65,
+       "e": "back",
+       "ox": 500,
+       "oy": 220
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"f\"><g transform=\"translate(560 560) rotate(90) scale(1.0)\"><rect x=\"-230\" y=\"100\" width=\"460\" height=\"300\" rx=\"70\" fill=\"#f0a77e\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-60\" y=\"-300\" width=\"120\" height=\"420\" rx=\"60\" fill=\"#f0a77e\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-290\" width=\"72\" height=\"80\" rx=\"30\" fill=\"#f7c9b0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -40 Q0 -30 30 -40 M-30 -20 Q0 -10 30 -20\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g id=\"k\"><text x=\"500\" y=\"260\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">KNACK!</text></g>"
+    }
+   ]
+  }
+ ]
+}

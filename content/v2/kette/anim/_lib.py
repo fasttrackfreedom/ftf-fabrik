@@ -23,6 +23,8 @@ def g(id_, inner, tr=""):
 
 
 def place(name, x, y, s=1.0):
+    if name == "person":  # Figur ist klein gezeichnet: größer und etwas höher setzen
+        s, y = s * 1.7, y - 110
     return f'<g transform="translate({x} {y}) scale({s})">{{{{{name}}}}}</g>'
 
 

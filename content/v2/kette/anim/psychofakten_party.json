@@ -1,0 +1,288 @@
+{
+ "title": "Warum du deinen Namen überall hörst",
+ "brand": "PSYCHOFAKTEN",
+ "palette": {
+  "bg": "#3a1230",
+  "band": "#3a1230",
+  "accent": "#ffd23f"
+ },
+ "props": {},
+ "parts": [
+  {
+   "title": "Warum du deinen Namen überall hörst",
+   "short": true,
+   "short_title": "Warum du deinen Namen überall hörst",
+   "scenes": [
+    {
+     "say": "Auf einer lauten Party verstehst du kein einziges Gespräch.",
+     "cap": [
+      "Laute Party:",
+      "du verstehst nichts"
+     ],
+     "anim": [
+      {
+       "id": "n0",
+       "p": "shake",
+       "f": 4,
+       "t": 5,
+       "a": 0,
+       "b": 1
+      },
+      {
+       "id": "n1",
+       "p": "shake",
+       "f": 4,
+       "t": 6,
+       "a": 0,
+       "b": 1
+      },
+      {
+       "id": "n2",
+       "p": "shake",
+       "f": 4,
+       "t": 7,
+       "a": 0,
+       "b": 1
+      },
+      {
+       "id": "n3",
+       "p": "shake",
+       "f": 4,
+       "t": 8,
+       "a": 0,
+       "b": 1
+      },
+      {
+       "id": "n4",
+       "p": "shake",
+       "f": 4,
+       "t": 9,
+       "a": 0,
+       "b": 1
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(150 650) scale(0.935)\">{{person}}</g><g transform=\"translate(325 610) scale(0.935)\">{{person}}</g><g transform=\"translate(500 650) scale(0.935)\">{{person}}</g><g transform=\"translate(675 610) scale(0.935)\">{{person}}</g><g transform=\"translate(850 650) scale(0.935)\">{{person}}</g><g id=\"n0\"><path d=\"M60 230 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"140\" width=\"150\" height=\"90\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"135\" y=\"205\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">bla</text></g><g id=\"n1\"><path d=\"M240 350 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"240\" y=\"260\" width=\"150\" height=\"90\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"315\" y=\"325\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">bla</text></g><g id=\"n2\"><path d=\"M420 230 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"420\" y=\"140\" width=\"150\" height=\"90\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"495\" y=\"205\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">bla</text></g><g id=\"n3\"><path d=\"M600 350 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"600\" y=\"260\" width=\"150\" height=\"90\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"675\" y=\"325\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">bla</text></g><g id=\"n4\"><path d=\"M780 230 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"780\" y=\"140\" width=\"150\" height=\"90\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"855\" y=\"205\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">bla</text></g>"
+    },
+    {
+     "say": "Aber jemand sagt hinten deinen Namen, und du drehst dich sofort um.",
+     "cap": [
+      "Aber jemand sagt",
+      "deinen Namen"
+     ],
+     "anim": [
+      {
+       "id": "nm",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.3,
+       "e": "back",
+       "ox": 750,
+       "oy": 230
+      },
+      {
+       "id": "ex",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 500,
+       "oy": 400
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(150 650) scale(0.935)\">{{person}}</g><g transform=\"translate(325 610) scale(0.935)\">{{person}}</g><g transform=\"translate(500 650) scale(0.935)\">{{person}}</g><g transform=\"translate(675 610) scale(0.935)\">{{person}}</g><g transform=\"translate(850 650) scale(0.935)\">{{person}}</g><g id=\"nm\"><path d=\"M560 300 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"560\" y=\"160\" width=\"380\" height=\"140\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"750\" y=\"255\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"56\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">DEIN NAME</text></g><g id=\"ex\"><text x=\"500\" y=\"470\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"200\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">!</text></g>"
+    },
+    {
+     "say": "Wie geht das, wenn du gar nicht zugehört hast?",
+     "cap": [
+      "Wie, ohne",
+      "zuzuhören?"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 480
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"q\"><g transform=\"translate(500 480) scale(1.3)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Dein Gehirn filtert ständig, was durchkommt.",
+     "cap": [
+      "Dein Gehirn",
+      "filtert ständig"
+     ],
+     "anim": [
+      {
+       "id": "n0",
+       "p": "y",
+       "f": 0,
+       "t": 120,
+       "a": 0.1,
+       "b": 0.9,
+       "e": "io"
+      },
+      {
+       "id": "n1",
+       "p": "y",
+       "f": 0,
+       "t": 120,
+       "a": 0.1,
+       "b": 0.9,
+       "e": "io"
+      },
+      {
+       "id": "n2",
+       "p": "y",
+       "f": 0,
+       "t": 120,
+       "a": 0.1,
+       "b": 0.9,
+       "e": "io"
+      },
+      {
+       "id": "n3",
+       "p": "y",
+       "f": 0,
+       "t": 120,
+       "a": 0.1,
+       "b": 0.9,
+       "e": "io"
+      },
+      {
+       "id": "n4",
+       "p": "y",
+       "f": 0,
+       "t": 120,
+       "a": 0.1,
+       "b": 0.9,
+       "e": "io"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><path d=\"M200 200 L800 200 L580 560 L580 820 L420 820 L420 560Z\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"n0\"><path d=\"M60 230 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"140\" width=\"150\" height=\"90\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"135\" y=\"205\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">bla</text></g><g id=\"n1\"><path d=\"M240 350 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"240\" y=\"260\" width=\"150\" height=\"90\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"315\" y=\"325\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">bla</text></g><g id=\"n2\"><path d=\"M420 230 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"420\" y=\"140\" width=\"150\" height=\"90\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"495\" y=\"205\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">bla</text></g><g id=\"n3\"><path d=\"M600 350 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"600\" y=\"260\" width=\"150\" height=\"90\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"675\" y=\"325\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">bla</text></g><g id=\"n4\"><path d=\"M780 230 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"780\" y=\"140\" width=\"150\" height=\"90\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"855\" y=\"205\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">bla</text></g>"
+    },
+    {
+     "say": "1959 spielte ein Forscher Menschen auf beiden Ohren verschiedene Texte vor.",
+     "cap": [
+      "1959: verschiedene Texte",
+      "auf beiden Ohren"
+     ],
+     "anim": [
+      {
+       "id": "l",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "back",
+       "ox": 220,
+       "oy": 370
+      },
+      {
+       "id": "r",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.5,
+       "e": "back",
+       "ox": 780,
+       "oy": 370
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 590) scale(1.7)\">{{person}}</g><g id=\"l\"><text x=\"220\" y=\"420\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">A</text></g><g id=\"r\"><text x=\"780\" y=\"420\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" fill=\"#8fd3ff\" text-anchor=\"middle\" fill-opacity=\"1\">B</text></g>"
+    },
+    {
+     "say": "Nur einem sollten sie folgen. Vom anderen bekamen sie fast nichts mit.",
+     "cap": [
+      "Nur einem folgen.",
+      "Vom anderen: fast nichts"
+     ],
+     "anim": [
+      {
+       "id": "r",
+       "p": "o",
+       "f": 1,
+       "t": 0.15,
+       "a": 0.3,
+       "b": 0.8
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 590) scale(1.7)\">{{person}}</g><text x=\"220\" y=\"420\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">A</text><g id=\"r\"><text x=\"780\" y=\"420\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" fill=\"#8fd3ff\" text-anchor=\"middle\" fill-opacity=\"1\">B</text></g>"
+    },
+    {
+     "say": "Aber den eigenen Namen bemerkte etwa jeder Dritte.",
+     "cap": [
+      "Den eigenen Namen bemerkte",
+      "etwa jeder Dritte"
+     ],
+     "anim": [
+      {
+       "id": "ex",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.45,
+       "e": "back",
+       "ox": 750,
+       "oy": 320
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(250 590) scale(1.36)\">{{person}}</g><g transform=\"translate(500 590) scale(1.36)\">{{person}}</g><g transform=\"translate(750 590) scale(1.36)\">{{person}}</g><g id=\"ex\"><text x=\"750\" y=\"380\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"200\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">!</text></g>"
+    },
+    {
+     "say": "Dein Gehirn hört also doch mit.",
+     "cap": [
+      "Dein Gehirn",
+      "hört also mit"
+     ],
+     "anim": [
+      {
+       "id": "b",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 450
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"b\"><g transform=\"translate(500 450) scale(1.6)\">{{bulb}}</g></g>"
+    },
+    {
+     "say": "Es sortiert nur aus, was unwichtig klingt.",
+     "cap": [
+      "Es sortiert nur aus,",
+      "was unwichtig klingt"
+     ],
+     "anim": [
+      {
+       "id": "nm",
+       "p": "y",
+       "f": -600,
+       "t": 0,
+       "a": 0.1,
+       "b": 0.8,
+       "e": "o"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><path d=\"M200 200 L800 200 L580 560 L580 820 L420 820 L420 560Z\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"nm\"><rect x=\"380\" y=\"880\" width=\"240\" height=\"90\" rx=\"22\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"500.0\" y=\"944.6\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"56\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">NAME</text></g>"
+    }
+   ]
+  }
+ ]
+}

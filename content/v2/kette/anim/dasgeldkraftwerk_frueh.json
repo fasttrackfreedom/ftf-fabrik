@@ -1,0 +1,301 @@
+{
+ "title": "Zehn Jahre, 140.000 Euro Unterschied",
+ "brand": "DAS GELDKRAFTWERK",
+ "palette": {
+  "bg": "#3a1230",
+  "band": "#3a1230",
+  "accent": "#ffd23f"
+ },
+ "props": {},
+ "parts": [
+  {
+   "title": "Zehn Jahre, 140.000 Euro Unterschied",
+   "short": true,
+   "short_title": "Zehn Jahre, 140.000 Euro Unterschied",
+   "scenes": [
+    {
+     "say": "Zwei Freunde legen jeden Monat 100 Euro an.",
+     "cap": [
+      "Zwei Freunde,",
+      "je 100 € im Monat"
+     ],
+     "anim": [
+      {
+       "id": "c1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "back",
+       "ox": 320,
+       "oy": 300
+      },
+      {
+       "id": "c2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.45,
+       "e": "back",
+       "ox": 680,
+       "oy": 300
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(320 570) scale(1.53)\">{{person}}</g><g transform=\"translate(680 570) scale(1.53)\">{{person}}</g><g id=\"c1\"><g transform=\"translate(320 300) scale(0.7)\">{{coin}}</g></g><g id=\"c2\"><g transform=\"translate(680 300) scale(0.7)\">{{coin}}</g></g>"
+    },
+    {
+     "say": "Einer ab 25, einer ab 35.",
+     "cap": [
+      "Einer ab 25,",
+      "einer ab 35"
+     ],
+     "anim": [
+      {
+       "id": "a",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.3,
+       "e": "back",
+       "ox": 320,
+       "oy": 270
+      },
+      {
+       "id": "b",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.55,
+       "e": "back",
+       "ox": 680,
+       "oy": 270
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(320 570) scale(1.53)\">{{person}}</g><g transform=\"translate(680 570) scale(1.53)\">{{person}}</g><g id=\"a\"><text x=\"320\" y=\"320\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"160\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">25</text></g><g id=\"b\"><text x=\"680\" y=\"320\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"160\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">35</text></g>"
+    },
+    {
+     "say": "Beide hören mit 65 auf.",
+     "cap": [
+      "Beide hören",
+      "mit 65 auf"
+     ],
+     "anim": [
+      {
+       "id": "cal",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 450
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"cal\"><g transform=\"translate(500 450) scale(1.6)\">{{calendar}}</g></g><text x=\"500\" y=\"510\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"120\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">65</text>"
+    },
+    {
+     "say": "Wie groß ist der Unterschied?",
+     "cap": [
+      "Wie groß ist",
+      "der Unterschied?"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(320 570) scale(1.53)\">{{person}}</g><g transform=\"translate(680 570) scale(1.53)\">{{person}}</g><g id=\"q\"><g transform=\"translate(500 300) scale(0.9)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Der Frühe zahlt nur 12.000 Euro mehr ein.",
+     "cap": [
+      "Der Frühe zahlt",
+      "nur 12.000 € mehr ein"
+     ],
+     "anim": [
+      {
+       "id": "n",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"n\"><text x=\"500\" y=\"540\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">+12.000 €</text></g><g transform=\"translate(500 760) scale(1.0)\">{{bill}}</g>"
+    },
+    {
+     "say": "Bei angenommenen sieben Prozent im Jahr hat er am Ende rund 262.000 Euro.",
+     "cap": [
+      "Bei angenommenen 7 %:",
+      "rund 262.000 €"
+     ],
+     "anim": [
+      {
+       "id": "s1",
+       "p": "y",
+       "f": 300,
+       "t": 0,
+       "a": 0.05,
+       "b": 0.6,
+       "e": "back"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"s1\"><ellipse cx=\"320\" cy=\"860\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"826\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"792\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"758\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"724\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"690\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"656\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"622\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"588\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"554\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"520\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"486\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"452\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"418\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"384\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"350\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"320\" y=\"230\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">262.000 €</text><g id=\"s2\"><ellipse cx=\"680\" cy=\"860\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"680\" cy=\"826\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"680\" cy=\"792\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"680\" cy=\"758\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"680\" cy=\"724\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"680\" cy=\"690\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"680\" cy=\"656\" rx=\"90\" ry=\"30\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"680\" y=\"560\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">122.000 €</text>"
+    },
+    {
+     "say": "Der Späte rund 122.000.",
+     "cap": [
+      "Der Späte:",
+      "rund 122.000 €"
+     ],
+     "anim": [
+      {
+       "id": "s2",
+       "p": "shake",
+       "f": 4,
+       "t": 6,
+       "a": 0.1,
+       "b": 0.5
+      }
+     ],
+     "keep": true
+    },
+    {
+     "say": "Wie kann das sein? Die Zinsen bringen selbst wieder Zinsen.",
+     "cap": [
+      "Wie kann das sein?",
+      "Zinsen auf Zinsen"
+     ],
+     "anim": [
+      {
+       "id": "k0",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 200,
+       "oy": 700
+      },
+      {
+       "id": "k1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.37,
+       "e": "back",
+       "ox": 350,
+       "oy": 610
+      },
+      {
+       "id": "k2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.49,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "k3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.41,
+       "b": 0.61,
+       "e": "back",
+       "ox": 650,
+       "oy": 430
+      },
+      {
+       "id": "k4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.53,
+       "b": 0.73,
+       "e": "back",
+       "ox": 800,
+       "oy": 340
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"k0\"><g transform=\"translate(200 700) scale(0.5)\">{{coin}}</g></g><g id=\"k1\"><g transform=\"translate(350 610) scale(0.62)\">{{coin}}</g></g><g id=\"k2\"><g transform=\"translate(500 520) scale(0.74)\">{{coin}}</g></g><g id=\"k3\"><g transform=\"translate(650 430) scale(0.86)\">{{coin}}</g></g><g id=\"k4\"><g transform=\"translate(800 340) scale(0.98)\">{{coin}}</g></g>"
+    },
+    {
+     "say": "In den letzten Jahren wächst das Konto vor allem dadurch.",
+     "cap": [
+      "Am Ende wächst es",
+      "vor allem dadurch"
+     ],
+     "anim": [
+      {
+       "id": "ch",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "ar",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.7,
+       "e": "back",
+       "ox": 760,
+       "oy": 300
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"ch\"><g transform=\"translate(500 500) scale(1.8)\">{{chart}}</g></g><g id=\"ar\"><g transform=\"translate(760 300) scale(0.6)\">{{arrow}}</g></g>"
+    },
+    {
+     "say": "Die ersten zehn Jahre bezahlen also die letzten zehn.",
+     "cap": [
+      "Die ersten 10 Jahre",
+      "bezahlen die letzten 10"
+     ],
+     "anim": [
+      {
+       "id": "c",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.6,
+       "e": "back",
+       "ox": 740,
+       "oy": 450
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(300 450) scale(1.2)\">{{calendar}}</g><text x=\"300\" y=\"500\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">25</text><g transform=\"translate(520 450) rotate(90) scale(0.5)\">{{arrow}}</g><g id=\"c\"><g transform=\"translate(740 450) scale(1.2)\">{{calendar}}</g></g><text x=\"740\" y=\"500\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">65</text>"
+    }
+   ]
+  }
+ ]
+}

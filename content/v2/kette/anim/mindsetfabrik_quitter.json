@@ -1,0 +1,304 @@
+{
+ "title": "Warum Vorsätze im Januar sterben",
+ "brand": "DIE MINDSETFABRIK",
+ "palette": {
+  "bg": "#3a1230",
+  "band": "#3a1230",
+  "accent": "#ffd23f"
+ },
+ "props": {},
+ "parts": [
+  {
+   "title": "Warum Vorsätze im Januar sterben",
+   "short": true,
+   "short_title": "Warum Vorsätze im Januar sterben",
+   "scenes": [
+    {
+     "say": "Am ersten Januar starten Millionen Menschen mit Sport.",
+     "cap": [
+      "1. Januar:",
+      "Millionen starten Sport"
+     ],
+     "anim": [
+      {
+       "id": "cal",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 300,
+       "oy": 420
+      },
+      {
+       "id": "p0",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.45,
+       "e": "back",
+       "ox": 560,
+       "oy": 700
+      },
+      {
+       "id": "p1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.37,
+       "b": 0.5700000000000001,
+       "e": "back",
+       "ox": 680,
+       "oy": 700
+      },
+      {
+       "id": "p2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.49,
+       "b": 0.69,
+       "e": "back",
+       "ox": 800,
+       "oy": 700
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"cal\"><g transform=\"translate(300 420) scale(1.3)\">{{calendar}}</g></g><text x=\"300\" y=\"480\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">1.1.</text><g id=\"p0\"><g transform=\"translate(560 590) scale(1.02)\">{{person}}</g></g><g id=\"p1\"><g transform=\"translate(680 590) scale(1.02)\">{{person}}</g></g><g id=\"p2\"><g transform=\"translate(800 590) scale(1.02)\">{{person}}</g></g>"
+    },
+    {
+     "say": "Zwei Wochen später ist ein großer Teil wieder weg.",
+     "cap": [
+      "Zwei Wochen später:",
+      "viele sind weg"
+     ],
+     "anim": [
+      {
+       "id": "p1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.01
+      },
+      {
+       "id": "p1",
+       "p": "o",
+       "f": 1,
+       "t": 0,
+       "a": 0.3,
+       "b": 0.6
+      },
+      {
+       "id": "p2",
+       "p": "o",
+       "f": 1,
+       "t": 0,
+       "a": 0.5,
+       "b": 0.8
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"p0\"><g transform=\"translate(300 590) scale(1.02)\">{{person}}</g></g><g id=\"p1\"><g transform=\"translate(500 590) scale(1.02)\">{{person}}</g></g><g id=\"p2\"><g transform=\"translate(700 590) scale(1.02)\">{{person}}</g></g>"
+    },
+    {
+     "say": "Warum genau dann?",
+     "cap": [
+      "Warum",
+      "genau dann?"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "q",
+       "p": "shake",
+       "f": 4,
+       "t": 6,
+       "a": 0.5,
+       "b": 0.9
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"q\"><g transform=\"translate(500 500) scale(1.4)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Die Fitness App Strava wertet dafür jedes Jahr Millionen Trainings aus.",
+     "cap": [
+      "Strava wertet Millionen",
+      "Trainings aus"
+     ],
+     "anim": [
+      {
+       "id": "ch",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"ch\"><g transform=\"translate(500 500) scale(1.8)\">{{chart}}</g></g>"
+    },
+    {
+     "say": "Mitte Januar bricht die Aktivität sichtbar ein. Strava nennt das den Quitter's Day.",
+     "cap": [
+      "Mitte Januar",
+      "bricht es ein"
+     ],
+     "anim": [
+      {
+       "id": "ln",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 1100,
+       "a": 0.05,
+       "b": 0.8
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><rect x=\"80\" y=\"150\" width=\"840\" height=\"600\" rx=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline id=\"ln\" points=\"120,330 260,300 400,290 520,560 660,600 860,610\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"18\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"560\" y=\"860\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">Mitte Januar</text>"
+    },
+    {
+     "say": "Aber was unterscheidet die, die bleiben?",
+     "cap": [
+      "Aber was unterscheidet",
+      "die, die bleiben?"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.5,
+       "e": "back",
+       "ox": 720,
+       "oy": 300
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"p\"><g transform=\"translate(500 540) scale(1.53)\">{{person}}</g></g><g id=\"q\"><g transform=\"translate(720 300) scale(0.8)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Laut Strava hielten Menschen mit einem klaren Ziel deutlich öfter durch.",
+     "cap": [
+      "Mit klarem Ziel",
+      "öfter dabei"
+     ],
+     "anim": [
+      {
+       "id": "tg",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 480
+      },
+      {
+       "id": "c",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.75,
+       "e": "back",
+       "ox": 760,
+       "oy": 760
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"tg\"><circle cx=\"500\" cy=\"480\" r=\"260\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"500\" cy=\"480\" r=\"170\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"500\" cy=\"480\" r=\"80\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"c\"><g transform=\"translate(760 760) scale(0.8)\">{{check}}</g></g>"
+    },
+    {
+     "say": "Wer mit anderen trainiert, war ebenfalls aktiver.",
+     "cap": [
+      "Mit anderen",
+      "aktiver"
+     ],
+     "anim": [
+      {
+       "id": "q0",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.3,
+       "e": "back",
+       "ox": 300,
+       "oy": 680
+      },
+      {
+       "id": "q1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16999999999999998,
+       "b": 0.42,
+       "e": "back",
+       "ox": 500,
+       "oy": 680
+      },
+      {
+       "id": "q2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.54,
+       "e": "back",
+       "ox": 700,
+       "oy": 680
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"q0\"><g transform=\"translate(300 570) scale(1.275)\">{{person}}</g></g><g id=\"q1\"><g transform=\"translate(500 570) scale(1.275)\">{{person}}</g></g><g id=\"q2\"><g transform=\"translate(700 570) scale(1.275)\">{{person}}</g></g>"
+    },
+    {
+     "say": "Motivation trägt dich zwei Wochen. Den Rest trägt ein Plan.",
+     "cap": [
+      "Motivation trägt zwei Wochen.",
+      "Den Rest trägt ein Plan."
+     ],
+     "anim": [
+      {
+       "id": "s",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 470
+      },
+      {
+       "id": "c",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.55,
+       "b": 0.8,
+       "e": "back",
+       "ox": 700,
+       "oy": 760
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"s\"><rect x=\"250\" y=\"160\" width=\"500\" height=\"620\" rx=\"20\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"290\" y=\"202.0\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"360\" y=\"216.0\" width=\"330\" height=\"22\" rx=\"11\" fill=\"#c9b9a6\"/><rect x=\"290\" y=\"332.0\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"360\" y=\"346.0\" width=\"330\" height=\"22\" rx=\"11\" fill=\"#c9b9a6\"/><rect x=\"290\" y=\"462.0\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"360\" y=\"476.0\" width=\"330\" height=\"22\" rx=\"11\" fill=\"#c9b9a6\"/><rect x=\"290\" y=\"592.0\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"360\" y=\"606.0\" width=\"330\" height=\"22\" rx=\"11\" fill=\"#c9b9a6\"/></g><g id=\"c\"><g transform=\"translate(700 760) scale(0.8)\">{{check}}</g></g>"
+    }
+   ]
+  }
+ ]
+}

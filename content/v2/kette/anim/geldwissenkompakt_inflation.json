@@ -1,0 +1,219 @@
+{
+ "title": "Warum 100 Euro schrumpfen",
+ "brand": "GELDWISSEN KOMPAKT",
+ "palette": {
+  "bg": "#3a1230",
+  "band": "#3a1230",
+  "accent": "#ffd23f"
+ },
+ "props": {},
+ "parts": [
+  {
+   "title": "Warum 100 Euro schrumpfen",
+   "short": true,
+   "short_title": "Warum 100 Euro schrumpfen",
+   "scenes": [
+    {
+     "say": "Du legst 100 Euro in eine Schublade.",
+     "cap": [
+      "100 € in die",
+      "Schublade"
+     ],
+     "anim": [
+      {
+       "id": "b",
+       "p": "y",
+       "f": -200,
+       "t": 0,
+       "a": 0.05,
+       "b": 0.5,
+       "e": "back"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><rect x=\"220\" y=\"520\" width=\"560\" height=\"300\" rx=\"20\" fill=\"#8b4a2b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"440\" y=\"640\" width=\"120\" height=\"30\" rx=\"15\" fill=\"#2a0f22\"/><g id=\"b\"><g transform=\"translate(500 360) scale(1.3)\">{{bill}}</g><text x=\"500\" y=\"500\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">100 €</text></g>"
+    },
+    {
+     "say": "Nach zehn Jahren sind immer noch 100 Euro drin.",
+     "cap": [
+      "Nach 10 Jahren:",
+      "immer noch 100 €"
+     ],
+     "anim": [
+      {
+       "id": "cal",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 820,
+       "oy": 220
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><rect x=\"220\" y=\"520\" width=\"560\" height=\"300\" rx=\"20\" fill=\"#8b4a2b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"440\" y=\"640\" width=\"120\" height=\"30\" rx=\"15\" fill=\"#2a0f22\"/><g transform=\"translate(500 360) scale(1.3)\">{{bill}}</g><text x=\"500\" y=\"500\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">100 €</text><g id=\"cal\"><g transform=\"translate(820 220) scale(0.7)\">{{calendar}}</g></g><text x=\"820\" y=\"250\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"60\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">+10</text>"
+    },
+    {
+     "say": "Und trotzdem hast du verloren. Wie?",
+     "cap": [
+      "Trotzdem verloren.",
+      "Wie?"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.6,
+       "e": "back",
+       "ox": 780,
+       "oy": 220
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 420) scale(1.3)\">{{bill}}</g><text x=\"500\" y=\"580\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">100 €</text><g id=\"q\"><g transform=\"translate(780 220) scale(0.8)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Preise steigen jedes Jahr ein bisschen.",
+     "cap": [
+      "Preise steigen",
+      "jedes Jahr"
+     ],
+     "anim": [
+      {
+       "id": "ar",
+       "p": "y",
+       "f": 200,
+       "t": 0,
+       "a": 0.05,
+       "b": 0.8,
+       "e": "o"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"ar\"><g transform=\"translate(500 500) scale(1.4)\">{{arrow}}</g></g><text x=\"500\" y=\"900\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"80\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">Preise</text>"
+    },
+    {
+     "say": "Die Europäische Zentralbank peilt zwei Prozent an. Klingt wenig.",
+     "cap": [
+      "Ziel der EZB:",
+      "2 % pro Jahr"
+     ],
+     "anim": [
+      {
+       "id": "n",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 460
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"n\"><text x=\"500\" y=\"560\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"300\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">2 %</text></g>"
+    },
+    {
+     "say": "Aber was heißt das nach zehn Jahren?",
+     "cap": [
+      "Was heißt das",
+      "nach 10 Jahren?"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 480
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"q\"><g transform=\"translate(500 480) scale(1.3)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Bei genau zwei Prozent kaufst du mit deinen 100 Euro nur noch so viel wie heute mit 82.",
+     "cap": [
+      "Bei 2 %:",
+      "Kaufkraft wie 82 €"
+     ],
+     "anim": [
+      {
+       "id": "bb",
+       "p": "s",
+       "f": 1,
+       "t": 0.82,
+       "a": 0.1,
+       "b": 0.8,
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "n",
+       "p": "num",
+       "f": 100,
+       "t": 82,
+       "a": 0.1,
+       "b": 0.8,
+       "fmt": "{:.0f} €"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"bb\"><g transform=\"translate(500 420) scale(1.3)\">{{bill}}</g></g><text id=\"n\" x=\"500\" y=\"640\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">100 €</text><text x=\"500\" y=\"780\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">Kaufkraft</text>"
+    },
+    {
+     "say": "Bei drei Prozent wären es nur noch 74.",
+     "cap": [
+      "Bei 3 %:",
+      "nur noch 74 €"
+     ],
+     "anim": [
+      {
+       "id": "bb",
+       "p": "s",
+       "f": 1,
+       "t": 0.9,
+       "a": 0.1,
+       "b": 0.8,
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "n",
+       "p": "num",
+       "f": 82,
+       "t": 74,
+       "a": 0.1,
+       "b": 0.8,
+       "fmt": "{:.0f} €"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"bb\"><g transform=\"translate(500 420) scale(1.07)\">{{bill}}</g></g><text id=\"n\" x=\"500\" y=\"640\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">82 €</text>"
+    },
+    {
+     "say": "Der Schein bleibt gleich. Nur das, was er kaufen kann, wird kleiner.",
+     "cap": [
+      "Der Schein bleibt gleich.",
+      "Was er kauft, schrumpft."
+     ],
+     "anim": [
+      {
+       "id": "cart",
+       "p": "s",
+       "f": 1,
+       "t": 0.55,
+       "a": 0.1,
+       "b": 0.9,
+       "ox": 500,
+       "oy": 800
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 420) scale(1.3)\">{{bill}}</g><text x=\"500\" y=\"580\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">100 €</text><g id=\"cart\"><g transform=\"translate(500 800) scale(1.1)\">{{crate}}</g></g>"
+    }
+   ]
+  }
+ ]
+}
