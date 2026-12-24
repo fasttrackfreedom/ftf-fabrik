@@ -1,0 +1,28 @@
+name: Stimmen Hoerproben
+on:
+  push:
+    branches: [main]
+    paths: ["youtube/anim/voice_samples.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q edge-tts
+      - run: |
+          mkdir -p site/yt/voice
+          edge-tts --list-voices | grep -i "de-DE\|de-AT\|de-CH" > site/yt/voice/list.txt || true
+          for v in de-DE-ConradNeural de-DE-KillianNeural de-DE-FlorianMultilingualNeural; do
+            edge-tts --voice $v --rate=+8% -f youtube/anim/voice_samples.txt --write-media site/yt/voice/$v.mp3 || echo "fehlt $v"
+          done
+          ls -la site/yt/voice
+      - run: |
+          git config user.name "FTF Fabrik"; git config user.email "fabrik@users.noreply.github.com"
+          git add site/yt/voice; git commit -m "Stimmen Hoerproben" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
