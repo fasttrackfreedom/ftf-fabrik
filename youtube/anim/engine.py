@@ -369,6 +369,11 @@ def main():
     # Szenen, Stimme
     flat = []
     sr = 22050
+    if os.environ.get("ANIM_TTS", "qwen") == "qwen":
+        sys.path.insert(0, f"{HERE}/voice")
+        from qwen_voice import synth
+        synth([(sc.get("say", "").strip(), f"{OUT}/audio/p{pi:02d}_s{si:02d}.wav")
+               for pi, part in enumerate(A["parts"]) for si, sc in enumerate(part["scenes"]) if sc.get("say", "").strip()])
     for pi, part in enumerate(A["parts"]):
         prev_cap = None
         for si, sc in enumerate(part["scenes"]):
