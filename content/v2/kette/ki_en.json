@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ki_en_strawberry",
+  "title": "Why AI can't count letters",
+  "text": "Ask an AI how many Rs are in the word strawberry. For a long time, many models said two. It's three. So why does something that writes poems fail at one word? An AI doesn't read letters. It chops text into chunks called tokens. To the model, strawberry is just a few of those chunks. But then how is it supposed to count? It never sees the single Rs. It has to guess what's inside the chunks. Ask it to spell the word letter by letter, and it usually gets it right.",
+  "caption": "Why AI can't count letters\n\nOne reason to always break AI tasks into small steps.",
+  "tags": [
+   "#ai",
+   "#chatgpt",
+   "#claude",
+   "#aitools"
+  ],
+  "sources": [
+   "Tokenization in language models; widely documented strawberry test, 2024"
+  ],
+  "words": 92
+ },
+ {
+  "id": "ki_en_hallucination",
+  "title": "Why AI makes things up",
+  "text": "An AI sometimes invents facts and sounds completely sure. Why does it lie? It doesn't. It predicts the most likely next word. But then why doesn't it just say it doesn't know? OpenAI studied exactly that in 2025. Many benchmarks grade answers like an exam. A guess sometimes earns points. I don't know never does. So the model learns to guess. Honesty has to be trained in on purpose.",
+  "caption": "Why AI makes things up\n\nThat's why you should always ask for the source when numbers matter.",
+  "tags": [
+   "#ai",
+   "#chatgpt",
+   "#claude",
+   "#artificialintelligence"
+  ],
+  "sources": [
+   "Kalai et al., Why Language Models Hallucinate, OpenAI 2025"
+  ],
+  "words": 69
+ },
+ {
+  "id": "ki_en_cutoff",
+  "title": "Why AI doesn't know what day it is",
+  "text": "Ask an AI without internet what today's date is. It's often wrong, sometimes by years. Why doesn't it know? A model learns from text up to a cutoff date. After that, it learns nothing new. But then how can it talk about recent news? Only if it gets a web search, or someone hands it the date. Without that, it lives forever on the day its training ended. So for anything current, always let the AI search first.",
+  "caption": "Why AI doesn't know what day it is\n\nOne line in your prompt fixes it: search the web before you answer.",
+  "tags": [
+   "#ai",
+   "#chatgpt",
+   "#claude",
+   "#aitips"
+  ],
+  "sources": [
+   "Model providers' documentation on knowledge cutoffs"
+  ],
+  "words": 78
+ },
+ {
+  "id": "ki_en_turing",
+  "title": "The test AI passed in 2025",
+  "text": "In 1950, Alan Turing asked a simple question. Can a machine think? Since nobody could measure that, he invented a game. A person chats with two strangers and has to guess which one is the machine. But has a machine ever pulled it off? In 2025, researchers in San Diego tested modern language models exactly that way. GPT 4.5, given a persona, was picked as the human 73 percent of the time. More often than the real human next to it.",
+  "caption": "The test AI passed in 2025\n\n75 years after Turing. The study is a preprint and not yet peer reviewed.",
+  "tags": [
+   "#ai",
+   "#chatgpt",
+   "#turingtest",
+   "#artificialintelligence"
+  ],
+  "sources": [
+   "Jones and Bergen, Large Language Models Pass the Turing Test, arXiv 2503.23674 (2025)",
+   "Turing, Computing Machinery and Intelligence, 1950"
+  ],
+  "words": 81
+ }
+]

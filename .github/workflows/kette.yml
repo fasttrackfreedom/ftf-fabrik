@@ -1,0 +1,43 @@
+name: Beispiel Kettenfrage
+on:
+  workflow_dispatch:
+    inputs:
+      bank:
+        required: true
+      id:
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: fabrik-git
+  cancel-in-progress: false
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q edge-tts
+      - run: |
+          mkdir -p site/m/sample
+          python3 - <<'P'
+          import json, sys
+          sys.path.insert(0, "tools")
+          import reel5
+          b = json.load(open("content/v2/kette/${{ github.event.inputs.bank }}.json"))
+          k = [x for x in b if x["id"] == "${{ github.event.inputs.id }}"][0]
+          lang = "en" if "${{ github.event.inputs.bank }}".endswith("_en") else "de"
+          print(reel5.build("site/m/sample/kette_${{ github.event.inputs.id }}.mp4", k["text"], lang, seed=7))
+          P
+      - name: Commit
+        run: |
+          git config user.name "FTF Fabrik"
+          git config user.email "fabrik@users.noreply.github.com"
+          git add site/m/sample
+          git commit -m "Beispiel Kettenfrage" || exit 0
+          git pull --rebase -q
+          git push

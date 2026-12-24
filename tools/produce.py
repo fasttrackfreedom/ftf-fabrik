@@ -17,6 +17,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.dirname(__file__))
 import design
 import reel4
+import reel5
 CLIPQ = ["luxury car night", "dubai skyline", "yacht ocean", "private jet", "city night drive", "penthouse view", "sports car", "luxury watch", "skyscraper timelapse", "sunset ocean drone"]
 MUSICQ = ["hip hop instrumental", "trap beat", "motivational", "cinematic epic", "lofi hip hop"]  # noqa: E402
 
@@ -134,6 +135,8 @@ def produce(date, offline=False, only=None, keep=None):
             os.makedirs(cdir, exist_ok=True)
             files = design.carousel(item, mo, handle, cdir, lang, seed=rng.randint(1, 10**6), offline=offline)
             tags = " ".join(rng.sample(tagpool, 7))
+            if kind == "kette" and kscript.get("tags"):
+                tags = " ".join(kscript["tags"][:5])
             cap = item.get("caption") or CAP[lang]["car"].format(t=plain(item["title"]), s=plain(item.get("sub", "")), h=handle)
             schedule.append({"acct": acct, "kind": "carousel", "url": f"{base_url}/m/{date}/{acct}/car{i+1}/{files[0]}",
                              "urls": [f"{base_url}/m/{date}/{acct}/car{i+1}/{fn}" for fn in files],
@@ -148,16 +151,32 @@ def produce(date, offline=False, only=None, keep=None):
         if len(hooks) < n_pitch:
             bank = [l.strip() for l in open(os.path.join(ROOT, f"content/v2/hooks_{lang}.txt"), encoding="utf-8") if "|" in l]  # Produkt Reel: immer 27 EUR Story
             hooks += take(acct, "hook", bank, lambda h: h, n_pitch - len(hooks))
+        # Kettenfrage Skripte (content/v2/kette/<bank>.json) ersetzen die Zitate, solange Vorrat da ist
+        kbank_path = os.path.join(ROOT, f"content/v2/kette/{cfg.get('kette') or cfg.get('niche') or acct}.json")
+        kbank = json.load(open(kbank_path, encoding="utf-8")) if os.path.exists(kbank_path) else []
+        kettes = take(acct, "kette", kbank, lambda k: k["id"], kinds.count("quote")) if kbank else []
+        nk, nkinds = 0, []
+        for k in kinds:
+            if k == "quote" and nk < len(kettes):
+                nkinds.append("kette"); nk += 1
+            else:
+                nkinds.append(k)
+        kinds = nkinds
         qbank = [l.strip() for l in open(os.path.join(ROOT, f"content/v2/quotes_{lang}.txt"), encoding="utf-8") if l.strip()]
         quotes = take(acct, "quote", qbank, lambda q: q, kinds.count("quote"))
+        ki = 0
         key = os.environ.get("PEXELS_KEY", "").strip()
         clipq = cfg.get("clip_queries") or CLIPQ
         musicq = cfg.get("music_queries") or MUSICQ
         hi = qi = 0
         for i, kind in enumerate(kinds):
+            kscript = None
             if kind == "pitch":
                 h = hooks[hi]; hi += 1
                 text = h.rsplit("|", 1)[0] if re.search(r"(?<!\|)\|(?!\|)", h) else h
+            elif kind == "kette":
+                kscript = kettes[ki]; ki += 1
+                text = kscript["text"]
             else:
                 text = quotes[qi]; qi += 1
             fn = f"reel{i+1}.mp4"
@@ -178,7 +197,14 @@ def produce(date, offline=False, only=None, keep=None):
                     mpath = os.path.join(ROOT, "assets/music", minfo["file"])
                     mark(acct, "music", [minfo["id"]])
             done = False
-            if key and mpath:
+            if kscript:
+                try:
+                    reel5.build(out, text, lang, seed=rng.randint(1, 10**6), music_path=mpath)
+                    done = True
+                except Exception as e:
+                    print("Kettenfrage Reel", acct, e)
+                    kind, text = "quote", (quotes[0] if quotes else qbank[0])
+            if not done and key and mpath:
                 try:
                     reel4.build(out, text, lang, rng.sample(clipq, min(4, len(clipq))), cta=(kind == "pitch"),
                                 music_path=mpath, music_info=minfo)
@@ -211,11 +237,21 @@ def produce(date, offline=False, only=None, keep=None):
                 if x and os.path.exists(x):
                     os.remove(x)
             tags = " ".join(rng.sample(tagpool, 7))
+            if kind == "kette" and kscript.get("tags"):
+                tags = " ".join(kscript["tags"][:5])
             credit = ""
             if minfo and "BY" in (minfo.get("license") or ""):
                 credit = (f"\n\nMusik: {minfo.get('title')} von {minfo.get('by')} ({minfo.get('license')})" if lang == "de"
                           else f"\n\nMusic: {minfo.get('title')} by {minfo.get('by')} ({minfo.get('license')})")
-            if kind == "pitch":
+            if kind == "kette":
+                src = "; ".join(kscript.get("sources") or [])
+                cap = kscript["caption"].strip() + (f"\n\nFolge {handle} für mehr." if lang == "de" else f"\n\nFollow {handle} for more.")
+                if src:
+                    cap += ("\n\nQuelle: " if lang == "de" else "\n\nSource: ") + src
+                tagpool_k = kscript.get("tags") or []
+            if kind == "kette":
+                pass
+            elif kind == "pitch":
                 cap = (cfg.get("cap_reel") or CAP[lang]["reel"]).format(t=lead(text), h=handle)
             else:
                 cap = CAP[lang]["quote"].format(t=plain(text.replace(" || ", " ").replace(" / ", " ")), h=handle)

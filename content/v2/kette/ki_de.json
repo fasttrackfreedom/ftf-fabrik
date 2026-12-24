@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ki_de_strawberry",
+  "title": "Warum KI nicht zählen kann",
+  "text": "Frag eine KI, wie viele R im englischen Wort strawberry stecken. Viele Modelle sagten lange zwei. Es sind drei. Warum scheitert etwas, das Gedichte schreibt, an einem Wort? Eine KI liest keine Buchstaben. Sie zerlegt Text in Stücke, sogenannte Tokens. Strawberry ist für sie nur ein paar solcher Stücke. Aber wie soll sie dann zählen? Sie sieht die einzelnen R gar nicht. Sie muss raten, was in den Stücken steckt. Lässt du sie das Wort Buchstabe für Buchstabe schreiben, stimmt es meistens.",
+  "caption": "Warum KI nicht zählen kann\n\nEin Grund, warum du KI Aufgaben immer in kleine Schritte zerlegen solltest.",
+  "tags": [
+   "#ki",
+   "#chatgpt",
+   "#claude",
+   "#kitools"
+  ],
+  "sources": [
+   "Tokenisierung bei Sprachmodellen; vielfach dokumentierter strawberry Test, 2024"
+  ],
+  "words": 82
+ },
+ {
+  "id": "ki_de_halluzination",
+  "title": "Warum KI Fakten erfindet",
+  "text": "Eine KI erfindet manchmal Fakten und klingt dabei total sicher. Warum lügt sie? Sie lügt nicht. Sie sagt das wahrscheinlichste nächste Wort voraus. Aber warum sagt sie dann nicht einfach, dass sie es nicht weiß? OpenAI hat 2025 genau das untersucht. Viele Tests bewerten Antworten wie eine Prüfung. Raten bringt manchmal Punkte. Ich weiß es nicht bringt nie Punkte. Also lernt das Modell zu raten. Ehrlichkeit muss man ihm extra beibringen.",
+  "caption": "Warum KI Fakten erfindet\n\nDarum: Bei Zahlen und Fakten immer nach der Quelle fragen.",
+  "tags": [
+   "#ki",
+   "#chatgpt",
+   "#claude",
+   "#künstlicheintelligenz"
+  ],
+  "sources": [
+   "Kalai et al., Why Language Models Hallucinate, OpenAI 2025"
+  ],
+  "words": 71
+ },
+ {
+  "id": "ki_de_stichtag",
+  "title": "Warum KI nicht weiß, welcher Tag ist",
+  "text": "Frag eine KI ohne Internet nach dem Datum von heute. Oft liegt sie daneben, manchmal um Jahre. Warum weiß sie das nicht? Ein Modell lernt aus Texten bis zu einem Stichtag. Danach lernt es nichts mehr dazu. Aber wie kann sie dann über Neues sprechen? Nur wenn sie eine Websuche bekommt oder das Datum mitgeliefert wird. Ohne das lebt sie für immer am Tag ihres Trainings. Wenn es um Aktuelles geht, lass die KI also immer suchen.",
+  "caption": "Warum KI nicht weiß, welcher Tag ist\n\nEin Satz im Prompt löst das Problem: Such im Netz, bevor du antwortest.",
+  "tags": [
+   "#ki",
+   "#chatgpt",
+   "#claude",
+   "#kitipps"
+  ],
+  "sources": [
+   "Angaben der Anbieter zum Wissensstand ihrer Modelle"
+  ],
+  "words": 77
+ },
+ {
+  "id": "ki_de_turing",
+  "title": "Der Test, den KI 2025 bestanden hat",
+  "text": "1950 stellte Alan Turing eine einfache Frage. Kann eine Maschine denken? Weil das niemand messen konnte, erfand er ein Spiel. Ein Mensch chattet mit zwei Unbekannten und soll erraten, wer die Maschine ist. Aber hat das je eine Maschine geschafft? 2025 testeten Forscher aus San Diego moderne Sprachmodelle genau so. GPT 4.5 mit einer vorgegebenen Rolle wurde in 73 Prozent der Fälle für den Menschen gehalten. Öfter als der echte Mensch daneben.",
+  "caption": "Der Test, den KI 2025 bestanden hat\n\n75 Jahre nach Turing. Die Studie ist ein Preprint, noch nicht begutachtet.",
+  "tags": [
+   "#ki",
+   "#chatgpt",
+   "#turingtest",
+   "#künstlicheintelligenz"
+  ],
+  "sources": [
+   "Jones und Bergen, Large Language Models Pass the Turing Test, arXiv 2503.23674 (2025)",
+   "Turing, Computing Machinery and Intelligence 1950"
+  ],
+  "words": 72
+ }
+]

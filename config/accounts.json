@@ -23,7 +23,8 @@
     },
     "product_url": "claudeweg.vercel.app",
     "page_id": "1498613793337468",
-    "funnel_url": "https://fasttrackfreedom.de"
+    "funnel_url": "https://fasttrackfreedom.de",
+    "kette": "ki_de"
   },
   "theaifreeway": {
     "lang": "en",
@@ -50,7 +51,8 @@
     "product_url": "theaifreeway.vercel.app",
     "youtube": false,
     "page_id": "61596777611628",
-    "funnel_url": "https://theaifreeway.vercel.app/en/autopilot/"
+    "funnel_url": "https://theaifreeway.vercel.app/en/autopilot/",
+    "kette": "ki_en"
   },
   "wissenin60sek": {
     "lang": "de",

@@ -28,7 +28,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q pillow numpy tzdata librosa soundfile
+      - run: pip install -q pillow numpy tzdata librosa soundfile edge-tts
       - env:
           PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
         run: python3 tools/produce.py ${{ github.event.inputs.date }} ${{ github.event.inputs.force == '1' && '--force' || '' }}

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "geldwissenkompakt_inflation",
+  "title": "Warum 100 Euro schrumpfen",
+  "text": "Du legst 100 Euro in eine Schublade. Nach zehn Jahren sind immer noch 100 Euro drin. Und trotzdem hast du verloren. Wie? Preise steigen jedes Jahr ein bisschen. Die Europäische Zentralbank peilt zwei Prozent an. Klingt wenig. Aber was heißt das nach zehn Jahren? Bei genau zwei Prozent kaufst du mit deinen 100 Euro nur noch so viel wie heute mit 82. Bei drei Prozent wären es nur noch 74. Der Schein bleibt gleich. Nur das, was er kaufen kann, wird kleiner.",
+  "caption": "Warum 100 Euro schrumpfen\n\nBargeld ist sicher vor Diebstahl, nicht vor Inflation. Eigene Rechnung, keine Anlageberatung.",
+  "tags": [
+   "#finanzen",
+   "#inflation",
+   "#geldwissen",
+   "#geld"
+  ],
+  "sources": [
+   "EZB Preisstabilitätsziel 2 Prozent",
+   "Eigene Rechnung: 100 / 1,02 hoch 10"
+  ],
+  "words": 82
+ },
+ {
+  "id": "geldwissenkompakt_einlagen",
+  "title": "Bank pleite, Geld weg?",
+  "text": "Deine Bank geht pleite. Was ist mit deinem Geld auf dem Konto? In der EU sind Einlagen gesetzlich geschützt. Bis 100.000 Euro pro Person und pro Bank. Aber was heißt pro Bank? Hast du 150.000 Euro bei einer Bank, sind 50.000 nicht gesetzlich gesichert. Verteilst du sie auf zwei Banken, ist alles gedeckt. Und deine Aktien im Depot? Die gehören dir, nicht der Bank. Sie sind Sondervermögen und fallen gar nicht in die Pleite.",
+  "caption": "Bank pleite, Geld weg?\n\nKonto und Depot sind bei einer Bankpleite zwei völlig verschiedene Dinge.",
+  "tags": [
+   "#finanzen",
+   "#bank",
+   "#geldwissen",
+   "#sparen"
+  ],
+  "sources": [
+   "EU Einlagensicherungsrichtlinie 2014/49/EU",
+   "Einlagensicherungsgesetz (EinSiG)"
+  ],
+  "words": 74
+ },
+ {
+  "id": "geldwissenkompakt_freistellung",
+  "title": "Warum die Bank Steuern abzieht",
+  "text": "Du bekommst Zinsen aufs Tagesgeld. Und plötzlich behält die Bank einen Teil ein. Warum? Auf Kapitalerträge fällt in Deutschland Abgeltungsteuer an, 25 Prozent plus Soli. Aber manche zahlen gar nichts. Wieso? Jeder hat einen Sparerpauschbetrag von 1.000 Euro im Jahr, Paare 2.000. Nur weiß die Bank das nicht von allein. Dafür gibt es den Freistellungsauftrag. Ohne ihn zieht die Bank ab dem ersten Euro Steuern ab. Zurück holst du sie dir erst mit der Steuererklärung.",
+  "caption": "Warum die Bank Steuern abzieht\n\nFünf Minuten im Onlinebanking. Stand 2026, keine Steuerberatung.",
+  "tags": [
+   "#finanzen",
+   "#steuern",
+   "#geldwissen",
+   "#tagesgeld"
+  ],
+  "sources": [
+   "§ 20 Abs. 9 EStG, Sparerpauschbetrag seit 2023"
+  ],
+  "words": 75
+ },
+ {
+  "id": "geldwissenkompakt_regel72",
+  "title": "Die 72er Regel",
+  "text": "Wie lange dauert es, bis sich dein Geld verdoppelt? Dafür brauchst du keinen Rechner. Teile 72 durch den Zinssatz. Bei sechs Prozent sind es zwölf Jahre. Bei zwei Prozent 36 Jahre. Aber wieso ausgerechnet 72? Die Zahl lässt sich durch fast alles teilen und liegt nah an der genauen Rechnung. Und das Gemeine daran? Es funktioniert auch rückwärts. Bei drei Prozent Inflation hat sich die Kaufkraft deines Geldes nach rund 24 Jahren halbiert.",
+  "caption": "Die 72er Regel\n\nEine Faustregel, die du nie wieder vergisst. Genau gerechnet sind es bei drei Prozent etwa 23,4 Jahre.",
+  "tags": [
+   "#finanzen",
+   "#geldwissen",
+   "#zinseszins",
+   "#mathe"
+  ],
+  "sources": [
+   "Regel von 72, Näherung an ln(2) / ln(1 + r)"
+  ],
+  "words": 73
+ }
+]

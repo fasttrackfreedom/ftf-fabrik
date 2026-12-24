@@ -1,0 +1,66 @@
+[
+ {
+  "id": "dasgeldkraftwerk_frueh",
+  "title": "Zehn Jahre, 140.000 Euro Unterschied",
+  "text": "Zwei Freunde legen jeden Monat 100 Euro an. Einer ab 25, einer ab 35. Beide hören mit 65 auf. Wie groß ist der Unterschied? Der Frühe zahlt nur 12.000 Euro mehr ein. Bei angenommenen sieben Prozent im Jahr hat er am Ende rund 262.000 Euro. Der Späte rund 122.000. Wie kann das sein? Die Zinsen bringen selbst wieder Zinsen. In den letzten Jahren wächst das Konto vor allem dadurch. Die ersten zehn Jahre bezahlen also die letzten zehn.",
+  "caption": "Zehn Jahre, 140.000 Euro Unterschied\n\nBeim Sparen zählt nicht der Betrag am meisten, sondern der Startzeitpunkt. Eigene Beispielrechnung, keine Anlageberatung.",
+  "tags": [
+   "#geld",
+   "#zinseszins",
+   "#sparen",
+   "#finanzen"
+  ],
+  "sources": [
+   "Eigene Rechnung: 100 Euro monatlich, 7 Prozent p.a., monatliche Verzinsung"
+  ],
+  "words": 78
+ },
+ {
+  "id": "dasgeldkraftwerk_kaffee",
+  "title": "Was dein Kaffee wirklich kostet",
+  "text": "Ein Kaffee to go für drei Euro. Klingt nach nichts. Was kostet der wirklich? Jeden Tag gekauft sind das 1.095 Euro im Jahr. Aber das ist noch nicht der echte Preis. Stell dir vor, du legst das Geld stattdessen jeden Monat an. Bei angenommenen sieben Prozent im Jahr. Nach dreißig Jahren stünden da rund 110.000 Euro. Der Kaffee kostet also nicht drei Euro. Er kostet das, was aus drei Euro hätte werden können.",
+  "caption": "Was dein Kaffee wirklich kostet\n\nKein Aufruf zum Verzicht. Nur eine Rechnung, damit du bewusst entscheidest. Keine Anlageberatung.",
+  "tags": [
+   "#geld",
+   "#sparen",
+   "#finanzen",
+   "#geldwissen"
+  ],
+  "sources": [
+   "Eigene Rechnung: 91,25 Euro monatlich, 7 Prozent p.a., 30 Jahre"
+  ],
+  "words": 73
+ },
+ {
+  "id": "dasgeldkraftwerk_neunundneunzig",
+  "title": "Warum alles 9,99 kostet",
+  "text": "Warum kostet fast alles 9,99? Ein Cent macht doch keinen Unterschied. Für dein Gehirn schon. Du liest Preise von links nach rechts. Die erste Ziffer prägt dich, bevor du beim Komma bist. 9,99 fühlt sich an wie neun, nicht wie zehn. Aber wirkt das immer? Forscher zeigten 2005, dass es vor allem dann wirkt, wenn sich die linke Ziffer ändert. Von 3,60 auf 3,59 passiert fast nichts. Von 3,00 auf 2,99 schon. Der Händler kauft sich mit einem Cent eine ganze Ziffer.",
+  "caption": "Warum alles 9,99 kostet\n\nEin Cent, der dein Gehirn austrickst. Achte beim nächsten Einkauf darauf.",
+  "tags": [
+   "#geld",
+   "#psychologie",
+   "#marketing",
+   "#geldwissen"
+  ],
+  "sources": [
+   "Thomas und Morwitz, Journal of Consumer Research 2005"
+  ],
+  "words": 82
+ },
+ {
+  "id": "dasgeldkraftwerk_karte",
+  "title": "Warum Kartenzahlung gefährlich ist",
+  "text": "Bar zahlen tut weh. Mit Karte merkst du fast nichts. Warum? Forscher am MIT versteigerten 2001 Tickets für ein Basketballspiel. Die eine Gruppe musste bar zahlen, die andere mit Kreditkarte. Die Kartengruppe bot im Schnitt mehr als doppelt so viel. Aber es ist doch dasselbe Geld? Bargeld siehst du gehen. Dieses kleine Gefühl von Verlust bremst dich. Die Karte nimmt dir genau diese Bremse weg. Darum ist Bezahlen heute so leicht, und Sparen so schwer.",
+  "caption": "Warum Kartenzahlung gefährlich ist\n\nGleicher Preis, anderes Gefühl. Genau das kostet viele jeden Monat Geld.",
+  "tags": [
+   "#geld",
+   "#sparen",
+   "#psychologie",
+   "#finanzen"
+  ],
+  "sources": [
+   "Prelec und Simester, Marketing Letters 2001"
+  ],
+  "words": 75
+ }
+]

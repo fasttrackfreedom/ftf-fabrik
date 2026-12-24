@@ -1,0 +1,67 @@
+[
+ {
+  "id": "wissenin60sek_finger",
+  "title": "Warum knackt ein Finger nur einmal?",
+  "text": "Zieh an deinem Finger und es knackt. Zieh sofort nochmal, und nichts passiert. Warum? Zwischen den Knochen liegt eine Flüssigkeit, in der Gas gelöst ist. Ziehst du, wird der Spalt größer und der Druck fällt. Aber wohin mit dem Gas? Es springt schlagartig zu einer Blase zusammen, und genau das hörst du. Beim zweiten Zug ist die Blase noch da, also dehnt sie sich nur. Erst nach rund zwanzig Minuten ist das Gas wieder gelöst. Und dann knackt derselbe Finger wieder.",
+  "caption": "Warum knackt ein Finger nur einmal?\n\nDas Knacken ist keine Reibung von Knochen. Es ist eine Gasblase, die in Millisekunden entsteht.",
+  "tags": [
+   "#wissen",
+   "#fakten",
+   "#körper",
+   "#wusstestdu"
+  ],
+  "sources": [
+   "Kawchuk et al., PLOS ONE 2015",
+   "Unsworth et al., Annals of the Rheumatic Diseases 1971"
+  ],
+  "words": 81
+ },
+ {
+  "id": "wissenin60sek_himmel",
+  "title": "Warum wird die Sonne abends rot?",
+  "text": "Mittags ist der Himmel blau. Abends färbt dieselbe Sonne alles rot. Warum? Sonnenlicht enthält alle Farben. Die winzigen Luftteilchen werfen aber vor allem das kurzwellige Blau durch die Gegend. Deshalb kommt Blau von überall am Himmel zu dir. Nur warum ist es abends anders? Tief am Horizont muss das Licht einen viel längeren Weg durch die Luft nehmen. Unterwegs wird fast das ganze Blau zur Seite gestreut. Übrig bleibt das, was am wenigsten streut. Und das ist Rot.",
+  "caption": "Warum wird die Sonne abends rot?\n\nBlau und Rot am Himmel haben dieselbe Ursache. Es kommt nur darauf an, wie weit das Licht reisen muss.",
+  "tags": [
+   "#wissen",
+   "#physik",
+   "#sonnenuntergang",
+   "#fakten"
+  ],
+  "sources": [
+   "Rayleigh Streuung, NASA Space Place: Why is the sky blue?"
+  ],
+  "words": 78
+ },
+ {
+  "id": "wissenin60sek_fenster",
+  "title": "Warum Flugzeugfenster keine Ecken haben",
+  "text": "Schau aus einem Flugzeugfenster. Die Ecken sind immer rund. Warum eigentlich? Früher gab es eckige Öffnungen. 1954 brachen zwei Comet Jets in der Luft auseinander. Die Ermittler fanden den Riss an der Ecke einer Öffnung im Rumpf. Aber warum gerade an der Ecke? In der Luft drückt der Innendruck ständig gegen die Kabine. An einer spitzen Ecke sammelt sich diese Kraft auf einem winzigen Punkt. Bei jedem Flug ein bisschen mehr, bis das Metall ermüdet. Eine runde Ecke verteilt die Kraft gleichmäßig.",
+  "caption": "Warum Flugzeugfenster keine Ecken haben\n\nZwei Abstürze haben verändert, wie jedes Flugzeugfenster heute aussieht.",
+  "tags": [
+   "#wissen",
+   "#flugzeug",
+   "#technik",
+   "#fakten"
+  ],
+  "sources": [
+   "Untersuchungsbericht Comet Unglücke, UK Ministry of Aviation 1955"
+  ],
+  "words": 82
+ },
+ {
+  "id": "wissenin60sek_meer",
+  "title": "Warum ist das Meer salzig?",
+  "text": "Flüsse sind süß. Sie fließen ins Meer, und das Meer ist salzig. Wie geht das? Regen ist leicht sauer. Auf dem Weg über Gestein löst er winzige Mengen Mineralien. Die tragen Flüsse ins Meer. Aber warum schmeckt man das im Fluss nicht? Weil es dort extrem wenig ist. Im Meer passiert etwas anderes. Die Sonne lässt Wasser verdunsten, das Salz bleibt zurück. Und das seit Millionen Jahren. Das Meer ist also ein Topf, in dem ständig Wasser verkocht.",
+  "caption": "Warum ist das Meer salzig?\n\nJeder Fluss bringt ein bisschen Salz mit. Das Meer sammelt es seit Millionen Jahren.",
+  "tags": [
+   "#wissen",
+   "#meer",
+   "#natur",
+   "#fakten"
+  ],
+  "sources": [
+   "NOAA Ocean Service: Why is the ocean salty?"
+  ],
+  "words": 78
+ }
+]
