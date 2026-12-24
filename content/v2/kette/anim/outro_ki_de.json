@@ -1,0 +1,110 @@
+{
+ "title": "Abspann",
+ "brand": "CLAUDEWEG",
+ "palette": {
+  "bg": "#3a1230",
+  "band": "#3a1230",
+  "accent": "#ffd23f"
+ },
+ "props": {},
+ "parts": [
+  {
+   "title": "Abspann",
+   "short": true,
+   "short_title": "Abspann",
+   "scenes": [
+    {
+     "say": "Dieser Kanal läuft KI automatisiert.",
+     "cap": [
+      "Dieser Kanal läuft",
+      "KI automatisiert"
+     ],
+     "anim": [
+      {
+       "id": "gear",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 790,
+       "oy": 300
+      },
+      {
+       "id": "gear",
+       "p": "spin",
+       "f": 90,
+       "ox": 790,
+       "oy": 300
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 600) scale(1.1)\"><line x1=\"0\" y1=\"-230\" x2=\"0\" y2=\"-180\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-240\" r=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-170\" y=\"-180\" width=\"340\" height=\"260\" rx=\"50\" fill=\"#d9dde8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"-140\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><circle cx=\"55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><path d=\"M-45 -5 Q0 25 45 -5\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"90\" width=\"240\" height=\"150\" rx=\"30\" fill=\"#b8bfd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"gear\"><g transform=\"translate(790 300) scale(0.7)\">{{gauge}}</g></g>"
+    },
+    {
+     "say": "Willst du damit Geld verdienen? Dann schau in die Bio.",
+     "cap": [
+      "Willst du damit Geld verdienen?",
+      "Schau in die Bio"
+     ],
+     "anim": [
+      {
+       "id": "c1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.2,
+       "e": "back",
+       "ox": 300,
+       "oy": 330
+      },
+      {
+       "id": "c2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.08,
+       "b": 0.26,
+       "e": "back",
+       "ox": 500,
+       "oy": 260
+      },
+      {
+       "id": "c3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.14,
+       "b": 0.32,
+       "e": "back",
+       "ox": 700,
+       "oy": 330
+      },
+      {
+       "id": "bio",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 775
+      },
+      {
+       "id": "ar",
+       "p": "y",
+       "f": -20,
+       "t": 20,
+       "a": 0.5,
+       "b": 1,
+       "e": "bounce"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"c1\"><g transform=\"translate(300 330) scale(0.9)\">{{coin}}</g></g><g id=\"c2\"><g transform=\"translate(500 260) scale(1.0)\">{{coin}}</g></g><g id=\"c3\"><g transform=\"translate(700 330) scale(0.9)\">{{coin}}</g></g><g id=\"bio\"><rect x=\"250\" y=\"700\" width=\"500\" height=\"150\" rx=\"40\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"500\" y=\"805\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"80\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">LINK IN BIO</text></g><g id=\"ar\"><g transform=\"translate(500 960) rotate(180) scale(0.35)\">{{arrow}}</g></g>"
+    }
+   ]
+  }
+ ]
+}

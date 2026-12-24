@@ -153,11 +153,11 @@ def divider(d, W, y, mono):
 TXT = {
     "de": {"swipe": "WISCHE FÜR MEHR →", "auto": "Diese Seite läuft zu 100 % automatisiert.",
            "cta_h": "Willst du so eine Seite, die *sich selbst betreibt*?",
-           "cta_b": "Kommentiere *AUTOPILOT* und ich schicke dir per DM, wie du sie in einer Stunde aufsetzt.",
+           "cta_b": "Willst du damit *Geld verdienen*? Alle Infos findest du über den Link in meiner Bio.",
            "save": "Speichern. Teilen. Folgen."},
     "en": {"swipe": "SWIPE FOR MORE →", "auto": "This page runs 100% on autopilot.",
            "cta_h": "Want a page that *runs itself*?",
-           "cta_b": "Comment *AUTOPILOT* and I'll DM you how to set one up in one hour.",
+           "cta_b": "Want to *make money* with it? Everything is behind the link in my bio.",
            "save": "Save. Share. Follow."},
 }
 
@@ -225,7 +225,7 @@ def carousel(item, mono, handle, outdir, lang, seed=0, offline=False):
     y = draw_lines(d, lines, f, 380, W, lh)
     fb = font(INTER, 44, 600)
     y = draw_lines(d, layout(d, t["cta_b"], fb, W - 160), fb, y + 40, W, 62, base=(230, 230, 230))
-    kw = "AUTOPILOT"
+    kw = "LINK IN BIO"
     fk = font(ANTON, 90)
     kwid = d.textlength(kw, font=fk)
     d.rounded_rectangle(((W - kwid) / 2 - 50, y + 50, (W + kwid) / 2 + 50, y + 190), radius=24, fill=YEL)
@@ -277,10 +277,10 @@ def reel(hook, img_query, mono, out, seed=0, seconds=8, offline=False):
 STORY = {
     "de": [("WUSSTEST DU DAS?", "{tip}"),
            ("DIESE SEITE *POSTET JEDEN TAG*", "Ohne dass ich etwas mache. KI schreibt, gestaltet, plant und postet. Ich schaue nur auf die Zahlen."),
-           ("WILLST DU *DAS GLEICHE*?", "Schreib mir *AUTOPILOT* per DM. Ich schicke dir den Weg zu deiner eigenen Seite.")],
+           ("WILLST DU *DAMIT GELD VERDIENEN*?", "Diese Seite läuft KI automatisiert. Wie das geht, findest du über den Link in meiner Bio.")],
     "en": [("DID YOU KNOW?", "{tip}"),
            ("THIS PAGE *POSTS EVERY DAY*", "Without me lifting a finger. AI writes, designs, schedules and posts. I just check the numbers."),
-           ("WANT *THE SAME*?", "DM me *AUTOPILOT*. I'll send you the path to your own page.")],
+           ("WANT TO *MAKE MONEY* WITH IT?", "This page runs on AI autopilot. Everything is behind the link in my bio.")],
 }
 
 
@@ -301,7 +301,7 @@ def story(i, lang, tip, mono, out, img=None):
     y = draw_lines(d, bl, fb, y + 60, W, lhb, base=(235, 235, 235))
     if i == 2:
         fk = font(ANTON, 110)
-        kw = "AUTOPILOT"
+        kw = "LINK IN BIO"
         kwid = d.textlength(kw, font=fk)
         d.rounded_rectangle(((W - kwid) / 2 - 60, y + 80, (W + kwid) / 2 + 60, y + 250), radius=28, fill=YEL)
         d.text(((W - kwid) / 2, y + 96), kw, font=fk, fill=(0, 0, 0))

@@ -3,14 +3,14 @@
 Pro Konto und Tag:
 - 3 Beiträge: lange Karussells im News Stil (Deckblatt mit Bild und Headline, 6 bis 12 Folien, Abschluss mit FTF Aufruf)
 - 3 Reels im Meme Stil (weißer Textbalken oben, Bild mit Zoom darunter), nur für Reichweite
-- 3 Storys: Tipp, Beweis ("diese Seite läuft automatisch"), Aufruf AUTOPILOT per DM
-Funnel: Kommentar oder DM "AUTOPILOT" -> automatische DM mit Link zur FTF Plattform (tools/dm.py).
+- 3 Storys: Tipp, Beweis ("diese Seite läuft automatisch"), Aufruf Link in Bio
+Funnel: Link in Bio (ab 2026-12-24 kein Kommentar Aufruf mehr). tools/dm.py antwortet weiter, falls jemand AUTOPILOT schreibt.
 
 Quellen: Plan des Chef Agenten (content/plan/DATUM.json, Schlüssel "carousels", "hooks", "tip") hat Vorrang,
 sonst die Bänke content/v2/carousels_<lang>.json und content/v2/hooks_<lang>.txt.
 Aufruf: python3 tools/produce.py [DATUM] [--force]
 """
-import json, os, sys, random, shutil, datetime, re
+import json, os, sys, random, shutil, subprocess, datetime, re
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -30,12 +30,12 @@ HASHTAGS = {
 }
 CAP = {
     "de": {"car": "{t}\n\n{s}\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\n"
-                  "Kommentiere AUTOPILOT und ich schicke dir per DM, wie du eine Seite wie diese aufbaust, "
-                  "die zu 100 % automatisch läuft.\n\nFolge {h} für mehr.",
+                  "Diese Seite läuft KI automatisiert. Willst du damit Geld verdienen? Alle Infos findest du über den Link in meiner Bio.\n\n"
+                  "Folge {h} für mehr.",
            "reel": "{t}\n\nAlle Infos findest du über den Link in meiner Bio.\n\nFolge {h} und lass KI für dich arbeiten.",
            "quote": "{t}\n\nSpeicher dir das für die Tage, an denen es schwer wird.\n\nFolge {h} für tägliche Motivation."},
     "en": {"car": "{t}\n\n{s}\n\nSave this post so you can find it again.\n\n"
-                  "Comment AUTOPILOT and I'll DM you how to build a page like this one that runs 100% on autopilot.\n\n"
+                  "This page runs on AI autopilot. Want to make money with it? Everything is behind the link in my bio.\n\n"
                   "Follow {h} for more.",
            "reel": "{t}\n\nAll the details are behind the link in my bio.\n\nFollow {h} and let AI work for you.",
            "quote": "{t}\n\nSave this for the days when it gets hard.\n\nFollow {h} for daily motivation."},
@@ -124,11 +124,13 @@ def produce(date, offline=False, only=None, keep=None):
         p = plan.get(acct, {})
 
         # Karussells
-        cars = list(p.get("carousels") or [])
+        # Kein Kommentar Aufruf mehr (ab 2026-12-24): Karussells mit AUTOPILOT Aufforderung überspringen
+        cars = [c for c in (p.get("carousels") or []) if "AUTOPILOT" not in json.dumps(c, ensure_ascii=False)][:n_car]
         if cars:
             mark(acct, "car", [plain(c["title"]) for c in cars])
         if len(cars) < n_car:
-            bank = json.load(open(bank_path(cfg, "carousels.json"), encoding="utf-8"))
+            bank = [c for c in json.load(open(bank_path(cfg, "carousels.json"), encoding="utf-8"))
+                    if "AUTOPILOT" not in json.dumps(c, ensure_ascii=False)]
             cars += take(acct, "car", bank, lambda c: plain(c["title"]), n_car - len(cars))
         for i, item in enumerate(cars[:n_car]):
             cdir = os.path.join(outdir, f"car{i+1}")
@@ -198,12 +200,23 @@ def produce(date, offline=False, only=None, keep=None):
             done = False
             pre = os.path.join(ROOT, f"site/m/kette/{kscript['id']}.mp4") if kscript else ""
             if kscript and os.path.exists(pre):
-                shutil.copy(pre, out)  # vorab gerenderte Animation (tools/kette_render.py)
+                bank_id = cfg.get('kette') or cfg.get('niche') or acct
+                outro = os.path.join(ROOT, f"site/m/kette/outro_{bank_id}.mp4")
+                if os.path.exists(outro):  # Abspann: Kanal läuft KI automatisiert, Bio
+                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", pre, "-i", outro, "-filter_complex",
+                                    "[0:v]fps=30,scale=1080:1920,setsar=1[v0];[1:v]fps=30,scale=1080:1920,setsar=1[v1];"
+                                    "[0:a]aresample=44100[a0];[1:a]aresample=44100[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]",
+                                    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+                                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
+                else:
+                    shutil.copy(pre, out)  # vorab gerenderte Animation (tools/kette_render.py)
                 done = True
                 minfo = None
             if kscript and not done:
                 try:
-                    reel5.build(out, text, lang, seed=rng.randint(1, 10**6), music_path=mpath)
+                    reel5.build(out, text + (" Dieser Kanal läuft KI automatisiert. Willst du damit Geld verdienen? Dann schau in die Bio."
+                                             if lang == "de" else " This channel runs on AI autopilot. Want to make money with it? Check the link in my bio."),
+                                lang, seed=rng.randint(1, 10**6), music_path=mpath)
                     done = True
                 except Exception as e:
                     print("Kettenfrage Reel", acct, e)
@@ -249,7 +262,8 @@ def produce(date, offline=False, only=None, keep=None):
                           else f"\n\nMusic: {minfo.get('title')} by {minfo.get('by')} ({minfo.get('license')})")
             if kind == "kette":
                 src = "; ".join(kscript.get("sources") or [])
-                cap = kscript["caption"].strip() + (f"\n\nFolge {handle} für mehr." if lang == "de" else f"\n\nFollow {handle} for more.")
+                cap = kscript["caption"].strip() + (f"\n\nDieser Kanal läuft KI automatisiert. Willst du damit Geld verdienen? Schau in meine Bio.\n\nFolge {handle} für mehr."
+                                                    if lang == "de" else f"\n\nThis channel runs on AI autopilot. Want to make money with it? Check the link in my bio.\n\nFollow {handle} for more.")
                 if src:
                     cap += ("\n\nQuelle: " if lang == "de" else "\n\nSource: ") + src
                 tagpool_k = kscript.get("tags") or []
