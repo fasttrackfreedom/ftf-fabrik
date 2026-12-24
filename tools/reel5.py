@@ -55,11 +55,11 @@ def _qwen(text, lang, mp3):
             nz = np.where(np.abs(a) > 0.01)[0]
             if len(nz):
                 a = a[max(0, nz[0] - int(0.03 * sr)): nz[-1] + int(0.05 * sr)]
-            wps = len(snt.split()) / max(0.1, len(a) / sr)
-            print(f"  Satz {len(parts) // 2 + 1}: {len(a) / sr:.1f}s, {wps:.1f} Wörter/s", flush=True)
-            if best is None or abs(wps - 2.8) < abs(best[1] - 2.8):
-                best = (a, wps)
-            if 1.6 <= wps <= 4.0:
+            cps = len(snt) / max(0.1, len(a) / sr)
+            print(f"  Satz {len(parts) // 2 + 1}: {len(a) / sr:.1f}s, {cps:.0f} Zeichen/s", flush=True)
+            if best is None or abs(cps - 16) < abs(best[1] - 16):
+                best = (a, cps)
+            if 7 <= cps <= 27 or versuch == 1:
                 break
         a = best[0]
         d = len(a) / sr / speed
