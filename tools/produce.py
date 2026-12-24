@@ -79,9 +79,9 @@ def take(acct, kind, bank, key, n):
     path = os.path.join(ROOT, f"state/used_v2_{kind}_{acct}.txt")
     used = _used(path)
     fresh = [b for b in bank if key(b) not in used]
-    if len(fresh) < n:  # Bank erschöpft: von vorn, Chef Agent muss nachfüllen
+    if len(fresh) < n:  # Bank erschöpft: erst den Rest, dann von vorn, Chef Agent muss nachfüllen
         open(path, "w").close()
-        fresh = bank[:]
+        fresh = fresh + [b for b in bank if b not in fresh]
     pick = fresh[:n]
     mark(acct, kind, [key(p) for p in pick])
     return pick
