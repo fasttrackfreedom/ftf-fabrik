@@ -2,7 +2,7 @@ name: YouTube Top 10 Kurios produzieren
 on:
   push:
     branches: [main]
-    paths: ["youtube/*/v*/script.json", "youtube/*/v*/anim.json"]
+    paths: ["youtube/*/v*/script.json"]
   schedule:
     - cron: "17 3 * * *"   # 04:17 Berlin, holt alles nach, was noch nicht produziert ist
   workflow_dispatch:
@@ -18,21 +18,16 @@ concurrency:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig
-      - run: pip install -q piper-tts pillow numpy cairosvg cairocffi lxml qwen-tts soundfile && pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -q piper-tts pillow numpy cairosvg cairocffi lxml
       - name: Schriften
         run: mkdir -p ~/.fonts && cp assets/fonts/Poppins-Bold.ttf assets/fonts/Anton-Regular.ttf ~/.fonts/ && fc-cache -f >/dev/null
-      - name: Qwen Modell Cache
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/huggingface
-          key: qwen3-tts-base-1.7b-v1
       - name: Stimme laden
         uses: actions/cache@v4
         with:
@@ -47,7 +42,7 @@ jobs:
         id: todo
         run: |
           if [ -n "${{ github.event.inputs.v }}" ]; then L="${{ github.event.inputs.v }}"; else
-            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); { [ -f $d/script.json ] || [ -f $d/anim.json ]; } && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -4 | tr '\n' ' '); fi
+            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); [ -f $d/script.json ] && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -4 | tr '\n' ' '); fi
           echo "list=$L" >> $GITHUB_OUTPUT; echo "Offen: $L"
       - name: Produzieren
         if: steps.todo.outputs.list != ''
