@@ -47,12 +47,21 @@ def _qwen(text, lang, mp3):
     speed = 1 + float(RATE.strip("%+")) / 100 if RATE else 1.0
     parts, words, t, sr = [], [], 0.25, 24000
     for snt in sents:
-        w, sr = m.generate_voice_clone(text=snt, language="German" if lang == "de" else "English", voice_clone_prompt=pr)
-        a = np.asarray(w[0], dtype=np.float32)
-        # Stille vorn und hinten kappen
-        nz = np.where(np.abs(a) > 0.01)[0]
-        if len(nz):
-            a = a[max(0, nz[0] - int(0.03 * sr)): nz[-1] + int(0.05 * sr)]
+        best = None
+        for versuch in range(3):
+            w, sr = m.generate_voice_clone(text=snt, language="German" if lang == "de" else "English", voice_clone_prompt=pr)
+            a = np.asarray(w[0], dtype=np.float32)
+            # Stille vorn und hinten kappen
+            nz = np.where(np.abs(a) > 0.01)[0]
+            if len(nz):
+                a = a[max(0, nz[0] - int(0.03 * sr)): nz[-1] + int(0.05 * sr)]
+            wps = len(snt.split()) / max(0.1, len(a) / sr)
+            print(f"  Satz {len(parts) // 2 + 1}: {len(a) / sr:.1f}s, {wps:.1f} Wörter/s", flush=True)
+            if best is None or abs(wps - 2.8) < abs(best[1] - 2.8):
+                best = (a, wps)
+            if 1.6 <= wps <= 4.0:
+                break
+        a = best[0]
         d = len(a) / sr / speed
         toks = snt.split()
         tot = sum(len(x) + 1 for x in toks)
