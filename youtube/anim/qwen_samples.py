@@ -17,3 +17,4 @@ for k, ins in V.items():
     out[k] = {"sek_rechnen": round(time.time() - t), "sek_audio": round(len(w[0]) / sr, 1)}
     print(k, out[k], flush=True)
 json.dump(out, open("site/yt/voice/qwen_zeiten.json", "w"), indent=1)
+# lauf 2

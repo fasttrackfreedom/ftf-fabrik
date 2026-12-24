@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq sox libsox-fmt-all ffmpeg
-      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q qwen-tts soundfile
+      - run: pip install -q qwen-tts soundfile && pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu && python -c "import torch,torchaudio;print(torch.__version__,torchaudio.__version__)"
       - run: mkdir -p site/yt/voice && nproc && python3 youtube/anim/qwen_samples.py
       - run: |
           cd site/yt/voice && for f in *.wav; do ffmpeg -v error -y -i "$f" -b:a 128k "${f%.wav}.mp3" && rm "$f"; done
