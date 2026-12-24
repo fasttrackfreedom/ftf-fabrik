@@ -28,5 +28,18 @@
   "done_long": false,
   "done_shorts": 0,
   "done_thumb": false
+ },
+ {
+  "v": "akteversessen/vtest",
+  "kanal": "akteversessen",
+  "date": "2026-12-26",
+  "long": "16:00",
+  "shorts": [
+   "16:15",
+   "16:30"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
