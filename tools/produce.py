@@ -195,7 +195,12 @@ def produce(date, offline=False, only=None, keep=None):
                     mpath = os.path.join(ROOT, "assets/music", minfo["file"])
                     mark(acct, "music", [minfo["id"]])
             done = False
-            if kscript:
+            pre = os.path.join(ROOT, f"site/m/kette/{kscript['id']}.mp4") if kscript else ""
+            if kscript and os.path.exists(pre):
+                shutil.copy(pre, out)  # vorab gerenderte Animation (tools/kette_render.py)
+                done = True
+                minfo = None
+            if kscript and not done:
                 try:
                     reel5.build(out, text, lang, seed=rng.randint(1, 10**6), music_path=mpath)
                     done = True
