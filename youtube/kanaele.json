@@ -47,5 +47,21 @@
   "hashtags": "#mysterien #raetsel #wissen",
   "start": "2026-12-22",
   "aktiv": true
+ },
+ {
+  "slug": "geldkraftwerk",
+  "name": "Das Geldkraftwerk",
+  "brand": "GELDKRAFTWERK",
+  "channel_id": "UCS62tmD7nHuzpgMoqBSc3aA",
+  "handle": "@dasgeldkraftwerk",
+  "sprache": "de",
+  "nische": "Geschichte des Geldes, reichste Menschen und Familien der Geschichte, berühmte Firmen, Wirtschaftsfakten. Keine Anlageberatung, keine Kaufempfehlungen, keine Krypto Tipps",
+  "slots": [
+   "15:00"
+  ],
+  "shorts_per_video": 4,
+  "hashtags": "#geld #wirtschaft #fakten",
+  "start": "2026-12-24",
+  "aktiv": true
  }
 ]
