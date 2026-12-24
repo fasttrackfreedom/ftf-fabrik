@@ -36,5 +36,22 @@
   "done_link": false,
   "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
   "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist, evtl. Telefonbestaetigung noetig"
+ },
+ {
+  "v": "akteversessen/v03",
+  "kanal": "akteversessen",
+  "date": "2026-12-25",
+  "long": "18:00",
+  "shorts": [
+   "18:15",
+   "18:30",
+   "18:45",
+   "19:00",
+   "19:15",
+   "19:30"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
