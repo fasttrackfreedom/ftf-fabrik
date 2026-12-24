@@ -1,0 +1,38 @@
+name: Stimmen Proben
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fabrik-git
+  cancel-in-progress: false
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q edge-tts
+      - run: |
+          mkdir -p site/m/sample/stimmen
+          edge-tts --list-voices | grep -E "^de-DE|Multilingual" | head -60
+          T="Du gehst in die Küche, um etwas zu holen. In der Tür ist es weg. Warum gerade an der Tür? Dein Gehirn speichert Erlebnisse in Abschnitten. Eine Tür ist für dein Gehirn ein Kapitelende."
+          n=1
+          for v in de-DE-FlorianMultilingualNeural de-DE-KillianNeural de-DE-SeraphinaMultilingualNeural de-DE-KatjaNeural de-DE-AmalaNeural en-US-AndrewMultilingualNeural en-US-BrianMultilingualNeural; do
+            for r in +0% +12%; do
+              edge-tts --voice $v --rate=$r --text "$T" --write-media /tmp/v.mp3 && ffmpeg -v error -y -i /tmp/v.mp3 -af loudnorm=I=-15 -b:a 128k "site/m/sample/stimmen/${n}_${v}_${r}.mp3" || true
+            done
+            n=$((n+1))
+          done
+          ls site/m/sample/stimmen
+      - name: Commit
+        run: |
+          git config user.name "FTF Fabrik"
+          git config user.email "fabrik@users.noreply.github.com"
+          git add site/m/sample
+          git commit -m "Stimmen Proben" || exit 0
+          git pull --rebase -q
+          git push
