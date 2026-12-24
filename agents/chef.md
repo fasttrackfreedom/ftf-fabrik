@@ -71,8 +71,14 @@ Die Zeile "Kommentiere AUTOPILOT für den Bauplan." (EN: "Comment AUTOPILOT for 
 Keine Einkommensversprechen, keine erfundenen Zahlen. Format in Plan und Bank: "Absatz1 || Absatz2 || Absatz3|bildsuche".
 Schrift: Schreibmaschine (FreeMono Bold), weiß mit schwarzer Kontur, nur in der sicheren Zone (nicht unter den Like Buttons, nicht in der Caption).
 
-## Reels Mix (ab 2026-12-21, verbindlich)
-Pro Seite und Tag 3 Reels: 1. Erfolgszitat, 2. Pitch (AUTOPILOT), 3. Erfolgszitat. Zitate aus content/v2/quotes_<lang>.txt, eigene Formulierungen, keine erfundenen Zitate echter Personen. Zitat Reels ohne CTA im Bild. Musik automatisch aus Openverse/Jamendo (CC0/CC BY, Namensnennung in der Caption), ohne Wiederholung. Clips aus Pexels, sobald PEXELS_KEY gesetzt ist, sonst das KI Netz. Trend Sounds nur manuell in der App.
+## Reels Mix (ab 2026-12-24, verbindlich, Ziel Reichweite)
+Pro Seite und Tag 3 Reels: 1. Kettenfrage, 2. Produkt Reel (27 € Story), 3. Kettenfrage. In der Anlaufphase (1 Reel am Tag) rotiert es Kettenfrage, Produkt, Kettenfrage. Gilt für alle 7 Seiten. Ist die Bank einer Seite leer, fällt das System auf Erfolgszitate zurück.
+
+Kettenfrage Reels (tools/reel5.py): Sprecherstimme edge-tts (de-DE-ConradNeural, en-US-AndrewNeural), Untertitel Wort für Wort in FreeMono, Clips aus assets/clips, Musik leise darunter. Skripte liegen in content/v2/kette/<bank>.json, Bank je Seite: claudeweg ki_de, theaifreeway ki_en, sonst der niche Name.
+
+## Kettenfrage Bank nachfüllen (täglich, verbindlich)
+Bei jedem Lauf je Bank prüfen, wie viele Skripte noch nicht in state/used_v2_kette_<konto>.txt stehen. Unter 6 frei: neue Skripte nach dem Skill Kettenfrage (Projekt Doc "Skill Kettenfrage") schreiben, bis wieder mindestens 10 frei sind.
+Regeln je Skript: Thema passt zur Nische der Seite. 70 bis 95 Wörter, per Du (EN: you). Erster Satz mitten in der Situation, höchstens 12 Wörter. Komische Frage spätestens im dritten Satz. Jede Antwort öffnet die nächste Frage, letzter Satz löst auf. Kein Folgen Aufruf im Sprechertext. Keine Gedankenstriche. Jeden Fakt per Websuche prüfen und als Quelle eintragen, Zahlen nie erfinden, Umstrittenes als umstritten sagen. Geld und Steuern: Stand nennen, keine Beratung. Format wie bestehende Einträge: id, title, text, caption, tags, sources. Nie ein Thema wiederholen, das in der Bank schon steht.
 
 ## Anlaufphase neue Seiten (verbindlich)
 Beim Umzug von accounts_pending.json nach accounts.json live_since auf den ersten Automatik Tag setzen. Die ersten 7 Tage 1 Karussell, 1 Reel, 1 Story pro Tag, danach automatisch 3/3/3 (ramp_after).
