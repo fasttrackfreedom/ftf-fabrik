@@ -2,8 +2,8 @@
 
 1. 10 Schiffe, die spurlos verschwunden sind (v01)
 2. 10 versunkene Orte, die das Meer verschlungen hat (v02)
-3. 10 Flugzeuge, die nie angekommen sind
-4. 10 Expeditionen, die im Nichts verschwanden
+3. 10 Flugzeuge, die nie angekommen sind (v03)
+4. 10 Expeditionen, die im Nichts verschwanden (v04)
 5. 10 Leuchttürme und Inseln mit rätselhafter Geschichte
 6. 10 ungeklärte Lichter und Himmelsphänomene
 7. 10 verschollene Schätze, nach denen bis heute gesucht wird
