@@ -1,0 +1,6368 @@
+{
+ "title": "Wer war der reichste Mensch der Geschichte?",
+ "thumb": {
+  "lines": [
+   "REICHER ALS",
+   "JEDER KÖNIG"
+  ],
+  "badge": "?"
+ },
+ "hook": "Ein König, der mit seinem Gold eine Stadt ärmer machte, ein Kaufmann, der einen Kaiser bezahlte, und ein Diamant, der als Briefbeschwerer diente. Sechzehn Fragen über die reichsten Menschen der Geschichte.",
+ "sources": [
+  "World History Commons: Al-Umari's Account of Mansa Musa's Visit to Cairo",
+  "Live Science 2019: Medieval Map Points to World's Richest Man",
+  "Plutarch, Life of Crassus, Kapitel 2, Penelope University of Chicago",
+  "California State University Northridge: Augustus' Finances nach Res Gestae 16 und 17",
+  "Atlas Obscura: How Money in Politics Worked in 1519",
+  "Spektrum der Wissenschaft: Jakob Fugger, Kaufmann, Kupferhändler, Kapitalartist",
+  "Financial History Magazine 114, 2015: Jakob Fugger",
+  "Fugger Stiftungen: Fuggerei",
+  "Wikipedia: Medici Bank",
+  "Wikipedia: Heshen",
+  "History.com: John Jacob Astor, America's First Multi Millionaire",
+  "History.com: Cornelius Vanderbilt",
+  "Arthur T. Vanderbilt II: Fortune's Children, 1989",
+  "ABA Journal: May 15, 1911, Supreme Court orders Standard Oil breakup",
+  "The Motley Fool 2013: The Day Big Oil Was Broken",
+  "Carnegie Corporation of New York: Andrew Carnegie's Story",
+  "National Park Service: Hetty Green",
+  "Smithsonian Magazine: The Peculiar Story of the Witch of Wall Street",
+  "Wikipedia: Jacob Diamond",
+  "The Business Standard: Once an Indian ruler was world's richest person",
+  "Word Histories: from shirtsleeves to shirtsleeves in three generations"
+ ],
+ "props": {
+  "goldbar": "<g><path d=\"M-120 50 L-80 -40 L80 -40 L120 50 Z\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -40 L-60 -20 L60 -20 L80 -40\" fill=\"#ffe08a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 10 L60 10\" stroke=\"#d99a1e\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>",
+  "crown": "<g><path d=\"M-110 60 L-120 -50 L-60 0 L0 -80 L60 0 L120 -50 L110 60 Z\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-115\" y=\"50\" width=\"230\" height=\"36\" rx=\"8\" fill=\"#e5a92a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"20\" r=\"16\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-60\" cy=\"30\" r=\"12\" fill=\"#4aa3df\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"30\" r=\"12\" fill=\"#4aa3df\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "bank": "<g><path d=\"M-150 -60 L0 -140 L150 -60 Z\" fill=\"#e9e2d0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-140\" y=\"-60\" width=\"280\" height=\"24\" fill=\"#d8cfb8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"-36\" width=\"34\" height=\"140\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-50\" y=\"-36\" width=\"34\" height=\"140\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"16\" y=\"-36\" width=\"34\" height=\"140\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"86\" y=\"-36\" width=\"34\" height=\"140\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-160\" y=\"104\" width=\"320\" height=\"30\" fill=\"#d8cfb8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "vault": "<g><rect x=\"-130\" y=\"-130\" width=\"260\" height=\"260\" rx=\"20\" fill=\"#7d8c99\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"70\" fill=\"#a9b6c1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"20\" fill=\"#4a5560\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -70 L0 -40 M0 40 L0 70 M-70 0 L-40 0 M40 0 L70 0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"-40\" width=\"24\" height=\"80\" rx=\"8\" fill=\"#4a5560\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "bag": "<g><path d=\"M-40 -90 L40 -90 L20 -60 Q130 -20 110 70 Q90 120 0 120 Q-90 120 -110 70 Q-130 -20 -20 -60 Z\" fill=\"#c9a26b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -62 L30 -62\" stroke=\"#7a4f22\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cy=\"40\" r=\"38\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "scale": "<g><path d=\"M0 -110 L0 100 M-80 110 L80 110\" stroke=\"#2a0f22\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-130 -80 L130 -80\" stroke=\"#2a0f22\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-130 -80 L-170 0 L-90 0 Z M130 -80 L90 0 L170 0 Z\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"6\"/><path d=\"M-180 0 Q-130 40 -80 0 Z\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 0 Q130 40 180 0 Z\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-115\" r=\"16\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "camel": "<g><path d=\"M-120 20 Q-110 -40 -60 -50 Q-40 -100 0 -50 Q30 -100 60 -50 Q90 -40 100 -10 L140 -70 L170 -60 L165 -40 L130 20 Q120 40 90 40 L-100 40 Z\" fill=\"#d9a35b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 40 L-90 130 M-50 40 L-50 130 M50 40 L50 130 M90 40 L90 130\" stroke=\"#2a0f22\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"-56\" r=\"5\" fill=\"#2a0f22\"/><path d=\"M-60 -50 Q0 -30 60 -50\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "pyramid": "<g><path d=\"M-170 100 L0 -130 L170 100 Z\" fill=\"#e8c98a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -130 L60 100\" stroke=\"#c9a463\" stroke-width=\"10\"/><path d=\"M0 -130 L60 100 L170 100 Z\" fill=\"#c9a463\" opacity=\"0.6\"/></g>",
+  "letter": "<g><rect x=\"-110\" y=\"-140\" width=\"220\" height=\"280\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-70 -90 L70 -90 M-70 -50 L70 -50 M-70 -10 L50 -10 M-70 30 L70 30 M-70 70 L20 70\" stroke=\"#9d978a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"100\" r=\"28\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "diamond": "<g><path d=\"M-110 -40 L-60 -100 L60 -100 L110 -40 L0 110 Z\" fill=\"#bfe6ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -40 L110 -40 M-60 -100 L-30 -40 L0 110 L30 -40 L60 -100\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-70 -70 L-50 -90\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>",
+  "shoe": "<g><path d=\"M-150 40 Q-150 -40 -100 -50 L-60 -50 Q-40 -10 20 -10 Q120 -10 150 30 Q160 60 120 60 L-140 60 Z\" fill=\"#7a3f8a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 30 Q180 -10 160 -40\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-80\" cy=\"10\" r=\"10\" fill=\"#ffc83d\"/></g>",
+  "derrick": "<g><path d=\"M-80 130 L0 -140 L80 130 Z\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M-60 60 L60 60 M-40 0 L40 0 M-22 -60 L22 -60 M-60 60 L40 0 M60 60 L-40 0\" stroke=\"#2a0f22\" stroke-width=\"8\"/><rect x=\"-110\" y=\"120\" width=\"220\" height=\"24\" fill=\"#5a3320\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "oilbarrel": "<g><rect x=\"-70\" y=\"-100\" width=\"140\" height=\"200\" rx=\"14\" fill=\"#3b6fa8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-70 -40 L70 -40 M-70 40 L70 40\" stroke=\"#2a0f22\" stroke-width=\"8\"/><path d=\"M0 -20 Q-26 14 0 26 Q26 14 0 -20 Z\" fill=\"#2a0f22\"/></g>",
+  "factory": "<g><path d=\"M-160 120 L-160 -20 L-90 20 L-90 -20 L-20 20 L-20 -20 L50 20 L50 -110 L100 -110 L100 20 L160 20 L160 120 Z\" fill=\"#b06a3b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-60\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "book": "<g><path d=\"M0 -90 Q-70 -120 -150 -90 L-150 100 Q-70 70 0 100 Q70 70 150 100 L150 -90 Q70 -120 0 -90 Z\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -90 L0 100\" stroke=\"#2a0f22\" stroke-width=\"8\"/><path d=\"M-120 -50 Q-70 -70 -30 -50 M-120 -10 Q-70 -30 -30 -10 M30 -50 Q70 -70 120 -50 M30 -10 Q70 -30 120 -10\" stroke=\"#9d978a\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g>",
+  "books": "<g><rect x=\"-150\" y=\"-110\" width=\"60\" height=\"220\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"-80\" width=\"50\" height=\"190\" fill=\"#4aa3df\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-120\" width=\"70\" height=\"230\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-90\" width=\"50\" height=\"200\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"-100\" width=\"70\" height=\"210\" fill=\"#7a3f8a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "mine": "<g><path d=\"M-170 130 L-170 -10 Q-170 -140 0 -140 Q170 -140 170 -10 L170 130 Z\" fill=\"#8a6a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-100 130 L-100 0 Q-100 -70 0 -70 Q100 -70 100 0 L100 130 Z\" fill=\"#2a1a12\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-100 0 L100 0 M-100 -10 L-100 130 M100 -10 L100 130\" stroke=\"#c98b52\" stroke-width=\"16\"/></g>",
+  "cart": "<g><path d=\"M-120 -60 L120 -60 L90 40 L-90 40 Z\" fill=\"#7d8c99\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-60\" cy=\"60\" r=\"26\" fill=\"#4a4a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"60\" r=\"26\" fill=\"#4a4a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-50\" cy=\"-70\" r=\"30\" fill=\"#c9ccd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"10\" cy=\"-80\" r=\"30\" fill=\"#c9ccd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"-66\" r=\"26\" fill=\"#c9ccd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "silvercoin": "<g><circle r=\"90\" fill=\"#c9ccd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"66\" fill=\"none\" stroke=\"#9aa0a8\" stroke-width=\"8\"/><path d=\"M0 -40 L12 -12 L42 -12 L18 6 L28 36 L0 18 L-28 36 L-18 6 L-42 -12 L-12 -12 Z\" fill=\"#9aa0a8\"/></g>",
+  "goldcoin": "<g><circle r=\"90\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"66\" fill=\"none\" stroke=\"#d99a1e\" stroke-width=\"8\"/><path d=\"M0 -40 L12 -12 L42 -12 L18 6 L28 36 L0 18 L-28 36 L-18 6 L-42 -12 L-12 -12 Z\" fill=\"#d99a1e\"/></g>",
+  "chest": "<g><path d=\"M-140 -20 Q-140 -110 0 -110 Q140 -110 140 -20 Z\" fill=\"#9b5a2e\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-140\" y=\"-20\" width=\"280\" height=\"130\" fill=\"#b06a3b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-24\" y=\"-40\" width=\"48\" height=\"60\" rx=\"8\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 50 L140 50\" stroke=\"#7a4220\" stroke-width=\"10\"/></g>",
+  "tophat": "<g><rect x=\"-80\" y=\"-130\" width=\"160\" height=\"150\" rx=\"10\" fill=\"#2a2a35\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-10\" width=\"160\" height=\"26\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cy=\"30\" rx=\"140\" ry=\"26\" fill=\"#2a2a35\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "helmet": "<g><path d=\"M-110 40 Q-110 -100 0 -100 Q110 -100 110 40 Z\" fill=\"#c9ccd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -100 Q0 -170 20 -100\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 40 L-110 90 L-60 90 L-60 40 M110 40 L110 90 L60 90 L60 40\" fill=\"#c9ccd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "bucket": "<g><path d=\"M-80 -60 L80 -60 L60 90 L-60 90 Z\" fill=\"#b06a3b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -60 Q0 -150 80 -60\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\"/><ellipse cy=\"-60\" rx=\"80\" ry=\"16\" fill=\"#4aa3df\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "scroll": "<g><rect x=\"-140\" y=\"-100\" width=\"280\" height=\"200\" fill=\"#f0d9a8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-160\" y=\"-120\" width=\"30\" height=\"240\" rx=\"14\" fill=\"#c98b52\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"130\" y=\"-120\" width=\"30\" height=\"240\" rx=\"14\" fill=\"#c98b52\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -40 Q-40 -70 0 -30 Q50 10 90 -20\" fill=\"none\" stroke=\"#4aa3df\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-30\" cy=\"40\" r=\"22\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "key": "<g><circle cx=\"-80\" r=\"50\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-80\" r=\"18\" fill=\"#0f2a22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -14 L140 -14 L140 14 L-30 14 Z\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 14 L100 50 L130 50 L130 14\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "tree": "<g><rect x=\"-20\" y=\"20\" width=\"40\" height=\"110\" fill=\"#8a5a32\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-40\" r=\"90\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-60\" cy=\"0\" r=\"60\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"0\" r=\"60\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "rowhouse": "<g><path d=\"M-160 120 L-160 -20 L-80 -90 L0 -20 L80 -90 L160 -20 L160 120 Z\" fill=\"#f2c27a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -20 L0 120\" stroke=\"#2a0f22\" stroke-width=\"8\"/><rect x=\"-120\" y=\"20\" width=\"40\" height=\"40\" fill=\"#4aa3df\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-60\" y=\"60\" width=\"36\" height=\"60\" fill=\"#8a5a32\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"20\" width=\"40\" height=\"40\" fill=\"#4aa3df\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"60\" width=\"36\" height=\"60\" fill=\"#8a5a32\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "sock": "<g><path d=\"M-40 -120 L40 -120 L40 40 Q40 80 90 90 Q130 100 120 130 Q110 150 60 140 L-20 120 Q-50 110 -40 60 Z\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -90 L40 -90 M-40 -60 L40 -60\" stroke=\"#ffffff\" stroke-width=\"10\"/></g>",
+  "fur": "<g><path d=\"M-140 -40 Q-150 -100 -90 -90 Q-40 -120 0 -90 Q40 -120 90 -90 Q150 -100 140 -40 Q160 40 120 70 Q60 110 0 90 Q-60 110 -120 70 Q-160 40 -140 -40 Z\" fill=\"#8a5a32\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -30 Q-60 -10 -80 10 M-20 -40 Q0 -20 -20 0 M40 -30 Q60 -10 40 10\" fill=\"none\" stroke=\"#5a3820\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>",
+  "skyline": "<g><rect x=\"-170\" y=\"-40\" width=\"70\" height=\"170\" fill=\"#4a5a7a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-120\" width=\"80\" height=\"250\" fill=\"#5a6a8a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-20\" y=\"-60\" width=\"70\" height=\"190\" fill=\"#4a5a7a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"50\" y=\"-150\" width=\"60\" height=\"280\" fill=\"#5a6a8a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"-20\" width=\"60\" height=\"150\" fill=\"#4a5a7a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -90 L-40 -90 M-80 -50 L-40 -50 M70 -120 L90 -120 M70 -80 L90 -80 M70 -40 L90 -40\" stroke=\"#ffd23f\" stroke-width=\"12\"/></g>",
+  "train": "<g><rect x=\"-150\" y=\"-60\" width=\"220\" height=\"110\" rx=\"10\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"70\" y=\"-110\" width=\"80\" height=\"160\" rx=\"8\" fill=\"#b02a2a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"-100\" width=\"40\" height=\"40\" fill=\"#4a4a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-100\" cy=\"70\" r=\"30\" fill=\"#4a4a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"70\" r=\"30\" fill=\"#4a4a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"70\" r=\"30\" fill=\"#4a4a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"-90\" width=\"40\" height=\"40\" fill=\"#9fd3f2\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "flag": "<g><path d=\"M-80 140 L-80 -140\" stroke=\"#2a0f22\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-80 -140 L120 -110 L-80 -60 Z\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "star": "<g><path d=\"M0 -110 L30 -35 L110 -35 L45 15 L70 95 L0 45 L-70 95 L-45 15 L-110 -35 L-30 -35 Z\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "heart": "<g><path d=\"M0 100 Q-140 0 -110 -70 Q-70 -130 0 -60 Q70 -130 110 -70 Q140 0 0 100 Z\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "person_g": "<g><path d=\"M-55 160 L-55 40 Q-55 -10 0 -10 Q55 -10 55 40 L55 160Z\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-60\" r=\"45\" fill=\"#f2c9a0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-15\" cy=\"-62\" r=\"5\" fill=\"#2a0f22\"/><circle cx=\"15\" cy=\"-62\" r=\"5\" fill=\"#2a0f22\"/></g>",
+  "person_y": "<g><path d=\"M-55 160 L-55 40 Q-55 -10 0 -10 Q55 -10 55 40 L55 160Z\" fill=\"#e5a92a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-60\" r=\"45\" fill=\"#f2c9a0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-15\" cy=\"-62\" r=\"5\" fill=\"#2a0f22\"/><circle cx=\"15\" cy=\"-62\" r=\"5\" fill=\"#2a0f22\"/></g>",
+  "person_p": "<g><path d=\"M-55 160 L-55 40 Q-55 -10 0 -10 Q55 -10 55 40 L55 160Z\" fill=\"#7a3f8a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-60\" r=\"45\" fill=\"#f2c9a0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-15\" cy=\"-62\" r=\"5\" fill=\"#2a0f22\"/><circle cx=\"15\" cy=\"-62\" r=\"5\" fill=\"#2a0f22\"/></g>",
+  "person_k": "<g><path d=\"M-55 160 L-55 40 Q-55 -10 0 -10 Q55 -10 55 40 L55 160Z\" fill=\"#2a2a35\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-60\" r=\"45\" fill=\"#f2c9a0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-15\" cy=\"-62\" r=\"5\" fill=\"#2a0f22\"/><circle cx=\"15\" cy=\"-62\" r=\"5\" fill=\"#2a0f22\"/></g>",
+  "silverbar": "<g><path d=\"M-120 50 L-80 -40 L80 -40 L120 50 Z\" fill=\"#c9ccd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -40 L-60 -20 L60 -20 L80 -40\" fill=\"#e6e8eb\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 10 L60 10\" stroke=\"#9aa0a8\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>",
+  "dollar": "<g><rect x=\"-150\" y=\"-75\" width=\"300\" height=\"150\" rx=\"12\" fill=\"#8fd18a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"45\" fill=\"#c9eec4\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text y=\"22\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"60\" text-anchor=\"middle\" fill=\"#2f7a3a\">$</text></g>",
+  "king": "<g><path d=\"M-55 160 L-55 40 Q-55 -10 0 -10 Q55 -10 55 40 L55 160Z\" fill=\"#e5a92a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-60\" r=\"45\" fill=\"#f2c9a0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-15\" cy=\"-62\" r=\"5\" fill=\"#2a0f22\"/><circle cx=\"15\" cy=\"-62\" r=\"5\" fill=\"#2a0f22\"/></g><g transform=\"translate(0 -118) scale(0.42)\"><g><path d=\"M-110 60 L-120 -50 L-60 0 L0 -80 L60 0 L120 -50 L110 60 Z\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-115\" y=\"50\" width=\"230\" height=\"36\" rx=\"8\" fill=\"#e5a92a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"20\" r=\"16\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-60\" cy=\"30\" r=\"12\" fill=\"#4aa3df\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"30\" r=\"12\" fill=\"#4aa3df\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g>",
+  "atlas": "<g><rect x=\"-170\" y=\"-120\" width=\"340\" height=\"240\" fill=\"#f0d9a8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140 -60 Q-60 -100 20 -60 Q90 -20 150 -70\" fill=\"none\" stroke=\"#4aa3df\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-150 60 Q-80 20 0 50 Q80 80 150 40\" fill=\"none\" stroke=\"#c9a463\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-170 -120 L-170 120 M170 -120 L170 120\" stroke=\"#c98b52\" stroke-width=\"18\"/></g>",
+  "nugget": "<g><path d=\"M-50 -30 Q-10 -60 40 -40 Q70 -5 50 30 Q20 60 -30 50 Q-70 20 -50 -30 Z\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -20 L0 -30\" stroke=\"#fff3c4\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>",
+  "smoke": "<g><circle cx=\"-40\" cy=\"0\" r=\"50\" fill=\"#8a8a8a\" opacity=\"0.8\"/><circle cx=\"20\" cy=\"-40\" r=\"60\" fill=\"#9a9a9a\" opacity=\"0.8\"/><circle cx=\"60\" cy=\"20\" r=\"45\" fill=\"#7a7a7a\" opacity=\"0.8\"/></g>",
+  "contract": "<g><rect x=\"-110\" y=\"-140\" width=\"220\" height=\"280\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-70 -90 L70 -90 M-70 -50 L70 -50 M-70 -10 L50 -10 M-70 30 L70 30 M-70 70 L20 70\" stroke=\"#9d978a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"100\" r=\"28\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "ledger": "<g><rect x=\"-140\" y=\"-110\" width=\"280\" height=\"220\" rx=\"10\" fill=\"#7a3f8a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"-90\" width=\"240\" height=\"180\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -90 L0 90 M-100 -50 L-20 -50 M-100 -10 L-20 -10 M-100 30 L-20 30 M20 -50 L100 -50 M20 -10 L100 -10 M20 30 L100 30\" stroke=\"#9d978a\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>",
+  "dress": "<g><path d=\"M-30 -10 L30 -10 L80 160 L-80 160 Z\" fill=\"#2a2a35\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-60\" r=\"45\" fill=\"#f2c9a0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -70 Q0 -140 50 -70 Q40 -90 0 -95 Q-40 -90 -50 -70 Z\" fill=\"#2a2a35\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-15\" cy=\"-58\" r=\"5\" fill=\"#2a0f22\"/><circle cx=\"15\" cy=\"-58\" r=\"5\" fill=\"#2a0f22\"/></g>",
+  "cig": "<g><rect x=\"-110\" y=\"-14\" width=\"200\" height=\"28\" rx=\"6\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"-14\" width=\"50\" height=\"28\" fill=\"#e5a92a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-118\" cy=\"0\" r=\"10\" fill=\"#e94b3c\"/></g>",
+  "paperstack": "<g><rect x=\"-130\" y=\"-30\" width=\"260\" height=\"60\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"-80\" width=\"240\" height=\"50\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-110\" y=\"-110\" width=\"220\" height=\"30\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(0 -170) scale(0.6)\"><g><path d=\"M-110 -40 L-60 -100 L60 -100 L110 -40 L0 110 Z\" fill=\"#bfe6ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -40 L110 -40 M-60 -100 L-30 -40 L0 110 L30 -40 L60 -100\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-70 -70 L-50 -90\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g></g>",
+  "ingot": "<g><path d=\"M-100 30 Q-110 -30 -60 -40 Q0 -70 60 -40 Q110 -30 100 30 Q60 60 0 50 Q-60 60 -100 30 Z\" fill=\"#c9ccd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -20 Q0 -40 50 -20\" fill=\"none\" stroke=\"#9aa0a8\" stroke-width=\"10\" stroke-linecap=\"round\"/></g>"
+ },
+ "parts": [
+  {
+   "title": "Der König, der den Goldpreis senkte",
+   "scenes": [
+    {
+     "say": "Ein König reist durch die Wüste und verschenkt so viel Gold, dass eine ganze Stadt ärmer wird.",
+     "cap": [
+      "Ein König verschenkt Gold.",
+      "Eine Stadt wird ärmer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2b36b\"/><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#e09a4a\"/><circle cx=\"820\" cy=\"170\" r=\"70\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"e1\" transform=\"translate(520 640) scale(1.4)\">{{camel}}</g><g id=\"e2\" transform=\"translate(760 380) scale(0.8)\">{{nugget}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "x",
+       "f": -700,
+       "t": 0,
+       "a": 0.0,
+       "b": 0.6,
+       "e": "o"
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 760,
+       "oy": 380
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Wie kann Gold eine Stadt ärmer machen?",
+     "cap": [
+      "Wie kann Gold",
+      "ärmer machen?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2b36b\"/><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#e09a4a\"/><g id=\"e1\" transform=\"translate(400 560) scale(1.8)\">{{nugget}}</g><g id=\"e2\" transform=\"translate(740 300) scale(1.2)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 740,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Der König heißt Mansa Musa und herrscht über das Reich Mali in Westafrika.",
+     "cap": [
+      "Mansa Musa,",
+      "Herrscher von Mali"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><circle id=\"e1\" cx=\"500\" cy=\"540\" r=\"220\" fill=\"#ffd23f\" opacity=\"0.25\"/><g id=\"e2\" transform=\"translate(500 600) scale(1.8)\">{{king}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0.6,
+       "t": 1.05,
+       "a": 0.0,
+       "b": 0.4,
+       "e": "o",
+       "ox": 500,
+       "oy": 540
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      }
+     ]
+    },
+    {
+     "say": "Mali hat damals riesige Goldvorkommen. Musa gilt als einer der reichsten Menschen aller Zeiten.",
+     "cap": [
+      "Mali hat riesige Goldminen.",
+      "Musa: einer der Reichsten"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(250 820) scale(0.9)\">{{goldbar}}</g><g id=\"e2\" transform=\"translate(500 820) scale(0.9)\">{{goldbar}}</g><g id=\"e3\" transform=\"translate(750 820) scale(0.9)\">{{goldbar}}</g><g id=\"e4\" transform=\"translate(375 720) scale(0.9)\">{{goldbar}}</g><g id=\"e5\" transform=\"translate(625 720) scale(0.9)\">{{goldbar}}</g><g id=\"e6\" transform=\"translate(500 620) scale(0.9)\">{{goldbar}}</g><g id=\"e7\" transform=\"translate(500 330) scale(1.0)\">{{crown}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 250,
+       "oy": 820
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.12,
+       "b": 0.27,
+       "e": "back",
+       "ox": 500,
+       "oy": 820
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.19,
+       "b": 0.34,
+       "e": "back",
+       "ox": 750,
+       "oy": 820
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.41,
+       "e": "back",
+       "ox": 375,
+       "oy": 720
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.33,
+       "b": 0.48,
+       "e": "back",
+       "ox": 625,
+       "oy": 720
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "e7",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      }
+     ]
+    },
+    {
+     "say": "Dreizehnhundertvierundzwanzig pilgert er nach Mekka. Unterwegs macht er Station in Kairo.",
+     "cap": [
+      "1324 pilgert er nach Mekka,",
+      "mit Halt in Kairo."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2b36b\"/><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#e09a4a\"/><g id=\"e1\" transform=\"translate(760 640) scale(1.3)\">{{pyramid}}</g><g id=\"e2\" transform=\"translate(220 660) scale(1.0)\">{{camel}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 0,
+       "t": 300,
+       "a": 0.05,
+       "b": 0.9,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Dort verteilt er Gold an den Hof. Jeder hohe Beamte bekommt eine ganze Ladung.",
+     "cap": [
+      "Er verschenkt Gold",
+      "an jeden Hofbeamten."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2b36b\"/><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#e09a4a\"/><g id=\"e1\" transform=\"translate(500 620) scale(1.3)\">{{king}}</g><g id=\"e2\" transform=\"translate(200 380) scale(0.6)\">{{nugget}}</g><g id=\"e3\" transform=\"translate(320 300) scale(0.6)\">{{nugget}}</g><g id=\"e4\" transform=\"translate(680 300) scale(0.6)\">{{nugget}}</g><g id=\"e5\" transform=\"translate(800 380) scale(0.6)\">{{nugget}}</g><g id=\"e6\" transform=\"translate(150 680) scale(0.9)\">{{person}}</g><g id=\"e7\" transform=\"translate(850 680) scale(0.9)\">{{person}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.35,
+       "e": "back",
+       "ox": 200,
+       "oy": 380
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.45,
+       "e": "back",
+       "ox": 320,
+       "oy": 300
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 680,
+       "oy": 300
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 800,
+       "oy": 380
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.25,
+       "e": "back",
+       "ox": 150,
+       "oy": 680
+      },
+      {
+       "id": "e7",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.16,
+       "b": 0.31,
+       "e": "back",
+       "ox": 850,
+       "oy": 680
+      }
+     ]
+    },
+    {
+     "say": "Plötzlich gibt es in Kairo viel mehr Gold als vorher. Und was häufig ist, wird billiger.",
+     "cap": [
+      "Mehr Gold in der Stadt.",
+      "Was häufig ist, wird billig."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2b36b\"/><g id=\"e1\" transform=\"translate(180 330) scale(0.7)\">{{nugget}}</g><g id=\"e2\" transform=\"translate(340 330) scale(0.7)\">{{nugget}}</g><g id=\"e3\" transform=\"translate(500 330) scale(0.7)\">{{nugget}}</g><g id=\"e4\" transform=\"translate(660 330) scale(0.7)\">{{nugget}}</g><g id=\"e5\" transform=\"translate(820 330) scale(0.7)\">{{nugget}}</g><g id=\"e6\" transform=\"translate(180 500) scale(0.7)\">{{nugget}}</g><g id=\"e7\" transform=\"translate(340 500) scale(0.7)\">{{nugget}}</g><g id=\"e8\" transform=\"translate(500 500) scale(0.7)\">{{nugget}}</g><g id=\"e9\" transform=\"translate(660 500) scale(0.7)\">{{nugget}}</g><g id=\"e10\" transform=\"translate(820 500) scale(0.7)\">{{nugget}}</g><g id=\"e11\" transform=\"translate(180 670) scale(0.7)\">{{nugget}}</g><g id=\"e12\" transform=\"translate(340 670) scale(0.7)\">{{nugget}}</g><g id=\"e13\" transform=\"translate(500 670) scale(0.7)\">{{nugget}}</g><g id=\"e14\" transform=\"translate(660 670) scale(0.7)\">{{nugget}}</g><g id=\"e15\" transform=\"translate(820 670) scale(0.7)\">{{nugget}}</g><path id=\"e16\" d=\"M880 250 L880 800\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"e17\" transform=\"translate(880 800) rotate(90.0)\"><path d=\"M-10 -30 L30 0 L-10 30 Z\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 180,
+       "oy": 330
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.085,
+       "b": 0.235,
+       "e": "back",
+       "ox": 340,
+       "oy": 330
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.12,
+       "b": 0.27,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.155,
+       "b": 0.305,
+       "e": "back",
+       "ox": 660,
+       "oy": 330
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.19,
+       "b": 0.34,
+       "e": "back",
+       "ox": 820,
+       "oy": 330
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.225,
+       "b": 0.375,
+       "e": "back",
+       "ox": 180,
+       "oy": 500
+      },
+      {
+       "id": "e7",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.41,
+       "e": "back",
+       "ox": 340,
+       "oy": 500
+      },
+      {
+       "id": "e8",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.295,
+       "b": 0.445,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e9",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.33,
+       "b": 0.48,
+       "e": "back",
+       "ox": 660,
+       "oy": 500
+      },
+      {
+       "id": "e10",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.365,
+       "b": 0.515,
+       "e": "back",
+       "ox": 820,
+       "oy": 500
+      },
+      {
+       "id": "e11",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 180,
+       "oy": 670
+      },
+      {
+       "id": "e12",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.435,
+       "b": 0.585,
+       "e": "back",
+       "ox": 340,
+       "oy": 670
+      },
+      {
+       "id": "e13",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.47,
+       "b": 0.62,
+       "e": "back",
+       "ox": 500,
+       "oy": 670
+      },
+      {
+       "id": "e14",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.505,
+       "b": 0.655,
+       "e": "back",
+       "ox": 660,
+       "oy": 670
+      },
+      {
+       "id": "e15",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.54,
+       "b": 0.69,
+       "e": "back",
+       "ox": 820,
+       "oy": 670
+      },
+      {
+       "id": "e16",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 560,
+       "a": 0.5,
+       "b": 0.85
+      },
+      {
+       "id": "e17",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.83,
+       "b": 0.95,
+       "e": "back",
+       "ox": 880,
+       "oy": 800
+      }
+     ]
+    },
+    {
+     "say": "Ein Zeitzeuge schreibt: Der Wert des Goldes fiel in Ägypten deutlich.",
+     "cap": [
+      "Ein Zeitzeuge schreibt:",
+      "Gold verlor an Wert."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(500 520) scale(2.0)\">{{scroll}}</g><g id=\"e2\" transform=\"translate(500 520) scale(0.6)\">{{nugget}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.6,
+       "b": 0.85
+      }
+     ]
+    },
+    {
+     "say": "Und das hält an. Noch rund zwölf Jahre später ist der Goldpreis nicht erholt.",
+     "cap": [
+      "Noch 12 Jahre später",
+      "ist er nicht erholt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(330 540) scale(1.5)\">{{calendar}}</g><rect x=\"452.0\" y=\"494.5\" width=\"536\" height=\"121.50000000000001\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e2\" x=\"720\" y=\"580\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" text-anchor=\"middle\" fill=\"#ffd23f\">0 Jahre</text>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 330,
+       "oy": 540
+      },
+      {
+       "id": "e2",
+       "p": "num",
+       "f": 0,
+       "t": 12,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} Jahre"
+      }
+     ]
+    },
+    {
+     "say": "Ein einziger Mensch hat also den Preis von Gold in einem ganzen Land gedrückt.",
+     "cap": [
+      "Ein Mensch drückte",
+      "den Goldpreis eines Landes."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(340 620) scale(1.4)\">{{king}}</g><rect id=\"e2\" x=\"520\" y=\"400.0\" width=\"90\" height=\"420.0\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect id=\"e3\" x=\"640\" y=\"526.0\" width=\"90\" height=\"294.0\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect id=\"e4\" x=\"760\" y=\"610.0\" width=\"90\" height=\"210.0\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 820 L880 820\" stroke=\"#2a0f22\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 340,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "o",
+       "ox": 565.0,
+       "oy": 820
+      },
+      {
+       "id": "e3",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.18,
+       "b": 0.43,
+       "e": "o",
+       "ox": 685.0,
+       "oy": 820
+      },
+      {
+       "id": "e4",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.51,
+       "e": "o",
+       "ox": 805.0,
+       "oy": 820
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Wie macht Gold eine Stadt ärmer?"
+  },
+  {
+   "title": "Der König auf der Landkarte",
+   "scenes": [
+    {
+     "say": "Auf einer der berühmtesten Landkarten des Mittelalters sitzt ein König mit einer Goldmünze in der Hand.",
+     "cap": [
+      "Auf einer alten Karte:",
+      "ein König mit Gold"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(500 520) scale(2.3)\">{{atlas}}</g><g id=\"e2\" transform=\"translate(560 600) scale(0.6)\">{{king}}</g><g id=\"e3\" transform=\"translate(650 520) scale(0.4)\">{{nugget}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.45,
+       "e": "back",
+       "ox": 560,
+       "oy": 600
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.6,
+       "e": "back",
+       "ox": 650,
+       "oy": 520
+      },
+      {
+       "id": "e3",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Die Karte heißt Katalanischer Atlas und entsteht dreizehnhundertfünfundsiebzig auf Mallorca.",
+     "cap": [
+      "Katalanischer Atlas,",
+      "1375 auf Mallorca"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><g transform=\"translate(0 740)\">{{sea}}</g><g id=\"e1\" transform=\"translate(660 760) scale(1.6)\">{{island}}</g><g id=\"e2\" transform=\"translate(280 300) scale(0.9)\">{{atlas}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 280,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Aber warum malt ein Kartenmacher in Europa einen König aus Afrika?",
+     "cap": [
+      "Warum malt Europa",
+      "einen König aus Afrika?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(420 560) scale(1.6)\">{{atlas}}</g><g id=\"e2\" transform=\"translate(790 260) scale(1.0)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 790,
+       "oy": 260
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Der König auf der Karte ist Mansa Musa. Er war da schon gestorben.",
+     "cap": [
+      "Es ist Mansa Musa.",
+      "Da schon tot."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 600) scale(1.8)\">{{king}}</g><g id=\"e2\" transform=\"translate(820 220) scale(0.6)\">{{star}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 820,
+       "oy": 220
+      }
+     ]
+    },
+    {
+     "say": "Doch die Geschichten über sein Gold waren bis nach Europa gelangt.",
+     "cap": [
+      "Die Geschichten über sein Gold",
+      "erreichten Europa."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/><g id=\"e1\" transform=\"translate(500 540) scale(2.4)\">{{globe}}</g><path id=\"e2\" d=\"M380 640 Q420 380 560 330\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"e3\" transform=\"translate(380 640) scale(0.6)\">{{nugget}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 420,
+       "a": 0.15,
+       "b": 0.7
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 380,
+       "oy": 640
+      }
+     ]
+    },
+    {
+     "say": "Malis Gold galt als besonders rein und begehrt. Es zog Händler aus vielen Ländern an.",
+     "cap": [
+      "Malis Gold galt",
+      "als besonders rein."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><circle id=\"e1\" cx=\"500\" cy=\"520\" r=\"280\" fill=\"#ffd23f\" opacity=\"0.25\"/><g id=\"e2\" transform=\"translate(500 520) scale(2.4)\">{{nugget}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0.6,
+       "t": 1.05,
+       "a": 0.0,
+       "b": 0.4,
+       "e": "o",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 500,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Auf der Karte führen Handelswege durch die Wüste direkt zu ihm.",
+     "cap": [
+      "Handelswege führen",
+      "direkt zu ihm."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2b36b\"/><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#e09a4a\"/><path id=\"e1\" d=\"M80 300 Q300 500 520 520\" stroke=\"#7a4220\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><path id=\"e2\" d=\"M920 260 Q700 480 540 520\" stroke=\"#7a4220\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"e3\" transform=\"translate(520 600) scale(1.0)\">{{king}}</g><g id=\"e4\" transform=\"translate(140 700) scale(0.6)\">{{camel}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 520,
+       "a": 0.05,
+       "b": 0.5
+      },
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 480,
+       "a": 0.2,
+       "b": 0.65
+      },
+      {
+       "id": "e4",
+       "p": "x",
+       "f": 0,
+       "t": 180,
+       "a": 0.1,
+       "b": 0.9,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Für Europa war er so etwas wie ein Wegweiser zum Gold.",
+     "cap": [
+      "Für Europa:",
+      "ein Wegweiser zum Gold"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(500 440) scale(1.6)\">{{pin}}</g><g id=\"e2\" transform=\"translate(500 760) scale(0.9)\">{{nugget}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 440
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 760
+      }
+     ]
+    },
+    {
+     "say": "Eine Pilgerreise machte einen König also für Jahrhunderte berühmt.",
+     "cap": [
+      "Eine Reise machte ihn",
+      "für Jahrhunderte berühmt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 560) scale(1.8)\">{{atlas}}</g><g id=\"e2\" transform=\"translate(500 240) scale(0.8)\">{{crown}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 240
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die Feuerwehr des reichsten Römers",
+   "scenes": [
+    {
+     "say": "Im alten Rom brennt ein Haus. Ein reicher Mann kommt mit seiner eigenen Feuerwehr.",
+     "cap": [
+      "Ein Haus in Rom brennt.",
+      "Ein Reicher bringt Feuerwehr."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><rect x=\"0\" y=\"820\" width=\"1000\" height=\"180\" fill=\"#8a4a2a\"/><g id=\"e1\" transform=\"translate(500 620) scale(1.8)\">{{house}}</g><g id=\"e2\" transform=\"translate(500 420) scale(1.5)\">{{flame}}</g><g id=\"e3\" transform=\"translate(820 760) scale(0.8)\">{{bucket}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.25,
+       "b": 0.5
+      },
+      {
+       "id": "e3",
+       "p": "x",
+       "f": 400,
+       "t": 0,
+       "a": 0.3,
+       "b": 0.7,
+       "e": "o"
+      }
+     ]
+    },
+    {
+     "say": "Aber er löscht nicht sofort. Zuerst macht er dem Besitzer ein Angebot.",
+     "cap": [
+      "Er löscht nicht sofort.",
+      "Zuerst ein Angebot."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><rect x=\"0\" y=\"820\" width=\"1000\" height=\"180\" fill=\"#8a4a2a\"/><g id=\"e1\" transform=\"translate(640 620) scale(1.3)\">{{house}}</g><g id=\"e2\" transform=\"translate(640 460) scale(1.0)\">{{flame}}</g><g id=\"e3\" transform=\"translate(250 520) scale(1.0)\">{{contract}}</g>",
+     "anim": [
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 250,
+       "oy": 520
+      },
+      {
+       "id": "e3",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 250,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Er kauft das brennende Haus und die Nachbarhäuser, und zwar billig.",
+     "cap": [
+      "Er kauft das Haus",
+      "und die Nachbarn, billig."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><rect x=\"0\" y=\"820\" width=\"1000\" height=\"180\" fill=\"#8a4a2a\"/><g id=\"e1\" transform=\"translate(200 640) scale(1.0)\">{{house}}</g><g id=\"e2\" transform=\"translate(500 640) scale(1.0)\">{{house}}</g><g id=\"e3\" transform=\"translate(800 640) scale(1.0)\">{{house}}</g><g id=\"e4\" transform=\"translate(500 280) scale(0.9)\">{{check}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 200,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.17,
+       "b": 0.32,
+       "e": "back",
+       "ox": 500,
+       "oy": 640
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.44,
+       "e": "back",
+       "ox": 800,
+       "oy": 640
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 500,
+       "oy": 280
+      }
+     ]
+    },
+    {
+     "say": "Der Mann heißt Marcus Licinius Crassus und lebt vor über zweitausend Jahren.",
+     "cap": [
+      "Marcus Licinius Crassus,",
+      "vor über 2000 Jahren"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><g id=\"e1\" transform=\"translate(500 520) scale(2.0)\">{{helmet}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Laut dem Geschichtsschreiber Plutarch besitzt er über fünfhundert Sklaven, die Bauleute und Architekten sind.",
+     "cap": [
+      "Über 500 Bauleute",
+      "arbeiten für ihn."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><g id=\"e1\" transform=\"translate(180 500) scale(0.75)\">{{person_y}}</g><g id=\"e2\" transform=\"translate(340 500) scale(0.75)\">{{person_y}}</g><g id=\"e3\" transform=\"translate(500 500) scale(0.75)\">{{person_y}}</g><g id=\"e4\" transform=\"translate(660 500) scale(0.75)\">{{person_y}}</g><g id=\"e5\" transform=\"translate(820 500) scale(0.75)\">{{person_y}}</g><g id=\"e6\" transform=\"translate(180 760) scale(0.75)\">{{person_y}}</g><g id=\"e7\" transform=\"translate(340 760) scale(0.75)\">{{person_y}}</g><g id=\"e8\" transform=\"translate(500 760) scale(0.75)\">{{person_y}}</g><g id=\"e9\" transform=\"translate(660 760) scale(0.75)\">{{person_y}}</g><g id=\"e10\" transform=\"translate(820 760) scale(0.75)\">{{person_y}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 180,
+       "oy": 500
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.25,
+       "e": "back",
+       "ox": 340,
+       "oy": 500
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.35,
+       "e": "back",
+       "ox": 660,
+       "oy": 500
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.4,
+       "e": "back",
+       "ox": 820,
+       "oy": 500
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.45,
+       "e": "back",
+       "ox": 180,
+       "oy": 760
+      },
+      {
+       "id": "e7",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.5,
+       "e": "back",
+       "ox": 340,
+       "oy": 760
+      },
+      {
+       "id": "e8",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 500,
+       "oy": 760
+      },
+      {
+       "id": "e9",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.6,
+       "e": "back",
+       "ox": 660,
+       "oy": 760
+      },
+      {
+       "id": "e10",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 820,
+       "oy": 760
+      }
+     ]
+    },
+    {
+     "say": "Erst nach dem Kauf wird gelöscht. Danach baut er das Viertel neu auf.",
+     "cap": [
+      "Erst nach dem Kauf: löschen",
+      "und neu bauen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><rect x=\"0\" y=\"820\" width=\"1000\" height=\"180\" fill=\"#8a4a2a\"/><g id=\"e1\" transform=\"translate(500 640) scale(1.8)\">{{rowhouse}}</g><g id=\"e2\" transform=\"translate(820 380) scale(0.8)\">{{bucket}}</g><g id=\"e3\" transform=\"translate(500 380) scale(1.4)\">{{smoke}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.3,
+       "e": "back",
+       "ox": 820,
+       "oy": 380
+      },
+      {
+       "id": "e3",
+       "p": "o",
+       "f": 1,
+       "t": 0.15,
+       "a": 0.2,
+       "b": 0.8
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 1,
+       "t": 0.6,
+       "a": 0.2,
+       "b": 0.8,
+       "ox": 500,
+       "oy": 380
+      }
+     ]
+    },
+    {
+     "say": "So wird aus einem Erbe von dreihundert Talenten ein Vermögen von siebentausendeinhundert Talenten.",
+     "cap": [
+      "Aus 300 Talenten",
+      "werden 7100 Talente."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><rect x=\"294.0\" y=\"256.5\" width=\"412\" height=\"175.5\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"380\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"130\" text-anchor=\"middle\" fill=\"#ffd23f\">300</text><g id=\"e3\" transform=\"translate(300 720) scale(0.9)\">{{bag}}</g><g id=\"e4\" transform=\"translate(500 720) scale(0.9)\">{{bag}}</g><g id=\"e5\" transform=\"translate(700 720) scale(0.9)\">{{bag}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 300,
+       "t": 7100,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.45,
+       "e": "back",
+       "ox": 300,
+       "oy": 720
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.36,
+       "b": 0.51,
+       "e": "back",
+       "ox": 500,
+       "oy": 720
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.42,
+       "b": 0.57,
+       "e": "back",
+       "ox": 700,
+       "oy": 720
+      }
+     ]
+    },
+    {
+     "say": "Ein Talent waren rund sechsundzwanzig Kilo Silber. Crassus ist der reichste Römer seiner Zeit.",
+     "cap": [
+      "1 Talent: rund 26 kg Silber.",
+      "Der reichste Römer"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(330 600) scale(1.5)\">{{silverbar}}</g><g id=\"e2\" transform=\"translate(700 560) scale(1.2)\">{{crown}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 330,
+       "oy": 600
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.55,
+       "e": "back",
+       "ox": 700,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 700,
+       "oy": 560
+      }
+     ]
+    },
+    {
+     "say": "Er soll gesagt haben, reich ist nur, wer von seinem Geld eine ganze Armee bezahlen kann.",
+     "cap": [
+      "Reich ist nur,",
+      "wer ein Heer bezahlen kann."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><g id=\"e1\" transform=\"translate(160 640) scale(0.8)\">{{helmet}}</g><g id=\"e2\" transform=\"translate(390 600) scale(0.8)\">{{helmet}}</g><g id=\"e3\" transform=\"translate(610 600) scale(0.8)\">{{helmet}}</g><g id=\"e4\" transform=\"translate(840 640) scale(0.8)\">{{helmet}}</g><g id=\"e5\" transform=\"translate(500 300) scale(0.8)\">{{bag}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 160,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.13,
+       "b": 0.28,
+       "e": "back",
+       "ox": 390,
+       "oy": 600
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.21,
+       "b": 0.36,
+       "e": "back",
+       "ox": 610,
+       "oy": 600
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.44,
+       "e": "back",
+       "ox": 840,
+       "oy": 640
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Warum löschte er erst später?"
+  },
+  {
+   "title": "Der Kaiser, der seine Soldaten bezahlte",
+   "scenes": [
+    {
+     "say": "Ein Kaiser zahlt die Rente seiner Soldaten aus der eigenen Tasche.",
+     "cap": [
+      "Ein Kaiser zahlt Renten",
+      "aus eigener Tasche."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><g id=\"e1\" transform=\"translate(500 300) scale(1.2)\">{{crown}}</g><g id=\"e2\" transform=\"translate(500 680) scale(1.5)\">{{bag}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 680
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.5,
+       "b": 0.75
+      }
+     ]
+    },
+    {
+     "say": "Es ist Augustus, der erste Kaiser Roms.",
+     "cap": [
+      "Augustus,",
+      "der erste Kaiser Roms"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><circle id=\"e1\" cx=\"500\" cy=\"560\" r=\"220\" fill=\"#ffd23f\" opacity=\"0.25\"/><g id=\"e2\" transform=\"translate(500 620) scale(1.8)\">{{king}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0.6,
+       "t": 1.05,
+       "a": 0.0,
+       "b": 0.4,
+       "e": "o",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      }
+     ]
+    },
+    {
+     "say": "Im Jahr sechs nach Christus gründet er eine eigene Kasse für die Soldaten.",
+     "cap": [
+      "Jahr 6:",
+      "eine Kasse für Soldaten"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><g id=\"e1\" transform=\"translate(400 600) scale(1.6)\">{{chest}}</g><g id=\"e2\" transform=\"translate(760 460) scale(0.7)\">{{helmet}}</g><g id=\"e3\" transform=\"translate(760 700) scale(0.7)\">{{helmet}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 400,
+       "oy": 600
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 760,
+       "oy": 460
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.46,
+       "b": 0.61,
+       "e": "back",
+       "ox": 760,
+       "oy": 700
+      }
+     ]
+    },
+    {
+     "say": "Er füllt sie mit hundertsiebzig Millionen Sesterzen aus seinem eigenen Vermögen.",
+     "cap": [
+      "Er gibt 170 Millionen",
+      "Sesterzen dazu."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><rect x=\"173.0\" y=\"206.5\" width=\"654\" height=\"175.5\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"330\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"130\" text-anchor=\"middle\" fill=\"#ffd23f\">0 Mio</text><g id=\"e3\" transform=\"translate(380 720) scale(0.9)\">{{goldcoin}}</g><g id=\"e4\" transform=\"translate(620 720) scale(0.9)\">{{goldcoin}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 170,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} Mio"
+      },
+      {
+       "id": "e3",
+       "p": "y",
+       "f": -700,
+       "t": 0,
+       "a": 0.3,
+       "b": 0.55,
+       "e": "bounce"
+      },
+      {
+       "id": "e4",
+       "p": "y",
+       "f": -700,
+       "t": 0,
+       "a": 0.45,
+       "b": 0.7,
+       "e": "bounce"
+      }
+     ]
+    },
+    {
+     "say": "Woher hat ein Mensch so viel Geld?",
+     "cap": [
+      "Woher hat er",
+      "so viel Geld?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><g id=\"e1\" transform=\"translate(500 500) scale(2.0)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Ein großer Teil kommt aus Ägypten, dem reichsten Land am Mittelmeer.",
+     "cap": [
+      "Viel kommt aus Ägypten,",
+      "dem reichsten Land am Meer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2b36b\"/><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#e09a4a\"/><circle cx=\"820\" cy=\"170\" r=\"70\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"e1\" transform=\"translate(380 620) scale(1.5)\">{{pyramid}}</g><g id=\"e2\" transform=\"translate(680 660) scale(1.1)\">{{pyramid}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 380,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 680,
+       "oy": 660
+      }
+     ]
+    },
+    {
+     "say": "Augustus hatte Ägypten erobert und hält es streng unter eigener Kontrolle.",
+     "cap": [
+      "Ägypten steht unter",
+      "seiner Kontrolle."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2b36b\"/><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#e09a4a\"/><g id=\"e1\" transform=\"translate(500 640) scale(1.5)\">{{pyramid}}</g><g id=\"e2\" transform=\"translate(760 420) scale(1.0)\">{{flag}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 760,
+       "oy": 420
+      },
+      {
+       "id": "e2",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 760,
+       "oy": 420
+      }
+     ]
+    },
+    {
+     "say": "Senatoren dürfen Ägypten nur mit seiner Erlaubnis betreten.",
+     "cap": [
+      "Senatoren brauchen",
+      "seine Erlaubnis."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2b36b\"/><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#e09a4a\"/><g id=\"e1\" transform=\"translate(700 640) scale(1.2)\">{{pyramid}}</g><g id=\"e2\" transform=\"translate(300 660) scale(1.1)\">{{person_p}}</g><g id=\"e3\" transform=\"translate(480 400) scale(0.8)\">{{cross}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "x",
+       "f": -300,
+       "t": 0,
+       "a": 0.0,
+       "b": 0.4,
+       "e": "o"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 480,
+       "oy": 400
+      }
+     ]
+    },
+    {
+     "say": "Das Getreide und das Gold vom Nil machen ihn mächtiger als jeden anderen in Rom.",
+     "cap": [
+      "Getreide und Gold vom Nil",
+      "machen ihn mächtig."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(300 620) scale(1.2)\">{{crate}}</g><g id=\"e2\" transform=\"translate(700 620) scale(1.2)\">{{goldbar}}</g><g id=\"e3\" transform=\"translate(500 300) scale(1.0)\">{{crown}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 700,
+       "oy": 620
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      },
+      {
+       "id": "e3",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Wer die Soldaten bezahlt, dem sind sie treu. Augustus wusste das genau.",
+     "cap": [
+      "Wer Soldaten bezahlt,",
+      "dem sind sie treu."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#b85c38\"/><g id=\"e1\" transform=\"translate(250 640) scale(0.9)\">{{helmet}}</g><g id=\"e2\" transform=\"translate(500 600) scale(0.9)\">{{helmet}}</g><g id=\"e3\" transform=\"translate(750 640) scale(0.9)\">{{helmet}}</g><g id=\"e4\" transform=\"translate(500 280) scale(0.8)\">{{heart}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 250,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.11,
+       "b": 0.26,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.17,
+       "b": 0.32,
+       "e": "back",
+       "ox": 750,
+       "oy": 640
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 500,
+       "oy": 280
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Der Mann, der einen Kaiser kaufte",
+   "scenes": [
+    {
+     "say": "Fünfzehnhundertneunzehn wird ein neuer Kaiser gewählt. Gewinnen wird, wer am meisten zahlt.",
+     "cap": [
+      "1519: Kaiserwahl.",
+      "Wer zahlt, gewinnt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(500 380) scale(1.6)\">{{crown}}</g><g id=\"e2\" transform=\"translate(500 760) scale(1.0)\">{{bag}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 760
+      }
+     ]
+    },
+    {
+     "say": "Sieben Kurfürsten wählen. Und jeder will vorher Geld sehen.",
+     "cap": [
+      "7 Kurfürsten wählen.",
+      "Jeder will Geld."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(120 640) scale(0.75)\">{{person_p}}</g><g id=\"e2\" transform=\"translate(250 640) scale(0.75)\">{{person_p}}</g><g id=\"e3\" transform=\"translate(380 640) scale(0.75)\">{{person_p}}</g><g id=\"e4\" transform=\"translate(500 640) scale(0.75)\">{{person_p}}</g><g id=\"e5\" transform=\"translate(620 640) scale(0.75)\">{{person_p}}</g><g id=\"e6\" transform=\"translate(750 640) scale(0.75)\">{{person_p}}</g><g id=\"e7\" transform=\"translate(880 640) scale(0.75)\">{{person_p}}</g><g id=\"e8\" transform=\"translate(500 300) scale(0.8)\">{{goldcoin}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 120,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.11,
+       "b": 0.26,
+       "e": "back",
+       "ox": 250,
+       "oy": 640
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.17,
+       "b": 0.32,
+       "e": "back",
+       "ox": 380,
+       "oy": 640
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.23,
+       "b": 0.38,
+       "e": "back",
+       "ox": 500,
+       "oy": 640
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.44,
+       "e": "back",
+       "ox": 620,
+       "oy": 640
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.5,
+       "e": "back",
+       "ox": 750,
+       "oy": 640
+      },
+      {
+       "id": "e7",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.41,
+       "b": 0.56,
+       "e": "back",
+       "ox": 880,
+       "oy": 640
+      },
+      {
+       "id": "e8",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      },
+      {
+       "id": "e8",
+       "p": "spin",
+       "f": 60,
+       "ox": 500,
+       "oy": 300
+      }
+     ]
+    },
+    {
+     "say": "Der junge Karl aus dem Haus Habsburg will die Krone. Aber er hat nicht genug Geld.",
+     "cap": [
+      "Karl will die Krone.",
+      "Aber ihm fehlt Geld."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(380 640) scale(1.4)\">{{person_y}}</g><g id=\"e2\" transform=\"translate(700 360) scale(1.0)\">{{crown}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "o",
+       "f": 1,
+       "t": 0.15,
+       "a": 0.3,
+       "b": 0.8
+      }
+     ]
+    },
+    {
+     "say": "Insgesamt kostet die Wahl über achthundertfünfzigtausend Gulden.",
+     "cap": [
+      "Die Wahl kostet",
+      "über 850 000 Gulden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><rect x=\"232.0\" y=\"286.0\" width=\"536\" height=\"162.0\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"400\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><g id=\"e3\" transform=\"translate(300 740) scale(0.8)\">{{goldcoin}}</g><g id=\"e4\" transform=\"translate(500 740) scale(0.8)\">{{goldcoin}}</g><g id=\"e5\" transform=\"translate(700 740) scale(0.8)\">{{goldcoin}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 850000,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 300,
+       "oy": 740
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.46,
+       "b": 0.61,
+       "e": "back",
+       "ox": 500,
+       "oy": 740
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.52,
+       "b": 0.67,
+       "e": "back",
+       "ox": 700,
+       "oy": 740
+      }
+     ]
+    },
+    {
+     "say": "Rund zwei Drittel davon leiht ihm ein einziger Kaufmann aus Augsburg.",
+     "cap": [
+      "2 Drittel leiht ihm",
+      "ein Kaufmann aus Augsburg."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><circle cx=\"500\" cy=\"520\" r=\"230\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path id=\"kq\" d=\"M500 520 L500 290 A230 230 0 0 0 301 635 Z\" fill=\"#0f2a22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"e1\" transform=\"translate(500 560) scale(0.9)\">{{person_g}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      }
+     ]
+    },
+    {
+     "say": "Sein Name ist Jakob Fugger. Man nennt ihn bis heute Jakob den Reichen.",
+     "cap": [
+      "Jakob Fugger,",
+      "genannt der Reiche"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><circle id=\"e1\" cx=\"500\" cy=\"560\" r=\"220\" fill=\"#ffd23f\" opacity=\"0.25\"/><g id=\"e2\" transform=\"translate(500 620) scale(1.8)\">{{person_g}}</g><g id=\"e3\" transform=\"translate(500 400) scale(0.6)\">{{tophat}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0.6,
+       "t": 1.05,
+       "a": 0.0,
+       "b": 0.4,
+       "e": "o",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.55,
+       "e": "back",
+       "ox": 500,
+       "oy": 400
+      }
+     ]
+    },
+    {
+     "say": "Sein Geld stammt vor allem aus dem Handel mit Silber und Kupfer aus den Bergwerken.",
+     "cap": [
+      "Sein Geld: Silber und Kupfer",
+      "aus Bergwerken"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#6a8fb0\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#5c8a3a\"/><g id=\"e1\" transform=\"translate(400 640) scale(1.4)\">{{mine}}</g><g id=\"e2\" transform=\"translate(780 760) scale(0.9)\">{{cart}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "x",
+       "f": -300,
+       "t": 0,
+       "a": 0.2,
+       "b": 0.7,
+       "e": "o"
+      }
+     ]
+    },
+    {
+     "say": "Mit seinem Geld wird Karl gewählt und als Karl der Fünfte Kaiser.",
+     "cap": [
+      "Karl wird gewählt.",
+      "Kaiser Karl V."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(500 620) scale(1.8)\">{{king}}</g><g id=\"e2\" transform=\"translate(800 260) scale(0.9)\">{{check}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.6,
+       "e": "back",
+       "ox": 800,
+       "oy": 260
+      }
+     ]
+    },
+    {
+     "say": "Vier Jahre später zahlt der Kaiser nicht pünktlich zurück. Fugger schreibt ihm einen Brief.",
+     "cap": [
+      "Der Kaiser zahlt nicht.",
+      "Fugger schreibt einen Brief."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(500 520) scale(2.0)\">{{letter}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e1",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 500,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Sinngemäß steht darin: Ohne mich wärst du gar nicht Kaiser geworden.",
+     "cap": [
+      "Ohne mich",
+      "wärst du nicht Kaiser."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(330 540) scale(1.3)\">{{letter}}</g><g id=\"e2\" transform=\"translate(720 520) scale(1.1)\">{{crown}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 720,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.5,
+       "b": 0.75
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Wie kauft man einen Kaiser?"
+  },
+  {
+   "title": "Die Miete, die seit fünfhundert Jahren gleich ist",
+   "scenes": [
+    {
+     "say": "In Augsburg zahlt man für eine Wohnung im Jahr weniger als einen Euro.",
+     "cap": [
+      "Eine Wohnung in Augsburg:",
+      "unter 1 Euro im Jahr"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(500 600) scale(2.0)\">{{rowhouse}}</g><g id=\"e2\" transform=\"translate(820 240) scale(0.7)\">{{coin}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 820,
+       "oy": 240
+      },
+      {
+       "id": "e2",
+       "p": "spin",
+       "f": 60,
+       "ox": 820,
+       "oy": 240
+      }
+     ]
+    },
+    {
+     "say": "Genau gesagt: achtundachtzig Cent Kaltmiete im Jahr.",
+     "cap": [
+      "Genau:",
+      "0,88 Euro im Jahr"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\"><text x=\"509\" y=\"569\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"180\" text-anchor=\"middle\" fill=\"#2a0f22\">0,88 €</text><text x=\"500\" y=\"560\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"180\" text-anchor=\"middle\" fill=\"#ffd23f\">0,88 €</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 497.0
+      },
+      {
+       "id": "e1",
+       "p": "shake",
+       "f": 7,
+       "t": 8,
+       "a": 0.3,
+       "b": 0.6
+      }
+     ]
+    },
+    {
+     "say": "Wie geht das in einer deutschen Großstadt?",
+     "cap": [
+      "Wie geht das",
+      "in einer Großstadt?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(400 620) scale(1.6)\">{{rowhouse}}</g><g id=\"e2\" transform=\"translate(780 300) scale(1.1)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 780,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Die Siedlung heißt Fuggerei. Jakob Fugger hat sie fünfzehnhunderteinundzwanzig gestiftet.",
+     "cap": [
+      "Die Fuggerei,",
+      "gestiftet 1521"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(250 640) scale(1.1)\">{{rowhouse}}</g><g id=\"e2\" transform=\"translate(750 640) scale(1.1)\">{{rowhouse}}</g><g id=\"e3\" transform=\"translate(500 300) scale(0.8)\">{{calendar}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 250,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.11,
+       "b": 0.26,
+       "e": "back",
+       "ox": 750,
+       "oy": 640
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      }
+     ]
+    },
+    {
+     "say": "Sie ist die älteste noch bestehende Sozialsiedlung der Welt.",
+     "cap": [
+      "Die älteste bestehende",
+      "Sozialsiedlung der Welt"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 600) scale(1.8)\">{{rowhouse}}</g><g id=\"e2\" transform=\"translate(500 270) scale(0.9)\">{{star}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 270
+      },
+      {
+       "id": "e2",
+       "p": "spin",
+       "f": 30,
+       "ox": 500,
+       "oy": 270
+      }
+     ]
+    },
+    {
+     "say": "Einziehen dürfen bedürftige Augsburger katholischen Glaubens.",
+     "cap": [
+      "Für bedürftige",
+      "katholische Augsburger"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(500 560) scale(1.4)\">{{rowhouse}}</g><g id=\"e2\" transform=\"translate(200 760) scale(0.8)\">{{person}}</g><g id=\"e3\" transform=\"translate(380 780) scale(0.8)\">{{person}}</g><g id=\"e4\" transform=\"translate(620 780) scale(0.8)\">{{person}}</g><g id=\"e5\" transform=\"translate(800 760) scale(0.8)\">{{person}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.35,
+       "e": "back",
+       "ox": 200,
+       "oy": 760
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.41,
+       "e": "back",
+       "ox": 380,
+       "oy": 780
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.32,
+       "b": 0.47,
+       "e": "back",
+       "ox": 620,
+       "oy": 780
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.38,
+       "b": 0.53,
+       "e": "back",
+       "ox": 800,
+       "oy": 760
+      }
+     ]
+    },
+    {
+     "say": "Neben der Miete gibt es noch eine Bedingung: drei Gebete am Tag für die Stifter.",
+     "cap": [
+      "Dazu drei Gebete",
+      "am Tag für die Stifter."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(420 580) scale(1.6)\">{{book}}</g><g id=\"e2\" transform=\"translate(420 300) scale(0.6)\">{{heart}}</g><g id=\"e3\"><text x=\"808\" y=\"348\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"170\" text-anchor=\"middle\" fill=\"#2a0f22\">3</text><text x=\"800\" y=\"340\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"170\" text-anchor=\"middle\" fill=\"#ffd23f\">3</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 420,
+       "oy": 580
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 420,
+       "oy": 300
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 800,
+       "oy": 280.5
+      }
+     ]
+    },
+    {
+     "say": "Heute leben dort rund hundertfünfzig Menschen in hundertzweiundvierzig Wohnungen.",
+     "cap": [
+      "Rund 150 Menschen,",
+      "142 Wohnungen"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(200 520) scale(0.7)\">{{rowhouse}}</g><g id=\"e2\" transform=\"translate(500 520) scale(0.7)\">{{rowhouse}}</g><g id=\"e3\" transform=\"translate(800 520) scale(0.7)\">{{rowhouse}}</g><g id=\"e4\" transform=\"translate(350 760) scale(0.7)\">{{rowhouse}}</g><g id=\"e5\" transform=\"translate(650 760) scale(0.7)\">{{rowhouse}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 200,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.13,
+       "b": 0.28,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.21,
+       "b": 0.36,
+       "e": "back",
+       "ox": 800,
+       "oy": 520
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.44,
+       "e": "back",
+       "ox": 350,
+       "oy": 760
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.37,
+       "b": 0.52,
+       "e": "back",
+       "ox": 650,
+       "oy": 760
+      }
+     ]
+    },
+    {
+     "say": "Der reichste Mann seiner Zeit hinterließ damit etwas, das länger hält als jedes Vermögen.",
+     "cap": [
+      "Etwas, das länger hält",
+      "als jedes Vermögen"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 620) scale(1.6)\">{{rowhouse}}</g><g id=\"e2\" transform=\"translate(500 280) scale(0.8)\">{{heart}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 280
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die Bankiers des Papstes",
+   "scenes": [
+    {
+     "say": "Im Mittelalter verbietet die Kirche, für geliehenes Geld Zinsen zu nehmen.",
+     "cap": [
+      "Die Kirche verbietet",
+      "Zinsen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(500 560) scale(1.8)\">{{book}}</g><g id=\"e2\" transform=\"translate(780 280) scale(0.9)\">{{cross}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 780,
+       "oy": 280
+      }
+     ]
+    },
+    {
+     "say": "Trotzdem wird eine Familie aus Florenz mit einer Bank steinreich. Wie?",
+     "cap": [
+      "Trotzdem wird eine Familie",
+      "mit einer Bank reich. Wie?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(450 600) scale(1.6)\">{{bank}}</g><g id=\"e2\" transform=\"translate(800 300) scale(1.0)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 450,
+       "oy": 600
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 800,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Dreizehnhundertsiebenundneunzig gründet Giovanni di Bicci de Medici die Bank der Medici in Florenz.",
+     "cap": [
+      "1397: Gründung",
+      "der Medici Bank"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect x=\"0\" y=\"820\" width=\"1000\" height=\"180\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(500 580) scale(1.8)\">{{bank}}</g><g id=\"e2\" transform=\"translate(820 220) scale(0.6)\">{{calendar}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 580
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 820,
+       "oy": 220
+      }
+     ]
+    },
+    {
+     "say": "Der Trick heißt Wechselbrief. Man zahlt in einer Stadt ein und bekommt das Geld in einer anderen.",
+     "cap": [
+      "Der Trick: Wechselbrief.",
+      "Einzahlen hier, abheben dort."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/><g id=\"e1\" transform=\"translate(500 560) scale(2.2)\">{{globe}}</g><path id=\"e2\" d=\"M330 480 Q500 300 640 470\" stroke=\"#ffd23f\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"e3\" transform=\"translate(640 470) scale(0.4)\">{{letter}}</g><g id=\"e4\" transform=\"translate(330 480) scale(0.4)\">{{letter}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 400,
+       "a": 0.2,
+       "b": 0.7
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.75,
+       "e": "back",
+       "ox": 640,
+       "oy": 470
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 330,
+       "oy": 480
+      }
+     ]
+    },
+    {
+     "say": "Dabei wird in eine andere Währung umgerechnet. Am Kurs verdient die Bank.",
+     "cap": [
+      "Umrechnen in fremdes Geld.",
+      "Am Kurs verdient die Bank."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(260 520) scale(1.2)\">{{goldcoin}}</g><path id=\"e2\" d=\"M400 520 L600 520\" stroke=\"#ffd23f\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"e3\" transform=\"translate(600 520) rotate(0.0)\"><path d=\"M-10 -30 L30 0 L-10 30 Z\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g id=\"e4\" transform=\"translate(740 520) scale(1.2)\">{{silvercoin}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 260,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 210,
+       "a": 0.3,
+       "b": 0.5
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.48,
+       "b": 0.6,
+       "e": "back",
+       "ox": 600,
+       "oy": 520
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 740,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Offiziell ist das kein Zins. Die Kirche ist zufrieden, und die Bank auch.",
+     "cap": [
+      "Offiziell kein Zins.",
+      "Alle sind zufrieden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(300 560) scale(1.2)\">{{book}}</g><g id=\"e2\" transform=\"translate(700 560) scale(1.1)\">{{bank}}</g><g id=\"e3\" transform=\"translate(500 250) scale(0.9)\">{{check}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.45,
+       "e": "back",
+       "ox": 700,
+       "oy": 560
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 500,
+       "oy": 250
+      }
+     ]
+    },
+    {
+     "say": "Die Medici werden sogar die Bankiers des Papstes. Man nennt sie Gottes Bankiers.",
+     "cap": [
+      "Die Bankiers des Papstes:",
+      "Gottes Bankiers"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><circle id=\"e1\" cx=\"500\" cy=\"500\" r=\"280\" fill=\"#ffd23f\" opacity=\"0.25\"/><g id=\"e2\" transform=\"translate(500 520) scale(1.8)\">{{key}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0.6,
+       "t": 1.05,
+       "a": 0.0,
+       "b": 0.4,
+       "e": "o",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 500,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Sie haben Filialen in Rom, Venedig, Genf, Brügge und London.",
+     "cap": [
+      "Filialen in Rom, Venedig,",
+      "Genf, Brügge, London"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/><g id=\"e1\" transform=\"translate(500 540) scale(2.4)\">{{globe}}</g><g id=\"e2\" transform=\"translate(430 400) scale(0.5)\">{{pin}}</g><g id=\"e3\" transform=\"translate(520 360) scale(0.5)\">{{pin}}</g><g id=\"e4\" transform=\"translate(580 420) scale(0.5)\">{{pin}}</g><g id=\"e5\" transform=\"translate(470 470) scale(0.5)\">{{pin}}</g><g id=\"e6\" transform=\"translate(610 330) scale(0.5)\">{{pin}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 430,
+       "oy": 400
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.3,
+       "e": "back",
+       "ox": 520,
+       "oy": 360
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.4,
+       "e": "back",
+       "ox": 580,
+       "oy": 420
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.5,
+       "e": "back",
+       "ox": 470,
+       "oy": 470
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.6,
+       "e": "back",
+       "ox": 610,
+       "oy": 330
+      }
+     ]
+    },
+    {
+     "say": "Mit dem Geld bezahlen sie Künstler, Kirchen und Paläste in ganz Florenz.",
+     "cap": [
+      "Ihr Geld bezahlt Kunst,",
+      "Kirchen und Paläste."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect x=\"0\" y=\"820\" width=\"1000\" height=\"180\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(250 620) scale(1.0)\">{{bank}}</g><g id=\"e2\" transform=\"translate(750 620) scale(1.0)\">{{bank}}</g><g id=\"e3\" transform=\"translate(500 380) scale(0.9)\">{{star}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 250,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.11,
+       "b": 0.26,
+       "e": "back",
+       "ox": 750,
+       "oy": 620
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      },
+      {
+       "id": "e3",
+       "p": "spin",
+       "f": 40,
+       "ox": 500,
+       "oy": 380
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wie die Medici Bank unterging",
+   "scenes": [
+    {
+     "say": "Die mächtigste Bank Europas ist nach knapp hundert Jahren am Ende.",
+     "cap": [
+      "Die mächtigste Bank",
+      "am Ende."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7a1f2b\"/><g id=\"e1\" transform=\"translate(500 580) scale(1.8)\">{{bank}}</g><g id=\"e2\" transform=\"translate(500 520) scale(1.6)\">{{cross}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.6,
+       "b": 0.85
+      }
+     ]
+    },
+    {
+     "say": "Wie verliert eine Bank, die Päpste und Könige finanziert, alles?",
+     "cap": [
+      "Wie verliert so eine Bank",
+      "alles?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(420 600) scale(1.5)\">{{bank}}</g><g id=\"e2\" transform=\"translate(780 280) scale(1.1)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 780,
+       "oy": 280
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Ein Grund sind genau diese Könige. Sie leihen viel und zahlen nicht zurück.",
+     "cap": [
+      "Könige leihen viel",
+      "und zahlen nicht zurück."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(230 620) scale(1.3)\">{{king}}</g><g id=\"e2\" transform=\"translate(780 620) scale(1.1)\">{{bag}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 230,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 0,
+       "t": -330,
+       "a": 0.2,
+       "b": 0.7,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Ein englischer König und ein Herzog aus Burgund reißen die Filialen in London und Brügge mit.",
+     "cap": [
+      "Kredite in London und Brügge",
+      "platzen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/><g id=\"e1\" transform=\"translate(500 540) scale(2.2)\">{{globe}}</g><g id=\"e2\" transform=\"translate(450 380) scale(0.7)\">{{cross}}</g><g id=\"e3\" transform=\"translate(560 420) scale(0.7)\">{{cross}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.45,
+       "e": "back",
+       "ox": 450,
+       "oy": 380
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.6,
+       "e": "back",
+       "ox": 560,
+       "oy": 420
+      }
+     ]
+    },
+    {
+     "say": "Dazu kommen Filialleiter, die schlecht wirtschaften oder betrügen.",
+     "cap": [
+      "Dazu: schlechte Leiter",
+      "und Betrug"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(500 560) scale(1.8)\">{{ledger}}</g><g id=\"e2\" transform=\"translate(700 360) scale(0.9)\">{{spark}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.45,
+       "e": "back",
+       "ox": 700,
+       "oy": 360
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.45,
+       "b": 0.7
+      }
+     ]
+    },
+    {
+     "say": "Und die Bank hat kaum Reserven. Oft liegen nur wenige Prozent der Einlagen wirklich in der Kasse.",
+     "cap": [
+      "Kaum Reserven:",
+      "wenige Prozent in der Kasse"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2d3540\"/><g id=\"e1\" transform=\"translate(500 540) scale(1.8)\">{{vault}}</g><g id=\"e2\" transform=\"translate(500 540) scale(0.35)\">{{goldcoin}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 500,
+       "oy": 540
+      }
+     ]
+    },
+    {
+     "say": "Der Familienchef Lorenzo kümmert sich lieber um Politik und Kunst als um die Bücher.",
+     "cap": [
+      "Lorenzo liebt Politik,",
+      "nicht die Bücher."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(320 500) scale(1.2)\">{{star}}</g><g id=\"e2\" transform=\"translate(700 560) scale(1.2)\">{{ledger}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 320,
+       "oy": 500
+      },
+      {
+       "id": "e1",
+       "p": "spin",
+       "f": 30,
+       "ox": 320,
+       "oy": 500
+      },
+      {
+       "id": "e2",
+       "p": "o",
+       "f": 1,
+       "t": 0.15,
+       "a": 0.3,
+       "b": 0.8
+      }
+     ]
+    },
+    {
+     "say": "Vierzehnhundertvierundneunzig werden die Medici aus Florenz vertrieben. Die Zentrale der Bank geht in Flammen auf.",
+     "cap": [
+      "1494: Die Medici fliehen.",
+      "Die Zentrale brennt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7a1f2b\"/><g id=\"e1\" transform=\"translate(500 620) scale(1.6)\">{{bank}}</g><g id=\"e2\" transform=\"translate(380 420) scale(1.0)\">{{flame}}</g><g id=\"e3\" transform=\"translate(620 420) scale(1.0)\">{{flame}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 380,
+       "oy": 420
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.5,
+       "b": 0.75
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 620,
+       "oy": 420
+      },
+      {
+       "id": "e3",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.6,
+       "b": 0.85
+      }
+     ]
+    },
+    {
+     "say": "Wer vielen Mächtigen Geld leiht, ist also nicht automatisch sicher.",
+     "cap": [
+      "Mächtige Kunden",
+      "sind kein Schutz."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 600) scale(1.8)\">{{scale}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e1",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 500,
+       "oy": 600
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Der Beamte, der reicher war als der Staat",
+   "scenes": [
+    {
+     "say": "Ein Beamter in China sammelt so viel Silber, dass sein Sturz den Kaiser reich macht.",
+     "cap": [
+      "Sein Sturz macht",
+      "den Kaiser reich."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7a1f2b\"/><g id=\"e1\" transform=\"translate(500 520) scale(2.2)\">{{ingot}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Er heißt Heshen und ist der Liebling des Kaisers Qianlong im achtzehnten Jahrhundert.",
+     "cap": [
+      "Heshen, Liebling",
+      "des Kaisers Qianlong"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7a1f2b\"/><g id=\"e1\" transform=\"translate(650 620) scale(1.4)\">{{king}}</g><g id=\"e2\" transform=\"translate(330 640) scale(1.2)\">{{person_p}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 650,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 330,
+       "oy": 640
+      }
+     ]
+    },
+    {
+     "say": "Über Jahrzehnte steigt er auf und nimmt dabei Geschenke und Bestechungen an.",
+     "cap": [
+      "Er steigt auf",
+      "und nimmt Bestechung an."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7a1f2b\"/><g id=\"e1\" transform=\"translate(300 640) scale(1.2)\">{{person_p}}</g><g id=\"e2\" transform=\"translate(560 760) scale(0.7)\">{{ingot}}</g><g id=\"e3\" transform=\"translate(760 760) scale(0.7)\">{{ingot}}</g><g id=\"e4\" transform=\"translate(660 640) scale(0.7)\">{{ingot}}</g><g id=\"e5\" transform=\"translate(560 520) scale(0.7)\">{{ingot}}</g><g id=\"e6\" transform=\"translate(760 520) scale(0.7)\">{{ingot}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 560,
+       "oy": 760
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.3,
+       "e": "back",
+       "ox": 760,
+       "oy": 760
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.4,
+       "e": "back",
+       "ox": 660,
+       "oy": 640
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.5,
+       "e": "back",
+       "ox": 560,
+       "oy": 520
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.6,
+       "e": "back",
+       "ox": 760,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Solange der alte Kaiser lebt, ist er unantastbar.",
+     "cap": [
+      "Solange der Kaiser lebt,",
+      "ist er sicher."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(500 620) scale(1.6)\">{{king}}</g><g id=\"e2\" transform=\"translate(760 300) scale(0.7)\">{{heart}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 760,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Doch siebzehnhundertneunundneunzig stirbt der alte Kaiser. Sein Sohn Jiaqing lässt Heshen sofort festnehmen.",
+     "cap": [
+      "1799 stirbt der Kaiser.",
+      "Heshen wird festgenommen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(330 540) scale(1.4)\">{{calendar}}</g><g id=\"e2\" transform=\"translate(720 540) scale(1.2)\">{{cross}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 330,
+       "oy": 540
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.55,
+       "e": "back",
+       "ox": 720,
+       "oy": 540
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.55,
+       "b": 0.8
+      }
+     ]
+    },
+    {
+     "say": "Sein ganzes Vermögen wird beschlagnahmt.",
+     "cap": [
+      "Sein Vermögen",
+      "wird beschlagnahmt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7a1f2b\"/><g id=\"e1\" transform=\"translate(500 620) scale(1.8)\">{{chest}}</g><g id=\"e2\" transform=\"translate(500 420) scale(0.8)\">{{ingot}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -500,
+       "a": 0.2,
+       "b": 0.8,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Schätzungen sprechen von rund einer Milliarde Tael Silber.",
+     "cap": [
+      "Schätzungen:",
+      "rund 1 Milliarde Tael Silber"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\"><text x=\"505\" y=\"335\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" text-anchor=\"middle\" fill=\"#2a0f22\">1 000 000 000</text><text x=\"500\" y=\"330\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" text-anchor=\"middle\" fill=\"#ffd23f\">1 000 000 000</text></g><g id=\"e2\" transform=\"translate(200 600) scale(0.7)\">{{ingot}}</g><g id=\"e3\" transform=\"translate(400 600) scale(0.7)\">{{ingot}}</g><g id=\"e4\" transform=\"translate(600 600) scale(0.7)\">{{ingot}}</g><g id=\"e5\" transform=\"translate(800 600) scale(0.7)\">{{ingot}}</g><g id=\"e6\" transform=\"translate(200 760) scale(0.7)\">{{ingot}}</g><g id=\"e7\" transform=\"translate(400 760) scale(0.7)\">{{ingot}}</g><g id=\"e8\" transform=\"translate(600 760) scale(0.7)\">{{ingot}}</g><g id=\"e9\" transform=\"translate(800 760) scale(0.7)\">{{ingot}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 295.0
+      },
+      {
+       "id": "e1",
+       "p": "shake",
+       "f": 7,
+       "t": 8,
+       "a": 0.3,
+       "b": 0.6
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.45,
+       "e": "back",
+       "ox": 200,
+       "oy": 600
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.36,
+       "b": 0.51,
+       "e": "back",
+       "ox": 400,
+       "oy": 600
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.42,
+       "b": 0.57,
+       "e": "back",
+       "ox": 600,
+       "oy": 600
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.48,
+       "b": 0.63,
+       "e": "back",
+       "ox": 800,
+       "oy": 600
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.54,
+       "b": 0.69,
+       "e": "back",
+       "ox": 200,
+       "oy": 760
+      },
+      {
+       "id": "e7",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.75,
+       "e": "back",
+       "ox": 400,
+       "oy": 760
+      },
+      {
+       "id": "e8",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.66,
+       "b": 0.81,
+       "e": "back",
+       "ox": 600,
+       "oy": 760
+      },
+      {
+       "id": "e9",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.72,
+       "b": 0.87,
+       "e": "back",
+       "ox": 800,
+       "oy": 760
+      }
+     ]
+    },
+    {
+     "say": "Ein Tael ist eine chinesische Gewichtseinheit, etwa siebenunddreißig Gramm.",
+     "cap": [
+      "1 Tael:",
+      "etwa 37 Gramm"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 600) scale(1.8)\">{{scale}}</g><g id=\"e2\" transform=\"translate(360 560) scale(0.5)\">{{ingot}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 360,
+       "oy": 560
+      }
+     ]
+    },
+    {
+     "say": "In China gibt es dazu einen Spruch: Heshen fällt, und Jiaqing wird satt.",
+     "cap": [
+      "Heshen fällt,",
+      "Jiaqing wird satt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7a1f2b\"/><g id=\"e1\" transform=\"translate(300 640) scale(1.2)\">{{person_p}}</g><g id=\"e2\" transform=\"translate(700 620) scale(1.3)\">{{king}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 1,
+       "t": 0.15,
+       "a": 0.2,
+       "b": 0.7
+      },
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 1,
+       "t": 0.6,
+       "a": 0.2,
+       "b": 0.7,
+       "ox": 300,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 700,
+       "oy": 620
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vom Pelzhändler zum Grundbesitzer",
+   "scenes": [
+    {
+     "say": "Ein junger Mann aus einem Dorf bei Heidelberg wird zum reichsten Mann Amerikas.",
+     "cap": [
+      "Ein Junge aus Walldorf",
+      "wird reichster Amerikaner."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#5cb85c\"/><g id=\"e1\" transform=\"translate(300 620) scale(1.2)\">{{house}}</g><g id=\"e2\" transform=\"translate(650 660) scale(1.2)\">{{person_g}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "x",
+       "f": -300,
+       "t": 0,
+       "a": 0.0,
+       "b": 0.45,
+       "e": "o"
+      }
+     ]
+    },
+    {
+     "say": "Er heißt Johann Jakob Astor, und mit sechzehn verlässt er Deutschland.",
+     "cap": [
+      "Johann Jakob Astor",
+      "verlässt mit 16 Deutschland."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#22406b\"/><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\" transform=\"translate(300 640) scale(1.0)\">{{ship}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 0,
+       "t": 400,
+       "a": 0,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "In Amerika handelt er mit Pelzen und gründet eine eigene Pelzhandelsfirma.",
+     "cap": [
+      "Er handelt mit Pelzen.",
+      "Eigene Firma"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#6a8fb0\"/><rect x=\"0\" y=\"820\" width=\"1000\" height=\"180\" fill=\"#5c8a3a\"/><g id=\"e1\" transform=\"translate(400 560) scale(1.6)\">{{fur}}</g><g id=\"e2\" transform=\"translate(800 620) scale(1.0)\">{{tree}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 400,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 800,
+       "oy": 620
+      }
+     ]
+    },
+    {
+     "say": "Nur das Pelzgeschäft allein ist nicht das Geheimnis seines Reichtums.",
+     "cap": [
+      "Pelze allein",
+      "sind nicht das Geheimnis."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(380 560) scale(1.4)\">{{fur}}</g><g id=\"e2\" transform=\"translate(760 300) scale(1.0)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 760,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Er kauft mit seinem Gewinn Land in Manhattan, als dort noch Felder und Wiesen sind.",
+     "cap": [
+      "Er kauft Land in Manhattan,",
+      "damals noch Felder."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#5cb85c\"/><g id=\"e1\" transform=\"translate(260 620) scale(1.0)\">{{tree}}</g><g id=\"e2\" transform=\"translate(760 620) scale(0.9)\">{{tree}}</g><g id=\"e3\" transform=\"translate(500 640) scale(1.2)\">{{pin}}</g>",
+     "anim": [
+      {
+       "id": "e3",
+       "p": "y",
+       "f": -700,
+       "t": 0,
+       "a": 0.2,
+       "b": 0.5,
+       "e": "bounce"
+      }
+     ]
+    },
+    {
+     "say": "Achtzehnhundertsieben kauft er zum Beispiel ein großes Anwesen für zweiunddreißigtausend Dollar.",
+     "cap": [
+      "1807: ein Anwesen",
+      "für 32 000 Dollar"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#5cb85c\"/><g id=\"e1\" transform=\"translate(400 620) scale(1.6)\">{{house}}</g><rect x=\"460.0\" y=\"234.5\" width=\"480\" height=\"121.50000000000001\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e2\" x=\"700\" y=\"320\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" text-anchor=\"middle\" fill=\"#ffd23f\">0 $</text>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 400,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "num",
+       "f": 0,
+       "t": 32000,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} $"
+      }
+     ]
+    },
+    {
+     "say": "Dann wächst New York. Und mit der Stadt wächst der Wert seines Landes.",
+     "cap": [
+      "New York wächst,",
+      "sein Land wird wertvoll."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(500 640) scale(2.4)\">{{skyline}}</g><path id=\"e2\" d=\"M150 800 L150 250\" stroke=\"#ffd23f\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"e3\" transform=\"translate(150 250) rotate(-90.0)\"><path d=\"M-10 -30 L30 0 L-10 30 Z\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 560,
+       "a": 0.2,
+       "b": 0.7
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6799999999999999,
+       "b": 0.7999999999999999,
+       "e": "back",
+       "ox": 150,
+       "oy": 250
+      }
+     ]
+    },
+    {
+     "say": "Als er achtzehnhundertachtundvierzig stirbt, besitzt er rund zwanzig Millionen Dollar.",
+     "cap": [
+      "1848 hinterlässt er",
+      "rund 20 Millionen Dollar."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><rect x=\"182.5\" y=\"255.5\" width=\"635\" height=\"148.5\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"360\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">0 Mio $</text><g id=\"e3\" transform=\"translate(300 720) scale(0.8)\">{{dollar}}</g><g id=\"e4\" transform=\"translate(500 700) scale(0.8)\">{{dollar}}</g><g id=\"e5\" transform=\"translate(700 720) scale(0.8)\">{{dollar}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 20,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} Mio $"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 300,
+       "oy": 720
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.46,
+       "b": 0.61,
+       "e": "back",
+       "ox": 500,
+       "oy": 700
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.52,
+       "b": 0.67,
+       "e": "back",
+       "ox": 700,
+       "oy": 720
+      }
+     ]
+    },
+    {
+     "say": "Er gilt als erster Multimillionär der USA. Gemacht mit Pelzen, vermehrt mit Land.",
+     "cap": [
+      "Erster Multimillionär der USA:",
+      "Pelze und Land"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(300 600) scale(1.0)\">{{fur}}</g><g id=\"e2\" transform=\"translate(700 580) scale(1.2)\">{{pin}}</g><g id=\"e3\" transform=\"translate(500 260) scale(0.8)\">{{star}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 600
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 700,
+       "oy": 580
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 500,
+       "oy": 260
+      },
+      {
+       "id": "e3",
+       "p": "spin",
+       "f": 40,
+       "ox": 500,
+       "oy": 260
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wie ein Riesenvermögen verschwand",
+   "scenes": [
+    {
+     "say": "Achtzehnhundertsiebenundsiebzig stirbt ein Mann mit mehr als hundert Millionen Dollar.",
+     "cap": [
+      "1877 stirbt ein Mann",
+      "mit über 100 Millionen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(500 460) scale(1.8)\">{{tophat}}</g><rect x=\"204.0\" y=\"734.5\" width=\"592\" height=\"121.50000000000001\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e2\" x=\"500\" y=\"820\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" text-anchor=\"middle\" fill=\"#ffd23f\">0 Mio $</text>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 460
+      },
+      {
+       "id": "e2",
+       "p": "num",
+       "f": 0,
+       "t": 100,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} Mio $"
+      }
+     ]
+    },
+    {
+     "say": "Es ist Cornelius Vanderbilt. Reich geworden mit Dampfschiffen und später mit Eisenbahnen.",
+     "cap": [
+      "Cornelius Vanderbilt:",
+      "Schiffe und Eisenbahnen"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><g transform=\"translate(0 500)\">{{sea}}</g><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#5cb85c\"/><path d=\"M0 860 L1000 860\" stroke=\"#5a3320\" stroke-width=\"14\"/><g id=\"e1\" transform=\"translate(300 470) scale(0.9)\">{{ship}}</g><g id=\"e2\" transform=\"translate(600 760) scale(1.2)\">{{train}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 8,
+       "t": 2.6
+      },
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 600,
+       "t": 0,
+       "a": 0.2,
+       "b": 0.7,
+       "e": "o"
+      }
+     ]
+    },
+    {
+     "say": "Den größten Teil vererbt er an seinen Sohn William.",
+     "cap": [
+      "Das meiste erbt",
+      "sein Sohn William."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(280 420) scale(1.0)\">{{tophat}}</g><g id=\"e2\" transform=\"translate(260 720) scale(0.9)\">{{chest}}</g><g id=\"e3\" transform=\"translate(820 640) scale(1.2)\">{{person_g}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 0,
+       "t": 320,
+       "a": 0.2,
+       "b": 0.7,
+       "e": "io"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 820,
+       "oy": 640
+      }
+     ]
+    },
+    {
+     "say": "Die Familie baut gewaltige Villen und gibt prunkvolle Feste.",
+     "cap": [
+      "Gewaltige Villen,",
+      "prunkvolle Feste"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/><g id=\"e1\" transform=\"translate(260 640) scale(1.1)\">{{bank}}</g><g id=\"e2\" transform=\"translate(740 640) scale(1.1)\">{{bank}}</g><g id=\"e3\" transform=\"translate(200 220) scale(0.4)\">{{star}}</g><g id=\"e4\" transform=\"translate(500 160) scale(0.4)\">{{star}}</g><g id=\"e5\" transform=\"translate(800 220) scale(0.4)\">{{star}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 260,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.11,
+       "b": 0.26,
+       "e": "back",
+       "ox": 740,
+       "oy": 640
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 200,
+       "oy": 220
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.46,
+       "b": 0.61,
+       "e": "back",
+       "ox": 500,
+       "oy": 160
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.52,
+       "b": 0.67,
+       "e": "back",
+       "ox": 800,
+       "oy": 220
+      }
+     ]
+    },
+    {
+     "say": "Aber das Geld wird auf immer mehr Erben verteilt. Jeder bekommt ein kleineres Stück.",
+     "cap": [
+      "Immer mehr Erben,",
+      "immer kleinere Stücke."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><circle cx=\"500\" cy=\"420\" r=\"200\" fill=\"#ffc83d\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M500 220 L500 620 M300 420 L700 420 M359 279 L641 561 M641 279 L359 561\" stroke=\"#2a0f22\" stroke-width=\"8\"/><g id=\"e1\" transform=\"translate(150 820) scale(0.6)\">{{person}}</g><g id=\"e2\" transform=\"translate(290 840) scale(0.6)\">{{person}}</g><g id=\"e3\" transform=\"translate(430 850) scale(0.6)\">{{person}}</g><g id=\"e4\" transform=\"translate(570 850) scale(0.6)\">{{person}}</g><g id=\"e5\" transform=\"translate(710 840) scale(0.6)\">{{person}}</g><g id=\"e6\" transform=\"translate(850 820) scale(0.6)\">{{person}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 150,
+       "oy": 820
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.12,
+       "b": 0.27,
+       "e": "back",
+       "ox": 290,
+       "oy": 840
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.19,
+       "b": 0.34,
+       "e": "back",
+       "ox": 430,
+       "oy": 850
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.41,
+       "e": "back",
+       "ox": 570,
+       "oy": 850
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.33,
+       "b": 0.48,
+       "e": "back",
+       "ox": 710,
+       "oy": 840
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 850,
+       "oy": 820
+      }
+     ]
+    },
+    {
+     "say": "Und kaum jemand vermehrt es noch. Es wird nur ausgegeben.",
+     "cap": [
+      "Kaum einer vermehrt es.",
+      "Es wird nur ausgegeben."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(500 560) scale(1.8)\">{{bag}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 1,
+       "t": 0.15,
+       "a": 0.1,
+       "b": 0.85
+      },
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 1,
+       "t": 0.6,
+       "a": 0.1,
+       "b": 0.85,
+       "ox": 500,
+       "oy": 560
+      }
+     ]
+    },
+    {
+     "say": "Ein Nachfahre schrieb später, dass bei einem großen Familientreffen neunzehnhundertdreiundsiebzig kein Millionär mehr dabei war.",
+     "cap": [
+      "1973 beim Familientreffen:",
+      "kein Millionär mehr"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(200 680) scale(1.0)\">{{person}}</g><g id=\"e2\" transform=\"translate(400 700) scale(1.0)\">{{person}}</g><g id=\"e3\" transform=\"translate(600 700) scale(1.0)\">{{person}}</g><g id=\"e4\" transform=\"translate(800 680) scale(1.0)\">{{person}}</g><g id=\"e5\" transform=\"translate(500 300) scale(1.0)\">{{cross}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 200,
+       "oy": 680
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.11,
+       "b": 0.26,
+       "e": "back",
+       "ox": 400,
+       "oy": 700
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.17,
+       "b": 0.32,
+       "e": "back",
+       "ox": 600,
+       "oy": 700
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.23,
+       "b": 0.38,
+       "e": "back",
+       "ox": 800,
+       "oy": 680
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      }
+     ]
+    },
+    {
+     "say": "In knapp hundert Jahren war eines der größten Vermögen Amerikas verteilt und verbraucht.",
+     "cap": [
+      "In knapp 100 Jahren",
+      "verteilt und verbraucht."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(330 560) scale(1.4)\">{{calendar}}</g><g id=\"e2\" transform=\"translate(700 580) scale(1.4)\">{{chest}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 330,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "o",
+       "f": 1,
+       "t": 0.15,
+       "a": 0.3,
+       "b": 0.85
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 1,
+       "t": 0.6,
+       "a": 0.3,
+       "b": 0.85,
+       "ox": 700,
+       "oy": 580
+      }
+     ]
+    },
+    {
+     "say": "Viel Geld zu erben ist eben etwas ganz anderes, als es zu behalten.",
+     "cap": [
+      "Erben ist nicht",
+      "dasselbe wie behalten."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 600) scale(1.8)\">{{scale}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e1",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 500,
+       "oy": 600
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Warum die Zerschlagung ihn reicher machte",
+   "scenes": [
+    {
+     "say": "Ein Gericht zerschlägt die Firma des reichsten Mannes. Danach ist er noch reicher.",
+     "cap": [
+      "Seine Firma wird zerschlagen.",
+      "Danach ist er reicher."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(500 600) scale(1.8)\">{{factory}}</g><g id=\"e2\" transform=\"translate(820 300) scale(0.7)\">{{arrow}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e1",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.25,
+       "b": 0.5
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 820,
+       "oy": 300
+      }
+     ]
+    },
+    {
+     "say": "Wie kann man durch eine Strafe reicher werden?",
+     "cap": [
+      "Reicher",
+      "durch eine Strafe?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(500 500) scale(2.0)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Die Firma heißt Standard Oil und gehört John D. Rockefeller.",
+     "cap": [
+      "Standard Oil von",
+      "John D. Rockefeller"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#c9a463\"/><g id=\"e1\" transform=\"translate(380 560) scale(1.6)\">{{derrick}}</g><g id=\"e2\" transform=\"translate(720 680) scale(1.1)\">{{oilbarrel}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 380,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 720,
+       "oy": 680
+      }
+     ]
+    },
+    {
+     "say": "Achtzehnhundertneunundsiebzig kontrolliert sie rund neunzig Prozent des Ölgeschäfts in den USA.",
+     "cap": [
+      "1879: rund 90 Prozent",
+      "des US Ölgeschäfts"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><circle cx=\"500\" cy=\"540\" r=\"240\" fill=\"#3b6fa8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M500 540 L500 300 A240 240 0 0 0 359 346 Z\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"319.0\" y=\"495.5\" width=\"362\" height=\"148.5\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"600\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">0 %</text>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 90,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} %"
+      }
+     ]
+    },
+    {
+     "say": "Neunzehnhundertelf entscheidet das oberste Gericht: Die Firma muss aufgeteilt werden.",
+     "cap": [
+      "1911: Das Gericht sagt,",
+      "die Firma wird geteilt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(500 580) scale(1.8)\">{{scale}}</g><g id=\"e2\" transform=\"translate(820 220) scale(0.6)\">{{calendar}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 580
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 820,
+       "oy": 220
+      }
+     ]
+    },
+    {
+     "say": "Aus einem Riesen werden vierunddreißig einzelne Firmen.",
+     "cap": [
+      "Aus einem Riesen",
+      "werden 34 Firmen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(160 300) scale(0.45)\">{{factory}}</g><g id=\"e2\" transform=\"translate(385 300) scale(0.45)\">{{factory}}</g><g id=\"e3\" transform=\"translate(610 300) scale(0.45)\">{{factory}}</g><g id=\"e4\" transform=\"translate(835 300) scale(0.45)\">{{factory}}</g><g id=\"e5\" transform=\"translate(160 530) scale(0.45)\">{{factory}}</g><g id=\"e6\" transform=\"translate(385 530) scale(0.45)\">{{factory}}</g><g id=\"e7\" transform=\"translate(610 530) scale(0.45)\">{{factory}}</g><g id=\"e8\" transform=\"translate(835 530) scale(0.45)\">{{factory}}</g><g id=\"e9\" transform=\"translate(160 760) scale(0.45)\">{{factory}}</g><g id=\"e10\" transform=\"translate(385 760) scale(0.45)\">{{factory}}</g><g id=\"e11\" transform=\"translate(610 760) scale(0.45)\">{{factory}}</g><g id=\"e12\" transform=\"translate(835 760) scale(0.45)\">{{factory}}</g><rect x=\"340.0\" y=\"893.5\" width=\"320\" height=\"94.5\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e13\" x=\"500\" y=\"960\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 160,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.25,
+       "e": "back",
+       "ox": 385,
+       "oy": 300
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.3,
+       "e": "back",
+       "ox": 610,
+       "oy": 300
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.35,
+       "e": "back",
+       "ox": 835,
+       "oy": 300
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.4,
+       "e": "back",
+       "ox": 160,
+       "oy": 530
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.45,
+       "e": "back",
+       "ox": 385,
+       "oy": 530
+      },
+      {
+       "id": "e7",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.5,
+       "e": "back",
+       "ox": 610,
+       "oy": 530
+      },
+      {
+       "id": "e8",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 835,
+       "oy": 530
+      },
+      {
+       "id": "e9",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.6,
+       "e": "back",
+       "ox": 160,
+       "oy": 760
+      },
+      {
+       "id": "e10",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 385,
+       "oy": 760
+      },
+      {
+       "id": "e11",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.55,
+       "b": 0.7,
+       "e": "back",
+       "ox": 610,
+       "oy": 760
+      },
+      {
+       "id": "e12",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.75,
+       "e": "back",
+       "ox": 835,
+       "oy": 760
+      },
+      {
+       "id": "e13",
+       "p": "num",
+       "f": 0,
+       "t": 34,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      }
+     ]
+    },
+    {
+     "say": "Rockefeller muss seine Anteile aber nicht abgeben. Er besitzt nun Teile von allen.",
+     "cap": [
+      "Seine Anteile behält er.",
+      "Er besitzt Teile von allen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(500 640) scale(1.4)\">{{person_k}}</g><g id=\"e2\" transform=\"translate(200 360) scale(0.6)\">{{oilbarrel}}</g><g id=\"e3\" transform=\"translate(360 280) scale(0.6)\">{{oilbarrel}}</g><g id=\"e4\" transform=\"translate(640 280) scale(0.6)\">{{oilbarrel}}</g><g id=\"e5\" transform=\"translate(800 360) scale(0.6)\">{{oilbarrel}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.35,
+       "e": "back",
+       "ox": 200,
+       "oy": 360
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.41,
+       "e": "back",
+       "ox": 360,
+       "oy": 280
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.32,
+       "b": 0.47,
+       "e": "back",
+       "ox": 640,
+       "oy": 280
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.38,
+       "b": 0.53,
+       "e": "back",
+       "ox": 800,
+       "oy": 360
+      }
+     ]
+    },
+    {
+     "say": "Und einzeln sind die neuen Firmen an der Börse zusammen mehr wert als vorher.",
+     "cap": [
+      "Einzeln sind sie",
+      "zusammen mehr wert."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><rect id=\"e1\" x=\"200\" y=\"583.6363636363636\" width=\"110\" height=\"236.36363636363637\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect id=\"e2\" x=\"350\" y=\"536.3636363636364\" width=\"110\" height=\"283.6363636363636\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect id=\"e3\" x=\"500\" y=\"441.8181818181818\" width=\"110\" height=\"378.1818181818182\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect id=\"e4\" x=\"650\" y=\"300.0\" width=\"110\" height=\"520.0\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 820 L880 820\" stroke=\"#2a0f22\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "o",
+       "ox": 255.0,
+       "oy": 820
+      },
+      {
+       "id": "e2",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.18,
+       "b": 0.43,
+       "e": "o",
+       "ox": 405.0,
+       "oy": 820
+      },
+      {
+       "id": "e3",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.51,
+       "e": "o",
+       "ox": 555.0,
+       "oy": 820
+      },
+      {
+       "id": "e4",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.34,
+       "b": 0.5900000000000001,
+       "e": "o",
+       "ox": 705.0,
+       "oy": 820
+      }
+     ]
+    },
+    {
+     "say": "Nach der Zerschlagung wächst sein Vermögen stärker als je zuvor.",
+     "cap": [
+      "Sein Vermögen wächst",
+      "stärker als je zuvor."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 560) scale(1.6)\">{{bag}}</g><g id=\"e2\" transform=\"translate(800 420) scale(0.9)\">{{arrow}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e1",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.25,
+       "b": 0.5
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 800,
+       "oy": 420
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Warum machte ihn die Strafe reicher?"
+  },
+  {
+   "title": "Der Mann, der sein Vermögen verschenkte",
+   "scenes": [
+    {
+     "say": "Neunzehnhunderteins verkauft ein Mann seine Stahlfirma für vierhundertachtzig Millionen Dollar.",
+     "cap": [
+      "1901: Stahlfirma verkauft",
+      "für 480 Millionen Dollar"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(500 640) scale(1.6)\">{{factory}}</g><rect x=\"176.0\" y=\"185.0\" width=\"648\" height=\"135.0\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e2\" x=\"500\" y=\"280\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" text-anchor=\"middle\" fill=\"#ffd23f\">0 Mio $</text>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "num",
+       "f": 0,
+       "t": 480,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} Mio $"
+      }
+     ]
+    },
+    {
+     "say": "Er ist damit einer der reichsten Menschen der Welt. Sein Name: Andrew Carnegie.",
+     "cap": [
+      "Einer der Reichsten:",
+      "Andrew Carnegie"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><circle id=\"e1\" cx=\"500\" cy=\"560\" r=\"220\" fill=\"#ffd23f\" opacity=\"0.25\"/><g id=\"e2\" transform=\"translate(500 620) scale(1.6)\">{{person_k}}</g><g id=\"e3\" transform=\"translate(500 430) scale(0.6)\">{{tophat}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0.6,
+       "t": 1.05,
+       "a": 0.0,
+       "b": 0.4,
+       "e": "o",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 430
+      }
+     ]
+    },
+    {
+     "say": "Und dann beginnt er, fast alles wieder herzugeben.",
+     "cap": [
+      "Dann gibt er",
+      "fast alles her."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 520) scale(1.6)\">{{bag}}</g><g id=\"e2\" transform=\"translate(250 320) scale(0.6)\">{{goldcoin}}</g><g id=\"e3\" transform=\"translate(750 320) scale(0.6)\">{{goldcoin}}</g><g id=\"e4\" transform=\"translate(250 760) scale(0.6)\">{{goldcoin}}</g><g id=\"e5\" transform=\"translate(750 760) scale(0.6)\">{{goldcoin}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.35,
+       "e": "back",
+       "ox": 250,
+       "oy": 320
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.41,
+       "e": "back",
+       "ox": 750,
+       "oy": 320
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.32,
+       "b": 0.47,
+       "e": "back",
+       "ox": 250,
+       "oy": 760
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.38,
+       "b": 0.53,
+       "e": "back",
+       "ox": 750,
+       "oy": 760
+      }
+     ]
+    },
+    {
+     "say": "Warum verschenkt ein Geschäftsmann sein Geld?",
+     "cap": [
+      "Warum verschenkt er",
+      "sein Geld?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 500) scale(2.0)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Er findet: Wer reich stirbt, stirbt in Schande.",
+     "cap": [
+      "Wer reich stirbt,",
+      "stirbt in Schande."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(500 560) scale(1.8)\">{{book}}</g><g id=\"e2\"><text x=\"828\" y=\"338\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"160\" text-anchor=\"middle\" fill=\"#2a0f22\">!</text><text x=\"820\" y=\"330\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"160\" text-anchor=\"middle\" fill=\"#e94b3c\">!</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 820,
+       "oy": 274.0
+      }
+     ]
+    },
+    {
+     "say": "Mit seinem Geld entstehen zweitausendfünfhundertneun Bibliotheken auf der ganzen Welt.",
+     "cap": [
+      "2509 Bibliotheken",
+      "weltweit"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/><g id=\"e1\" transform=\"translate(500 640) scale(1.6)\">{{books}}</g><rect x=\"319.0\" y=\"175.5\" width=\"362\" height=\"148.5\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e2\" x=\"500\" y=\"280\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "num",
+       "f": 0,
+       "t": 2509,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      }
+     ]
+    },
+    {
+     "say": "Allein in den USA sind es über sechzehnhundert.",
+     "cap": [
+      "Allein in den USA:",
+      "über 1600"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect x=\"0\" y=\"820\" width=\"1000\" height=\"180\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(200 600) scale(0.8)\">{{bank}}</g><g id=\"e2\" transform=\"translate(500 600) scale(0.8)\">{{bank}}</g><g id=\"e3\" transform=\"translate(800 600) scale(0.8)\">{{bank}}</g><g id=\"e4\" transform=\"translate(500 260) scale(0.6)\">{{flag}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 200,
+       "oy": 600
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.17,
+       "b": 0.32,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.44,
+       "e": "back",
+       "ox": 800,
+       "oy": 600
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 500,
+       "oy": 260
+      }
+     ]
+    },
+    {
+     "say": "Bis zu seinem Tod verteilt er rund dreihundertfünfzig Millionen Dollar.",
+     "cap": [
+      "Verschenkt bis zum Tod:",
+      "rund 350 Millionen"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><rect x=\"176.0\" y=\"235.0\" width=\"648\" height=\"135.0\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"330\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" text-anchor=\"middle\" fill=\"#ffd23f\">0 Mio $</text><g id=\"e3\" transform=\"translate(300 720) scale(0.8)\">{{dollar}}</g><g id=\"e4\" transform=\"translate(500 700) scale(0.8)\">{{dollar}}</g><g id=\"e5\" transform=\"translate(700 720) scale(0.8)\">{{dollar}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 350,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} Mio $"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 300,
+       "oy": 720
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.46,
+       "b": 0.61,
+       "e": "back",
+       "ox": 500,
+       "oy": 700
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.52,
+       "b": 0.67,
+       "e": "back",
+       "ox": 700,
+       "oy": 720
+      }
+     ]
+    },
+    {
+     "say": "Viele dieser Bibliotheken stehen bis heute. Und jeder kann hinein, ohne einen Cent zu zahlen.",
+     "cap": [
+      "Viele stehen bis heute.",
+      "Eintritt frei."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect x=\"0\" y=\"820\" width=\"1000\" height=\"180\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(500 580) scale(1.7)\">{{bank}}</g><g id=\"e2\" transform=\"translate(230 680) scale(0.9)\">{{person}}</g><g id=\"e3\" transform=\"translate(820 240) scale(0.8)\">{{check}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "x",
+       "f": -300,
+       "t": 0,
+       "a": 0.2,
+       "b": 0.6,
+       "e": "o"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 820,
+       "oy": 240
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Warum verschenkte er sein Vermögen?"
+  },
+  {
+   "title": "Die Hexe der Wall Street",
+   "scenes": [
+    {
+     "say": "Die reichste Frau ihrer Zeit trägt jahrelang dasselbe schwarze Kleid.",
+     "cap": [
+      "Die reichste Frau",
+      "im immer gleichen Kleid"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(500 600) scale(1.8)\">{{dress}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      }
+     ]
+    },
+    {
+     "say": "Ihr Name ist Hetty Green, eine Geschäftsfrau in New York vor über hundert Jahren.",
+     "cap": [
+      "Hetty Green,",
+      "New York, um 1900"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#2a3550\"/><g id=\"e1\" transform=\"translate(500 700) scale(2.0)\">{{skyline}}</g><g id=\"e2\" transform=\"translate(500 520) scale(1.1)\">{{dress}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Mit dreißig erbt sie rund fünf Millionen Dollar. Aber sie gibt fast nichts davon aus.",
+     "cap": [
+      "Mit 30 erbt sie 5 Millionen.",
+      "Sie gibt kaum etwas aus."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(400 620) scale(1.4)\">{{chest}}</g><rect x=\"480.0\" y=\"254.5\" width=\"480\" height=\"121.50000000000001\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e2\" x=\"720\" y=\"340\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" text-anchor=\"middle\" fill=\"#ffd23f\">0 Mio $</text>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 400,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "num",
+       "f": 0,
+       "t": 5,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} Mio $"
+      }
+     ]
+    },
+    {
+     "say": "Wegen ihrer schwarzen Kleidung nennen die Leute sie die Hexe der Wall Street.",
+     "cap": [
+      "Man nennt sie",
+      "die Hexe der Wall Street."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><circle cx=\"820\" cy=\"170\" r=\"70\" fill=\"#f4ead5\" opacity=\"0.9\"/>{{stars}}<g id=\"e1\" transform=\"translate(500 620) scale(1.7)\">{{dress}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "e1",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 500,
+       "oy": 620
+      }
+     ]
+    },
+    {
+     "say": "Doch ihre Methode ist einfach: billig kaufen, warten und erst teuer wieder verkaufen.",
+     "cap": [
+      "Ihre Methode: billig kaufen,",
+      "warten, teuer verkaufen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><rect id=\"e1\" x=\"200\" y=\"597.1428571428571\" width=\"110\" height=\"222.85714285714286\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect id=\"e2\" x=\"350\" y=\"671.4285714285714\" width=\"110\" height=\"148.57142857142858\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect id=\"e3\" x=\"500\" y=\"522.8571428571429\" width=\"110\" height=\"297.14285714285717\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect id=\"e4\" x=\"650\" y=\"300.0\" width=\"110\" height=\"520.0\" fill=\"#5cb85c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 820 L880 820\" stroke=\"#2a0f22\" stroke-width=\"10\" stroke-linecap=\"round\"/><g id=\"e5\" transform=\"translate(820 220) scale(0.6)\">{{clock}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.35,
+       "e": "o",
+       "ox": 255.0,
+       "oy": 820
+      },
+      {
+       "id": "e2",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.18,
+       "b": 0.43,
+       "e": "o",
+       "ox": 405.0,
+       "oy": 820
+      },
+      {
+       "id": "e3",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.51,
+       "e": "o",
+       "ox": 555.0,
+       "oy": 820
+      },
+      {
+       "id": "e4",
+       "p": "sy",
+       "f": 0,
+       "t": 1,
+       "a": 0.34,
+       "b": 0.5900000000000001,
+       "e": "o",
+       "ox": 705.0,
+       "oy": 820
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 820,
+       "oy": 220
+      }
+     ]
+    },
+    {
+     "say": "Sie wohnt in einfachen Mietwohnungen, zum Beispiel in Hoboken auf der anderen Flussseite.",
+     "cap": [
+      "Einfache Mietwohnung,",
+      "etwa in Hoboken"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(450 620) scale(1.4)\">{{house}}</g><g id=\"e2\" transform=\"translate(750 360) scale(0.8)\">{{pin}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 450,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 750,
+       "oy": 360
+      }
+     ]
+    },
+    {
+     "say": "Selbst Arztbesuche meidet sie, weil sie Geld kosten. Auch für sich und ihre Kinder.",
+     "cap": [
+      "Sie meidet sogar Ärzte,",
+      "weil sie Geld kosten."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(360 620) scale(1.3)\">{{dress}}</g><g id=\"e2\" transform=\"translate(720 420) scale(1.0)\">{{cross}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 720,
+       "oy": 420
+      }
+     ]
+    },
+    {
+     "say": "Als sie neunzehnhundertsechzehn stirbt, wird ihr Vermögen auf hundert bis zweihundert Millionen Dollar geschätzt.",
+     "cap": [
+      "1916: geschätzt",
+      "100 bis 200 Millionen"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><rect x=\"176.0\" y=\"235.0\" width=\"648\" height=\"135.0\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"330\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" text-anchor=\"middle\" fill=\"#ffd23f\">0 Mio $</text><g id=\"e3\" transform=\"translate(300 720) scale(0.8)\">{{bag}}</g><g id=\"e4\" transform=\"translate(500 700) scale(0.8)\">{{bag}}</g><g id=\"e5\" transform=\"translate(700 720) scale(0.8)\">{{bag}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 200,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} Mio $"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.55,
+       "e": "back",
+       "ox": 300,
+       "oy": 720
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.46,
+       "b": 0.61,
+       "e": "back",
+       "ox": 500,
+       "oy": 700
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.52,
+       "b": 0.67,
+       "e": "back",
+       "ox": 700,
+       "oy": 720
+      }
+     ]
+    },
+    {
+     "say": "Aus fünf Millionen wurden also mehr als hundert, mit Geduld und ohne jeden Luxus.",
+     "cap": [
+      "Aus 5 wurden über 100 Mio,",
+      "ohne Luxus."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(300 620) scale(0.6)\">{{bag}}</g><path id=\"e2\" d=\"M420 620 L560 620\" stroke=\"#ffd23f\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><g id=\"e3\" transform=\"translate(560 620) rotate(0.0)\"><path d=\"M-10 -30 L30 0 L-10 30 Z\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g id=\"e4\" transform=\"translate(720 580) scale(1.6)\">{{bag}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 150,
+       "a": 0.3,
+       "b": 0.5
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.48,
+       "b": 0.6,
+       "e": "back",
+       "ox": 560,
+       "oy": 620
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 720,
+       "oy": 580
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Der Diamant im Schuh",
+   "scenes": [
+    {
+     "say": "Ein Mann benutzt einen der größten Diamanten der Welt als Briefbeschwerer.",
+     "cap": [
+      "Ein riesiger Diamant",
+      "als Briefbeschwerer"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(500 700) scale(1.4)\">{{paperstack}}</g><g id=\"e2\" transform=\"translate(500 460) scale(1.2)\">{{diamond}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 460
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Er ist der letzte Nizam von Hyderabad, Herrscher eines großen Fürstenstaats in Indien.",
+     "cap": [
+      "Der letzte Nizam",
+      "von Hyderabad"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7a1f2b\"/><circle id=\"e1\" cx=\"500\" cy=\"560\" r=\"220\" fill=\"#ffd23f\" opacity=\"0.25\"/><g id=\"e2\" transform=\"translate(500 620) scale(1.8)\">{{king}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0.6,
+       "t": 1.05,
+       "a": 0.0,
+       "b": 0.4,
+       "e": "o",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      }
+     ]
+    },
+    {
+     "say": "Neunzehnhundertsiebenunddreißig nennt ihn ein großes Magazin auf seiner Titelseite den reichsten Mann der Welt.",
+     "cap": [
+      "1937 auf dem Titel:",
+      "der reichste Mann der Welt"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(500 560) scale(1.8)\">{{book}}</g><g id=\"e2\" transform=\"translate(500 250) scale(0.9)\">{{star}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 250
+      },
+      {
+       "id": "e2",
+       "p": "spin",
+       "f": 40,
+       "ox": 500,
+       "oy": 250
+      }
+     ]
+    },
+    {
+     "say": "Aber woher hat er diesen Diamanten?",
+     "cap": [
+      "Woher kommt",
+      "der Diamant?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(400 540) scale(1.6)\">{{diamond}}</g><g id=\"e2\" transform=\"translate(760 300) scale(1.0)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 760,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Er findet ihn in der Spitze eines Schuhs seines verstorbenen Vaters.",
+     "cap": [
+      "Gefunden in der Schuhspitze",
+      "seines Vaters."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#5a3320\"/><g id=\"e1\" transform=\"translate(500 640) scale(1.8)\">{{shoe}}</g><g id=\"e2\" transform=\"translate(680 620) scale(0.4)\">{{diamond}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -300,
+       "a": 0.3,
+       "b": 0.8,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Der Stein heißt Jacob Diamant und hat rund hundertfünfundachtzig Karat.",
+     "cap": [
+      "Der Jacob Diamant:",
+      "rund 185 Karat"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><circle id=\"e1\" cx=\"500\" cy=\"520\" r=\"260\" fill=\"#bfe6ff\" opacity=\"0.25\"/><g id=\"e2\" transform=\"translate(500 520) scale(2.4)\">{{diamond}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0.6,
+       "t": 1.05,
+       "a": 0.0,
+       "b": 0.4,
+       "e": "o",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 500,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Lange liegt er einfach auf dem Schreibtisch und hält Papiere fest.",
+     "cap": [
+      "Lange hält er",
+      "nur Papiere fest."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#5a3320\"/><g id=\"e1\" transform=\"translate(500 640) scale(1.8)\">{{paperstack}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 640
+      }
+     ]
+    },
+    {
+     "say": "Dabei gilt der Nizam als sehr sparsam. Er soll seine Socken selbst gestrickt haben.",
+     "cap": [
+      "Er gilt als sparsam:",
+      "Socken selbst gestrickt"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16514a\"/><g id=\"e1\" transform=\"translate(500 520) scale(1.8)\">{{sock}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e1",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 500,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Und Gästen soll er ihre Zigaretten abgeschnorrt haben.",
+     "cap": [
+      "Gästen schnorrt er",
+      "Zigaretten ab."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16514a\"/><g id=\"e1\" transform=\"translate(500 520) scale(1.6)\">{{cig}}</g><g id=\"e2\" transform=\"translate(220 660) scale(1.0)\">{{person}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 500,
+       "t": 0,
+       "a": 0.1,
+       "b": 0.6,
+       "e": "o"
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 220,
+       "oy": 660
+      }
+     ]
+    },
+    {
+     "say": "Neunzehnhundertfünfundneunzig kauft Indiens Regierung den Diamanten für geschätzt dreizehn Millionen Dollar.",
+     "cap": [
+      "1995 kauft Indien ihn",
+      "für etwa 13 Millionen Dollar."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(330 520) scale(1.3)\">{{diamond}}</g><rect x=\"477.0\" y=\"484.0\" width=\"486\" height=\"108.0\" rx=\"30\" fill=\"#0f2a22\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e2\" x=\"720\" y=\"560\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"80\" text-anchor=\"middle\" fill=\"#ffd23f\">0 Mio $</text>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 330,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "num",
+       "f": 0,
+       "t": 13,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f} Mio $"
+      }
+     ]
+    }
+   ],
+   "short": true,
+   "short_title": "Warum lag ein Diamant im Schuh?"
+  },
+  {
+   "title": "Warum große Vermögen verschwinden",
+   "scenes": [
+    {
+     "say": "Gold aus Mali, Silber aus China, Öl aus Amerika. Alle diese Vermögen waren riesig.",
+     "cap": [
+      "Gold, Silber, Öl:",
+      "riesige Vermögen"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(220 520) scale(1.2)\">{{nugget}}</g><g id=\"e2\" transform=\"translate(500 520) scale(1.0)\">{{ingot}}</g><g id=\"e3\" transform=\"translate(780 520) scale(0.9)\">{{oilbarrel}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 220,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.55,
+       "e": "back",
+       "ox": 780,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Aber wer war denn nun wirklich der reichste Mensch der Geschichte?",
+     "cap": [
+      "Wer war wirklich",
+      "der Reichste?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(500 380) scale(1.4)\">{{crown}}</g><g id=\"e2\" transform=\"translate(500 740) scale(1.0)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.55,
+       "e": "back",
+       "ox": 500,
+       "oy": 740
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "say": "Ehrlich gesagt weiß das niemand genau. Ein Talent, ein Tael und ein Dollar lassen sich kaum vergleichen.",
+     "cap": [
+      "Niemand weiß es genau.",
+      "Talent, Tael, Dollar?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(220 520) scale(0.9)\">{{silverbar}}</g><g id=\"e2\" transform=\"translate(500 520) scale(0.9)\">{{ingot}}</g><g id=\"e3\" transform=\"translate(790 520) scale(0.8)\">{{dollar}}</g><g id=\"e4\" transform=\"translate(500 260) scale(0.8)\">{{question}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 220,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.55,
+       "e": "back",
+       "ox": 790,
+       "oy": 520
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 500,
+       "oy": 260
+      }
+     ]
+    },
+    {
+     "say": "Doch eines fällt auf. Viele dieser Vermögen sind heute verschwunden.",
+     "cap": [
+      "Eines fällt auf:",
+      "Viele sind verschwunden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1f4a\"/><g id=\"e1\" transform=\"translate(500 560) scale(1.8)\">{{chest}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 1,
+       "t": 0.15,
+       "a": 0.15,
+       "b": 0.85
+      },
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 1,
+       "t": 0.6,
+       "a": 0.15,
+       "b": 0.85,
+       "ox": 500,
+       "oy": 560
+      }
+     ]
+    },
+    {
+     "say": "In Amerika gibt es dafür seit dem neunzehnten Jahrhundert ein Sprichwort.",
+     "cap": [
+      "Ein amerikanisches Sprichwort",
+      "aus dem 19. Jahrhundert"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><g id=\"e1\" transform=\"translate(500 560) scale(1.8)\">{{book}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      }
+     ]
+    },
+    {
+     "say": "Von Hemdsärmeln zu Hemdsärmeln in drei Generationen.",
+     "cap": [
+      "Von Hemdsärmeln zu Hemdsärmeln",
+      "in drei Generationen"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(250 640) scale(1.3)\">{{person}}</g><g id=\"e2\" transform=\"translate(500 640) scale(1.3)\">{{person}}</g><g id=\"e3\" transform=\"translate(750 640) scale(1.3)\">{{person}}</g><g id=\"e4\"><text x=\"507\" y=\"307\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" text-anchor=\"middle\" fill=\"#2a0f22\">3</text><text x=\"500\" y=\"300\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" text-anchor=\"middle\" fill=\"#ffd23f\">3</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.2,
+       "e": "back",
+       "ox": 250,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 640
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.5,
+       "e": "back",
+       "ox": 750,
+       "oy": 640
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 500,
+       "oy": 247.5
+      }
+     ]
+    },
+    {
+     "say": "Der Großvater baut auf, der Sohn verwaltet, der Enkel gibt es aus.",
+     "cap": [
+      "Aufbauen, verwalten,",
+      "ausgeben."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(190 560) scale(0.95)\">{{factory}}</g><g id=\"e2\" transform=\"translate(500 560) scale(0.95)\">{{ledger}}</g><g id=\"e3\" transform=\"translate(810 560) scale(1.1)\">{{bag}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 190,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.45,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e3",
+       "p": "o",
+       "f": 1,
+       "t": 0.15,
+       "a": 0.5,
+       "b": 0.9
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 1,
+       "t": 0.6,
+       "a": 0.5,
+       "b": 0.9,
+       "ox": 810,
+       "oy": 560
+      }
+     ]
+    },
+    {
+     "say": "Bei den Vanderbilts ging es ungefähr so. Die Fuggerei dagegen besteht seit über fünfhundert Jahren.",
+     "cap": [
+      "Vanderbilts: verbraucht.",
+      "Fuggerei: über 500 Jahre."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#7cc4e8\"/><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#c9bfa8\"/><g id=\"e1\" transform=\"translate(260 520) scale(1.0)\">{{tophat}}</g><g id=\"e2\" transform=\"translate(680 600) scale(1.4)\">{{rowhouse}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 1,
+       "t": 0.15,
+       "a": 0.1,
+       "b": 0.6
+      },
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 1,
+       "t": 0.6,
+       "a": 0.1,
+       "b": 0.6,
+       "ox": 260,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 680,
+       "oy": 600
+      }
+     ]
+    },
+    {
+     "say": "Am längsten hielt also nicht das Geld selbst, sondern das, was man damit gebaut hat.",
+     "cap": [
+      "Am längsten hält,",
+      "was man damit baut."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><g id=\"e1\" transform=\"translate(270 620) scale(1.1)\">{{books}}</g><g id=\"e2\" transform=\"translate(730 620) scale(1.1)\">{{rowhouse}}</g><g id=\"e3\" transform=\"translate(500 280) scale(0.7)\">{{heart}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 270,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.45,
+       "e": "back",
+       "ox": 730,
+       "oy": 620
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.65,
+       "e": "back",
+       "ox": 500,
+       "oy": 280
+      }
+     ]
+    },
+    {
+     "say": "Mehr Geschichten über Geld und die Menschen dahinter gibt es hier bei Das Geldkraftwerk.",
+     "cap": [
+      "Mehr Geschichten bei",
+      "Das Geldkraftwerk"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0f2a22\"/><circle id=\"e1\" cx=\"500\" cy=\"640\" r=\"260\" fill=\"#ffd23f\" opacity=\"0.25\"/><g id=\"e2\"><text x=\"507\" y=\"307\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" text-anchor=\"middle\" fill=\"#2a0f22\">GELD</text><text x=\"500\" y=\"300\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"150\" text-anchor=\"middle\" fill=\"#ffd23f\">GELD</text></g><g id=\"e3\"><text x=\"506\" y=\"456\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"120\" text-anchor=\"middle\" fill=\"#2a0f22\">KRAFTWERK</text><text x=\"500\" y=\"450\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ffffff\">KRAFTWERK</text></g><g id=\"e4\" transform=\"translate(500 720) scale(1.4)\">{{coin}}</g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0.6,
+       "t": 1.05,
+       "a": 0.0,
+       "b": 0.4,
+       "e": "o",
+       "ox": 500,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 247.5
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 408.0
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 720
+      },
+      {
+       "id": "e4",
+       "p": "spin",
+       "f": 60,
+       "ox": 500,
+       "oy": 720
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
