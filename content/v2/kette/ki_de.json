@@ -63,5 +63,56 @@
    "Turing, Computing Machinery and Intelligence 1950"
   ],
   "words": 72
+ },
+ {
+  "id": "ki_de_captcha",
+  "title": "Warum du Ampeln anklickst",
+  "text": "Du klickst auf Ampeln, damit eine Webseite dir glaubt. Aber wozu eigentlich? Früher musstest du zwei verzerrte Wörter abtippen. Eines davon kannte der Computer schon. Das andere stammte aus einem gescannten alten Buch, das keine Software lesen konnte. Du hast also nebenbei Bücher abgeschrieben. Google kaufte das System 2009 auch genau dafür. Und warum dann Fotos von der Straße? Später kamen Bilder aus Street View dazu, zuerst Hausnummern. Heute achtet das System vor allem darauf, wie du dich auf der Seite bewegst. Deshalb reicht oft schon ein Klick ins Kästchen.",
+  "caption": "Warum du Ampeln anklickst\n\nEin kleines Kästchen mit einer langen Geschichte.",
+  "tags": [
+   "#ki",
+   "#chatgpt",
+   "#claude",
+   "#technik"
+  ],
+  "sources": [
+   "reCAPTCHA, Carnegie Mellon University; Übernahme durch Google September 2009 zur Digitalisierung von Büchern (CMU, eWeek 2009)",
+   "Google Blog 2014: No CAPTCHA reCAPTCHA, Auswertung des Nutzerverhaltens; Street View Hausnummern in reCAPTCHA (2012)"
+  ],
+  "words": 90
+ },
+ {
+  "id": "ki_de_bug",
+  "title": "Warum ein Fehler Bug heißt",
+  "text": "Dein Handy hängt, und alle sagen: ein Bug. Warum heißt ein Fehler eigentlich Käfer? 1947 streikte in Harvard ein riesiger Rechner, der Mark II. Das Team suchte den Grund und fand ihn in einem Relais. Dort klemmte eine echte Motte. Sie klebten das Tier ins Logbuch und schrieben: erster echter Fall eines gefundenen Bugs. Aber warum erster echter Fall? Weil Ingenieure Fehler schon im neunzehnten Jahrhundert Bugs nannten. Die Motte war nur der Beweis für den Witz. Das Logbuch mit der Motte liegt heute in einem Museum in Washington.",
+  "caption": "Warum ein Fehler Bug heißt\n\nDer bekannteste Fehler der Computergeschichte war ein Insekt.",
+  "tags": [
+   "#ki",
+   "#chatgpt",
+   "#claude",
+   "#technik"
+  ],
+  "sources": [
+   "Smithsonian National Museum of American History: Log Book With Computer Bug, 9. September 1947, Harvard Mark II",
+   "Computer History Museum, This Day in History: September 9; Begriff bug für technische Fehler schon im 19. Jahrhundert belegt"
+  ],
+  "words": 89
+ },
+ {
+  "id": "ki_de_zufall",
+  "title": "Warum KI jedes Mal anders antwortet",
+  "text": "Stell einer KI zweimal dieselbe Frage. Du bekommst zwei verschiedene Antworten. Ist sie launisch? Nein. Sie berechnet für jedes nächste Wort, wie wahrscheinlich es ist. Dann nimmt sie nicht immer das wahrscheinlichste, sondern würfelt ein bisschen. Aber warum würfeln? Ohne Zufall wiederholen sich Texte schnell und klingen hölzern. Wie stark gewürfelt wird, regelt ein Wert namens Temperatur. Niedrig heißt vorhersehbar, hoch heißt überraschend. Im normalen Chat kannst du ihn meist nicht einstellen. Willst du ähnliche Ergebnisse, gib ihr also ein festes Beispiel vor.",
+  "caption": "Warum KI jedes Mal anders antwortet\n\nDarum lohnt es sich, einer KI immer ein Beispiel mitzugeben.",
+  "tags": [
+   "#ki",
+   "#chatgpt",
+   "#claude",
+   "#technik"
+  ],
+  "sources": [
+   "Holtzman et al., The Curious Case of Neural Text Degeneration, ICLR 2020",
+   "OpenAI API Dokumentation: temperature Parameter"
+  ],
+  "words": 83
  }
 ]

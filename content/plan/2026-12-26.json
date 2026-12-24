@@ -1,0 +1,256 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Deine KI fängt jedes Mal bei *null* an? Schreib ihr einmal ein *Profil*, und jeder Chat kennt dich.",
+    "sub": "So baust du es in *7 Schritten*:",
+    "img": "notebook desk",
+    "slides": [
+     [
+      "1. Wer du bist",
+      "Zwei Sätze reichen: Beruf, Branche, wofür du KI nutzt. Keine Adresse, keine Kontodaten, keine Passwörter."
+     ],
+     [
+      "2. Für wen du schreibst",
+      "\"Meine Leser sind Selbstständige ohne Technikwissen.\" So wählt die KI automatisch einfachere Wörter."
+     ],
+     [
+      "3. Wie du klingst",
+      "Du oder Sie, kurz oder ausführlich, locker oder sachlich. Ein Satz pro Punkt."
+     ],
+     [
+      "4. Was du nie willst",
+      "Zum Beispiel: keine Floskeln, keine Emojis, keine Einleitung wie \"Gute Frage\". Verbote wirken oft stärker als Wünsche."
+     ],
+     [
+      "5. Ein Beispiel",
+      "Füge einen eigenen Text ein, der dir gefällt. Ein Beispiel erklärt deinen Stil besser als jede Beschreibung."
+     ],
+     [
+      "6. Wo es hingehört",
+      "In den Einstellungen für eigene Anweisungen oder in einem Projekt mit festen Vorgaben. Der Name ist je nach Tool anders."
+     ],
+     [
+      "7. Testen",
+      "Stell dieselbe Aufgabe einmal mit und einmal ohne Profil. Der Unterschied zeigt dir, was noch fehlt."
+     ],
+     [
+      "Merke",
+      "Das Profil ist kein einmaliges Projekt. Jedes Mal, wenn dich eine Antwort nervt, ergänzt du einen Satz."
+     ]
+    ]
+   },
+   {
+    "title": "Viele Produktseiten *übertreiben*. Mit KI schreibst du eine, die *erklärt* statt verspricht.",
+    "sub": "Die *7 Bausteine* mit Prompt:",
+    "img": "laptop coffee",
+    "slides": [
+     [
+      "1. Das Problem",
+      "\"Beschreibe in 3 Sätzen das Problem meiner Käufer, ohne zu übertreiben.\" Wer sich wiedererkennt, liest weiter."
+     ],
+     [
+      "2. Was es ist",
+      "Ein Satz: Format, Umfang, für wen. \"Ein PDF Bauplan mit 40 Seiten für Einsteiger\" ist klarer als jedes Werbewort."
+     ],
+     [
+      "3. Was drin ist",
+      "\"Mach aus meinem Inhaltsverzeichnis eine Liste mit konkretem Nutzen je Kapitel.\""
+     ],
+     [
+      "4. Für wen nicht",
+      "\"Für wen ist das Produkt ausdrücklich nicht geeignet?\" Das schafft Vertrauen und spart Rückfragen."
+     ],
+     [
+      "5. Fragen vorher klären",
+      "\"Welche 5 Fragen stellt ein Käufer, bevor er kauft?\" Die Antworten kommen direkt auf die Seite."
+     ],
+     [
+      "6. Ehrlich bleiben",
+      "Keine erfundenen Bewertungen, keine Einkommensversprechen, keine künstliche Verknappung. Das ist fair und rechtlich sicherer."
+     ],
+     [
+      "7. Gegenlesen lassen",
+      "\"Lies die Seite als skeptischer Käufer. Was ist unklar, was klingt übertrieben?\" Dann nachbessern."
+     ],
+     [
+      "Ergebnis",
+      "Eine Seite, die in einer Minute sagt, was jemand bekommt. Mehr braucht ein gutes Produkt nicht."
+     ]
+    ]
+   },
+   {
+    "title": "Diese Seite hat einen *Tagesablauf*. Nur sitzt *kein Mensch* davor.",
+    "sub": "So sieht ein Tag *hinter den Kulissen* aus:",
+    "img": "clock gears",
+    "slides": [
+     [
+      "1. Plan",
+      "Ein KI Agent schreibt jeden Tag den Plan für übermorgen: Themen, Beiträge, Reels, Tipp."
+     ],
+     [
+      "2. Bank",
+      "Fertige Texte liegen auf Vorrat. Wird der Vorrat knapp, wird nachgefüllt, bevor etwas fehlt."
+     ],
+     [
+      "3. Produktion",
+      "Ein Skript baut aus den Texten Folien, Videos und Storys. Abends für den nächsten Tag."
+     ],
+     [
+      "4. Veröffentlichung",
+      "Zu festen Uhrzeiten geht alles automatisch online. Fehlschläge werden erneut versucht."
+     ],
+     [
+      "5. Zahlen",
+      "Einmal am Tag werden Reichweite, Speicherungen und geteilte Beiträge eingesammelt."
+     ],
+     [
+      "6. Bericht",
+      "Der Agent schreibt auf, was lief, was nicht, und ändert höchstens 3 Dinge. So bleibt messbar, was wirkt."
+     ],
+     [
+      "7. Der Mensch",
+      "Entscheidet Richtung, Regeln und Freigaben. Den Alltag erledigt das System."
+     ],
+     [
+      "Wie das geht",
+      "Den kompletten Bauplan für so ein System findest du über den Link in der Bio."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Ich kann nicht programmieren. / Ich kann nicht designen. || Trotzdem habe ich mit Claude / ein digitales Produkt gebaut. / Es kostet 27 €. || Das kannst du auch.|night desk",
+   "Kein Studio. / Keine Kamera. / Kein Gesicht. || Diese Seite schreibt, baut / und postet mit KI. || Den Bauplan gibt es in der Bio.|city night",
+   "Du arbeitest für jede Stunde neu. || Ich habe mit Claude / einmal einen Bauplan geschrieben. / Er kostet 27 €. || Fang mit einer Idee an.|sunrise window"
+  ],
+  "tip": "Schreib deiner KI einmal ein kurzes Profil: wer du bist, wie du klingst, was du nie willst. Das spart dir jeden Tag Erklärungen."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Your AI starts from *zero* every time? Write it a *profile* once, and every chat knows you.",
+    "sub": "Build it in *7 steps*:",
+    "img": "notebook desk",
+    "slides": [
+     [
+      "1. Who you are",
+      "Two sentences: job, industry, what you use AI for. No address, no bank details, no passwords."
+     ],
+     [
+      "2. Who you write for",
+      "\"My readers are freelancers with no tech background.\" The AI picks simpler words on its own."
+     ],
+     [
+      "3. How you sound",
+      "Casual or formal, short or detailed, friendly or matter of fact. One sentence per point."
+     ],
+     [
+      "4. What you never want",
+      "For example: no filler, no emojis, no intros like \"Great question\". Bans often work better than wishes."
+     ],
+     [
+      "5. One example",
+      "Paste a text of yours that you like. One example explains your style better than any description."
+     ],
+     [
+      "6. Where it goes",
+      "In the settings for custom instructions, or in a project with fixed guidelines. The name differs by tool."
+     ],
+     [
+      "7. Test it",
+      "Run the same task once with and once without the profile. The difference shows you what's missing."
+     ],
+     [
+      "Remember",
+      "The profile is never finished. Every time an answer annoys you, add one sentence."
+     ]
+    ]
+   },
+   {
+    "title": "Most product pages *overpromise*. With AI you can write one that *explains* instead.",
+    "sub": "The *7 building blocks* with prompts:",
+    "img": "laptop coffee",
+    "slides": [
+     [
+      "1. The problem",
+      "\"Describe my buyers' problem in 3 sentences without exaggerating.\" People who recognize themselves keep reading."
+     ],
+     [
+      "2. What it is",
+      "One sentence: format, size, who it's for. \"A 40 page PDF blueprint for beginners\" beats any buzzword."
+     ],
+     [
+      "3. What's inside",
+      "\"Turn my table of contents into a list with one concrete benefit per chapter.\""
+     ],
+     [
+      "4. Who it's not for",
+      "\"Who is this product clearly not right for?\" It builds trust and saves support questions."
+     ],
+     [
+      "5. Answer questions first",
+      "\"What 5 questions does a buyer ask before buying?\" Put the answers right on the page."
+     ],
+     [
+      "6. Stay honest",
+      "No fake reviews, no income promises, no fake scarcity. It's fair, and it keeps you on the safe side."
+     ],
+     [
+      "7. Get a critique",
+      "\"Read this page as a skeptical buyer. What's unclear, what sounds exaggerated?\" Then fix it."
+     ],
+     [
+      "The result",
+      "A page that says in one minute what someone gets. A good product needs nothing more."
+     ]
+    ]
+   },
+   {
+    "title": "This page has a *daily routine*. There's just *no human* sitting in front of it.",
+    "sub": "A day *behind the scenes*:",
+    "img": "clock gears",
+    "slides": [
+     [
+      "1. Plan",
+      "An AI agent writes the plan for the day after tomorrow: topics, posts, reels, a tip."
+     ],
+     [
+      "2. Bank",
+      "Finished texts wait in stock. When stock runs low, it gets refilled before anything is missing."
+     ],
+     [
+      "3. Production",
+      "A script turns the texts into slides, videos and stories. In the evening, for the next day."
+     ],
+     [
+      "4. Publishing",
+      "At fixed times everything goes live automatically. Failed posts are retried."
+     ],
+     [
+      "5. Numbers",
+      "Once a day reach, saves and shares are collected."
+     ],
+     [
+      "6. Report",
+      "The agent writes down what worked, what didn't, and changes 3 things at most. That keeps results measurable."
+     ],
+     [
+      "7. The human",
+      "Sets direction, rules and approvals. The system handles the daily work."
+     ],
+     [
+      "How it works",
+      "The full blueprint for a system like this is behind the link in my bio."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "I can't code. / I can't design. || Still, I built a digital product / with Claude. / It costs $27. || You can do it too.|night desk",
+   "No studio. / No camera. / No face. || This page writes, builds / and posts with AI. || The blueprint is in my bio.|city night",
+   "You work every hour from scratch. || With Claude I wrote / a blueprint once. / It costs $27. || Start with one idea.|sunrise window"
+  ],
+  "tip": "Write your AI a short profile once: who you are, how you sound, what you never want. It saves you explaining every day."
+ }
+}

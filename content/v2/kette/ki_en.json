@@ -63,5 +63,56 @@
    "Turing, Computing Machinery and Intelligence, 1950"
   ],
   "words": 81
+ },
+ {
+  "id": "ki_en_captcha",
+  "title": "Why you click on traffic lights",
+  "text": "You click on traffic lights so a website will believe you. But what for? You used to type two warped words. The computer already knew one of them. The other came from an old scanned book no software could read. So you were quietly copying books. Google bought the system in 2009 partly for exactly that. So why the street photos later? Images from Street View were added, starting with house numbers. Today the system mostly watches how you move around the page. That's why one click in the box is often enough.",
+  "caption": "Why you click on traffic lights\n\nA tiny box with a long history.",
+  "tags": [
+   "#ai",
+   "#chatgpt",
+   "#claude",
+   "#tech"
+  ],
+  "sources": [
+   "reCAPTCHA, Carnegie Mellon University; Übernahme durch Google September 2009 zur Digitalisierung von Büchern (CMU, eWeek 2009)",
+   "Google Blog 2014: No CAPTCHA reCAPTCHA, Auswertung des Nutzerverhaltens; Street View Hausnummern in reCAPTCHA (2012)"
+  ],
+  "words": 93
+ },
+ {
+  "id": "ki_en_bug",
+  "title": "Why an error is called a bug",
+  "text": "Your phone freezes, and everyone says: a bug. Why is an error named after an insect? In 1947, a giant computer at Harvard, the Mark II, stopped working. The team searched for the cause and found it in a relay. A real moth was stuck inside. They taped it into the logbook and wrote: first actual case of bug being found. But why first actual case? Engineers were calling faults bugs back in the eighteen hundreds. The moth was just proof of the joke. That logbook, moth included, is now in a museum in Washington.",
+  "caption": "Why an error is called a bug\n\nThe most famous error in computer history was an insect.",
+  "tags": [
+   "#ai",
+   "#chatgpt",
+   "#claude",
+   "#tech"
+  ],
+  "sources": [
+   "Smithsonian National Museum of American History: Log Book With Computer Bug, 9. September 1947, Harvard Mark II",
+   "Computer History Museum, This Day in History: September 9; Begriff bug für technische Fehler schon im 19. Jahrhundert belegt"
+  ],
+  "words": 95
+ },
+ {
+  "id": "ki_en_random",
+  "title": "Why AI answers differently every time",
+  "text": "Ask an AI the same question twice. You get two different answers. Is it moody? No. For every next word, it calculates how likely each option is. Then it doesn't always take the most likely one, it rolls the dice a little. But why roll dice? Without randomness, text quickly repeats itself and sounds stiff. How much it rolls is set by a value called temperature. Low means predictable, high means surprising. In a normal chat you usually can't change it. So if you want similar results, give it a fixed example.",
+  "caption": "Why AI answers differently every time\n\nThat's why it pays to always give AI an example.",
+  "tags": [
+   "#ai",
+   "#chatgpt",
+   "#claude",
+   "#tech"
+  ],
+  "sources": [
+   "Holtzman et al., The Curious Case of Neural Text Degeneration, ICLR 2020",
+   "OpenAI API Dokumentation: temperature Parameter"
+  ],
+  "words": 92
  }
 ]

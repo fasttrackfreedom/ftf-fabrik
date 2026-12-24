@@ -1,0 +1,309 @@
+{
+ "title": "Why AI answers differently every time",
+ "brand": "THE AI FREEWAY",
+ "palette": {
+  "bg": "#3a1230",
+  "band": "#3a1230",
+  "accent": "#ffd23f"
+ },
+ "props": {},
+ "parts": [
+  {
+   "title": "Why AI answers differently every time",
+   "short": true,
+   "short_title": "Why AI answers differently every time",
+   "scenes": [
+    {
+     "say": "Ask an AI the same question twice.",
+     "cap": [
+      "Same question",
+      "twice"
+     ],
+     "anim": [
+      {
+       "id": "b1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 670,
+       "oy": 200
+      },
+      {
+       "id": "b2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.75,
+       "e": "back",
+       "ox": 670,
+       "oy": 440
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(330 660) scale(0.95)\"><line x1=\"0\" y1=\"-230\" x2=\"0\" y2=\"-180\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-240\" r=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-170\" y=\"-180\" width=\"340\" height=\"260\" rx=\"50\" fill=\"#d9dde8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"-140\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><circle cx=\"55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><path d=\"M-45 -5 Q0 25 45 -5\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"90\" width=\"240\" height=\"150\" rx=\"30\" fill=\"#b8bfd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"b1\"><path d=\"M430 280 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"430\" y=\"120\" width=\"480\" height=\"160\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"670\" y=\"225\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">?</text></g><g id=\"b2\"><path d=\"M430 520 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"430\" y=\"360\" width=\"480\" height=\"160\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"670\" y=\"465\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">?</text></g>"
+    },
+    {
+     "say": "You get two different answers.",
+     "cap": [
+      "Two different",
+      "answers"
+     ],
+     "anim": [
+      {
+       "id": "b1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 670,
+       "oy": 200
+      },
+      {
+       "id": "b2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.6,
+       "e": "back",
+       "ox": 670,
+       "oy": 440
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(330 660) scale(0.95)\"><line x1=\"0\" y1=\"-230\" x2=\"0\" y2=\"-180\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-240\" r=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-170\" y=\"-180\" width=\"340\" height=\"260\" rx=\"50\" fill=\"#d9dde8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"-140\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><circle cx=\"55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><path d=\"M-45 -5 Q0 25 45 -5\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"90\" width=\"240\" height=\"150\" rx=\"30\" fill=\"#b8bfd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"b1\"><path d=\"M430 280 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"430\" y=\"120\" width=\"480\" height=\"160\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"670\" y=\"225\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"64\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Answer A</text></g><g id=\"b2\"><path d=\"M430 520 l40 0 l-20 60 l70 -60\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"430\" y=\"360\" width=\"480\" height=\"160\" rx=\"40\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"670\" y=\"465\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"64\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Answer B</text></g>"
+    },
+    {
+     "say": "Is it moody? No.",
+     "cap": [
+      "Moody?",
+      "No."
+     ],
+     "anim": [
+      {
+       "id": "x",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.55,
+       "e": "back",
+       "ox": 820,
+       "oy": 260
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 660) scale(1.0)\"><line x1=\"0\" y1=\"-230\" x2=\"0\" y2=\"-180\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-240\" r=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-170\" y=\"-180\" width=\"340\" height=\"260\" rx=\"50\" fill=\"#d9dde8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"-140\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><circle cx=\"55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><path d=\"M-45 -5 Q0 25 45 -5\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"90\" width=\"240\" height=\"150\" rx=\"30\" fill=\"#b8bfd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"x\"><g transform=\"translate(820 260) scale(1.0)\">{{cross}}</g></g>"
+    },
+    {
+     "say": "For every next word, it calculates how likely each option is.",
+     "cap": [
+      "Every next word:",
+      "a probability"
+     ],
+     "anim": [
+      {
+       "id": "d0",
+       "p": "s",
+       "f": 0.02,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.45,
+       "e": "o",
+       "ox": 330,
+       "oy": 760
+      },
+      {
+       "id": "d1",
+       "p": "s",
+       "f": 0.02,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.6,
+       "e": "o",
+       "ox": 520,
+       "oy": 760
+      },
+      {
+       "id": "d2",
+       "p": "s",
+       "f": 0.02,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.75,
+       "e": "o",
+       "ox": 710,
+       "oy": 760
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><line x1=\"240\" y1=\"760\" x2=\"830\" y2=\"760\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"d0\"><rect x=\"260\" y=\"424.0\" width=\"140\" height=\"336.0\" rx=\"12\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"330.0\" y=\"830\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">dog</text><g id=\"d1\"><rect x=\"450\" y=\"613.0\" width=\"140\" height=\"147.0\" rx=\"12\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"520.0\" y=\"830\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">ball</text><g id=\"d2\"><rect x=\"640\" y=\"709.6\" width=\"140\" height=\"50.4\" rx=\"12\" fill=\"#ff9ec7\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"710.0\" y=\"830\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">moon</text>"
+    },
+    {
+     "say": "Then it doesn't always take the most likely one, it rolls the dice a little.",
+     "cap": [
+      "Not always the",
+      "most likely one"
+     ],
+     "anim": [
+      {
+       "id": "dc",
+       "p": "spin",
+       "f": 150,
+       "ox": 780,
+       "oy": 420
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><line x1=\"130\" y1=\"760\" x2=\"570\" y2=\"760\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"d0\"><rect x=\"150\" y=\"424.0\" width=\"110\" height=\"336.0\" rx=\"12\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"205.0\" y=\"830\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">dog</text><g id=\"d1\"><rect x=\"290\" y=\"613.0\" width=\"110\" height=\"147.0\" rx=\"12\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"345.0\" y=\"830\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">ball</text><g id=\"d2\"><rect x=\"430\" y=\"709.6\" width=\"110\" height=\"50.4\" rx=\"12\" fill=\"#ff9ec7\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"485.0\" y=\"830\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"46\" fill=\"#ffffff\" text-anchor=\"middle\" fill-opacity=\"1\">moon</text><g id=\"dc\"><g transform=\"translate(780 420) scale(1.0)\"><rect x=\"-90\" y=\"-90\" width=\"180\" height=\"180\" rx=\"30\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-45\" cy=\"-45\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"45\" cy=\"45\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"45\" cy=\"-45\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"-45\" cy=\"45\" r=\"16\" fill=\"#2a0f22\"/></g></g>"
+    },
+    {
+     "say": "But why roll dice?",
+     "cap": [
+      "Why roll",
+      "dice?"
+     ],
+     "anim": [
+      {
+       "id": "dc",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.1,
+       "b": 0.9
+      },
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.6,
+       "e": "back",
+       "ox": 800,
+       "oy": 220
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"dc\"><g transform=\"translate(500 500) scale(1.6)\"><rect x=\"-90\" y=\"-90\" width=\"180\" height=\"180\" rx=\"30\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-45\" cy=\"-45\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"0\" cy=\"0\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"45\" cy=\"45\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"45\" cy=\"-45\" r=\"16\" fill=\"#2a0f22\"/><circle cx=\"-45\" cy=\"45\" r=\"16\" fill=\"#2a0f22\"/></g></g><g id=\"q\"><g transform=\"translate(800 220) scale(0.8)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Without randomness, text quickly repeats itself and sounds stiff.",
+     "cap": [
+      "No randomness:",
+      "stiff"
+     ],
+     "anim": [
+      {
+       "id": "x",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.65,
+       "e": "back",
+       "ox": 500,
+       "oy": 750
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><rect x=\"150\" y=\"420\" width=\"220\" height=\"160\" rx=\"22\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"260.0\" y=\"521.0\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"60\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">dog</text><rect x=\"390\" y=\"420\" width=\"220\" height=\"160\" rx=\"22\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"500.0\" y=\"521.0\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"60\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">ball</text><rect x=\"630\" y=\"420\" width=\"220\" height=\"160\" rx=\"22\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"740.0\" y=\"521.0\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"60\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">dog</text><g id=\"x\"><g transform=\"translate(500 750) scale(0.9)\">{{cross}}</g></g>"
+    },
+    {
+     "say": "How much it rolls is set by a value called temperature.",
+     "cap": [
+      "The dial is called",
+      "temperature"
+     ],
+     "anim": [
+      {
+       "id": "nd",
+       "p": "r",
+       "f": -60,
+       "t": 60,
+       "a": 0.1,
+       "b": 0.9,
+       "e": "io",
+       "ox": 500,
+       "oy": 700
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"gd\"><g transform=\"translate(500 700) scale(1.4)\"><path d=\"M-240 0 A240 240 0 0 1 240 0\" fill=\"none\" stroke=\"#5a2a4c\" stroke-width=\"60\"/><path d=\"M-240 0 A240 240 0 0 1 -120 -208\" fill=\"none\" stroke=\"#8fd3ff\" stroke-width=\"60\"/><path d=\"M120 -208 A240 240 0 0 1 240 0\" fill=\"none\" stroke=\"#e94b3c\" stroke-width=\"60\"/></g></g><g id=\"nd\"><line x1=\"500\" y1=\"700\" x2=\"500\" y2=\"420\" stroke=\"#2a0f22\" stroke-width=\"22\" stroke-linecap=\"round\"/></g><circle cx=\"500\" cy=\"700\" r=\"40\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "say": "Low means predictable, high means surprising.",
+     "cap": [
+      "Low: predictable",
+      "High: surprising"
+     ],
+     "anim": [
+      {
+       "id": "nd",
+       "p": "r",
+       "f": -70,
+       "t": 70,
+       "a": 0.05,
+       "b": 0.95,
+       "e": "io",
+       "ox": 500,
+       "oy": 700
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 700) scale(1.4)\"><path d=\"M-240 0 A240 240 0 0 1 240 0\" fill=\"none\" stroke=\"#5a2a4c\" stroke-width=\"60\"/><path d=\"M-240 0 A240 240 0 0 1 -120 -208\" fill=\"none\" stroke=\"#8fd3ff\" stroke-width=\"60\"/><path d=\"M120 -208 A240 240 0 0 1 240 0\" fill=\"none\" stroke=\"#e94b3c\" stroke-width=\"60\"/></g><g id=\"nd\"><line x1=\"500\" y1=\"700\" x2=\"500\" y2=\"420\" stroke=\"#2a0f22\" stroke-width=\"22\" stroke-linecap=\"round\"/></g><circle cx=\"500\" cy=\"700\" r=\"40\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"240\" y=\"830\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" fill=\"#8fd3ff\" text-anchor=\"middle\" fill-opacity=\"1\">-</text><text x=\"760\" y=\"830\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" fill=\"#e94b3c\" text-anchor=\"middle\" fill-opacity=\"1\">+</text>"
+    },
+    {
+     "say": "In a normal chat you usually can't change it.",
+     "cap": [
+      "In chat: usually",
+      "not adjustable"
+     ],
+     "anim": [
+      {
+       "id": "x",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.55,
+       "e": "back",
+       "ox": 680,
+       "oy": 300
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"ph\"><g transform=\"translate(500 520) scale(1.3)\"><rect x=\"-130\" y=\"-240\" width=\"260\" height=\"480\" rx=\"40\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-105\" y=\"-200\" width=\"210\" height=\"380\" rx=\"18\" fill=\"#f4ead5\"/><circle cx=\"0\" cy=\"212\" r=\"14\" fill=\"#5a2a4c\"/></g></g><g id=\"x\"><g transform=\"translate(680 300) scale(0.7)\">{{cross}}</g></g>"
+    },
+    {
+     "say": "So if you want similar results, give it a fixed example.",
+     "cap": [
+      "Similar results:",
+      "give an example"
+     ],
+     "anim": [
+      {
+       "id": "ex",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 730,
+       "oy": 450
+      },
+      {
+       "id": "c",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.75,
+       "e": "back",
+       "ox": 730,
+       "oy": 760
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(330 660) scale(0.95)\"><line x1=\"0\" y1=\"-230\" x2=\"0\" y2=\"-180\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"-240\" r=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-170\" y=\"-180\" width=\"340\" height=\"260\" rx=\"50\" fill=\"#d9dde8\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"-140\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#8fd3ff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><circle cx=\"55\" cy=\"-60\" r=\"22\" fill=\"#2a0f22\"/><path d=\"M-45 -5 Q0 25 45 -5\" fill=\"none\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-120\" y=\"90\" width=\"240\" height=\"150\" rx=\"30\" fill=\"#b8bfd1\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"ex\"><rect x=\"560\" y=\"260\" width=\"340\" height=\"380\" rx=\"24\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"600\" y=\"310\" width=\"260\" height=\"20\" rx=\"10\" fill=\"#2a0f22\"/><rect x=\"600\" y=\"380\" width=\"260\" height=\"20\" rx=\"10\" fill=\"#2a0f22\"/><rect x=\"600\" y=\"450\" width=\"260\" height=\"20\" rx=\"10\" fill=\"#2a0f22\"/><rect x=\"600\" y=\"520\" width=\"260\" height=\"20\" rx=\"10\" fill=\"#2a0f22\"/></g><g id=\"c\"><g transform=\"translate(730 760) scale(0.7)\">{{check}}</g></g>"
+    }
+   ]
+  }
+ ]
+}
