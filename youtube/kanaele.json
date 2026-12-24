@@ -14,7 +14,12 @@
   "shorts_per_video": 6,
   "hashtags": "#fakten #top10 #wissen",
   "start": "2026-12-14",
-  "aktiv": true
+  "aktiv": true,
+  "claim": "Die verrücktesten Fakten der Welt",
+  "profil_lines": [
+   "TOP 10",
+   "KURIOS"
+  ]
  },
  {
   "slug": "psychofakten",
@@ -30,7 +35,8 @@
   "shorts_per_video": 4,
   "hashtags": "#psychologie #fakten #wissen",
   "start": "2026-12-21",
-  "aktiv": true
+  "aktiv": true,
+  "claim": "Warum du denkst, was du denkst"
  },
  {
   "slug": "akteversessen",
@@ -53,7 +59,8 @@
    "bg": "#121d33",
    "band": "#121d33",
    "accent": "#ffd23f"
-  }
+  },
+  "claim": "Ungelöste Rätsel der Geschichte"
  },
  {
   "slug": "geldkraftwerk",
@@ -76,6 +83,11 @@
    "bg": "#0f2a22",
    "band": "#0f2a22",
    "accent": "#ffd23f"
-  }
+  },
+  "claim": "Wie Geld die Welt bewegt",
+  "profil_lines": [
+   "GELD",
+   "KRAFTWERK"
+  ]
  }
 ]

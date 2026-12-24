@@ -61,3 +61,25 @@ window.linkAll=async(longTitlePrefix)=>{ window.LINKJOB={log:[],done:false};
 window.switchChannel=async(name)=>{ document.querySelector('#avatar-btn')?.click(); await sleep(1500);
  const sw=[...document.querySelectorAll('tp-yt-paper-item, [role=menuitem], ytd-compact-link-renderer')].find(e=>e.getBoundingClientRect().width>0&&/Kanal wechseln|Konto wechseln/.test(e.textContent)); if(!sw) return 'nomenu'; sw.click(); await sleep(2500);
  const p=[...document.querySelectorAll('ytd-account-item-renderer, tp-yt-paper-item')].find(e=>e.getBoundingClientRect().width>0&&e.textContent.includes(name)); if(!p) return 'nochannel'; p.click(); return 'switching'; };
+
+// Profilbild und Banner setzen. Seite vorher: https://studio.youtube.com/channel/<ID>/editing/profile
+// Bilder liegen unter https://claudeweg.vercel.app/yt/branding/<slug>_profil.png und _banner.png
+async function setBranding(slug){
+  const base='https://claudeweg.vercel.app/yt/branding/'+slug;
+  const vis=()=>[...document.querySelectorAll('ytcp-dialog,tp-yt-paper-dialog')].find(d=>d.getBoundingClientRect().height>0);
+  async function put(idx,url,name){
+    const b=await (await fetch(url,{cache:'no-store'})).blob();
+    if(!b.type.startsWith('image')) throw new Error('Bild fehlt: '+url);
+    const i=document.querySelectorAll('input[type=file]')[idx]; const dt=new DataTransfer();
+    dt.items.add(new File([b],name,{type:'image/png'})); i.files=dt.files; i.dispatchEvent(new Event('change',{bubbles:true}));
+    for(let k=0;k<20&&!vis();k++) await sleep(500);
+    const d=vis(); if(!d) throw new Error('kein Zuschnitt Dialog');
+    [...d.querySelectorAll('ytcp-button,button')].find(b=>b.innerText.trim()==='Fertig').click();
+    for(let k=0;k<20&&vis();k++) await sleep(500);
+  }
+  await put(1,base+'_profil.png','profil.png');   // Eingabe 1 = Profilbild
+  await put(0,base+'_banner.png','banner.png');   // Eingabe 0 = Banner
+  [...document.querySelectorAll('ytcp-button,button')].find(b=>b.innerText.trim()==='Veröffentlichen').click();
+  for(let k=0;k<20;k++){ await sleep(500); if(/Änderungen wurden veröffentlicht/.test(document.body.innerText)) return 'BRANDING OK'; }
+  return 'BRANDING UNKLAR, Screenshot pruefen';
+}

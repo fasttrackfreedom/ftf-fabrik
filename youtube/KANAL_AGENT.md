@@ -10,7 +10,12 @@ Ablauf pro Lauf (eingebauter Browser auf Alexanders Mac):
 4. Verlangt Google eine Bestätigung (Video, Telefon, Anmeldung): abbrechen und Alexander Bescheid geben. Nie selbst anmelden oder Codes eingeben.
 5. Kanal ID aus der URL (youtube.com/channel/UC...) notieren.
 6. Studio: https://studio.youtube.com/?authuser=support@fasttrackfreedom.de, Avatar > Kanal wechseln > neuer Kanal. Dann .../editing/profile: Beschreibung (2 Sätze zur Nische plus: Dieser Kanal läuft zu 100 % automatisch. Jedes Video wird von KI Agenten recherchiert, gesprochen, geschnitten und hochgeladen. Du willst genauso einen Kanal? Hier startest du: https://fasttrackfreedom.de), Link "Eigenen KI Kanal starten" auf https://fasttrackfreedom.de, Veröffentlichen.
-7. Eintrag in youtube/kanaele.json anhängen: slug, name, brand, channel_id, handle, sprache de, nische, slots, shorts_per_video 4, hashtags, start (heute), aktiv true. Ordner youtube/<slug>/ mit QUEUE.json = [] anlegen.
-8. Commit und Push (Name "Kanal Agent", E-Mail kanal-agent@users.noreply.github.com). Der Skript Agent schreibt abends den Themenplan und die ersten Skripte.
-9. Kurze Nachricht an Alexander: neuer Kanal, Link, und dass Profilbild und Banner von ihm hochgeladen werden müssen (Bilder liegen dann unter assets/youtube/<slug>/, falls erzeugt).
+7. Eintrag in youtube/kanaele.json anhängen: slug, name, brand, channel_id, handle, sprache de, nische, slots, shorts_per_video 4, hashtags, start (heute), aktiv true,
+   dazu fürs Design: palette {"bg": dunkle Hauptfarbe passend zur Nische und anders als die anderen Kanäle, "band": gleich bg, "accent": "#ffd23f"},
+   claim (kurzer Satz für den Banner, höchstens 35 Zeichen), profil_lines (1 oder 2 Zeilen fürs Profilbild, z. B. ["GELD","KRAFTWERK"]).
+   Ordner youtube/<slug>/ mit QUEUE.json = [] anlegen.
+8. Profilbild und Banner erzeugen: python3 youtube/branding.py <slug> (pip install pillow). Ergebnis site/yt/branding/<slug>_profil.png und _banner.png mit dem Read Werkzeug ansehen: Text vollständig lesbar, nichts abgeschnitten, sonst profil_lines oder claim kürzen und neu erzeugen.
+9. Commit und Push (Name "Kanal Agent", E-Mail kanal-agent@users.noreply.github.com). Rund 2 Minuten warten, bis Vercel die Bilder ausliefert (im Browser fetch auf https://claudeweg.vercel.app/yt/branding/<slug>_profil.png muss ein Bild liefern).
+10. Pflicht: Profilbild und Banner hochladen. Im Studio des neuen Kanals https://studio.youtube.com/channel/<ID>/editing/profile?authuser=support@fasttrackfreedom.de öffnen, youtube/top10kurios/tools/studio_helpers.js komplett einfügen, setBranding('<slug>') ausführen. Ergebnis muss BRANDING OK sein, danach Screenshot zur Kontrolle.
+11. Kurze Nachricht an Alexander: neuer Kanal, Link, Branding gesetzt ja oder nein, und dass der Kanal für eigene Thumbnails und mehr Uploads per Telefon bestätigt werden muss.
 Nichts löschen, keine Einstellungen anderer Kanäle ändern.
