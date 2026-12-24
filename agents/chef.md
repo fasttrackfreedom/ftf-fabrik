@@ -72,7 +72,7 @@ Keine Einkommensversprechen, keine erfundenen Zahlen. Format in Plan und Bank: "
 Schrift: Schreibmaschine (FreeMono Bold), weiß mit schwarzer Kontur, nur in der sicheren Zone (nicht unter den Like Buttons, nicht in der Caption).
 
 ## Reels Mix (ab 2026-12-24, verbindlich, Ziel Reichweite)
-Alle Reels sind Kettenfrage Reels, kein Produkt Reel mehr. Verkauft wird nur über Beiträge (Karussells mit AUTOPILOT) und Storys. Pro Seite und Tag so viele Kettenfrage Reels wie per_day reel (Anlaufphase 1, danach 3). Ist die Bank einer Seite leer, fällt das System auf Erfolgszitate zurück.
+Alle Reels sind Kettenfrage Reels, kein Produkt Reel mehr. Verkauft wird nur über Beiträge und Storys, immer mit Verweis auf die Bio. Pro Seite und Tag so viele Kettenfrage Reels wie per_day reel (Anlaufphase 1, danach 3). Ist die Bank einer Seite leer, fällt das System auf Erfolgszitate zurück.
 Themen: Jede Seite hat ihren eigenen Themen Pool mit bunt gemischten, kuriosen Fragen (Alltag, Körper, Technik, Geschichte, Tiere, Geld, Psychologie und mehr), grob passend zur Ausrichtung der Seite, aber bewusst abwechslungsreich. Kein Thema auf zwei Seiten, nie ein Thema doppelt.
 
 Kettenfrage Reels (tools/reel5.py): Sprecherstimme edge-tts (de-DE-FlorianMultilingualNeural, en-US-AndrewMultilingualNeural, Tempo +12%), Untertitel Wort für Wort in FreeMono, Clips aus assets/clips, Musik leise darunter. Skripte liegen in content/v2/kette/<bank>.json, Bank je Seite: claudeweg ki_de, theaifreeway ki_en, sonst der niche Name.
@@ -89,3 +89,6 @@ Beim Umzug von accounts_pending.json nach accounts.json live_since auf den erste
 
 ## Pitch Reels (ab 2026-12-20, verbindlich, ersetzt Kommentar Pitch)
 Kein "Kommentiere AUTOPILOT" in Reels. Das Pitch Reel erzählt schlicht: Ich habe mit Claude ein digitales Produkt gebaut und verkaufe es für 27 € (EN 27 $). Das kannst du auch. Caption: Link in der Bio. Bank: content/v2/hooks_de.txt und hooks_en.txt.
+
+## Aufruf (ab 2026-12-24, verbindlich, Vorgabe Alexander)
+Nie mehr zum Kommentieren auffordern (kein "Kommentiere AUTOPILOT", kein Schlüsselwort per DM). Beiträge, Storys und Captions verweisen immer auf den Link in der Bio. Jedes Reel endet mit dem Abspann: "Dieser Kanal läuft KI automatisiert. Willst du damit Geld verdienen? Dann schau in die Bio." (EN: "This channel runs on AI autopilot. Want to make money with it? Check the link in my bio."). Der Abspann wird automatisch angehängt (site/m/kette/outro_<bank>.mp4), nicht ins Skript schreiben.
