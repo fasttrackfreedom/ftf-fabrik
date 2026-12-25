@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:37:23.535979+00:00",
+ "generated": "2026-12-25T21:23:09.716706+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -19,10 +19,10 @@
      "permalink": "https://www.instagram.com/reel/DhYU5TkAiF1/",
      "timestamp": "2026-12-25T17:35:36+0000",
      "insights": {
-      "reach": 0,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
-      "views": 0,
+      "views": 2,
       "total_interactions": 0
      }
     },
@@ -36,7 +36,7 @@
      "permalink": "https://www.instagram.com/reel/DhX5p33toGu/",
      "timestamp": "2026-12-25T13:37:31+0000",
      "insights": {
-      "reach": 2,
+      "reach": 3,
       "saved": 0,
       "shares": 0,
       "views": 3,
@@ -695,10 +695,61 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 76,
+    "media_count": 77,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18140130547883087",
+     "caption": "Still typing your prices into every DM?\n\nAnswer three questions and get your landing page within 24 hours. Built with AI",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhYfRg8Oee2/",
+     "timestamp": "2026-12-25T19:06:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18123578111066623",
+     "caption": "Why AI makes things up\n\nThat's why you should always ask for the source when numbers matter.\n\nThis channel runs on AI au",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhYYqobCnZc/",
+     "timestamp": "2026-12-25T18:08:31+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18115719902525345",
+     "caption": "Most people build the product first and look for buyers later. Test it before. With 7 prompts.\n\nHow to test a product id",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhYYno2CVey/",
+     "timestamp": "2026-12-25T18:07:50+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18050471741895017",
      "caption": "Why AI can't count letters\n\nOne reason to always break AI tasks into small steps.\n\nThis channel runs on AI autopilot. Wa",
@@ -1325,57 +1376,6 @@
       "saved": 0,
       "shares": 0,
       "views": 29,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18422298811083884",
-     "caption": "There's no editor behind this page. Here's how a full day runs.\n\nThe 7 step process:\n\nSave this post so you can find it ",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DhJhROLDNqu/",
-     "timestamp": "2026-12-19T23:34:38+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18108682658379114",
-     "caption": "Forget more work.\n\nComment AUTOPILOT and I'll send you everything.\n\nFollow @the.ai.freeway and let AI work for you.\n\n#au",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DhI7lw7RjdP/",
-     "timestamp": "2026-12-19T18:05:52+0000",
-     "insights": {
-      "reach": 27,
-      "saved": 0,
-      "shares": 0,
-      "views": 30,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18176414467421283",
-     "caption": "Answering the same questions every day? Turn them into one answer page.\n\nThe 6 steps:\n\nSave this post so you can find it",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DhI7jPOCW2u/",
-     "timestamp": "2026-12-19T18:05:13+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
       "total_interactions": 0
      }
     }
