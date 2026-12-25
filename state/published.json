@@ -2663,5 +2663,15 @@
   "tries": 0,
   "media_id": "18123578111066623",
   "published_at": "2026-12-25T18:04:55.454711+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-25/claudeweg/story3.jpg": {
+  "tries": 0,
+  "media_id": "17888378739533730",
+  "published_at": "2026-12-25T19:05:23.079860+00:00"
+ },
+ "https://claudeweg.vercel.app/m/agent02/prices_en.mp4": {
+  "tries": 0,
+  "media_id": "18140130547883087",
+  "published_at": "2026-12-25T19:05:23.079860+00:00"
  }
 }
