@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "DER ÄLTESTE COMPUTER DER WELT",
+   "title": "Ein Computer aus dem Schiffswrack"
+  },
+  {
+   "seg": "p2",
+   "hook": "DAMPFMASCHINE VOR ZWEITAUSEND JAHREN",
+   "title": "Warum niemand die Dampfkraft nutzte"
+  },
+  {
+   "seg": "p4",
+   "hook": "DIESES GLAS WECHSELT DIE FARBE",
+   "title": "Nanotechnologie der alten Römer"
+  },
+  {
+   "seg": "p5",
+   "hook": "DER ERSTE AUTOMAT DER WELT",
+   "title": "Münze rein, Weihwasser raus"
+  },
+  {
+   "seg": "p3",
+   "hook": "BETON, DER SICH SELBST REPARIERT",
+   "title": "Das Geheimnis des Pantheons"
+  },
+  {
+   "seg": "p8",
+   "hook": "EIS MITTEN IN DER WÜSTE",
+   "title": "Der Kühlschrank der alten Perser"
+  }
+ ]
+}
