@@ -114,5 +114,57 @@
    "OpenAI API Dokumentation: temperature Parameter"
   ],
   "words": 92
+ },
+ {
+  "id": "ki_en_qwerty",
+  "title": "Why your keyboard says QWERTY",
+  "text": "Look at your keyboard, the top left says QWERTY. Why not just ABC? The layout comes from a typewriter built in the eighteen seventies. The famous story: keys were spread out so the metal arms wouldn't jam. But that's not certain. Two researchers from Kyoto think telegraph operators shaped the layout. They typed out Morse code and needed certain letters close together. So why do we still use it? Because everyone learned it, and switching would cost more than it saves. You're typing on a compromise that's about one hundred fifty years old.",
+  "caption": "Why your keyboard says QWERTY\n\nThe jamming story is disputed. What's certain: the layout is older than any computer.",
+  "tags": [
+   "#ai",
+   "#tech",
+   "#didyouknow",
+   "#claude"
+  ],
+  "sources": [
+   "Smithsonian Magazine: Fact of Fiction? The Legend of the QWERTY Keyboard (Sholes, Patent 1868, Remington ab 1874)",
+   "Yasuoka und Yasuoka, On the Prehistory of QWERTY, Zinbun 42, Kyoto University 2011",
+   "DIN 2137, deutsche Tastaturbelegung QWERTZ"
+  ],
+  "words": 93
+ },
+ {
+  "id": "ki_en_spam",
+  "title": "Why spam is named after canned meat",
+  "text": "Your inbox is full of ads nobody asked for. So why is it named after canned meat? In nineteen seventy eight, a computer salesman emailed an invite to hundreds of Arpanet users. The forerunner of the internet. Lots of them were annoyed. But the whole thing had no name yet. That came from a sketch by a British comedy group. In it, guests in a cafe keep singing spam until nobody can hear a word. That's exactly what mass ads online felt like. So a joke about canned meat became the word for unwanted messages.",
+  "caption": "Why spam is named after canned meat\n\nA comedy sketch named the most annoying part of the internet.",
+  "tags": [
+   "#ai",
+   "#tech",
+   "#didyouknow",
+   "#claude"
+  ],
+  "sources": [
+   "Smithsonian Magazine: People Have Been E-mail Spamming Since the Dawn of (Internet) Time (3. Mai 1978, DEC, Arpanet, Empfängerzahl je nach Quelle rund 400 bis 600)",
+   "History of email spam, Wikipedia: Begriff nach dem Monty Python Spam Sketch von 1970"
+  ],
+  "words": 95
+ },
+ {
+  "id": "ki_en_floppy",
+  "title": "Why the save icon is a floppy disk",
+  "text": "You hit save and see a tiny floppy disk. When did you last see a real one? So why is it the symbol? The first drives went on sale in nineteen seventy one. In the nineties, the small disk was everywhere. You carried your files on it. That's why it became the picture for saving. But why did the picture stay? Because we know the symbol from software, not from the object. In a US study of adults, eighty three percent read it as save right away. The symbol simply outlived the thing it shows.",
+  "caption": "Why the save icon is a floppy disk\n\nAn object many people never held stands for a button everyone presses daily.",
+  "tags": [
+   "#ai",
+   "#tech",
+   "#didyouknow",
+   "#claude"
+  ],
+  "sources": [
+   "IBM History: Floppy disk storage (Laufwerke ab 1971, 3,5 Zoll Diskette mit 1,44 MB, Diskette als Speichern Symbol)",
+   "Nielsen Norman Group: The Floppy Disk Icon, Understandability (83 Prozent, Teilnehmer überwiegend 30 bis 50 Jahre, USA)"
+  ],
+  "words": 95
  }
 ]

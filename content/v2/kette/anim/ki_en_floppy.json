@@ -1,0 +1,351 @@
+{
+ "title": "Why the save icon is a floppy disk",
+ "brand": "THE AI FREEWAY",
+ "palette": {
+  "bg": "#3a1230",
+  "band": "#3a1230",
+  "accent": "#ffd23f"
+ },
+ "props": {},
+ "parts": [
+  {
+   "title": "Why the save icon is a floppy disk",
+   "short": true,
+   "short_title": "Why the save icon is a floppy disk",
+   "scenes": [
+    {
+     "say": "You hit save and see a tiny floppy disk.",
+     "cap": [
+      "Save =",
+      "floppy disk"
+     ],
+     "anim": [
+      {
+       "id": "mn",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 460
+      },
+      {
+       "id": "cur",
+       "p": "x",
+       "f": 200,
+       "t": -60,
+       "a": 0.3,
+       "b": 0.9,
+       "e": "io"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"mn\"><g transform=\"translate(500 460) scale(1.0)\"><rect x=\"-320\" y=\"-230\" width=\"640\" height=\"420\" rx=\"30\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-290\" y=\"-200\" width=\"580\" height=\"360\" rx=\"14\" fill=\"#8fd3ff\"/><g transform=\"translate(0 -20) scale(0.5)\"><g transform=\"translate(0 0) scale(1.0)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#2a0f22\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g></g><rect x=\"-60\" y=\"190\" width=\"120\" height=\"60\" fill=\"#5a6478\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-160\" y=\"250\" width=\"320\" height=\"30\" rx=\"15\" fill=\"#5a6478\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g id=\"cur\"><g transform=\"translate(700 640) scale(0.6)\">{{arrow}}</g></g>"
+    },
+    {
+     "say": "When did you last see a real one?",
+     "cap": [
+      "When did you last",
+      "see one?"
+     ],
+     "anim": [
+      {
+       "id": "fl",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.65,
+       "e": "back",
+       "ox": 820,
+       "oy": 220
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"fl\"><g transform=\"translate(500 500) scale(1.4)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#2a0f22\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g></g><g id=\"q\"><g transform=\"translate(820 220) scale(0.8)\">{{question}}</g></g>"
+    },
+    {
+     "say": "So why is it the symbol?",
+     "cap": [
+      "Why",
+      "this one?"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "q",
+       "p": "shake",
+       "f": 5,
+       "t": 6,
+       "a": 0.5,
+       "b": 0.9
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 500) scale(1.1)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#2a0f22\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g><g id=\"q\"><g transform=\"translate(500 500) scale(1.0)\">{{question}}</g></g>"
+    },
+    {
+     "say": "The first drives went on sale in nineteen seventy one.",
+     "cap": [
+      "1971: first",
+      "drives"
+     ],
+     "anim": [
+      {
+       "id": "cal",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 260,
+       "oy": 260
+      },
+      {
+       "id": "dr",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.65,
+       "e": "back",
+       "ox": 670,
+       "oy": 560
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"cal\"><g transform=\"translate(260 260) scale(0.9)\">{{calendar}}</g></g><text x=\"260\" y=\"320\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">1971</text><g id=\"dr\"><rect x=\"450\" y=\"460\" width=\"440\" height=\"200\" rx=\"24\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"500\" y=\"540\" width=\"340\" height=\"24\" rx=\"12\" fill=\"#2a0f22\"/></g>"
+    },
+    {
+     "say": "In the nineties, the small disk was everywhere.",
+     "cap": [
+      "90s: the small disk",
+      "everywhere"
+     ],
+     "anim": [
+      {
+       "id": "f0",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.3,
+       "e": "back",
+       "ox": 250,
+       "oy": 520
+      },
+      {
+       "id": "f1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.44999999999999996,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "f2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.6,
+       "e": "back",
+       "ox": 750,
+       "oy": 520
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"f0\"><g transform=\"translate(250 520) scale(0.6)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#2a0f22\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g></g><g id=\"f1\"><g transform=\"translate(500 520) scale(0.6)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#5c8fd6\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#5c8fd6\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g></g><g id=\"f2\"><g transform=\"translate(750 520) scale(0.6)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#e94b3c\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g></g><text x=\"500\" y=\"860\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"80\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">1.44 MB</text>"
+    },
+    {
+     "say": "You carried your files on it.",
+     "cap": [
+      "Files to",
+      "carry around"
+     ],
+     "anim": [
+      {
+       "id": "fl",
+       "p": "x",
+       "f": 0,
+       "t": 300,
+       "a": 0.2,
+       "b": 0.8,
+       "e": "io"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"fl\"><g transform=\"translate(330 520) scale(0.8)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#2a0f22\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g></g><g id=\"bg\"><rect x=\"560\" y=\"380\" width=\"320\" height=\"280\" rx=\"30\" fill=\"#c97b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "say": "That's why it became the picture for saving.",
+     "cap": [
+      "So it became",
+      "the save picture"
+     ],
+     "anim": [
+      {
+       "id": "fl",
+       "p": "float",
+       "f": 8,
+       "t": 2.4
+      },
+      {
+       "id": "c",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.7,
+       "e": "back",
+       "ox": 780,
+       "oy": 780
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"fl\"><g transform=\"translate(500 500) scale(1.2)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#2a0f22\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g></g><g id=\"c\"><g transform=\"translate(780 780) scale(0.8)\">{{check}}</g></g>"
+    },
+    {
+     "say": "But why did the picture stay?",
+     "cap": [
+      "Disk gone,",
+      "picture stays?"
+     ],
+     "anim": [
+      {
+       "id": "fl",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.8
+      },
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.65,
+       "e": "back",
+       "ox": 820,
+       "oy": 220
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"fl\"><g transform=\"translate(500 500) scale(1.2)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#5a2a4c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#5a2a4c\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g></g><g id=\"q\"><g transform=\"translate(820 220) scale(0.8)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Because we know the symbol from software, not from the object.",
+     "cap": [
+      "Known from software,",
+      "not the object"
+     ],
+     "anim": [
+      {
+       "id": "mn",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 460
+      },
+      {
+       "id": "x",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.7,
+       "e": "back",
+       "ox": 820,
+       "oy": 800
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"mn\"><g transform=\"translate(500 460) scale(1.0)\"><rect x=\"-320\" y=\"-230\" width=\"640\" height=\"420\" rx=\"30\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-290\" y=\"-200\" width=\"580\" height=\"360\" rx=\"14\" fill=\"#8fd3ff\"/><g transform=\"translate(-150 -20) scale(0.35)\"><g transform=\"translate(0 0) scale(1.0)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#2a0f22\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g></g><rect x=\"0\" y=\"-80\" width=\"200\" height=\"40\" rx=\"20\" fill=\"#2a0f22\"/><rect x=\"-60\" y=\"190\" width=\"120\" height=\"60\" fill=\"#5a6478\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-160\" y=\"250\" width=\"320\" height=\"30\" rx=\"15\" fill=\"#5a6478\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g id=\"x\"><g transform=\"translate(820 800) scale(0.7)\">{{cross}}</g></g>"
+    },
+    {
+     "say": "In a US study of adults, eighty three percent read it as save right away.",
+     "cap": [
+      "US study:",
+      "83% say save"
+     ],
+     "anim": [
+      {
+       "id": "bar0",
+       "p": "s",
+       "f": 0.02,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.6,
+       "e": "o",
+       "ox": 300,
+       "oy": 440
+      },
+      {
+       "id": "p",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.75,
+       "e": "back",
+       "ox": 500,
+       "oy": 800
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"br\"><text x=\"280\" y=\"464.0\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"56\" fill=\"#ffffff\" text-anchor=\"end\" fill-opacity=\"1\">83%</text><rect x=\"300\" y=\"380\" width=\"520\" height=\"120\" rx=\"18\" fill=\"#5a2a4c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"bar0\"><rect x=\"300\" y=\"380\" width=\"431.59999999999997\" height=\"120\" rx=\"18\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g id=\"p\"><g transform=\"translate(500 690) scale(0.85)\">{{person}}</g></g>"
+    },
+    {
+     "say": "The symbol simply outlived the thing it shows.",
+     "cap": [
+      "The symbol",
+      "outlived it"
+     ],
+     "anim": [
+      {
+       "id": "fl",
+       "p": "float",
+       "f": 6,
+       "t": 2.4
+      },
+      {
+       "id": "st",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.6,
+       "e": "back",
+       "ox": 500,
+       "oy": 840
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"fl\"><g transform=\"translate(500 480) scale(1.0)\"><path d=\"M-170 -200 L130 -200 L170 -160 L170 200 L-170 200 Z\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-100\" y=\"-200\" width=\"200\" height=\"120\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-180\" width=\"40\" height=\"80\" fill=\"#2a0f22\"/><rect x=\"-120\" y=\"20\" width=\"240\" height=\"160\" rx=\"10\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"55\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"95\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/><rect x=\"-90\" y=\"135\" width=\"180\" height=\"14\" rx=\"7\" fill=\"#c9b9a6\"/></g></g><g id=\"st\"><g transform=\"translate(500 840) scale(0.8)\">{{stars}}</g></g>"
+    }
+   ]
+  }
+ ]
+}

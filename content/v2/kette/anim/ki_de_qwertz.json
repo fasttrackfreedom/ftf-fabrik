@@ -1,0 +1,417 @@
+{
+ "title": "Warum deine Tastatur QWERTZ heißt",
+ "brand": "CLAUDEWEG",
+ "palette": {
+  "bg": "#3a1230",
+  "band": "#3a1230",
+  "accent": "#ffd23f"
+ },
+ "props": {},
+ "parts": [
+  {
+   "title": "Warum deine Tastatur QWERTZ heißt",
+   "short": true,
+   "short_title": "Warum deine Tastatur QWERTZ heißt",
+   "scenes": [
+    {
+     "say": "Schau auf deine Tastatur, oben links steht QWERTZ.",
+     "cap": [
+      "Oben links:",
+      "QWERTZ"
+     ],
+     "anim": [
+      {
+       "id": "k00",
+       "p": "s",
+       "f": 0.02,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.3,
+       "e": "o",
+       "ox": 76,
+       "oy": 400
+      },
+      {
+       "id": "k01",
+       "p": "s",
+       "f": 0.02,
+       "t": 1,
+       "a": 0.13,
+       "b": 0.38,
+       "e": "o",
+       "ox": 160,
+       "oy": 400
+      },
+      {
+       "id": "k02",
+       "p": "s",
+       "f": 0.02,
+       "t": 1,
+       "a": 0.21000000000000002,
+       "b": 0.45999999999999996,
+       "e": "o",
+       "ox": 244,
+       "oy": 400
+      },
+      {
+       "id": "k03",
+       "p": "s",
+       "f": 0.02,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.54,
+       "e": "o",
+       "ox": 328,
+       "oy": 400
+      },
+      {
+       "id": "k04",
+       "p": "s",
+       "f": 0.02,
+       "t": 1,
+       "a": 0.37,
+       "b": 0.62,
+       "e": "o",
+       "ox": 412,
+       "oy": 400
+      },
+      {
+       "id": "k05",
+       "p": "s",
+       "f": 0.02,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.7,
+       "e": "o",
+       "ox": 496,
+       "oy": 400
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"kb\"><g transform=\"translate(500 520) scale(0.95)\"><rect x=\"-470\" y=\"-200\" width=\"940\" height=\"400\" rx=\"34\" fill=\"#5a6478\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"k00\"><rect x=\"-440\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-402\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Q</text></g><g id=\"k01\"><rect x=\"-352\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-314\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">W</text></g><g id=\"k02\"><rect x=\"-264\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-226\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">E</text></g><g id=\"k03\"><rect x=\"-176\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-138\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">R</text></g><g id=\"k04\"><rect x=\"-88\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-50\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">T</text></g><g id=\"k05\"><rect x=\"0\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"38\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Z</text></g><g id=\"k06\"><rect x=\"88\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"126\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">U</text></g><g id=\"k07\"><rect x=\"176\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"214\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">I</text></g><g id=\"k08\"><rect x=\"264\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"302\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">O</text></g><g id=\"k09\"><rect x=\"352\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"390\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">P</text></g><g id=\"k10\"><rect x=\"-400\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-362\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">A</text></g><g id=\"k11\"><rect x=\"-312\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-274\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">S</text></g><g id=\"k12\"><rect x=\"-224\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-186\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">D</text></g><g id=\"k13\"><rect x=\"-136\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-98\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">F</text></g><g id=\"k14\"><rect x=\"-48\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-10\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">G</text></g><g id=\"k15\"><rect x=\"40\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">H</text></g><g id=\"k16\"><rect x=\"128\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"166\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">J</text></g><g id=\"k17\"><rect x=\"216\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"254\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">K</text></g><g id=\"k18\"><rect x=\"304\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"342\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">L</text></g><g id=\"k20\"><rect x=\"-360\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-322\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Y</text></g><g id=\"k21\"><rect x=\"-272\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-234\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">X</text></g><g id=\"k22\"><rect x=\"-184\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-146\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">C</text></g><g id=\"k23\"><rect x=\"-96\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-58\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">V</text></g><g id=\"k24\"><rect x=\"-8\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">B</text></g><g id=\"k25\"><rect x=\"80\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"118\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">N</text></g><g id=\"k26\"><rect x=\"168\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"206\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">M</text></g></g></g>"
+    },
+    {
+     "say": "Warum nicht einfach ABC?",
+     "cap": [
+      "Warum nicht",
+      "ABC?"
+     ],
+     "anim": [
+      {
+       "id": "abc",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.45,
+       "e": "back",
+       "ox": 500,
+       "oy": 720
+      },
+      {
+       "id": "abc",
+       "p": "shake",
+       "f": 4,
+       "t": 6,
+       "a": 0.55,
+       "b": 0.95
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 380) scale(0.75)\"><rect x=\"-470\" y=\"-200\" width=\"940\" height=\"400\" rx=\"34\" fill=\"#5a6478\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-440\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-402\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Q</text><rect x=\"-352\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-314\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">W</text><rect x=\"-264\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-226\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">E</text><rect x=\"-176\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-138\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">R</text><rect x=\"-88\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-50\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">T</text><rect x=\"0\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"38\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Z</text><rect x=\"88\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"126\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">U</text><rect x=\"176\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"214\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">I</text><rect x=\"264\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"302\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">O</text><rect x=\"352\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"390\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">P</text><rect x=\"-400\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-362\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">A</text><rect x=\"-312\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-274\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">S</text><rect x=\"-224\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-186\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">D</text><rect x=\"-136\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-98\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">F</text><rect x=\"-48\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-10\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">G</text><rect x=\"40\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">H</text><rect x=\"128\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"166\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">J</text><rect x=\"216\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"254\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">K</text><rect x=\"304\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"342\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">L</text><rect x=\"-360\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-322\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Y</text><rect x=\"-272\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-234\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">X</text><rect x=\"-184\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-146\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">C</text><rect x=\"-96\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-58\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">V</text><rect x=\"-8\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">B</text><rect x=\"80\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"118\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">N</text><rect x=\"168\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"206\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">M</text></g><g id=\"abc\"><rect x=\"150\" y=\"640\" width=\"700\" height=\"160\" rx=\"30\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"500\" y=\"750\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">A B C ?</text></g>"
+    },
+    {
+     "say": "Die Anordnung stammt von einer Schreibmaschine aus den achtzehnhundertsiebziger Jahren.",
+     "cap": [
+      "Von einer",
+      "Schreibmaschine"
+     ],
+     "anim": [
+      {
+       "id": "tw",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.35,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "cal",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.65,
+       "e": "back",
+       "ox": 830,
+       "oy": 180
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"tw\"><g transform=\"translate(500 600) scale(1.1)\"><rect x=\"-300\" y=\"-40\" width=\"600\" height=\"260\" rx=\"40\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-340\" y=\"-160\" width=\"680\" height=\"70\" rx=\"35\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-200\" y=\"-330\" width=\"400\" height=\"200\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-240\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-160\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-80\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-240\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-160\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-80\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-240\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-160\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-80\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g id=\"cal\"><g transform=\"translate(830 180) scale(0.7)\">{{calendar}}</g></g>"
+    },
+    {
+     "say": "Die bekannte Geschichte: Die Tasten wurden verteilt, damit sich die Hebel nicht verhaken.",
+     "cap": [
+      "Die Legende:",
+      "Hebel verhaken"
+     ],
+     "anim": [
+      {
+       "id": "ar",
+       "p": "shake",
+       "f": 4,
+       "t": 8,
+       "a": 0.1,
+       "b": 0.9
+      },
+      {
+       "id": "x",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.7,
+       "e": "back",
+       "ox": 780,
+       "oy": 260
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"ar\"><g transform=\"translate(500 560) scale(1.4)\"><line x1=\"-200\" y1=\"150\" x2=\"-30\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"-150\" y1=\"150\" x2=\"-22\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"-100\" y1=\"150\" x2=\"-14\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"-50\" y1=\"150\" x2=\"-6\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"150\" x2=\"2\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"150\" x2=\"10\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"150\" x2=\"18\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"150\" x2=\"26\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"150\" x2=\"34\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-130\" r=\"40\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g id=\"x\"><g transform=\"translate(780 260) scale(0.8)\">{{cross}}</g></g>"
+    },
+    {
+     "say": "Aber sicher ist das nicht.",
+     "cap": [
+      "Sicher ist",
+      "das nicht"
+     ],
+     "anim": [
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      },
+      {
+       "id": "q",
+       "p": "shake",
+       "f": 5,
+       "t": 6,
+       "a": 0.5,
+       "b": 0.9
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 560) scale(1.1)\"><line x1=\"-200\" y1=\"150\" x2=\"-30\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"-150\" y1=\"150\" x2=\"-22\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"-100\" y1=\"150\" x2=\"-14\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"-50\" y1=\"150\" x2=\"-6\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"150\" x2=\"2\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"150\" x2=\"10\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"150\" x2=\"18\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"150\" x2=\"26\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"150\" x2=\"34\" y2=\"-120\" stroke=\"#9aa3b5\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-130\" r=\"40\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"q\"><g transform=\"translate(500 300) scale(1.3)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Zwei Forscher aus Kyoto meinen, Telegrafisten haben den Aufbau geprägt.",
+     "cap": [
+      "Kyoto Forscher:",
+      "Telegrafisten"
+     ],
+     "anim": [
+      {
+       "id": "tw",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 330,
+       "oy": 620
+      },
+      {
+       "id": "pin",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.6,
+       "e": "back",
+       "ox": 760,
+       "oy": 380
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"tw\"><g transform=\"translate(330 620) scale(0.7)\"><rect x=\"-300\" y=\"-40\" width=\"600\" height=\"260\" rx=\"40\" fill=\"#2a0f22\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-340\" y=\"-160\" width=\"680\" height=\"70\" rx=\"35\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-200\" y=\"-330\" width=\"400\" height=\"200\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-240\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-160\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-80\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"30\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-240\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-160\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-80\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"100\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-240\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-160\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-80\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"170\" r=\"26\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g id=\"pin\"><g transform=\"translate(760 380) scale(1.2)\">{{pin}}</g></g><text x=\"760\" y=\"620\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" fill=\"#ffd23f\" text-anchor=\"middle\" fill-opacity=\"1\">2011</text>"
+    },
+    {
+     "say": "Sie schrieben Morsezeichen mit und brauchten manche Buchstaben nah beieinander.",
+     "cap": [
+      "Morsezeichen",
+      "mitschreiben"
+     ],
+     "anim": [
+      {
+       "id": "mo0",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.03,
+       "b": 0.12
+      },
+      {
+       "id": "mo1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.19
+      },
+      {
+       "id": "mo2",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.17,
+       "b": 0.26
+      },
+      {
+       "id": "mo3",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.24000000000000002,
+       "b": 0.33
+      },
+      {
+       "id": "mo4",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.31000000000000005,
+       "b": 0.4
+      },
+      {
+       "id": "mo5",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.38,
+       "b": 0.47000000000000003
+      },
+      {
+       "id": "mo6",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.45000000000000007,
+       "b": 0.54
+      },
+      {
+       "id": "mo7",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.52,
+       "b": 0.6100000000000001
+      },
+      {
+       "id": "mo8",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.5900000000000001,
+       "b": 0.68
+      },
+      {
+       "id": "sh",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.85,
+       "e": "back",
+       "ox": 500,
+       "oy": 650
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"mo0\"><rect x=\"130\" y=\"300\" width=\"130\" height=\"50\" rx=\"25\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"mo1\"><rect x=\"290\" y=\"300\" width=\"50\" height=\"50\" rx=\"25\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"mo2\"><rect x=\"370\" y=\"300\" width=\"130\" height=\"50\" rx=\"25\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"mo3\"><rect x=\"530\" y=\"300\" width=\"130\" height=\"50\" rx=\"25\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"mo4\"><rect x=\"690\" y=\"300\" width=\"50\" height=\"50\" rx=\"25\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"mo5\"><rect x=\"770\" y=\"300\" width=\"50\" height=\"50\" rx=\"25\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"mo6\"><rect x=\"850\" y=\"300\" width=\"130\" height=\"50\" rx=\"25\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"mo7\"><rect x=\"1010\" y=\"300\" width=\"50\" height=\"50\" rx=\"25\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"mo8\"><rect x=\"1090\" y=\"300\" width=\"130\" height=\"50\" rx=\"25\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"sh\"><rect x=\"260\" y=\"450\" width=\"480\" height=\"400\" rx=\"20\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"370\" y=\"506.0\" width=\"310\" height=\"22\" rx=\"11\" fill=\"#c9b9a6\"/><rect x=\"370\" y=\"581.0\" width=\"310\" height=\"22\" rx=\"11\" fill=\"#c9b9a6\"/><rect x=\"370\" y=\"656.0\" width=\"310\" height=\"22\" rx=\"11\" fill=\"#c9b9a6\"/><rect x=\"370\" y=\"731.0\" width=\"310\" height=\"22\" rx=\"11\" fill=\"#c9b9a6\"/></g>"
+    },
+    {
+     "say": "Und warum steht bei uns Z statt Y?",
+     "cap": [
+      "Warum Z",
+      "statt Y?"
+     ],
+     "anim": [
+      {
+       "id": "kb",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.02,
+       "b": 0.3,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "q",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.65,
+       "e": "back",
+       "ox": 820,
+       "oy": 220
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"kb\"><g transform=\"translate(500 520) scale(0.95)\"><rect x=\"-470\" y=\"-200\" width=\"940\" height=\"400\" rx=\"34\" fill=\"#5a6478\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g id=\"k00\"><rect x=\"-440\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-402\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Q</text></g><g id=\"k01\"><rect x=\"-352\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-314\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">W</text></g><g id=\"k02\"><rect x=\"-264\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-226\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">E</text></g><g id=\"k03\"><rect x=\"-176\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-138\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">R</text></g><g id=\"k04\"><rect x=\"-88\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-50\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">T</text></g><g id=\"k05\"><rect x=\"0\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"38\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Z</text></g><g id=\"k06\"><rect x=\"88\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"126\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">U</text></g><g id=\"k07\"><rect x=\"176\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"214\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">I</text></g><g id=\"k08\"><rect x=\"264\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"302\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">O</text></g><g id=\"k09\"><rect x=\"352\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"390\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">P</text></g><g id=\"k10\"><rect x=\"-400\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-362\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">A</text></g><g id=\"k11\"><rect x=\"-312\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-274\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">S</text></g><g id=\"k12\"><rect x=\"-224\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-186\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">D</text></g><g id=\"k13\"><rect x=\"-136\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-98\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">F</text></g><g id=\"k14\"><rect x=\"-48\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-10\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">G</text></g><g id=\"k15\"><rect x=\"40\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">H</text></g><g id=\"k16\"><rect x=\"128\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"166\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">J</text></g><g id=\"k17\"><rect x=\"216\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"254\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">K</text></g><g id=\"k18\"><rect x=\"304\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"342\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">L</text></g><g id=\"k20\"><rect x=\"-360\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-322\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Y</text></g><g id=\"k21\"><rect x=\"-272\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-234\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">X</text></g><g id=\"k22\"><rect x=\"-184\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-146\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">C</text></g><g id=\"k23\"><rect x=\"-96\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-58\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">V</text></g><g id=\"k24\"><rect x=\"-8\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">B</text></g><g id=\"k25\"><rect x=\"80\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"118\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">N</text></g><g id=\"k26\"><rect x=\"168\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"206\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">M</text></g></g></g><g id=\"q\"><g transform=\"translate(820 220) scale(0.8)\">{{question}}</g></g>"
+    },
+    {
+     "say": "Im Deutschen kommt das Z viel öfter vor, also bekam es den besseren Platz.",
+     "cap": [
+      "Z ist im Deutschen",
+      "viel häufiger"
+     ],
+     "anim": [
+      {
+       "id": "z",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.35,
+       "e": "back",
+       "ox": 310,
+       "oy": 500
+      },
+      {
+       "id": "y",
+       "p": "y",
+       "f": 0,
+       "t": 60,
+       "a": 0.4,
+       "b": 0.9,
+       "e": "io"
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g id=\"z\"><rect x=\"160\" y=\"380\" width=\"300\" height=\"240\" rx=\"22\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"310.0\" y=\"556.0\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"160\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Z</text></g><g id=\"y\"><rect x=\"540\" y=\"440\" width=\"220\" height=\"180\" rx=\"22\" fill=\"#9aa3b5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"650.0\" y=\"568.5\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Y</text></g>"
+    },
+    {
+     "say": "Du tippst also bis heute auf einem Kompromiss von vor rund hundertfünfzig Jahren.",
+     "cap": [
+      "Ein Kompromiss",
+      "von vor 150 Jahren"
+     ],
+     "anim": [
+      {
+       "id": "c",
+       "p": "float",
+       "f": 6,
+       "t": 2.4
+      }
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3a1230\"/><g transform=\"translate(500 470) scale(0.85)\"><rect x=\"-470\" y=\"-200\" width=\"940\" height=\"400\" rx=\"34\" fill=\"#5a6478\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-440\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-402\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Q</text><rect x=\"-352\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-314\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">W</text><rect x=\"-264\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-226\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">E</text><rect x=\"-176\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-138\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">R</text><rect x=\"-88\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-50\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">T</text><rect x=\"0\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"38\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Z</text><rect x=\"88\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"126\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">U</text><rect x=\"176\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"214\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">I</text><rect x=\"264\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"302\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">O</text><rect x=\"352\" y=\"-170\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"390\" y=\"-100\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">P</text><rect x=\"-400\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-362\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">A</text><rect x=\"-312\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-274\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">S</text><rect x=\"-224\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-186\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">D</text><rect x=\"-136\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-98\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">F</text><rect x=\"-48\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-10\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">G</text><rect x=\"40\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">H</text><rect x=\"128\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"166\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">J</text><rect x=\"216\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"254\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">K</text><rect x=\"304\" y=\"-50\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"342\" y=\"20\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">L</text><rect x=\"-360\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-322\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">Y</text><rect x=\"-272\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-234\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">X</text><rect x=\"-184\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-146\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">C</text><rect x=\"-96\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"-58\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">V</text><rect x=\"-8\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">B</text><rect x=\"80\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"118\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">N</text><rect x=\"168\" y=\"70\" width=\"76\" height=\"100\" rx=\"14\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"206\" y=\"140\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"52\" fill=\"#2a0f22\" text-anchor=\"middle\" fill-opacity=\"1\">M</text></g><g id=\"c\"><g transform=\"translate(500 820) scale(0.7)\">{{clock}}</g></g>"
+    }
+   ]
+  }
+ ]
+}

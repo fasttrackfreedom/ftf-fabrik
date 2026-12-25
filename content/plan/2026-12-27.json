@@ -1,0 +1,256 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Deine Mails werden *nicht zu Ende* gelesen? Mit KI werden sie *kurz und klar*.",
+    "sub": "Die *7 Prompts* dafür:",
+    "img": "laptop morning",
+    "slides": [
+     [
+      "1. Erst das Ziel",
+      "\"Was soll der Empfänger nach dieser Mail tun? Formuliere es in einem Satz.\" Erst wenn das klar ist, schreibst du."
+     ],
+     [
+      "2. Kürzen",
+      "\"Kürze diese Mail auf die Hälfte, ohne eine Information zu verlieren.\" Füllsätze fallen fast immer weg."
+     ],
+     [
+      "3. Die Bitte nach oben",
+      "\"Stell die wichtigste Bitte in den ersten Satz.\" Viele lesen auf dem Handy nur die Vorschau."
+     ],
+     [
+      "4. Betreff",
+      "\"Schreib 5 Betreffzeilen, die sagen, worum es geht und bis wann.\" Ein klarer Betreff spart Rückfragen."
+     ],
+     [
+      "5. Ton prüfen",
+      "\"Wie wirkt diese Mail auf jemanden, der gestresst ist? Markiere Sätze, die hart klingen.\""
+     ],
+     [
+      "6. Antwort leicht machen",
+      "\"Formuliere meine Frage so, dass man mit Ja oder Nein antworten kann.\""
+     ],
+     [
+      "7. Gegenlesen",
+      "\"Prüfe Namen, Daten und Zahlen in dieser Mail und liste sie auf.\" Die Kontrolle machst du selbst."
+     ],
+     [
+      "Merke",
+      "Keine Passwörter, Kontodaten oder vertraulichen Kundendaten in den Chat kopieren. Ersetze sie durch Platzhalter."
+     ]
+    ]
+   },
+   {
+    "title": "Du hast eine Idee, aber *keinen Namen*? So findest du mit KI einen, der *wirklich passt*.",
+    "sub": "In *7 Schritten*:",
+    "img": "notebook ideas",
+    "slides": [
+     [
+      "1. Beschreiben",
+      "\"Mein Produkt hilft [Zielgruppe] bei [Problem]. Es soll [Gefühl] wirken.\" Je genauer, desto besser die Vorschläge."
+     ],
+     [
+      "2. Viele Ideen",
+      "\"Gib mir 30 Namen in drei Gruppen: beschreibend, bildhaft, erfunden.\" Masse zuerst, Auswahl später."
+     ],
+     [
+      "3. Aussprechen",
+      "Sag jeden Favoriten laut. Kann ihn jemand nach einmal Hören richtig schreiben? Wenn nicht, streichen."
+     ],
+     [
+      "4. Bedeutung prüfen",
+      "\"Hat dieser Name in anderen Sprachen eine peinliche oder negative Bedeutung?\" Danach selbst gegenprüfen."
+     ],
+     [
+      "5. Domain und Profil",
+      "Prüfe, ob Domain und Instagram Name frei sind. Ein Name, den du nirgends bekommst, kostet dich später Kunden."
+     ],
+     [
+      "6. Markenregister",
+      "Suche den Namen im amtlichen Register, in Deutschland im DPMAregister. Die KI ersetzt keine rechtliche Prüfung."
+     ],
+     [
+      "7. Testen",
+      "Zeig drei Namen fünf Menschen aus deiner Zielgruppe. Frag nur: Was glaubst du, was das ist?"
+     ],
+     [
+      "Merke",
+      "Ein guter Name erklärt nicht alles. Er muss nur leicht zu merken und leicht zu finden sein."
+     ]
+    ]
+   },
+   {
+    "title": "Woher weiß diese Seite, *was funktioniert*? Sie *misst sich selbst*, jeden Tag.",
+    "sub": "So läuft die *tägliche Auswertung*:",
+    "img": "dashboard screen",
+    "slides": [
+     [
+      "1. Zahlen holen",
+      "Jeden Abend sammelt ein Ablauf die Kennzahlen aller Beiträge ein: Reichweite, Speicherungen, geteilte Beiträge."
+     ],
+     [
+      "2. Vergleichen",
+      "Die Reels der letzten 14 Tage werden nach Reichweite sortiert. Gesucht wird das Muster der besten."
+     ],
+     [
+      "3. Muster benennen",
+      "Zum Beispiel: Zwei kurze Sätze am Anfang, dann ein klares Ergebnis. Oder: Welche Uhrzeit trägt am meisten?"
+     ],
+     [
+      "4. Wenig ändern",
+      "Höchstens drei Änderungen pro Tag. Sonst weiß niemand mehr, was gewirkt hat."
+     ],
+     [
+      "5. Planen",
+      "Der Plan für übermorgen entsteht aus dem, was gestern lief. Dann wird produziert und eingeplant."
+     ],
+     [
+      "6. Bericht",
+      "Jeden Tag ein kurzer Bericht: was online ging, was nicht, welche Zahlen, welche Änderungen und warum."
+     ],
+     [
+      "7. Ehrlich bleiben",
+      "Keine erfundenen Zahlen, keine geschönten Ergebnisse. Eine Auswertung ist nur so gut wie ihre Daten."
+     ],
+     [
+      "Selbst bauen?",
+      "Wie so ein System aufgebaut ist, steht im Bauplan. Link in der Bio."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "Ich habe kein Team. / Ich habe kein Büro. || Trotzdem habe ich mit Claude / ein digitales Produkt gebaut. / Es kostet 27 €. || Das kannst du auch.|desk lamp",
+   "Keine Agentur. / Kein Studio. || Diese Seite plant, baut / und postet mit KI. || Wie, steht in der Bio.|city lights",
+   "Du fängst jeden Montag neu an. || Ich habe mit Claude / einmal etwas gebaut, / das ich immer wieder anbieten kann. || Fang mit einer Idee an.|morning window"
+  ],
+  "tip": "Stell bei jeder Mail die wichtigste Bitte in den ersten Satz. Viele lesen auf dem Handy nur die Vorschau."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "People *don't finish* your emails? With AI they get *short and clear*.",
+    "sub": "The *7 prompts*:",
+    "img": "laptop morning",
+    "slides": [
+     [
+      "1. Goal first",
+      "\"What should the reader do after this email? Say it in one sentence.\" Only write once that's clear."
+     ],
+     [
+      "2. Cut it",
+      "\"Cut this email in half without losing any information.\" Filler sentences almost always go."
+     ],
+     [
+      "3. Ask up top",
+      "\"Move the most important request into the first sentence.\" Many people only read the preview on their phone."
+     ],
+     [
+      "4. Subject line",
+      "\"Write 5 subject lines that say what it's about and by when.\" A clear subject saves follow up questions."
+     ],
+     [
+      "5. Check the tone",
+      "\"How does this email read to someone who's stressed? Mark sentences that sound harsh.\""
+     ],
+     [
+      "6. Easy reply",
+      "\"Rewrite my question so it can be answered with yes or no.\""
+     ],
+     [
+      "7. Proofread",
+      "\"List every name, date and number in this email.\" Then check them yourself."
+     ],
+     [
+      "Remember",
+      "Never paste passwords, bank details or confidential client data into the chat. Use placeholders instead."
+     ]
+    ]
+   },
+   {
+    "title": "You have an idea but *no name*? Here's how AI helps you find one that *actually fits*.",
+    "sub": "In *7 steps*:",
+    "img": "notebook ideas",
+    "slides": [
+     [
+      "1. Describe it",
+      "\"My product helps [audience] with [problem]. It should feel [mood].\" The more precise, the better the ideas."
+     ],
+     [
+      "2. Go wide",
+      "\"Give me 30 names in three groups: descriptive, visual, invented.\" Quantity first, choosing later."
+     ],
+     [
+      "3. Say it out loud",
+      "Can someone spell it correctly after hearing it once? If not, cross it out."
+     ],
+     [
+      "4. Check meanings",
+      "\"Does this name have an embarrassing or negative meaning in other languages?\" Then double check yourself."
+     ],
+     [
+      "5. Domain and handle",
+      "Check if the domain and Instagram name are free. A name you can't get anywhere costs you customers later."
+     ],
+     [
+      "6. Trademark register",
+      "Search the official register, like USPTO in the US or EUIPO in the EU. AI is no substitute for a legal check."
+     ],
+     [
+      "7. Test it",
+      "Show three names to five people from your audience. Ask only: what do you think this is?"
+     ],
+     [
+      "Remember",
+      "A good name doesn't explain everything. It just has to be easy to remember and easy to find."
+     ]
+    ]
+   },
+   {
+    "title": "How does this page know *what works*? It *measures itself*, every day.",
+    "sub": "Here's the *daily review*:",
+    "img": "dashboard screen",
+    "slides": [
+     [
+      "1. Collect",
+      "Every evening a workflow pulls the numbers for every post: reach, saves, shares."
+     ],
+     [
+      "2. Compare",
+      "The reels of the last 14 days are sorted by reach. The goal is to find what the best ones share."
+     ],
+     [
+      "3. Name the pattern",
+      "For example: two short sentences up front, then one clear result. Or: which time slot carries the most?"
+     ],
+     [
+      "4. Change little",
+      "At most three changes a day. Otherwise nobody knows what made the difference."
+     ],
+     [
+      "5. Plan",
+      "The plan for the day after tomorrow comes from what worked yesterday. Then it gets produced and scheduled."
+     ],
+     [
+      "6. Report",
+      "A short report every day: what went live, what didn't, the numbers, the changes and why."
+     ],
+     [
+      "7. Stay honest",
+      "No made up numbers, no polished results. A review is only as good as its data."
+     ],
+     [
+      "Build your own?",
+      "How a system like this is set up is in the blueprint. Link in bio."
+     ]
+    ]
+   }
+  ],
+  "hooks": [
+   "I don't have a team. / I don't have an office. || Still, I built a digital product / with Claude. / It costs $27. || You can do it too.|desk lamp",
+   "No agency. / No studio. || This page plans, builds / and posts with AI. || How it works is in my bio.|city lights",
+   "You start over every Monday. || With Claude I built something / once that I can offer again and again. || Start with one idea.|morning window"
+  ],
+  "tip": "Put your most important request in the first sentence of every email. Many people only read the preview on their phone."
+ }
+}

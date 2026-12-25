@@ -114,5 +114,57 @@
    "OpenAI API Dokumentation: temperature Parameter"
   ],
   "words": 83
+ },
+ {
+  "id": "ki_de_qwertz",
+  "title": "Warum deine Tastatur QWERTZ heißt",
+  "text": "Schau auf deine Tastatur, oben links steht QWERTZ. Warum nicht einfach ABC? Die Anordnung stammt von einer Schreibmaschine aus den achtzehnhundertsiebziger Jahren. Die bekannte Geschichte: Die Tasten wurden verteilt, damit sich die Hebel nicht verhaken. Aber sicher ist das nicht. Zwei Forscher aus Kyoto meinen, Telegrafisten haben den Aufbau geprägt. Sie schrieben Morsezeichen mit und brauchten manche Buchstaben nah beieinander. Und warum steht bei uns Z statt Y? Im Deutschen kommt das Z viel öfter vor, also bekam es den besseren Platz. Du tippst also bis heute auf einem Kompromiss von vor rund hundertfünfzig Jahren.",
+  "caption": "Warum deine Tastatur QWERTZ heißt\n\nDie Legende vom Verhaken ist umstritten. Sicher ist: Die Anordnung ist älter als jeder Computer.",
+  "tags": [
+   "#ki",
+   "#technik",
+   "#wusstestdu",
+   "#claude"
+  ],
+  "sources": [
+   "Smithsonian Magazine: Fact of Fiction? The Legend of the QWERTY Keyboard (Sholes, Patent 1868, Remington ab 1874)",
+   "Yasuoka und Yasuoka, On the Prehistory of QWERTY, Zinbun 42, Kyoto University 2011",
+   "DIN 2137, deutsche Tastaturbelegung QWERTZ"
+  ],
+  "words": 95
+ },
+ {
+  "id": "ki_de_spam",
+  "title": "Warum Spam wie Dosenfleisch heißt",
+  "text": "In deinem Postfach liegt Werbung, die keiner bestellt hat. Warum heißt das ausgerechnet wie Dosenfleisch? Neunzehnhundertachtundsiebzig schickte ein Verkäufer einer Computerfirma eine Einladung an Hunderte Nutzer im Arpanet. Das war der Vorläufer des Internets. Viele ärgerten sich darüber. Aber einen Namen hatte das Ganze noch nicht. Der kam aus einem Sketch einer britischen Comedy Gruppe. Darin singen Gäste in einem Café immer wieder Spam, bis niemand mehr ein Wort versteht. Genau so fühlte sich Massenwerbung im Netz an. Also wurde ein Witz über Dosenfleisch zum Wort für ungewollte Nachrichten.",
+  "caption": "Warum Spam wie Dosenfleisch heißt\n\nEin Comedy Sketch hat dem nervigsten Teil des Internets den Namen gegeben.",
+  "tags": [
+   "#ki",
+   "#technik",
+   "#wusstestdu",
+   "#claude"
+  ],
+  "sources": [
+   "Smithsonian Magazine: People Have Been E-mail Spamming Since the Dawn of (Internet) Time (3. Mai 1978, DEC, Arpanet, Empfängerzahl je nach Quelle rund 400 bis 600)",
+   "History of email spam, Wikipedia: Begriff nach dem Monty Python Spam Sketch von 1970"
+  ],
+  "words": 89
+ },
+ {
+  "id": "ki_de_diskette",
+  "title": "Warum Speichern eine Diskette ist",
+  "text": "Du klickst auf Speichern und siehst eine kleine Diskette. Wann hast du zuletzt eine echte gesehen? Warum ist ausgerechnet sie das Symbol? Ab neunzehnhunderteinundsiebzig gab es die ersten Laufwerke. In den Neunzigern war die kleine Diskette mit eins Komma vier vier Megabyte überall. Darauf trug man Dateien mit sich. Deshalb wurde sie zum Bild für Speichern. Aber warum blieb das Bild, als die Diskette verschwand? Weil wir das Symbol aus Programmen kennen, nicht mehr vom Gegenstand. In einer US Studie mit Erwachsenen deuteten dreiundachtzig Prozent es sofort als Speichern. Das Symbol hat die Diskette überlebt.",
+  "caption": "Warum Speichern eine Diskette ist\n\nEin Gegenstand, den viele nie in der Hand hatten, steht für eine Taste, die alle täglich drücken.",
+  "tags": [
+   "#ki",
+   "#technik",
+   "#wusstestdu",
+   "#claude"
+  ],
+  "sources": [
+   "IBM History: Floppy disk storage (Laufwerke ab 1971, 3,5 Zoll Diskette mit 1,44 MB, Diskette als Speichern Symbol)",
+   "Nielsen Norman Group: The Floppy Disk Icon, Understandability (83 Prozent, Teilnehmer überwiegend 30 bis 50 Jahre, USA)"
+  ],
+  "words": 95
  }
 ]
