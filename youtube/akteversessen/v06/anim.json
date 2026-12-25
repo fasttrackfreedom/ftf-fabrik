@@ -1,0 +1,5220 @@
+{
+ "title": "Was leuchtet da am Himmel?",
+ "thumb": {
+  "lines": [
+   "LICHT",
+   "AM HIMMEL"
+  ],
+  "badge": "?"
+ },
+ "hook": "Lichter, die Autos verfolgen, Feuerbälle aus einem Fluss und Nächte, in denen man um Mitternacht Zeitung lesen kann. Sechzehn rätselhafte Lichter und Himmelsphänomene und was die Wissenschaft heute darüber weiß.",
+ "sources": [
+  "Project Hessdalen: About",
+  "Wikipedia: Marfa lights",
+  "University of Queensland 2003: UQ scientist unlocks secret of Min Min lights",
+  "Wikipedia: Brown Mountain lights",
+  "Wikipedia: Naga fireball",
+  "Physics World 2014: Burning soil fuels ball lightning",
+  "ScienceDaily 2014: Earthquake lights linked to rift environments",
+  "Stanford Chemistry 2025: Will-o'-the-wisps mysterious origins explained",
+  "The Canadian Encyclopedia: St Elmo's Fire",
+  "Guinness World Records: First image of a sprite",
+  "NPR 2018: Scientists are puzzled by mysterious lights in the sky. They call them STEVE",
+  "Wikipedia: Carrington Event",
+  "Royal Museums Greenwich: The Tunguska event",
+  "Wikipedia: 1561 celestial phenomenon over Nuremberg",
+  "Australian Antarctic Program: Noctilucent clouds",
+  "Wikipedia: 1972 Great Daylight Fireball"
+ ],
+ "props": {
+  "aurora": "<path d=\"M-300 40 Q-150 -120 0 20 Q150 160 300 0 L300 -120 Q150 20 0 -100 Q-150 -240 -300 -80 Z\" fill=\"#4fe08a\" opacity=\"0.65\"/><path d=\"M-300 -20 Q-150 -180 0 -40 Q150 100 300 -60\" stroke=\"#c8ffd8\" stroke-width=\"10\" fill=\"none\" opacity=\"0.8\"/>",
+  "beam": "<path d=\"M0 0 L380 -70 L380 70 Z\" fill=\"#fff6a0\" opacity=\"0.45\"/>",
+  "book": "<g><path d=\"M-150 -100 Q-75 -130 0 -100 L0 110 Q-75 80 -150 110Z\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 -100 Q75 -130 0 -100 L0 110 Q75 80 150 110Z\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-125 -60 L-25 -70 M-125 -25 L-25 -35 M-125 10 L-25 0 M25 -70 L125 -60 M25 -35 L125 -25 M25 0 L125 10\" stroke=\"#9a8f7a\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>",
+  "bubble": "<circle r=\"40\" fill=\"#cdeeff\" opacity=\"0.55\" stroke=\"#ffffff\" stroke-width=\"6\"/><circle cx=\"-12\" cy=\"-14\" r=\"9\" fill=\"#ffffff\"/>",
+  "camera": "<g><rect x=\"-120\" y=\"-70\" width=\"240\" height=\"150\" rx=\"16\" fill=\"#3a3a3a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-60\" y=\"-100\" width=\"80\" height=\"34\" rx=\"6\" fill=\"#3a3a3a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"5\" r=\"52\" fill=\"#6b6b6b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"5\" r=\"26\" fill=\"#9fc3e6\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "car": "<path d=\"M-160 20 L-150 -30 L-90 -40 L-50 -90 L60 -90 L110 -40 L160 -30 L165 20 Z\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -78 L50 -78 L85 -42 L-75 -42 Z\" fill=\"#bfe3f5\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-90\" cy=\"25\" r=\"34\" fill=\"#2a2a2a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"25\" r=\"34\" fill=\"#2a2a2a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"-12\" r=\"12\" fill=\"#fff6a0\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "crack": "<path d=\"M-260 0 L-180 -20 L-120 20 L-60 -30 L0 20 L60 -20 L120 25 L190 -15 L260 5\" stroke=\"#2a0f22\" stroke-width=\"16\" fill=\"none\" stroke-linejoin=\"round\"/>",
+  "cross2": "<path d=\"M-20 -90 H20 V-20 H90 V20 H20 V90 H-20 V20 H-90 V-20 H-20Z\" fill=\"#c0392b\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "flash": "<g><path d=\"M0 -150 L35 -45 L140 -60 L55 15 L120 110 L10 60 L-40 150 L-45 45 L-150 40 L-60 -20 L-110 -110 L-15 -60Z\" fill=\"#fff3a0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "glob": "<circle r=\"130\" fill=\"#4aa3df\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -60 Q-40 -110 10 -80 Q30 -30 -20 -10 Q-80 0 -90 -60Z M30 40 Q90 20 100 70 Q60 110 20 90Z\" fill=\"#7cc36a\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "horse": "<ellipse cx=\"-10\" cy=\"0\" rx=\"110\" ry=\"55\" fill=\"#8a5a34\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 -20 L110 -110 L150 -100 L130 -40 Z\" fill=\"#8a5a34\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 -110 L170 -100 L175 -75 L140 -70\" fill=\"#8a5a34\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 -105 L60 -40\" stroke=\"#3a2418\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M-80 40 L-90 120 M-40 45 L-40 120 M30 45 L30 120 M70 35 L80 120\" stroke=\"#2a0f22\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M-115 -10 Q-160 20 -150 80\" stroke=\"#3a2418\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"-95\" r=\"6\" fill=\"#2a0f22\"/>",
+  "lightning": "<path d=\"M20 -160 L-50 10 L0 10 L-30 160 L70 -30 L15 -30 L50 -160 Z\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "meteor": "<path d=\"M0 -40 L-360 -10 L-360 10 L0 40 Z\" fill=\"#ffb24a\" opacity=\"0.55\"/><path d=\"M0 -22 L-240 -4 L-240 4 L0 22 Z\" fill=\"#fff3a0\" opacity=\"0.8\"/><circle r=\"45\" fill=\"#fff6c2\" stroke=\"#ff8a3c\" stroke-width=\"10\"/>",
+  "mountain": "<g><path d=\"M-260 160 L-40 -170 L60 -40 L120 -110 L280 160Z\" fill=\"#6b5b7a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -170 L-110 -65 L-70 -80 L-40 -50 L0 -85 L30 -78Z\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 -110 L80 -55 L110 -62 L140 -45 L160 -60Z\" fill=\"#ffffff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "naga": "<path d=\"M-260 60 Q-200 -40 -130 40 T0 40 T130 40 Q180 -20 210 -80\" stroke=\"#2a0f22\" stroke-width=\"46\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-260 60 Q-200 -40 -130 40 T0 40 T130 40 Q180 -20 210 -80\" stroke=\"#3fae6a\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"215\" cy=\"-90\" r=\"34\" fill=\"#3fae6a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"225\" cy=\"-100\" r=\"7\" fill=\"#ffd23f\"/>",
+  "nlc": "<path d=\"M-400 0 Q-300 -40 -200 0 T0 0 T200 0 T400 0\" stroke=\"#bfe8ff\" stroke-width=\"18\" fill=\"none\" opacity=\"0.8\"/><path d=\"M-400 50 Q-300 10 -200 50 T0 50 T200 50 T400 50\" stroke=\"#8fd0ff\" stroke-width=\"14\" fill=\"none\" opacity=\"0.7\"/><path d=\"M-400 95 Q-300 55 -200 95 T0 95 T200 95 T400 95\" stroke=\"#bfe8ff\" stroke-width=\"10\" fill=\"none\" opacity=\"0.6\"/>",
+  "orb": "<circle r=\"120\" fill=\"#fff6c2\" opacity=\"0.18\"/><circle r=\"85\" fill=\"#fff3a0\" opacity=\"0.35\"/><circle r=\"55\" fill=\"#fffbe0\" stroke=\"#ffd23f\" stroke-width=\"8\"/>",
+  "orbblue": "<circle r=\"110\" fill=\"#8ad8ff\" opacity=\"0.2\"/><circle r=\"75\" fill=\"#8ad8ff\" opacity=\"0.4\"/><circle r=\"45\" fill=\"#e0f6ff\" stroke=\"#4ab0f0\" stroke-width=\"8\"/>",
+  "orbred": "<circle r=\"110\" fill=\"#ff8a6a\" opacity=\"0.2\"/><circle r=\"75\" fill=\"#ff7a5a\" opacity=\"0.4\"/><circle r=\"45\" fill=\"#ffd0b0\" stroke=\"#ff5a3c\" stroke-width=\"8\"/>",
+  "paper": "<g><rect x=\"-150\" y=\"-190\" width=\"300\" height=\"380\" rx=\"8\" fill=\"#f4ead5\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-115\" y=\"-150\" width=\"230\" height=\"56\" fill=\"#2a0f22\"/><path d=\"M-115 -50 L115 -50 M-115 -10 L115 -10 M-115 30 L60 30 M-115 70 L115 70 M-115 110 L30 110\" stroke=\"#9a8f7a\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>",
+  "pole": "<rect x=\"-12\" y=\"-200\" width=\"24\" height=\"400\" fill=\"#7a5230\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"-180\" width=\"180\" height=\"20\" fill=\"#7a5230\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-70\" cy=\"-190\" r=\"10\" fill=\"#bfe3f5\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"-190\" r=\"10\" fill=\"#bfe3f5\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "rock": "<path d=\"M-200 60 L-170 -20 L-120 -60 L-60 -70 L-20 -110 L50 -100 L110 -60 L170 -30 L200 60 Z\" fill=\"#6b6f7a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 -60 L-90 10 M50 -100 L60 -20 M110 -60 L140 20\" stroke=\"#4a4d56\" stroke-width=\"8\" fill=\"none\"/>",
+  "sat": "<rect x=\"-45\" y=\"-35\" width=\"90\" height=\"70\" fill=\"#d0d4da\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-200\" y=\"-30\" width=\"130\" height=\"60\" fill=\"#3a6aa0\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"70\" y=\"-30\" width=\"130\" height=\"60\" fill=\"#3a6aa0\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-70 0 H-45 M45 0 H70\" stroke=\"#2a0f22\" stroke-width=\"8\"/><path d=\"M-160 -30 V30 M-115 -30 V30 M110 -30 V30 M155 -30 V30\" stroke=\"#8fc0e8\" stroke-width=\"5\"/>",
+  "skyball": "<circle r=\"60\" fill=\"#2a0f22\"/><circle r=\"52\" fill=\"#3a3a5a\"/>",
+  "spear": "<path d=\"M-200 10 L150 10 L150 -10 L-200 -10 Z\" fill=\"#2a2a2a\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 -30 L220 0 L150 30 Z\" fill=\"#2a2a2a\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "spectrum": "<rect x=\"-220\" y=\"-40\" width=\"440\" height=\"80\" fill=\"#121d33\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g stroke-width=\"10\"><path d=\"M-170 -30 V30\" stroke=\"#ff4d4d\"/><path d=\"M-90 -30 V30\" stroke=\"#ffb24a\"/><path d=\"M-20 -30 V30\" stroke=\"#ffe24a\"/><path d=\"M60 -30 V30\" stroke=\"#5fe08a\"/><path d=\"M120 -30 V30\" stroke=\"#4ab0f0\"/><path d=\"M180 -30 V30\" stroke=\"#a47cff\"/></g>",
+  "sprite": "<path d=\"M-20 -140 L20 -140 L30 -20 Q80 0 110 80 L70 60 L60 130 L30 40 L10 140 L-10 40 L-30 130 L-60 60 L-110 80 Q-80 0 -30 -20 Z\" fill=\"#ff3c5a\" opacity=\"0.85\" stroke=\"#ffb0bc\" stroke-width=\"5\" stroke-linejoin=\"round\"/>",
+  "steve": "<path d=\"M-110 -400 Q-20 -200 -70 0 Q-120 200 -30 400 L110 400 Q20 200 70 0 Q120 -200 30 -400 Z\" fill=\"#c47cff\" opacity=\"0.75\"/><path d=\"M-40 -400 Q50 -200 0 0 Q-50 200 40 400\" stroke=\"#f3dcff\" stroke-width=\"14\" fill=\"none\"/>",
+  "stone": "<ellipse rx=\"50\" ry=\"26\" fill=\"#8a8f99\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "sun": "<g><circle r=\"80\" fill=\"#ffd23f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g stroke=\"#ffd23f\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M0 -110 L0 -150 M0 110 L0 150 M-110 0 L-150 0 M110 0 L150 0 M78 78 L106 106 M-78 -78 L-106 -106 M78 -78 L106 -106 M-78 78 L-106 106\"/></g></g>",
+  "sundog": "<circle r=\"200\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"14\" opacity=\"0.6\"/><circle r=\"70\" fill=\"#fff3a0\" stroke=\"#ffd23f\" stroke-width=\"10\"/><circle cx=\"-200\" cy=\"0\" r=\"34\" fill=\"#fff6d8\" opacity=\"0.9\"/><circle cx=\"200\" cy=\"0\" r=\"34\" fill=\"#fff6d8\" opacity=\"0.9\"/>",
+  "tent": "<g><path d=\"M-170 110 L0 -150 L170 110Z\" fill=\"#e9a23b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -150 L-50 110 L50 110Z\" fill=\"#b5741f\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "train": "<rect x=\"-160\" y=\"-60\" width=\"240\" height=\"110\" fill=\"#3a3f4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"-130\" width=\"100\" height=\"180\" fill=\"#c0392b\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"-110\" width=\"60\" height=\"50\" fill=\"#bfe3f5\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-140\" y=\"-110\" width=\"40\" height=\"50\" fill=\"#3a3f4a\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-110\" cy=\"60\" r=\"30\" fill=\"#222\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-20\" cy=\"60\" r=\"30\" fill=\"#222\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"60\" r=\"30\" fill=\"#222\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-160\" cy=\"-10\" r=\"18\" fill=\"#fff6a0\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "tree": "<g><rect x=\"-30\" y=\"0\" width=\"60\" height=\"200\" fill=\"#8a5a33\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-60\" r=\"120\" fill=\"#4f9a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-80\" cy=\"10\" r=\"70\" fill=\"#4f9a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"10\" r=\"70\" fill=\"#4f9a4a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "volcano": "<path d=\"M-260 150 L-70 -110 L70 -110 L260 150 Z\" fill=\"#6b4a3a\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-70 -110 L70 -110 L40 -80 L-40 -80 Z\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+ },
+ "parts": [
+  {
+   "title": "Die Lichter von Hessdalen",
+   "short": true,
+   "short_title": "Was leuchtet im Tal von Hessdalen?",
+   "scenes": [
+    {
+     "say": "Ein stilles Tal in Norwegen. Plötzlich schwebt ein helles Licht über den Bäumen.",
+     "cap": [
+      "Ein Tal in Norwegen.",
+      "Ein Licht über den Bäumen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(250 760) scale(0.6)\">{{tree}}</g></g><g id=\"e2\"><g transform=\"translate(760 770) scale(0.55)\">{{tree}}</g></g><g id=\"e3\"><g transform=\"translate(500 420)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "e3",
+       "p": "float",
+       "f": 20,
+       "t": 3
+      }
+     ]
+    },
+    {
+     "say": "Es ist kein Flugzeug, kein Auto und kein Stern.",
+     "cap": [
+      "Kein Flugzeug, kein Auto,",
+      "kein Stern."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(280 300) scale(0.9)\">{{plane}}</g></g><g id=\"e2\"><g transform=\"translate(400 230) scale(0.5)\">{{cross}}</g></g><g id=\"e3\"><g transform=\"translate(500 620) scale(0.9)\">{{car}}</g></g><g id=\"e4\"><g transform=\"translate(640 520) scale(0.5)\">{{cross}}</g></g><g id=\"e5\"><g transform=\"translate(760 300) scale(0.6)\">{{spark}}</g></g><g id=\"e6\"><g transform=\"translate(860 230) scale(0.5)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 280,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 400,
+       "oy": 230
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.25,
+       "b": 0.45,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 640,
+       "oy": 520
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.65,
+       "e": "back",
+       "ox": 760,
+       "oy": 300
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.8,
+       "e": "back",
+       "ox": 860,
+       "oy": 230
+      }
+     ]
+    },
+    {
+     "say": "Anfang der achtziger Jahre sehen Bewohner solche Lichter bis zu zwanzigmal pro Woche.",
+     "cap": [
+      "Anfang der 80er:",
+      "bis zu 20 mal pro Woche."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e2\"><rect x=\"320\" y=\"200\" width=\"360\" height=\"230\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"336\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"394\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#f4ead5\">pro Woche</text></g><g id=\"e3\"><g transform=\"translate(300 560) scale(0.5)\">{{orb}}</g></g><g id=\"e4\"><g transform=\"translate(700 600) scale(0.4)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.15,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      },
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 20,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 300,
+       "oy": 560
+      },
+      {
+       "id": "e3",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 700,
+       "oy": 600
+      },
+      {
+       "id": "e4",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Manche blitzen nur kurz auf. Andere hängen stundenlang am Himmel.",
+     "cap": [
+      "Manche blitzen kurz,",
+      "andere bleiben Stunden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(300 400) scale(0.7)\">{{orb}}</g></g><g id=\"e2\"><g transform=\"translate(700 420) scale(0.9)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "blink",
+       "t": 0.6,
+       "f": 0.1
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 12,
+       "t": 4
+      }
+     ]
+    },
+    {
+     "say": "Neunzehnhundertdreiundachtzig gründen Forscher das Projekt Hessdalen.",
+     "cap": [
+      "1983:",
+      "Projekt Hessdalen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(380 740) scale(0.9)\">{{person}}</g></g><g id=\"e2\"><g transform=\"translate(560 740) scale(0.9)\">{{person}}</g></g><g id=\"e3\"><g transform=\"translate(720 420) scale(0.9)\">{{magnifier}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 380,
+       "oy": 740
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 560,
+       "oy": 740
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 720,
+       "oy": 420
+      },
+      {
+       "id": "e3",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Neunzehnhundertachtundneunzig stellen sie eine automatische Messstation ins Tal.",
+     "cap": [
+      "1998:",
+      "eine automatische Station."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><rect x=\"420\" y=\"600\" width=\"160\" height=\"150\" fill=\"#3a6aa0\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"490\" y=\"470\" width=\"20\" height=\"130\" fill=\"#7a5230\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"e2\"><g transform=\"translate(500 440) scale(0.5)\">{{camera}}</g></g><g id=\"e3\"><circle cx=\"500\" cy=\"440\" r=\"14\" fill=\"#e94b3c\"/></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 440
+      },
+      {
+       "id": "e3",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.1
+      }
+     ]
+    },
+    {
+     "say": "Die Lichter lassen sich tatsächlich messen. Sie sind also echt.",
+     "cap": [
+      "Messbar.",
+      "Also echt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(420 520) scale(1.3)\">{{chart}}</g></g><g id=\"e2\"><g transform=\"translate(720 330)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 420,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 720,
+       "oy": 330
+      }
+     ]
+    },
+    {
+     "say": "Aber was sind sie? Leuchtender Staub, Gase oder elektrische Ladungen aus dem Gestein?",
+     "cap": [
+      "Staub, Gas",
+      "oder Strom aus Gestein?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 300) scale(1.1)\">{{question}}</g></g><g id=\"e2\"><g transform=\"translate(250 640) scale(0.7)\">{{vapor}}</g></g><g id=\"e3\"><g transform=\"translate(500 650) scale(0.5)\">{{lightning}}</g></g><g id=\"e4\"><g transform=\"translate(760 690) scale(0.6)\">{{rock}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 250,
+       "oy": 640
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.65,
+       "e": "back",
+       "ox": 500,
+       "oy": 650
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.8,
+       "e": "back",
+       "ox": 760,
+       "oy": 690
+      }
+     ]
+    },
+    {
+     "say": "Bis heute gibt es keine Erklärung, auf die sich alle einigen.",
+     "cap": [
+      "Bis heute:",
+      "keine sichere Erklärung."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 520) scale(1.4) rotate(-5)\">{{folder}}</g></g><g id=\"e2\"><g transform=\"translate(760 260) scale(0.5)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Heute werden nur noch etwa zwanzig pro Jahr gemeldet. Das Rätsel bleibt.",
+     "cap": [
+      "Heute: etwa 20 pro Jahr.",
+      "Das Rätsel bleibt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e2\"><rect x=\"335\" y=\"200\" width=\"330\" height=\"230\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"336\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"394\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#f4ead5\">pro Jahr</text></g><g id=\"e3\"><g transform=\"translate(500 600) scale(0.6)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.15,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      },
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 20,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e3",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die Marfa Lichter",
+   "scenes": [
+    {
+     "say": "Texas, achtzehnhundertdreiundachtzig. Ein Cowboy treibt Rinder durch die Nacht und sieht ein flackerndes Licht.",
+     "cap": [
+      "1883, Texas:",
+      "ein flackerndes Licht."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(300 760) scale(0.8)\">{{horse}}</g></g><g id=\"e2\"><g transform=\"translate(720 520) scale(0.4)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 0,
+       "t": 150,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 720,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "blink",
+       "t": 0.7,
+       "f": 0.4
+      }
+     ]
+    },
+    {
+     "say": "Er denkt an ein Lagerfeuer. Doch am Morgen findet man keine Asche.",
+     "cap": [
+      "Ein Lagerfeuer?",
+      "Keine Asche."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(500 680) scale(0.9)\">{{flame}}</g></g><g id=\"e2\"><g transform=\"translate(640 420) scale(0.9)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "shake",
+       "f": 4,
+       "t": 7,
+       "a": 0.3,
+       "b": 0.7
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 640,
+       "oy": 420
+      }
+     ]
+    },
+    {
+     "say": "Seitdem spricht man von den Marfa Lichtern. Es gibt sogar eine Aussichtsplattform.",
+     "cap": [
+      "Die Marfa Lichter.",
+      "Mit Aussichtsplattform."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><rect x=\"300\" y=\"760\" width=\"400\" height=\"40\" fill=\"#7a5230\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M330 800 V880 M670 800 V880\" stroke=\"#2a0f22\" stroke-width=\"12\"/></g><g id=\"e2\"><g transform=\"translate(390 680) scale(0.5)\">{{person}}</g></g><g id=\"e3\"><g transform=\"translate(500 680) scale(0.5)\">{{person}}</g></g><g id=\"e4\"><g transform=\"translate(610 680) scale(0.5)\">{{person}}</g></g><g id=\"e5\"><g transform=\"translate(760 520) scale(0.4)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 390,
+       "oy": 680
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.12000000000000001,
+       "b": 0.32,
+       "e": "back",
+       "ox": 500,
+       "oy": 680
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.19,
+       "b": 0.39,
+       "e": "back",
+       "ox": 610,
+       "oy": 680
+      },
+      {
+       "id": "e5",
+       "p": "blink",
+       "t": 0.8,
+       "f": 0.3
+      }
+     ]
+    },
+    {
+     "say": "Zweitausendvier legen sich Physikstudenten aus Dallas vier Nächte lang auf die Lauer.",
+     "cap": [
+      "2004: Studenten",
+      "beobachten 4 Nächte."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(360 750) scale(0.9)\">{{person}}</g></g><g id=\"e2\"><g transform=\"translate(580 680) scale(0.6)\">{{camera}}</g></g><g id=\"e3\"><rect x=\"630\" y=\"225\" width=\"260\" height=\"190\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"760\" y=\"370\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"120\" text-anchor=\"middle\" fill=\"#ffd23f\">4</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 360,
+       "oy": 750
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 580,
+       "oy": 680
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 760,
+       "oy": 330
+      }
+     ]
+    },
+    {
+     "say": "Sie peilen jedes Licht an und zeichnen die Richtung auf eine Karte.",
+     "cap": [
+      "Jedes Licht",
+      "wird angepeilt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M0 250 L1000 250 M0 500 L1000 500 M0 750 L1000 750 M250 0 L250 1000 M500 0 L500 1000 M750 0 L750 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.3\"/><g id=\"e1\"><g transform=\"translate(200 780) scale(0.6)\">{{pin}}</g></g><line id=\"e2\" x1=\"200\" y1=\"800\" x2=\"820\" y2=\"260\" stroke=\"#ffd23f\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 200,
+       "oy": 780
+      },
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 824,
+       "a": 0.2,
+       "b": 0.8,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Alle Linien treffen sich an derselben Stelle. An einer Straße in der Ferne.",
+     "cap": [
+      "Alle Linien treffen",
+      "eine Straße."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M0 250 L1000 250 M0 500 L1000 500 M0 750 L1000 750 M250 0 L250 1000 M500 0 L500 1000 M750 0 L750 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.3\"/><g id=\"e1\"><path d=\"M600 0 L760 1000\" stroke=\"#2a0f22\" stroke-width=\"40\"/><path d=\"M600 0 L760 1000\" stroke=\"#ffd23f\" stroke-width=\"5\" stroke-dasharray=\"30 30\"/></g><line id=\"e2\" x1=\"150\" y1=\"800\" x2=\"680\" y2=\"500\" stroke=\"#e94b3c\" stroke-width=\"10\" stroke-linecap=\"round\"/><line id=\"e3\" x1=\"200\" y1=\"900\" x2=\"680\" y2=\"500\" stroke=\"#e94b3c\" stroke-width=\"10\" stroke-linecap=\"round\"/><line id=\"e4\" x1=\"120\" y1=\"650\" x2=\"680\" y2=\"500\" stroke=\"#e94b3c\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 611,
+       "a": 0.05,
+       "b": 0.8,
+       "e": "l"
+      },
+      {
+       "id": "e3",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 626,
+       "a": 0.2,
+       "b": 0.8,
+       "e": "l"
+      },
+      {
+       "id": "e4",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 581,
+       "a": 0.35,
+       "b": 0.8,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Was dort leuchtet, sind Autoscheinwerfer auf dem Highway siebenundsechzig.",
+     "cap": [
+      "Autoscheinwerfer",
+      "auf dem Highway 67."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(640 735) scale(0.8)\">{{beam}}</g></g><g id=\"e2\"><g transform=\"translate(500 760) scale(0.8)\">{{car}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "blink",
+       "t": 0.6,
+       "f": 0.6
+      },
+      {
+       "id": "e2",
+       "p": "x",
+       "f": -600,
+       "t": 0,
+       "a": 0.05,
+       "b": 0.4,
+       "e": "o"
+      }
+     ]
+    },
+    {
+     "say": "Ein Test bestätigt es. Ein Auto blinkt auf der Straße, und vom Aussichtspunkt sieht es aus wie ein Marfa Licht.",
+     "cap": [
+      "Ein Auto blinkt.",
+      "Es wirkt wie Marfa."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(500 600) scale(0.5)\">{{orb}}</g></g><g id=\"e2\"><g transform=\"translate(760 300) scale(0.9)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.05
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 760,
+       "oy": 300
+      }
+     ]
+    },
+    {
+     "say": "Erklärt das alles? Nicht für jeden. Ein paar seltsame Sichtungen bleiben ungeklärt.",
+     "cap": [
+      "Ein paar Sichtungen",
+      "bleiben ungeklärt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(500 380) scale(1.2)\">{{question}}</g></g><g id=\"e2\"><g transform=\"translate(760 560) scale(0.4)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Das Licht, das folgt",
+   "scenes": [
+    {
+     "say": "Im Outback von Australien erzählen Reisende von einem Licht, das ihnen folgt.",
+     "cap": [
+      "Australien:",
+      "ein Licht folgt dir."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(620 770) scale(0.7)\">{{car}}</g></g><g id=\"e2\"><g transform=\"translate(250 600) scale(0.5)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "shake",
+       "f": 2,
+       "t": 7,
+       "a": 0,
+       "b": 1
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 250,
+       "oy": 600
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Man nennt es das Min Min Licht.",
+     "cap": [
+      "Das Min Min Licht."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(500 500) scale(1.1)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 15,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Man fährt schneller, und das Licht bleibt trotzdem dicht hinter einem.",
+     "cap": [
+      "Schneller fahren?",
+      "Es bleibt dran."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(380 770) scale(0.7)\">{{car}}</g></g><g id=\"e2\"><g transform=\"translate(120 620) scale(0.5)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 0,
+       "t": 400,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 0,
+       "t": 400,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Wie kann ein Licht mit einem Auto mithalten?",
+     "cap": [
+      "Wie hält ein Licht",
+      "mit einem Auto mit?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(500 420) scale(1.3)\">{{question}}</g></g><g id=\"e2\"><g transform=\"translate(760 780) scale(0.5)\">{{car}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Zweitausenddrei veröffentlicht der Forscher Jack Pettigrew aus Brisbane eine Erklärung.",
+     "cap": [
+      "2003:",
+      "Jack Pettigrew erklärt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"e1\"><g transform=\"translate(380 640) scale(1.2)\">{{person}}</g></g><g id=\"e2\"><g transform=\"translate(620 360) scale(0.9)\">{{bulb}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 380,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 620,
+       "oy": 360
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Nachts liegt im Outback oft eine kalte Luftschicht direkt über dem Boden.",
+     "cap": [
+      "Nachts:",
+      "kalte Luft am Boden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><rect x=\"0\" y=\"560\" width=\"1000\" height=\"220\" fill=\"#8fd0ff\" opacity=\"0.35\"/></g><g id=\"e2\"><rect x=\"370\" y=\"590\" width=\"260\" height=\"140\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"500\" y=\"693\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"70\" text-anchor=\"middle\" fill=\"#e0f6ff\">kalt</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.6
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 670
+      }
+     ]
+    },
+    {
+     "say": "Sie wirkt wie eine Linse und biegt das Licht über den Horizont hinweg.",
+     "cap": [
+      "Die kalte Luft",
+      "biegt das Licht."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><path id=\"cv\" d=\"M80 760 Q500 420 920 760\" stroke=\"#fff3a0\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\" stroke-dasharray=\"900\" stroke-dashoffset=\"0\"/></g><g id=\"e2\"><g transform=\"translate(80 760) scale(0.3)\">{{orb}}</g></g><g id=\"e3\"><g transform=\"translate(900 720) scale(0.5)\">{{person}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 80,
+       "oy": 760
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 900,
+       "oy": 720
+      }
+     ]
+    },
+    {
+     "say": "Ein Scheinwerfer oder Feuer, viele Kilometer entfernt, erscheint dann plötzlich ganz nah.",
+     "cap": [
+      "Weit weg,",
+      "aber scheinbar ganz nah."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(500 560) scale(0.3)\">{{orb}}</g></g><g id=\"e2\"><g transform=\"translate(820 740) scale(0.6)\">{{person}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0.3,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.8,
+       "e": "o",
+       "ox": 500,
+       "oy": 560
+      }
+     ]
+    },
+    {
+     "say": "Fachleute nennen das eine Fata Morgana. Das Licht kommt also von weit hinter dem Horizont.",
+     "cap": [
+      "Eine Fata Morgana",
+      "von hinter dem Horizont."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 720 L180 640 L300 700 L460 610 L640 700 L800 650 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#3a2a3e\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b4a3a\"/><g id=\"e1\"><g transform=\"translate(500 780) scale(0.6)\">{{car}}</g></g><g id=\"e2\"><g transform=\"translate(500 360) scale(0.9)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 780
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 500,
+       "oy": 360
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die Lichter am Brown Mountain",
+   "scenes": [
+    {
+     "say": "In den Bergen von North Carolina tanzen nachts Lichter über einem Berg.",
+     "cap": [
+      "North Carolina:",
+      "Lichter über einem Berg."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 720) scale(1.4)\">{{mountain}}</g></g><g id=\"e2\"><g transform=\"translate(380 330) scale(0.4)\">{{orb}}</g></g><g id=\"e3\"><g transform=\"translate(620 280) scale(0.35)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 380,
+       "oy": 330
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 620,
+       "oy": 280
+      },
+      {
+       "id": "e3",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Neunzehnhundertdreizehn berichtet zum ersten Mal eine Zeitung darüber.",
+     "cap": [
+      "1913:",
+      "erster Zeitungsbericht."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"e1\"><g transform=\"translate(500 500) scale(1.4)\">{{paper}}</g></g><g id=\"e2\"><rect x=\"621\" y=\"175\" width=\"278\" height=\"150\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"760\" y=\"286\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"80\" text-anchor=\"middle\" fill=\"#ffd23f\">1913</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 760,
+       "oy": 260
+      }
+     ]
+    },
+    {
+     "say": "Die Regierung schickt einen Geologen. Sein Urteil: Scheinwerfer von Lokomotiven.",
+     "cap": [
+      "Ein Geologe sagt:",
+      "Lokomotiven."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 760) scale(0.9)\">{{train}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 700,
+       "t": 0,
+       "a": 0.05,
+       "b": 0.4,
+       "e": "o"
+      }
+     ]
+    },
+    {
+     "say": "Drei Jahre später zerstört eine Flut die Bahnstrecke. Wochenlang fährt kein Zug.",
+     "cap": [
+      "1916: Flut.",
+      "Kein Zug fährt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(500 640) scale(0.8)\">{{train}}</g></g><g id=\"e2\"><g transform=\"translate(500 400) scale(0.9)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 500,
+       "oy": 400
+      }
+     ]
+    },
+    {
+     "say": "Und die Lichter? Die sieht man angeblich weiterhin, jede Nacht.",
+     "cap": [
+      "Die Lichter?",
+      "Angeblich weiter da."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 720) scale(1.4)\">{{mountain}}</g></g><g id=\"e2\"><g transform=\"translate(500 300) scale(0.5)\">{{orb}}</g></g><g id=\"e3\"><g transform=\"translate(800 220) scale(0.6)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 800,
+       "oy": 220
+      },
+      {
+       "id": "e3",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Neunzehnhundertzweiundzwanzig kommt ein neuer Gutachter mit einem Fernrohr.",
+     "cap": [
+      "1922:",
+      "ein neuer Gutachter."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(360 760) scale(0.9)\">{{person}}</g></g><g id=\"e2\"><g transform=\"translate(560 600) scale(0.8)\">{{magnifier}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 360,
+       "oy": 760
+      },
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 0,
+       "t": 150,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Er findet Autos, Züge und Buschfeuer in der Ferne.",
+     "cap": [
+      "Autos, Züge,",
+      "Buschfeuer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(230 780) scale(0.5)\">{{car}}</g></g><g id=\"e2\"><g transform=\"translate(520 790) scale(0.45)\">{{train}}</g></g><g id=\"e3\"><g transform=\"translate(800 760) scale(0.5)\">{{flame}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 230,
+       "oy": 780
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 520,
+       "oy": 790
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 800,
+       "oy": 760
+      }
+     ]
+    },
+    {
+     "say": "Später filmen zwei Kameras einer Universität jahrelang den Berg.",
+     "cap": [
+      "Kameras filmen",
+      "jahrelang."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(640 720) scale(1.1)\">{{mountain}}</g></g><g id=\"e2\"><g transform=\"translate(250 640) scale(0.7)\">{{camera}}</g></g><g id=\"e3\"><g transform=\"translate(250 820) scale(0.6)\">{{camera}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 250,
+       "oy": 640
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 250,
+       "oy": 820
+      }
+     ]
+    },
+    {
+     "say": "Nach sechstausenddreihundert Stunden Aufnahmen haben sie kein einziges unerklärtes Licht gefunden.",
+     "cap": [
+      "6300 Stunden:",
+      "nichts Unerklärtes."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e2\"><rect x=\"314\" y=\"220\" width=\"372\" height=\"230\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"356\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"414\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#f4ead5\">Stunden</text></g><g id=\"e3\"><g transform=\"translate(500 640) scale(0.9)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.15,
+       "e": "back",
+       "ox": 500,
+       "oy": 320
+      },
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 6300,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.7,
+       "b": 0.8999999999999999,
+       "e": "back",
+       "ox": 500,
+       "oy": 640
+      }
+     ]
+    },
+    {
+     "say": "Trotzdem kommen jedes Jahr Neugierige. Seit zweitausendzweiundzwanzig gibt es sogar ein Fest für die Lichter.",
+     "cap": [
+      "Seit 2022:",
+      "ein Fest für die Lichter."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(220 850) scale(0.5)\">{{person}}</g></g><g id=\"e2\"><g transform=\"translate(360 850) scale(0.5)\">{{person}}</g></g><g id=\"e3\"><g transform=\"translate(500 850) scale(0.5)\">{{person}}</g></g><g id=\"e4\"><g transform=\"translate(640 850) scale(0.5)\">{{person}}</g></g><g id=\"e5\"><g transform=\"translate(780 850) scale(0.5)\">{{person}}</g></g><g id=\"e6\"><g transform=\"translate(500 330) scale(0.5)\">{{orb}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 220,
+       "oy": 850
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.12000000000000001,
+       "b": 0.32,
+       "e": "back",
+       "ox": 360,
+       "oy": 850
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.19,
+       "b": 0.39,
+       "e": "back",
+       "ox": 500,
+       "oy": 850
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.46,
+       "e": "back",
+       "ox": 640,
+       "oy": 850
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.33,
+       "b": 0.53,
+       "e": "back",
+       "ox": 780,
+       "oy": 850
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "e6",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die Feuerbälle vom Mekong",
+   "short": true,
+   "short_title": "Was steigt aus dem Mekong auf?",
+   "scenes": [
+    {
+     "say": "Ein Abend im Oktober am Mekong. Tausende Menschen starren auf den Fluss.",
+     "cap": [
+      "Oktober am Mekong:",
+      "tausende Zuschauer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<rect x=\"0\" y=\"600\" width=\"1000\" height=\"120\" fill=\"#24402c\"/><rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2b5a86\"/><path d=\"M80 800 h120 M400 860 h160 M700 790 h140\" stroke=\"#8fc0e8\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\"0.6\"/><g id=\"e1\"><g transform=\"translate(120 620) scale(0.45)\">{{person}}</g></g><g id=\"e2\"><g transform=\"translate(245 620) scale(0.45)\">{{person}}</g></g><g id=\"e3\"><g transform=\"translate(370 620) scale(0.45)\">{{person}}</g></g><g id=\"e4\"><g transform=\"translate(495 620) scale(0.45)\">{{person}}</g></g><g id=\"e5\"><g transform=\"translate(620 620) scale(0.45)\">{{person}}</g></g><g id=\"e6\"><g transform=\"translate(745 620) scale(0.45)\">{{person}}</g></g><g id=\"e7\"><g transform=\"translate(870 620) scale(0.45)\">{{person}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 120,
+       "oy": 620
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.12000000000000001,
+       "b": 0.32,
+       "e": "back",
+       "ox": 245,
+       "oy": 620
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.19,
+       "b": 0.39,
+       "e": "back",
+       "ox": 370,
+       "oy": 620
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.26,
+       "b": 0.46,
+       "e": "back",
+       "ox": 495,
+       "oy": 620
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.33,
+       "b": 0.53,
+       "e": "back",
+       "ox": 620,
+       "oy": 620
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 745,
+       "oy": 620
+      },
+      {
+       "id": "e7",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.47000000000000003,
+       "b": 0.67,
+       "e": "back",
+       "ox": 870,
+       "oy": 620
+      }
+     ]
+    },
+    {
+     "say": "Dann steigen rote Feuerbälle aus dem Wasser und verschwinden lautlos im Himmel.",
+     "cap": [
+      "Rote Feuerbälle",
+      "steigen auf."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<rect x=\"0\" y=\"600\" width=\"1000\" height=\"120\" fill=\"#24402c\"/><rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2b5a86\"/><path d=\"M80 800 h120 M400 860 h160 M700 790 h140\" stroke=\"#8fc0e8\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\"0.6\"/><g id=\"e1\"><g transform=\"translate(300 760) scale(0.5)\">{{orbred}}</g></g><g id=\"e2\"><g transform=\"translate(650 800) scale(0.4)\">{{orbred}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "y",
+       "f": 0,
+       "t": -500,
+       "a": 0.05,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -500,
+       "a": 0.25,
+       "b": 1,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Man nennt sie Naga Feuerbälle, nach einer mythischen Schlange aus dem Fluss.",
+     "cap": [
+      "Naga Feuerbälle:",
+      "nach einer Flussschlange."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<rect x=\"0\" y=\"600\" width=\"1000\" height=\"120\" fill=\"#24402c\"/><rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2b5a86\"/><path d=\"M80 800 h120 M400 860 h160 M700 790 h140\" stroke=\"#8fc0e8\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\"0.6\"/><g id=\"e1\"><g transform=\"translate(500 780) scale(1.1)\">{{naga}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "y",
+       "f": 200,
+       "t": 0,
+       "a": 0.05,
+       "b": 0.5,
+       "e": "o"
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Sie kommen fast immer in derselben Nacht, am Ende der buddhistischen Fastenzeit.",
+     "cap": [
+      "Immer zum Ende",
+      "der Fastenzeit."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<rect x=\"0\" y=\"600\" width=\"1000\" height=\"120\" fill=\"#24402c\"/><rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2b5a86\"/><path d=\"M80 800 h120 M400 860 h160 M700 790 h140\" stroke=\"#8fc0e8\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\"0.6\"/><g id=\"e1\"><g transform=\"translate(500 420) scale(1.2)\">{{calendar}}</g></g><g id=\"e2\"><g transform=\"translate(780 700) scale(0.3)\">{{orbred}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -300,
+       "a": 0.05,
+       "b": 1,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Manche sind klein wie Funken, andere groß wie ein Basketball.",
+     "cap": [
+      "Klein wie Funken,",
+      "groß wie ein Basketball."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<rect x=\"0\" y=\"600\" width=\"1000\" height=\"120\" fill=\"#24402c\"/><rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2b5a86\"/><path d=\"M80 800 h120 M400 860 h160 M700 790 h140\" stroke=\"#8fc0e8\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\"0.6\"/><g id=\"e1\"><g transform=\"translate(300 450) scale(0.3)\">{{spark}}</g></g><g id=\"e2\"><g transform=\"translate(640 440) scale(0.8)\">{{orbred}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 450
+      },
+      {
+       "id": "e1",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.25
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 640,
+       "oy": 440
+      }
+     ]
+    },
+    {
+     "say": "Wie kann ein Fluss genau zum Fest Feuer spucken?",
+     "cap": [
+      "Feuer genau",
+      "zum Fest?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<rect x=\"0\" y=\"600\" width=\"1000\" height=\"120\" fill=\"#24402c\"/><rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2b5a86\"/><path d=\"M80 800 h120 M400 860 h160 M700 790 h140\" stroke=\"#8fc0e8\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\"0.6\"/><g id=\"e1\"><g transform=\"translate(500 380) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Eine Theorie lautet: brennbares Gas aus dem Schlamm am Grund.",
+     "cap": [
+      "Theorie 1:",
+      "Gas aus dem Schlamm."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<rect x=\"0\" y=\"600\" width=\"1000\" height=\"120\" fill=\"#24402c\"/><rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2b5a86\"/><path d=\"M80 800 h120 M400 860 h160 M700 790 h140\" stroke=\"#8fc0e8\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\"0.6\"/><g id=\"e1\"><g transform=\"translate(300 900) scale(1.4)\">{{bubble}}</g></g><g id=\"e2\"><g transform=\"translate(500 950) scale(1.1)\">{{bubble}}</g></g><g id=\"e3\"><g transform=\"translate(700 920) scale(1.3)\">{{bubble}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "y",
+       "f": 0,
+       "t": -200,
+       "a": 0.05,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -250,
+       "a": 0.2,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e3",
+       "p": "y",
+       "f": 0,
+       "t": -220,
+       "a": 0.35,
+       "b": 1,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Ein Fernsehteam filmte zweitausendzwei Soldaten am anderen Ufer, die Leuchtmunition in den Himmel feuerten.",
+     "cap": [
+      "Theorie 2:",
+      "Leuchtmunition vom Ufer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<rect x=\"0\" y=\"600\" width=\"1000\" height=\"120\" fill=\"#24402c\"/><rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2b5a86\"/><path d=\"M80 800 h120 M400 860 h160 M700 790 h140\" stroke=\"#8fc0e8\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\"0.6\"/><g id=\"e1\"><g transform=\"translate(300 520) scale(0.8)\">{{camera}}</g></g><g id=\"e2\"><g transform=\"translate(720 560) scale(0.3)\">{{orbred}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -300,
+       "a": 0.05,
+       "b": 1,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Andere vermuten Leuchtpistolen. Bewiesen ist bis heute keine der Erklärungen.",
+     "cap": [
+      "Leuchtpistolen?",
+      "Nichts bewiesen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<rect x=\"0\" y=\"600\" width=\"1000\" height=\"120\" fill=\"#24402c\"/><rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2b5a86\"/><path d=\"M80 800 h120 M400 860 h160 M700 790 h140\" stroke=\"#8fc0e8\" stroke-width=\"8\" stroke-linecap=\"round\" opacity=\"0.6\"/><g id=\"e1\"><g transform=\"translate(500 420) scale(1.2) rotate(-5)\">{{folder}}</g></g><g id=\"e2\"><g transform=\"translate(800 700) scale(0.3)\">{{orbred}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -400,
+       "a": 0.05,
+       "b": 1,
+       "e": "io"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Der Kugelblitz",
+   "short": true,
+   "short_title": "Gibt es Blitze als Kugel?",
+   "scenes": [
+    {
+     "say": "Bei Gewittern erzählen Menschen seit Jahrhunderten von einer leuchtenden Kugel, die durch die Luft schwebt.",
+     "cap": [
+      "Bei Gewitter:",
+      "eine leuchtende Kugel."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><path d=\"M0 780 Q500 730 1000 780 L1000 1000 L0 1000 Z\" fill=\"#2e4a34\"/><g id=\"e1\"><g transform=\"translate(300 560) scale(0.7)\">{{orbblue}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 0,
+       "t": 400,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Ein Kugelblitz. Lange hielten viele Forscher das für ein Märchen.",
+     "cap": [
+      "Kugelblitz?",
+      "Lange ein Märchen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 560) scale(1.3)\">{{book}}</g></g><g id=\"e2\"><g transform=\"translate(500 330) scale(0.5)\">{{orbblue}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Denn niemand hatte je einen gemessen.",
+     "cap": [
+      "Niemand hatte",
+      "einen gemessen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 500) scale(1.3)\">{{gauge}}</g></g><g id=\"e2\"><g transform=\"translate(700 330) scale(0.8)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 700,
+       "oy": 330
+      }
+     ]
+    },
+    {
+     "say": "Zweitausendzwölf filmen chinesische Forscher in Qinghai ein Gewitter. Eigentlich wollen sie nur normale Blitze untersuchen.",
+     "cap": [
+      "2012, China:",
+      "Forscher filmen Blitze."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><path d=\"M0 780 Q500 730 1000 780 L1000 1000 L0 1000 Z\" fill=\"#2e4a34\"/><g id=\"e1\"><g transform=\"translate(300 700) scale(0.8)\">{{camera}}</g></g><g id=\"e2\"><g transform=\"translate(700 450) scale(0.8)\">{{lightning}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 700
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 700,
+       "oy": 450
+      },
+      {
+       "id": "e2",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.25
+      }
+     ]
+    },
+    {
+     "say": "Dann schlägt ein Blitz in den Boden ein. Und aus der Erde steigt eine Kugel.",
+     "cap": [
+      "Ein Einschlag.",
+      "Eine Kugel steigt auf."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><path d=\"M0 780 Q500 730 1000 780 L1000 1000 L0 1000 Z\" fill=\"#2e4a34\"/><g id=\"e1\"><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#5a3a22\"/></g><g id=\"e2\"><g transform=\"translate(500 600) scale(0.9)\">{{lightning}}</g></g><g id=\"e3\"><g transform=\"translate(500 800) scale(0.8)\">{{orbblue}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "o",
+       "f": 1,
+       "t": 0,
+       "a": 0.1,
+       "b": 0.3
+      },
+      {
+       "id": "e3",
+       "p": "y",
+       "f": 0,
+       "t": -250,
+       "a": 0.3,
+       "b": 1,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Sie ist etwa fünf Meter groß und leuchtet gut eineinhalb Sekunden lang.",
+     "cap": [
+      "Etwa 5 Meter groß,",
+      "gut 1,5 Sekunden lang."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><path d=\"M0 780 Q500 730 1000 780 L1000 1000 L0 1000 Z\" fill=\"#2e4a34\"/><g id=\"e1\"><g transform=\"translate(360 560)\">{{orbblue}}</g></g><g id=\"e2\"><rect x=\"607\" y=\"265\" width=\"266\" height=\"170\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"740\" y=\"393\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" text-anchor=\"middle\" fill=\"#ffd23f\">5 m</text></g><g id=\"e3\"><rect x=\"561\" y=\"550\" width=\"359\" height=\"160\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"740\" y=\"670\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" text-anchor=\"middle\" fill=\"#ffd23f\">1,5 s</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 740,
+       "oy": 360
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 740,
+       "oy": 640
+      }
+     ]
+    },
+    {
+     "say": "Ein Messgerät zerlegt ihr Licht in Farben. Das verrät, woraus sie besteht.",
+     "cap": [
+      "Ihr Licht",
+      "verrät das Material."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(300 360) scale(0.6)\">{{orbblue}}</g></g><g id=\"e2\"><g transform=\"translate(520 680) scale(1.7)\">{{spectrum}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 520,
+       "oy": 680
+      }
+     ]
+    },
+    {
+     "say": "Silizium, Eisen und Kalzium. Genau die Stoffe, die im Boden stecken.",
+     "cap": [
+      "Silizium, Eisen, Kalzium.",
+      "Stoffe aus dem Boden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><rect x=\"120\" y=\"325\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"250\" y=\"453\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" text-anchor=\"middle\" fill=\"#ffd23f\">Si</text></g><g id=\"e2\"><rect x=\"370\" y=\"325\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"500\" y=\"453\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" text-anchor=\"middle\" fill=\"#ffd23f\">Fe</text></g><g id=\"e3\"><rect x=\"620\" y=\"325\" width=\"260\" height=\"170\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"750\" y=\"453\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" text-anchor=\"middle\" fill=\"#ffd23f\">Ca</text></g><g id=\"e4\"><rect x=\"0\" y=\"760\" width=\"1000\" height=\"240\" fill=\"#5a3a22\"/></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 250,
+       "oy": 420
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.55,
+       "e": "back",
+       "ox": 750,
+       "oy": 420
+      }
+     ]
+    },
+    {
+     "say": "Der Blitz hat also wohl Erde verdampft, und dieser Dampf hat geleuchtet.",
+     "cap": [
+      "Verdampfte Erde",
+      "leuchtet."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><path d=\"M0 780 Q500 730 1000 780 L1000 1000 L0 1000 Z\" fill=\"#2e4a34\"/><g id=\"e1\"><rect x=\"0\" y=\"800\" width=\"1000\" height=\"200\" fill=\"#5a3a22\"/></g><g id=\"e2\"><g transform=\"translate(500 700) scale(0.8)\">{{vapor}}</g></g><g id=\"e3\"><g transform=\"translate(500 480) scale(0.8)\">{{orbblue}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 500,
+       "oy": 480
+      },
+      {
+       "id": "e3",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Licht vor dem Beben",
+   "scenes": [
+    {
+     "say": "Mittelitalien, zweitausendneun. Passanten sehen kleine Flammen über einem Gehweg flackern.",
+     "cap": [
+      "L'Aquila, 2009:",
+      "Flammen über dem Gehweg."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b6f7a\"/></g><g id=\"e2\"><g transform=\"translate(350 740) scale(0.35)\">{{flame}}</g></g><g id=\"e3\"><g transform=\"translate(500 750) scale(0.3)\">{{flame}}</g></g><g id=\"e4\"><g transform=\"translate(650 740) scale(0.35)\">{{flame}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 350,
+       "oy": 740
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.3,
+       "b": 0.7
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 750
+      },
+      {
+       "id": "e3",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.3,
+       "b": 0.7
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 650,
+       "oy": 740
+      },
+      {
+       "id": "e4",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.3,
+       "b": 0.7
+      }
+     ]
+    },
+    {
+     "say": "Sekunden später bebt die Erde.",
+     "cap": [
+      "Sekunden später:",
+      "ein Erdbeben."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#6b6f7a\"/></g><g id=\"e2\"><g transform=\"translate(500 860) scale(1.6)\">{{crack}}</g></g><g id=\"e3\"><g transform=\"translate(500 640) scale(0.9)\">{{house}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 10,
+       "t": 7,
+       "a": 0.1,
+       "b": 1
+      },
+      {
+       "id": "e3",
+       "p": "shake",
+       "f": 10,
+       "t": 7,
+       "a": 0.1,
+       "b": 1
+      }
+     ]
+    },
+    {
+     "say": "Leuchten vor einem Beben? Das klingt wie eine alte Sage.",
+     "cap": [
+      "Licht vor dem Beben?",
+      "Klingt wie eine Sage."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 420) scale(1.3)\">{{question}}</g></g><g id=\"e2\"><g transform=\"translate(780 720) scale(0.6)\">{{book}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 780,
+       "oy": 720
+      }
+     ]
+    },
+    {
+     "say": "Doch neunzehnhundertachtundachtzig sieht man in Kanada eine leuchtende Kugel, elf Tage vor einem Beben.",
+     "cap": [
+      "1988, Kanada: eine Kugel,",
+      "11 Tage vor dem Beben."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 740 Q300 690 600 740 T1000 720 L1000 1000 L0 1000 Z\" fill=\"#e6f2ff\"/><g id=\"e1\"><g transform=\"translate(500 420) scale(0.7)\">{{orb}}</g></g><g id=\"e3\"><rect x=\"340\" y=\"675\" width=\"320\" height=\"200\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e2\" x=\"500\" y=\"786\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"80\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"844\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#f4ead5\">Tage</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.15,
+       "e": "back",
+       "ox": 500,
+       "oy": 760
+      },
+      {
+       "id": "e2",
+       "p": "num",
+       "f": 0,
+       "t": 11,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      }
+     ]
+    },
+    {
+     "say": "Und zweitausendsieben in Peru filmen Kameras Lichtblitze, genau als die Erdbebenwellen durchrollen.",
+     "cap": [
+      "2007, Peru:",
+      "Blitze auf Kamera."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(300 560) scale(0.9)\">{{camera}}</g></g><g id=\"e2\"><g transform=\"translate(700 400) scale(0.7)\">{{flash}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 700,
+       "oy": 400
+      },
+      {
+       "id": "e2",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.25
+      }
+     ]
+    },
+    {
+     "say": "Forscher sammeln fünfundsechzig solcher Fälle aus über vierhundert Jahren.",
+     "cap": [
+      "65 Fälle",
+      "aus über 400 Jahren."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"e2\"><rect x=\"340\" y=\"230\" width=\"320\" height=\"230\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"366\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"424\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#f4ead5\">Fälle</text></g><g id=\"e3\"><g transform=\"translate(500 650) scale(0.9)\">{{folder}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.15,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 65,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 500,
+       "oy": 650
+      }
+     ]
+    },
+    {
+     "say": "Und sie finden ein Muster. Fast alle liegen an steilen Bruchzonen der Erdkruste.",
+     "cap": [
+      "Fast alle an",
+      "steilen Bruchzonen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M0 250 L1000 250 M0 500 L1000 500 M0 750 L1000 750 M250 0 L250 1000 M500 0 L500 1000 M750 0 L750 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.3\"/><line id=\"e1\" x1=\"200\" y1=\"150\" x2=\"360\" y2=\"850\" stroke=\"#2a0f22\" stroke-width=\"18\" stroke-linecap=\"round\"/><line id=\"e2\" x1=\"640\" y1=\"120\" x2=\"760\" y2=\"880\" stroke=\"#2a0f22\" stroke-width=\"18\" stroke-linecap=\"round\"/><g id=\"e3\"><g transform=\"translate(330 600) scale(0.6)\">{{pin}}</g></g><g id=\"e4\"><g transform=\"translate(720 450) scale(0.6)\">{{pin}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 720,
+       "a": 0.05,
+       "b": 0.8,
+       "e": "l"
+      },
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 771,
+       "a": 0.2,
+       "b": 0.8,
+       "e": "l"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 330,
+       "oy": 600
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.8,
+       "e": "back",
+       "ox": 720,
+       "oy": 450
+      }
+     ]
+    },
+    {
+     "say": "Die Idee: Unter Druck setzt Gestein elektrische Ladungen frei, die an der Oberfläche die Luft leuchten lassen.",
+     "cap": [
+      "Gestein unter Druck",
+      "lässt Luft leuchten."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 820) scale(1.5)\">{{rock}}</g></g><g id=\"e2\"><g transform=\"translate(400 580) scale(0.55)\">{{spark}}</g></g><g id=\"e3\"><g transform=\"translate(620 560) scale(0.55)\">{{spark}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "shake",
+       "f": 4,
+       "t": 7,
+       "a": 0.3,
+       "b": 0.7
+      },
+      {
+       "id": "e2",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.25
+      },
+      {
+       "id": "e3",
+       "p": "blink",
+       "t": 0.4,
+       "f": 0.25
+      }
+     ]
+    },
+    {
+     "say": "Ganz bewiesen ist das nicht. Aber die Lichter selbst sind wohl echt.",
+     "cap": [
+      "Nicht bewiesen.",
+      "Aber wohl echt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(400 500) scale(0.7)\">{{orb}}</g></g><g id=\"e2\"><g transform=\"translate(700 380) scale(0.9)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 700,
+       "oy": 380
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Das Irrlicht",
+   "scenes": [
+    {
+     "say": "Im Moor tanzt nachts ein blaues Licht. Wer ihm folgt, verirrt sich, so erzählen alte Sagen.",
+     "cap": [
+      "Ein blaues Licht im Moor.",
+      "Wer folgt, verirrt sich."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2c4a3a\"/><path d=\"M60 700 v-120 M90 700 v-90 M880 700 v-130 M910 700 v-100\" stroke=\"#6a8a4a\" stroke-width=\"10\" stroke-linecap=\"round\"/><g id=\"e1\"><g transform=\"translate(500 560) scale(0.6)\">{{orbblue}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 25,
+       "t": 2.4
+      },
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 0,
+       "t": 150,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Man nennt es Irrlicht. Schon Isaac Newton schrieb darüber.",
+     "cap": [
+      "Das Irrlicht.",
+      "Schon Newton schrieb darüber."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"e1\"><g transform=\"translate(500 560) scale(1.3)\">{{book}}</g></g><g id=\"e2\"><g transform=\"translate(760 300) scale(0.4)\">{{orbblue}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Lange vermutete man: Im Moor fault Pflanzenmaterial und gibt brennbares Gas ab.",
+     "cap": [
+      "Faulende Pflanzen",
+      "geben Gas ab."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2c4a3a\"/><path d=\"M60 700 v-120 M90 700 v-90 M880 700 v-130 M910 700 v-100\" stroke=\"#6a8a4a\" stroke-width=\"10\" stroke-linecap=\"round\"/><g id=\"e1\"><g transform=\"translate(350 900) scale(1.4)\">{{bubble}}</g></g><g id=\"e2\"><g transform=\"translate(550 940) scale(1.1)\">{{bubble}}</g></g><g id=\"e3\"><g transform=\"translate(700 900) scale(1.5)\">{{bubble}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "y",
+       "f": 0,
+       "t": -180,
+       "a": 0.05,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -220,
+       "a": 0.2,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e3",
+       "p": "y",
+       "f": 0,
+       "t": -180,
+       "a": 0.35,
+       "b": 1,
+       "e": "io"
+      }
+     ]
+    },
+    {
+     "say": "Aber wer zündet dieses Gas an? Im Moor gibt es keine Flamme.",
+     "cap": [
+      "Aber wer zündet",
+      "das Gas an?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2c4a3a\"/><path d=\"M60 700 v-120 M90 700 v-90 M880 700 v-130 M910 700 v-100\" stroke=\"#6a8a4a\" stroke-width=\"10\" stroke-linecap=\"round\"/><g id=\"e1\"><g transform=\"translate(500 420) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Zweitausendfünfundzwanzig stellen Chemiker der Universität Stanford eine mögliche Antwort vor.",
+     "cap": [
+      "2025, Stanford:",
+      "eine mögliche Antwort."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"e1\"><g transform=\"translate(380 640) scale(1.2)\">{{person}}</g></g><g id=\"e2\"><g transform=\"translate(640 360) scale(0.9)\">{{bulb}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 380,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 640,
+       "oy": 360
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Aufsteigende Gasbläschen im Wasser laden sich elektrisch auf.",
+     "cap": [
+      "Bläschen laden sich",
+      "elektrisch auf."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2c4a3a\"/><path d=\"M60 700 v-120 M90 700 v-90 M880 700 v-130 M910 700 v-100\" stroke=\"#6a8a4a\" stroke-width=\"10\" stroke-linecap=\"round\"/><g id=\"e1\"><g transform=\"translate(380 900) scale(2.0)\">{{bubble}}</g></g><g id=\"e2\"><g transform=\"translate(620 920) scale(2.0)\">{{bubble}}</g></g><g id=\"e3\"><text x=\"380\" y=\"536\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">+</text></g><g id=\"e4\"><text x=\"620\" y=\"536\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">-</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "y",
+       "f": 0,
+       "t": -250,
+       "a": 0.05,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -260,
+       "a": 0.15,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 380,
+       "oy": 500
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 620,
+       "oy": 500
+      }
+     ]
+    },
+    {
+     "say": "Treffen gegensätzlich geladene Bläschen aufeinander, springt ein winziger Funke über. Mikroblitz nennen die Forscher das.",
+     "cap": [
+      "Ein winziger Funke:",
+      "Mikroblitz."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2c4a3a\"/><path d=\"M60 700 v-120 M90 700 v-90 M880 700 v-130 M910 700 v-100\" stroke=\"#6a8a4a\" stroke-width=\"10\" stroke-linecap=\"round\"/><g id=\"e1\"><g transform=\"translate(360 600) scale(2.4)\">{{bubble}}</g></g><g id=\"e2\"><g transform=\"translate(640 600) scale(2.4)\">{{bubble}}</g></g><g id=\"e3\"><g transform=\"translate(500 600) scale(0.6)\">{{spark}}</g></g>",
+     "anim": [
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e3",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.25
+      }
+     ]
+    },
+    {
+     "say": "Dieser Funke kann das Gas entzünden. Mit einer kalten, bläulichen Flamme.",
+     "cap": [
+      "Eine kalte,",
+      "bläuliche Flamme."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<rect x=\"0\" y=\"700\" width=\"1000\" height=\"300\" fill=\"#2c4a3a\"/><path d=\"M60 700 v-120 M90 700 v-90 M880 700 v-130 M910 700 v-100\" stroke=\"#6a8a4a\" stroke-width=\"10\" stroke-linecap=\"round\"/><g id=\"e1\"><g transform=\"translate(500 600) scale(0.9)\">{{orbblue}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 600
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Warum sieht heute kaum jemand Irrlichter? Seit neunzehnhundert sind über sechzig Prozent der Feuchtgebiete verschwunden.",
+     "cap": [
+      "Über 60 Prozent",
+      "der Feuchtgebiete weg."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 200) scale(0.6)\">{{cloud}}</g><path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#6fae4f\"/><g id=\"e2\"><rect x=\"340\" y=\"230\" width=\"320\" height=\"230\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"366\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"424\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#f4ead5\">Prozent</text></g><g id=\"e3\"><g transform=\"translate(500 700) scale(0.6)\">{{tree}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.15,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 60,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Das Elmsfeuer",
+   "scenes": [
+    {
+     "say": "Ein Gewitter auf See. Plötzlich glühen die Masten des Schiffes in blauem Licht.",
+     "cap": [
+      "Gewitter auf See:",
+      "die Masten glühen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(500 660) scale(1.5)\">{{ship}}</g></g><g id=\"e2\"><g transform=\"translate(455 430) scale(0.35)\">{{orbblue}}</g></g><g id=\"e3\"><g transform=\"translate(580 440) scale(0.35)\">{{orbblue}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 455,
+       "oy": 430
+      },
+      {
+       "id": "e2",
+       "p": "blink",
+       "t": 0.4,
+       "f": 0.6
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 580,
+       "oy": 440
+      },
+      {
+       "id": "e3",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.6
+      }
+     ]
+    },
+    {
+     "say": "Es knistert und zischt, aber nichts verbrennt.",
+     "cap": [
+      "Es knistert,",
+      "aber nichts brennt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(500 660) scale(1.5)\">{{ship}}</g></g><g id=\"e2\"><g transform=\"translate(455 420) scale(0.25)\">{{spark}}</g></g><g id=\"e3\"><g transform=\"translate(580 430) scale(0.25)\">{{spark}}</g></g><g id=\"e4\"><g transform=\"translate(800 300) scale(0.7)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.25
+      },
+      {
+       "id": "e3",
+       "p": "blink",
+       "t": 0.3,
+       "f": 0.25
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 800,
+       "oy": 300
+      }
+     ]
+    },
+    {
+     "say": "Seeleute nannten es Elmsfeuer, nach dem heiligen Erasmus, dem Schutzpatron der Seefahrer.",
+     "cap": [
+      "Elmsfeuer:",
+      "nach Sankt Erasmus."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(500 670) scale(1.2)\">{{ship}}</g></g><g id=\"e2\"><rect x=\"262\" y=\"195\" width=\"476\" height=\"150\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"500\" y=\"306\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"80\" text-anchor=\"middle\" fill=\"#ffd23f\">St. Elmo</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 280
+      }
+     ]
+    },
+    {
+     "say": "Für sie war es ein gutes Zeichen. Doch was ist das eigentlich?",
+     "cap": [
+      "Ein gutes Zeichen?",
+      "Was ist das?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(360 680) scale(0.9)\">{{ship}}</g></g><g id=\"e2\"><g transform=\"translate(720 330)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 720,
+       "oy": 330
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "In einem Gewitter ist die Luft stark elektrisch aufgeladen.",
+     "cap": [
+      "Die Luft ist",
+      "elektrisch geladen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(500 520)\">{{lightning}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e1",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.25
+      }
+     ]
+    },
+    {
+     "say": "An spitzen Stellen wie Mastspitzen sammelt sich die Ladung besonders stark.",
+     "cap": [
+      "An Spitzen sammelt sich",
+      "die Ladung."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><rect x=\"485\" y=\"300\" width=\"30\" height=\"600\" fill=\"#7a5230\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"e2\"><g transform=\"translate(500 300) scale(0.6)\">{{orbblue}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0.2,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.8,
+       "e": "o",
+       "ox": 500,
+       "oy": 300
+      }
+     ]
+    },
+    {
+     "say": "Dort reißt sie Elektronen aus der Luft, und die Luft beginnt zu leuchten. Wie in einer Neonröhre.",
+     "cap": [
+      "Die Luft leuchtet",
+      "wie eine Neonröhre."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><rect x=\"200\" y=\"460\" width=\"600\" height=\"80\" rx=\"40\" fill=\"#c47cff\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "blink",
+       "t": 0.6,
+       "f": 0.5
+      }
+     ]
+    },
+    {
+     "say": "Man sieht es auch an Flugzeugflügeln, an Kirchtürmen und sogar an den Haaren von Bergsteigern.",
+     "cap": [
+      "Auch an Flugzeugen",
+      "und Kirchtürmen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(500 500) scale(1.2)\">{{plane}}</g></g><g id=\"e2\"><g transform=\"translate(560 590) scale(0.3)\">{{orbblue}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 0,
+       "t": 150,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 0,
+       "t": 150,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Ein gutes Zeichen ist es übrigens nicht immer. Oft folgt kurz danach ein Blitz.",
+     "cap": [
+      "Oft folgt",
+      "ein Blitz."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3c4a5e\"/><g transform=\"translate(250 180) scale(0.9)\">{{storm}}</g><g transform=\"translate(760 220) scale(0.8)\">{{storm}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(500 680) scale(1.1)\">{{ship}}</g></g><g id=\"e2\"><g transform=\"translate(500 360) scale(0.9)\">{{lightning}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "r",
+       "f": -6,
+       "t": 6,
+       "a": 0,
+       "b": 1,
+       "ox": 500,
+       "oy": 760
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.8,
+       "e": "back",
+       "ox": 500,
+       "oy": 360
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rote Kobolde",
+   "scenes": [
+    {
+     "say": "Piloten berichten jahrzehntelang von roten Blitzen, die über Gewittern nach oben schießen.",
+     "cap": [
+      "Piloten melden",
+      "rote Blitze nach oben."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 820) scale(1.4)\">{{storm}}</g></g><g id=\"e2\"><g transform=\"translate(500 450)\">{{sprite}}</g></g><g id=\"e3\"><g transform=\"translate(200 260) scale(0.5)\">{{plane}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 450
+      },
+      {
+       "id": "e2",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.2
+      },
+      {
+       "id": "e3",
+       "p": "x",
+       "f": 0,
+       "t": 200,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Doch niemand glaubt ihnen so richtig. Beweise gibt es keine.",
+     "cap": [
+      "Niemand glaubt es.",
+      "Keine Beweise."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(400 640) scale(1.1)\">{{person}}</g></g><g id=\"e2\"><g transform=\"translate(680 380) scale(0.9)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 400,
+       "oy": 640
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 680,
+       "oy": 380
+      }
+     ]
+    },
+    {
+     "say": "Am sechsten Juli neunzehnhundertneunundachtzig testen Forscher in Minnesota eine besonders lichtempfindliche Kamera.",
+     "cap": [
+      "6. Juli 1989:",
+      "Test einer Kamera."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 560) scale(1.2)\">{{camera}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      }
+     ]
+    },
+    {
+     "say": "Eigentlich ist sie für ein Raketenexperiment gedacht. Doch sie zeigt zufällig auf ein fernes Gewitter.",
+     "cap": [
+      "Gedacht für Raketen.",
+      "Zufällig: ein Gewitter."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(250 640) scale(0.8)\">{{camera}}</g></g><g id=\"e2\"><g transform=\"translate(720 520)\">{{storm}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 720,
+       "oy": 520
+      }
+     ]
+    },
+    {
+     "say": "Auf dem Band sind zwei rote Lichtsäulen zu sehen, hoch über den Wolken.",
+     "cap": [
+      "Auf dem Band:",
+      "rote Lichtsäulen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 820) scale(1.4)\">{{storm}}</g></g><g id=\"e2\"><g transform=\"translate(380 420) scale(0.8)\">{{sprite}}</g></g><g id=\"e3\"><g transform=\"translate(640 400) scale(0.7)\">{{sprite}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 380,
+       "oy": 420
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 640,
+       "oy": 400
+      }
+     ]
+    },
+    {
+     "say": "Es sind die ersten Bilder eines Phänomens, das man heute Sprites nennt. Also Kobolde.",
+     "cap": [
+      "Sprites,",
+      "also Kobolde."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 480) scale(1.4)\">{{sprite}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 480
+      },
+      {
+       "id": "e1",
+       "p": "blink",
+       "t": 0.7,
+       "f": 0.4
+      }
+     ]
+    },
+    {
+     "say": "Sie entstehen fünfzig bis neunzig Kilometer über der Erde.",
+     "cap": [
+      "50 bis 90 km",
+      "über der Erde."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0c1226\"/>{{stars}}<circle cx=\"500\" cy=\"1500\" r=\"800\" fill=\"#2f78c4\" stroke=\"#8fd0ff\" stroke-width=\"16\"/><g id=\"e1\"><g transform=\"translate(500 520) scale(0.7)\">{{sprite}}</g></g><g id=\"e2\"><rect x=\"321\" y=\"140\" width=\"359\" height=\"160\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"500\" y=\"260\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" text-anchor=\"middle\" fill=\"#ffd23f\">90 km</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 230
+      }
+     ]
+    },
+    {
+     "say": "Warum hatte sie vorher niemand gefilmt? Weil sie nur wenige Millisekunden aufleuchten.",
+     "cap": [
+      "Nur wenige",
+      "Millisekunden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 500) scale(1.3)\">{{clock}}</g></g><g id=\"e2\"><g transform=\"translate(800 300) scale(0.4)\">{{sprite}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e2",
+       "p": "blink",
+       "t": 0.3,
+       "f": 0.05
+      }
+     ]
+    },
+    {
+     "say": "Später fand man sie sogar in alten Videos der Raumfähre. Sie waren die ganze Zeit da.",
+     "cap": [
+      "Auch auf Videos",
+      "aus dem All."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0c1226\"/>{{stars}}<circle cx=\"500\" cy=\"1500\" r=\"800\" fill=\"#2f78c4\" stroke=\"#8fd0ff\" stroke-width=\"16\"/><g id=\"e1\"><g transform=\"translate(450 760) scale(0.5)\">{{sprite}}</g></g><g id=\"e2\"><g transform=\"translate(700 300) scale(0.6)\">{{camera}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "blink",
+       "t": 0.6,
+       "f": 0.3
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 700,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ein Licht namens Steve",
+   "short": true,
+   "short_title": "Wer ist Steve am Himmel?",
+   "scenes": [
+    {
+     "say": "Kanada, eine klare Nacht. Polarlichtjäger sehen ein seltsames Band am Himmel.",
+     "cap": [
+      "Kanada:",
+      "ein seltsames Band."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 740 Q300 690 600 740 T1000 720 L1000 1000 L0 1000 Z\" fill=\"#e6f2ff\"/><g id=\"e1\"><g transform=\"translate(560 400)\">{{steve}}</g></g><g id=\"e2\"><g transform=\"translate(250 720) scale(0.6)\">{{camera}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.5
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 250,
+       "oy": 720
+      }
+     ]
+    },
+    {
+     "say": "Es ist nicht grün wie Polarlicht, sondern lila und weiß. Schmal wie ein Fluss aus Licht.",
+     "cap": [
+      "Nicht grün,",
+      "sondern lila und weiß."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 740 Q300 690 600 740 T1000 720 L1000 1000 L0 1000 Z\" fill=\"#e6f2ff\"/><g id=\"e1\"><g transform=\"translate(500 380)\">{{steve}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 6,
+       "t": 4
+      }
+     ]
+    },
+    {
+     "say": "Die Hobbyfotografen geben ihm einen Namen. Sie nennen es Steve.",
+     "cap": [
+      "Sein Name:",
+      "Steve."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 740 Q300 690 600 740 T1000 720 L1000 1000 L0 1000 Z\" fill=\"#e6f2ff\"/><g id=\"e1\"><g transform=\"translate(260 380) scale(0.8)\">{{steve}}</g></g><g id=\"e2\"><rect x=\"410\" y=\"300\" width=\"421\" height=\"180\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"620\" y=\"436\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">STEVE</text></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 620,
+       "oy": 400
+      }
+     ]
+    },
+    {
+     "say": "Der Name stammt aus einem Zeichentrickfilm. Erst später erfanden Forscher eine passende Abkürzung dazu.",
+     "cap": [
+      "Aus einem Trickfilm.",
+      "Die Abkürzung kam später."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><rect x=\"150\" y=\"385\" width=\"700\" height=\"170\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"500\" y=\"513\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"100\" text-anchor=\"middle\" fill=\"#ffd23f\">S.T.E.V.E.</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 480
+      }
+     ]
+    },
+    {
+     "say": "Aber ist Steve nun ein Polarlicht oder nicht?",
+     "cap": [
+      "Ein Polarlicht",
+      "oder nicht?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 740 Q300 690 600 740 T1000 720 L1000 1000 L0 1000 Z\" fill=\"#e6f2ff\"/><g id=\"e1\"><g transform=\"translate(280 380) scale(0.8)\">{{steve}}</g></g><g id=\"e2\"><g transform=\"translate(700 380) scale(1.1)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 700,
+       "oy": 380
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Polarlichter entstehen, wenn Teilchen aus dem All in die Luft prasseln.",
+     "cap": [
+      "Polarlicht:",
+      "Teilchen aus dem All."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 740 Q300 690 600 740 T1000 720 L1000 1000 L0 1000 Z\" fill=\"#e6f2ff\"/><g id=\"e1\"><g transform=\"translate(500 380)\">{{aurora}}</g></g><g id=\"e2\"><circle cx=\"200\" cy=\"80\" r=\"10\" fill=\"#fff3a0\"/></g><g id=\"e3\"><circle cx=\"380\" cy=\"80\" r=\"10\" fill=\"#fff3a0\"/></g><g id=\"e4\"><circle cx=\"560\" cy=\"80\" r=\"10\" fill=\"#fff3a0\"/></g><g id=\"e5\"><circle cx=\"740\" cy=\"80\" r=\"10\" fill=\"#fff3a0\"/></g><g id=\"e6\"><circle cx=\"880\" cy=\"80\" r=\"10\" fill=\"#fff3a0\"/></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25
+      },
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": 260,
+       "a": 0.0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "e3",
+       "p": "y",
+       "f": 0,
+       "t": 260,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "e4",
+       "p": "y",
+       "f": 0,
+       "t": 260,
+       "a": 0.1,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "e5",
+       "p": "y",
+       "f": 0,
+       "t": 260,
+       "a": 0.15000000000000002,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "e6",
+       "p": "y",
+       "f": 0,
+       "t": 260,
+       "a": 0.2,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Ein Satellit fliegt genau durch Steve hindurch. Und misst keinen solchen Teilchenregen.",
+     "cap": [
+      "Ein Satellit misst:",
+      "kein Teilchenregen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0c1226\"/>{{stars}}<circle cx=\"500\" cy=\"1500\" r=\"800\" fill=\"#2f78c4\" stroke=\"#8fd0ff\" stroke-width=\"16\"/><g id=\"e1\"><g transform=\"translate(500 600) scale(0.7)\">{{steve}}</g></g><g id=\"e2\"><g transform=\"translate(150 250) scale(0.6)\">{{sat}}</g></g><g id=\"e3\"><g transform=\"translate(820 500) scale(0.7)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 0,
+       "t": 700,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.7,
+       "b": 0.8999999999999999,
+       "e": "back",
+       "ox": 820,
+       "oy": 500
+      }
+     ]
+    },
+    {
+     "say": "Stattdessen findet er einen Strom sehr heißer Gase, die extrem schnell fließen.",
+     "cap": [
+      "Stattdessen:",
+      "heißes, schnelles Gas."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 740 Q300 690 600 740 T1000 720 L1000 1000 L0 1000 Z\" fill=\"#e6f2ff\"/><g id=\"e1\"><g transform=\"translate(500 380)\">{{steve}}</g></g><g id=\"e2\"><g transform=\"translate(760 400) scale(0.6)\">{{arrow}}</g></g><g id=\"e3\"><g transform=\"translate(250 400) scale(0.6)\">{{flame}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 760,
+       "oy": 400
+      },
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -100,
+       "a": 0.05,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 250,
+       "oy": 400
+      }
+     ]
+    },
+    {
+     "say": "Steve ist also kein Polarlicht, sondern etwas Eigenes. Entdeckt mit Hilfe von Hobbyfotografen.",
+     "cap": [
+      "Kein Polarlicht.",
+      "Etwas Eigenes."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 740 Q300 690 600 740 T1000 720 L1000 1000 L0 1000 Z\" fill=\"#e6f2ff\"/><g id=\"e1\"><g transform=\"translate(500 380)\">{{steve}}</g></g><g id=\"e2\"><g transform=\"translate(500 760) scale(0.6)\">{{camera}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 6,
+       "t": 4
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 760
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Der Sonnensturm von 1859",
+   "scenes": [
+    {
+     "say": "Am ersten September achtzehnhundertneunundfünfzig zeichnet Richard Carrington in England die Sonne ab.",
+     "cap": [
+      "1. September 1859:",
+      "Carrington zeichnet die Sonne."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#e9e2d0\"/><rect x=\"0\" y=\"780\" width=\"1000\" height=\"220\" fill=\"#c9bfa8\"/><g id=\"e1\"><g transform=\"translate(620 380) scale(1.4)\">{{sun}}</g></g><g id=\"e2\"><g transform=\"translate(260 660)\">{{person}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 620,
+       "oy": 380
+      },
+      {
+       "id": "e1",
+       "p": "spin",
+       "f": 15,
+       "ox": 620,
+       "oy": 380
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 260,
+       "oy": 660
+      }
+     ]
+    },
+    {
+     "say": "Plötzlich leuchten auf der Sonne zwei grelle weiße Flecken auf.",
+     "cap": [
+      "Zwei grelle Flecken",
+      "auf der Sonne."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 500) scale(2.0)\">{{sun}}</g></g><g id=\"e2\"><g transform=\"translate(450 470) scale(0.25)\">{{flash}}</g></g><g id=\"e3\"><g transform=\"translate(560 520) scale(0.2)\">{{flash}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "spin",
+       "f": 10,
+       "ox": 500,
+       "oy": 500
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 450,
+       "oy": 470
+      },
+      {
+       "id": "e2",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.25
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.35,
+       "b": 0.55,
+       "e": "back",
+       "ox": 560,
+       "oy": 520
+      },
+      {
+       "id": "e3",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.25
+      }
+     ]
+    },
+    {
+     "say": "Es ist die erste Sonneneruption, die je ein Mensch beobachtet hat.",
+     "cap": [
+      "Die erste beobachtete",
+      "Sonneneruption."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(380 500) scale(1.4)\">{{sun}}</g></g><g id=\"e2\"><g transform=\"translate(760 340) scale(0.9)\">{{check}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "spin",
+       "f": 10,
+       "ox": 380,
+       "oy": 500
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 760,
+       "oy": 340
+      }
+     ]
+    },
+    {
+     "say": "Gut siebzehn Stunden später erreicht eine riesige Wolke aus Teilchen die Erde.",
+     "cap": [
+      "17 Stunden später:",
+      "eine Teilchenwolke."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(150 500)\">{{sun}}</g></g><g id=\"e2\"><g transform=\"translate(820 500) scale(0.8)\">{{glob}}</g></g><g id=\"e3\"><ellipse cx=\"300\" cy=\"500\" rx=\"90\" ry=\"160\" fill=\"#ffd23f\" opacity=\"0.8\"/></g><g id=\"e5\"><rect x=\"340\" y=\"735\" width=\"320\" height=\"200\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e4\" x=\"500\" y=\"846\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"80\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"904\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#f4ead5\">Stunden</text></g>",
+     "anim": [
+      {
+       "id": "e3",
+       "p": "x",
+       "f": 0,
+       "t": 380,
+       "a": 0,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.15,
+       "e": "back",
+       "ox": 500,
+       "oy": 820
+      },
+      {
+       "id": "e4",
+       "p": "num",
+       "f": 0,
+       "t": 17,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      }
+     ]
+    },
+    {
+     "say": "Polarlichter leuchten bis nach Kuba, Hawaii und Kolumbien.",
+     "cap": [
+      "Polarlicht",
+      "bis nach Kuba."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#22406b\"/><circle cx=\"820\" cy=\"170\" r=\"70\" fill=\"#f4ead5\" opacity=\"0.9\"/>{{stars}}<g transform=\"translate(0 680)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(500 330)\">{{aurora}}</g></g><g id=\"e2\"><g transform=\"translate(500 720) scale(0.9)\">{{island}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 720
+      }
+     ]
+    },
+    {
+     "say": "In den Rocky Mountains ist es so hell, dass Goldgräber aufstehen und Frühstück machen.",
+     "cap": [
+      "Goldgräber machen",
+      "nachts Frühstück."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#16223d\"/>{{stars}}<path d=\"M0 560 L220 420 L420 640 L0 1000 Z\" fill=\"#2c3a55\"/><path d=\"M1000 540 L780 400 L580 640 L1000 1000 Z\" fill=\"#2c3a55\"/><path d=\"M0 820 Q500 700 1000 820 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 260)\">{{aurora}}</g></g><g id=\"e2\"><g transform=\"translate(360 760) scale(0.7)\">{{tent}}</g></g><g id=\"e3\"><g transform=\"translate(600 800) scale(0.4)\">{{flame}}</g></g><g id=\"e4\"><g transform=\"translate(700 760) scale(0.6)\">{{person}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 600,
+       "oy": 800
+      },
+      {
+       "id": "e3",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.3,
+       "b": 0.7
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 700,
+       "oy": 760
+      }
+     ]
+    },
+    {
+     "say": "Und die Telegrafen spielen verrückt. Funken sprühen, manche Telegrafisten bekommen Stromschläge.",
+     "cap": [
+      "Telegrafen sprühen",
+      "Funken."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(300 640)\">{{pole}}</g></g><g id=\"e2\"><g transform=\"translate(700 640)\">{{pole}}</g></g><g id=\"e3\"><path d=\"M230 450 Q500 520 770 450\" stroke=\"#2a0f22\" stroke-width=\"6\" fill=\"none\"/></g><g id=\"e4\"><g transform=\"translate(500 490) scale(0.4)\">{{spark}}</g></g>",
+     "anim": [
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 500,
+       "oy": 490
+      },
+      {
+       "id": "e4",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.25
+      }
+     ]
+    },
+    {
+     "say": "Zwischen Boston und Portland klemmen Telegrafisten die Batterien ab und senden trotzdem weiter. Zwei Stunden lang.",
+     "cap": [
+      "Ohne Batterie:",
+      "2 Stunden gesendet."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(300 640)\">{{pole}}</g></g><g id=\"e2\"><g transform=\"translate(700 640)\">{{pole}}</g></g><g id=\"e3\"><path d=\"M230 450 Q500 520 770 450\" stroke=\"#ffd23f\" stroke-width=\"10\" fill=\"none\"/></g><g id=\"e4\"><rect x=\"321\" y=\"170\" width=\"359\" height=\"160\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text x=\"500\" y=\"290\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" text-anchor=\"middle\" fill=\"#ffd23f\">2 Std</text></g>",
+     "anim": [
+      {
+       "id": "e3",
+       "p": "blink",
+       "t": 0.5,
+       "f": 0.4
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 500,
+       "oy": 260
+      }
+     ]
+    },
+    {
+     "say": "Der Strom kommt allein vom Sonnensturm. Was würde so ein Sturm heute mit unseren Stromnetzen machen?",
+     "cap": [
+      "Und heute?",
+      "Mit unseren Netzen?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(250 300) scale(0.8)\">{{sun}}</g></g><g id=\"e2\"><g transform=\"translate(650 450) scale(1.1)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "spin",
+       "f": 20,
+       "ox": 250,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 650,
+       "oy": 450
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die hellen Nächte von 1908",
+   "short": true,
+   "short_title": "Warum wurden die Nächte hell?",
+   "scenes": [
+    {
+     "say": "Sibirien, dreißigster Juni neunzehnhundertacht. Über der Taiga explodiert etwas in der Luft.",
+     "cap": [
+      "30. Juni 1908:",
+      "Explosion über Sibirien."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 200) scale(0.6)\">{{cloud}}</g><path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#6fae4f\"/><g id=\"e1\"><g transform=\"translate(120 760) scale(0.6)\">{{tree}}</g></g><g id=\"e2\"><g transform=\"translate(310 760) scale(0.6)\">{{tree}}</g></g><g id=\"e3\"><g transform=\"translate(500 760) scale(0.6)\">{{tree}}</g></g><g id=\"e4\"><g transform=\"translate(690 760) scale(0.6)\">{{tree}}</g></g><g id=\"e5\"><g transform=\"translate(880 760) scale(0.6)\">{{tree}}</g></g><g id=\"e6\"><g transform=\"translate(500 280) scale(1.2)\">{{flash}}</g></g>",
+     "anim": [
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 280
+      },
+      {
+       "id": "e6",
+       "p": "shake",
+       "f": 6,
+       "t": 7,
+       "a": 0.3,
+       "b": 0.7
+      }
+     ]
+    },
+    {
+     "say": "Achtzig Millionen Bäume knicken um wie Streichhölzer.",
+     "cap": [
+      "80 Millionen Bäume",
+      "knicken um."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 200) scale(0.6)\">{{cloud}}</g><path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#6fae4f\"/><g id=\"e1\"><g transform=\"translate(120 760) scale(0.6)\">{{tree}}</g></g><g id=\"e2\"><g transform=\"translate(310 760) scale(0.6)\">{{tree}}</g></g><g id=\"e3\"><g transform=\"translate(500 760) scale(0.6)\">{{tree}}</g></g><g id=\"e4\"><g transform=\"translate(690 760) scale(0.6)\">{{tree}}</g></g><g id=\"e5\"><g transform=\"translate(880 760) scale(0.6)\">{{tree}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "r",
+       "f": 0,
+       "t": 75,
+       "a": 0.05,
+       "b": 0.6,
+       "e": "bounce",
+       "ox": 120,
+       "oy": 890
+      },
+      {
+       "id": "e2",
+       "p": "r",
+       "f": 0,
+       "t": 75,
+       "a": 0.13,
+       "b": 0.6,
+       "e": "bounce",
+       "ox": 310,
+       "oy": 890
+      },
+      {
+       "id": "e3",
+       "p": "r",
+       "f": 0,
+       "t": 75,
+       "a": 0.21000000000000002,
+       "b": 0.6,
+       "e": "bounce",
+       "ox": 500,
+       "oy": 890
+      },
+      {
+       "id": "e4",
+       "p": "r",
+       "f": 0,
+       "t": 75,
+       "a": 0.29,
+       "b": 0.6,
+       "e": "bounce",
+       "ox": 690,
+       "oy": 890
+      },
+      {
+       "id": "e5",
+       "p": "r",
+       "f": 0,
+       "t": 75,
+       "a": 0.37,
+       "b": 0.6,
+       "e": "bounce",
+       "ox": 880,
+       "oy": 890
+      }
+     ]
+    },
+    {
+     "say": "Doch einen Krater findet man bis heute nicht.",
+     "cap": [
+      "Ein Krater?",
+      "Fehlanzeige."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 200) scale(0.6)\">{{cloud}}</g><path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#6fae4f\"/><g id=\"e1\"><g transform=\"translate(400 600) scale(1.1)\">{{magnifier}}</g></g><g id=\"e2\"><g transform=\"translate(760 330) scale(0.9)\">{{cross}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 0,
+       "t": 200,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7,
+       "e": "back",
+       "ox": 760,
+       "oy": 330
+      }
+     ]
+    },
+    {
+     "say": "Wahrscheinlich zerplatzte ein Asteroid oder Komet schon hoch über dem Boden.",
+     "cap": [
+      "Wohl ein Asteroid",
+      "oder Komet in der Luft."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 200) scale(0.6)\">{{cloud}}</g><path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#6fae4f\"/><g id=\"e1\"><g transform=\"translate(200 200) scale(0.8)\">{{meteor}}</g></g><g id=\"e2\"><g transform=\"translate(640 300)\">{{flash}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 0,
+       "t": 400,
+       "a": 0.05,
+       "b": 0.6,
+       "e": "l"
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.8,
+       "e": "back",
+       "ox": 640,
+       "oy": 300
+      }
+     ]
+    },
+    {
+     "say": "Und dann passiert etwas Seltsames, tausende Kilometer entfernt in Europa.",
+     "cap": [
+      "Tausende km entfernt:",
+      "Europa."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#4a8fc0\"/><path d=\"M0 250 L1000 250 M0 500 L1000 500 M0 750 L1000 750 M250 0 L250 1000 M500 0 L500 1000 M750 0 L750 1000\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.3\"/><g id=\"e1\"><g transform=\"translate(820 300) scale(0.6)\">{{pin}}</g></g><line id=\"e2\" x1=\"800\" y1=\"330\" x2=\"250\" y2=\"560\" stroke=\"#e94b3c\" stroke-width=\"14\" stroke-linecap=\"round\"/><g id=\"e3\"><g transform=\"translate(230 530) scale(0.6)\">{{pin}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 820,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 598,
+       "a": 0.05,
+       "b": 0.8,
+       "e": "l"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.7,
+       "b": 0.8999999999999999,
+       "e": "back",
+       "ox": 230,
+       "oy": 530
+      }
+     ]
+    },
+    {
+     "say": "Die Nächte werden plötzlich hell.",
+     "cap": [
+      "Die Nächte",
+      "werden hell."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><rect width=\"1000\" height=\"760\" fill=\"#f2c68a\"/></g><g id=\"e2\"><g transform=\"translate(500 700) scale(0.8)\">{{house}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 0.55,
+       "a": 0.1,
+       "b": 0.8
+      }
+     ]
+    },
+    {
+     "say": "In Nordirland kann ein Mann nach Mitternacht draußen Zeitung lesen. Ohne Lampe.",
+     "cap": [
+      "Nach Mitternacht:",
+      "Zeitung lesen ohne Lampe."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><rect width=\"1000\" height=\"760\" fill=\"#f2c68a\" opacity=\"0.5\"/></g><g id=\"e2\"><g transform=\"translate(420 690) scale(1.1)\">{{person}}</g></g><g id=\"e3\"><g transform=\"translate(580 640) scale(0.5)\">{{paper}}</g></g><g id=\"e4\"><g transform=\"translate(800 260) scale(0.6)\">{{clock}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 420,
+       "oy": 690
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 580,
+       "oy": 640
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 800,
+       "oy": 260
+      }
+     ]
+    },
+    {
+     "say": "Wie kann eine Explosion in Sibirien den Himmel über Europa erhellen?",
+     "cap": [
+      "Sibirien erhellt",
+      "Europa?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><rect width=\"1000\" height=\"760\" fill=\"#f2c68a\" opacity=\"0.5\"/></g><g id=\"e2\"><g transform=\"translate(500 420) scale(1.3)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 500,
+       "oy": 420
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Eine Vermutung: Staub und Eis aus der Explosion stiegen sehr hoch und fingen dort das Sonnenlicht ein.",
+     "cap": [
+      "Staub und Eis,",
+      "hoch oben angestrahlt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0c1226\"/>{{stars}}<circle cx=\"500\" cy=\"1500\" r=\"800\" fill=\"#2f78c4\" stroke=\"#8fd0ff\" stroke-width=\"16\"/><g id=\"e1\"><g transform=\"translate(560 560) scale(0.9)\">{{nlc}}</g></g><g id=\"e2\"><g transform=\"translate(110 760) scale(0.6)\">{{sun}}</g></g><line id=\"e3\" x1=\"150\" y1=\"730\" x2=\"520\" y2=\"590\" stroke=\"#fff3a0\" stroke-width=\"8\" stroke-linecap=\"round\"/>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.6
+      },
+      {
+       "id": "e3",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 397,
+       "a": 0.3,
+       "b": 0.8,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Ganz geklärt ist das bis heute nicht.",
+     "cap": [
+      "Ganz geklärt?",
+      "Bis heute nicht."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 500) scale(1.4) rotate(-5)\">{{folder}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 500
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die Himmelsschlacht von Nürnberg",
+   "scenes": [
+    {
+     "say": "Nürnberg, vierzehnter April fünfzehnhunderteinundsechzig, kurz nach Sonnenaufgang.",
+     "cap": [
+      "Nürnberg,",
+      "14. April 1561."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2a65a\"/><rect width=\"1000\" height=\"420\" fill=\"#e07b5a\"/><path d=\"M0 760 L120 700 L120 640 L160 620 L200 640 L200 700 L300 690 L320 600 L360 600 L380 690 L520 700 L540 620 L580 600 L620 620 L640 700 L800 690 L820 640 L880 640 L900 700 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#5a3a3a\"/><g id=\"e1\"><g transform=\"translate(500 640)\">{{sun}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "y",
+       "f": 150,
+       "t": 0,
+       "a": 0.05,
+       "b": 0.8,
+       "e": "o"
+      }
+     ]
+    },
+    {
+     "say": "Am Himmel erscheinen Kugeln, Kreuze und lange Röhren.",
+     "cap": [
+      "Kugeln, Kreuze,",
+      "Röhren am Himmel."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2a65a\"/><rect width=\"1000\" height=\"420\" fill=\"#e07b5a\"/><path d=\"M0 760 L120 700 L120 640 L160 620 L200 640 L200 700 L300 690 L320 600 L360 600 L380 690 L520 700 L540 620 L580 600 L620 620 L640 700 L800 690 L820 640 L880 640 L900 700 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#5a3a3a\"/><g id=\"e1\"><g transform=\"translate(250 250) scale(0.8)\">{{skyball}}</g></g><g id=\"e2\"><g transform=\"translate(420 330) scale(0.6)\">{{skyball}}</g></g><g id=\"e3\"><g transform=\"translate(640 240) scale(0.8)\">{{cross2}}</g></g><g id=\"e4\"><g transform=\"translate(780 380) scale(0.7)\">{{skyball}}</g></g><g id=\"e5\"><rect x=\"200\" y=\"420\" width=\"260\" height=\"40\" rx=\"20\" fill=\"#3a3a5a\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 250,
+       "oy": 250
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.35,
+       "e": "back",
+       "ox": 420,
+       "oy": 330
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 640,
+       "oy": 240
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.65,
+       "e": "back",
+       "ox": 780,
+       "oy": 380
+      },
+      {
+       "id": "e5",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.5,
+       "b": 0.7
+      }
+     ]
+    },
+    {
+     "say": "Sie scheinen über eine Stunde lang gegeneinander zu kämpfen.",
+     "cap": [
+      "Über eine Stunde:",
+      "ein scheinbarer Kampf."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2a65a\"/><rect width=\"1000\" height=\"420\" fill=\"#e07b5a\"/><path d=\"M0 760 L120 700 L120 640 L160 620 L200 640 L200 700 L300 690 L320 600 L360 600 L380 690 L520 700 L540 620 L580 600 L620 620 L640 700 L800 690 L820 640 L880 640 L900 700 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#5a3a3a\"/><g id=\"e1\"><g transform=\"translate(350 300) scale(0.8)\">{{skyball}}</g></g><g id=\"e2\"><g transform=\"translate(650 300) scale(0.8)\">{{cross2}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "spin",
+       "f": 90,
+       "ox": 350,
+       "oy": 300
+      },
+      {
+       "id": "e1",
+       "p": "shake",
+       "f": 20,
+       "t": 7,
+       "a": 0,
+       "b": 1
+      },
+      {
+       "id": "e2",
+       "p": "spin",
+       "f": -90,
+       "ox": 650,
+       "oy": 300
+      },
+      {
+       "id": "e2",
+       "p": "shake",
+       "f": 20,
+       "t": 7,
+       "a": 0,
+       "b": 1
+      }
+     ]
+    },
+    {
+     "say": "Dann stürzt etwas Großes, Schwarzes wie ein Speer vom Himmel.",
+     "cap": [
+      "Etwas Schwarzes,",
+      "wie ein Speer."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2a65a\"/><rect width=\"1000\" height=\"420\" fill=\"#e07b5a\"/><path d=\"M0 760 L120 700 L120 640 L160 620 L200 640 L200 700 L300 690 L320 600 L360 600 L380 690 L520 700 L540 620 L580 600 L620 620 L640 700 L800 690 L820 640 L880 640 L900 700 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#5a3a3a\"/><g id=\"e1\"><g transform=\"translate(500 500) rotate(60)\">{{spear}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "y",
+       "f": -500,
+       "t": 0,
+       "a": 0.05,
+       "b": 0.4,
+       "e": "bounce"
+      }
+     ]
+    },
+    {
+     "say": "Ein Flugblatt mit einem Text von Hans Glaser hält das Ganze in einem Holzschnitt fest.",
+     "cap": [
+      "Ein Flugblatt",
+      "von Hans Glaser."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3b2a20\"/><rect x=\"120\" y=\"90\" width=\"760\" height=\"820\" fill=\"#f1e3c2\" stroke=\"#2a0f22\" stroke-width=\"8\"/><g id=\"e1\"><g transform=\"translate(330 330) scale(0.6)\">{{skyball}}</g></g><g id=\"e2\"><g transform=\"translate(520 300) scale(0.6)\">{{cross2}}</g></g><g id=\"e3\"><g transform=\"translate(680 380) scale(0.5)\">{{skyball}}</g></g><g id=\"e4\"><path d=\"M200 820 L240 700 L300 760 L360 680 L420 760 L500 690 L560 760 L640 700 L700 770 L800 700 L800 820 Z\" fill=\"#8a6a4a\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 330,
+       "oy": 330
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.15,
+       "b": 0.35,
+       "e": "back",
+       "ox": 520,
+       "oy": 300
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 680,
+       "oy": 380
+      }
+     ]
+    },
+    {
+     "say": "Heute nennen manche das eine Luftschlacht mit Ufos.",
+     "cap": [
+      "Eine Luftschlacht",
+      "mit Ufos?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2a65a\"/><rect width=\"1000\" height=\"420\" fill=\"#e07b5a\"/><path d=\"M0 760 L120 700 L120 640 L160 620 L200 640 L200 700 L300 690 L320 600 L360 600 L380 690 L520 700 L540 620 L580 600 L620 620 L640 700 L800 690 L820 640 L880 640 L900 700 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#5a3a3a\"/><g id=\"e1\"><g transform=\"translate(380 300) scale(0.8)\">{{skyball}}</g></g><g id=\"e2\"><g transform=\"translate(680 360)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.2,
+       "b": 0.4,
+       "e": "back",
+       "ox": 680,
+       "oy": 360
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Doch was sahen die Nürnberger wirklich?",
+     "cap": [
+      "Was sahen sie",
+      "wirklich?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2a65a\"/><rect width=\"1000\" height=\"420\" fill=\"#e07b5a\"/><path d=\"M0 760 L120 700 L120 640 L160 620 L200 640 L200 700 L300 690 L320 600 L360 600 L380 690 L520 700 L540 620 L580 600 L620 620 L640 700 L800 690 L820 640 L880 640 L900 700 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#5a3a3a\"/><g id=\"e1\"><g transform=\"translate(500 380) scale(1.3)\">{{magnifier}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 10,
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "say": "Eine Erklärung sind Nebensonnen. Eiskristalle in der Luft brechen das Sonnenlicht und zeichnen Ringe und helle Flecken.",
+     "cap": [
+      "Nebensonnen:",
+      "Eiskristalle brechen Licht."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2a65a\"/><rect width=\"1000\" height=\"420\" fill=\"#e07b5a\"/><path d=\"M0 760 L120 700 L120 640 L160 620 L200 640 L200 700 L300 690 L320 600 L360 600 L380 690 L520 700 L540 620 L580 600 L620 620 L640 700 L800 690 L820 640 L880 640 L900 700 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#5a3a3a\"/><g id=\"e1\"><g transform=\"translate(500 330)\">{{sundog}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.5
+      }
+     ]
+    },
+    {
+     "say": "Für die Menschen damals war es vor allem eins: eine Warnung Gottes. So deutet es auch das Flugblatt.",
+     "cap": [
+      "Damals gedeutet als",
+      "Warnung Gottes."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#3b2a20\"/><rect x=\"120\" y=\"90\" width=\"760\" height=\"820\" fill=\"#f1e3c2\" stroke=\"#2a0f22\" stroke-width=\"8\"/><g id=\"e1\"><g transform=\"translate(500 520) scale(1.2)\">{{book}}</g></g><g id=\"e2\"><g transform=\"translate(500 260) scale(0.6)\">{{sun}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 520
+      },
+      {
+       "id": "e2",
+       "p": "spin",
+       "f": 20,
+       "ox": 500,
+       "oy": 260
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wolken, die nachts leuchten",
+   "scenes": [
+    {
+     "say": "Achtzehnhundertdreiundachtzig bricht in Indonesien der Vulkan Krakatau aus.",
+     "cap": [
+      "1883:",
+      "Krakatau bricht aus."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 200) scale(0.6)\">{{cloud}}</g><g transform=\"translate(220 260) scale(0.45)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(500 690) scale(1.3)\">{{volcano}}</g></g><g id=\"e2\"><g transform=\"translate(500 380)\">{{cloud}}</g></g><g id=\"e3\"><g transform=\"translate(500 480)\">{{vapor}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0.2,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.8,
+       "e": "o",
+       "ox": 500,
+       "oy": 380
+      },
+      {
+       "id": "e3",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25
+      }
+     ]
+    },
+    {
+     "say": "Zwei Jahre später bemerken Menschen in Europa etwas Neues am Nachthimmel.",
+     "cap": [
+      "2 Jahre später:",
+      "etwas Neues am Himmel."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(400 760) scale(0.8)\">{{person}}</g></g><g id=\"e2\"><g transform=\"translate(650 380) scale(0.9)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 400,
+       "oy": 760
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5,
+       "e": "back",
+       "ox": 650,
+       "oy": 380
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Silbrig blaue Wolken, die mitten in der Sommernacht leuchten.",
+     "cap": [
+      "Silbrig blaue Wolken",
+      "in der Sommernacht."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 300)\">{{nlc}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25
+      },
+      {
+       "id": "e1",
+       "p": "float",
+       "f": 6,
+       "t": 4
+      }
+     ]
+    },
+    {
+     "say": "Wie kann eine Wolke mitten in der Nacht leuchten?",
+     "cap": [
+      "Wie leuchtet",
+      "eine Wolke nachts?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 260) scale(0.9)\">{{nlc}}</g></g><g id=\"e2\"><g transform=\"translate(500 560) scale(1.1)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Sie schweben in etwa dreiundachtzig Kilometern Höhe, viel höher als jede normale Wolke.",
+     "cap": [
+      "Etwa 83 km hoch.",
+      "Viel höher als sonst."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 200) scale(0.9)\">{{nlc}}</g></g><g id=\"e2\"><g transform=\"translate(300 680) scale(0.6)\">{{cloud}}</g></g><g id=\"e4\"><rect x=\"490\" y=\"430\" width=\"320\" height=\"210\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e3\" x=\"650\" y=\"550\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"650\" y=\"608\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#f4ead5\">km Höhe</text></g>",
+     "anim": [
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.15,
+       "e": "back",
+       "ox": 650,
+       "oy": 520
+      },
+      {
+       "id": "e3",
+       "p": "num",
+       "f": 0,
+       "t": 83,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      }
+     ]
+    },
+    {
+     "say": "Unten ist die Sonne längst untergegangen. Aber dort oben trifft ihr Licht die Wolken noch.",
+     "cap": [
+      "Unten ist die Sonne weg,",
+      "oben scheint sie noch."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0c1226\"/>{{stars}}<circle cx=\"500\" cy=\"1500\" r=\"800\" fill=\"#2f78c4\" stroke=\"#8fd0ff\" stroke-width=\"16\"/><g id=\"e1\"><g transform=\"translate(100 950) scale(0.9)\">{{sun}}</g></g><line id=\"e2\" x1=\"100\" y1=\"900\" x2=\"800\" y2=\"220\" stroke=\"#fff3a0\" stroke-width=\"10\" stroke-linecap=\"round\"/><g id=\"e3\"><g transform=\"translate(700 230) scale(0.6)\">{{nlc}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "draw",
+       "f": 0,
+       "t": 1,
+       "len": 977,
+       "a": 0.05,
+       "b": 0.8,
+       "e": "l"
+      },
+      {
+       "id": "e3",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.6,
+       "b": 0.8
+      }
+     ]
+    },
+    {
+     "say": "Die Wolken bestehen aus winzigen Eiskristallen.",
+     "cap": [
+      "Winzige",
+      "Eiskristalle."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(250 380) scale(0.3)\">{{spark}}</g></g><g id=\"e2\"><g transform=\"translate(500 380) scale(0.3)\">{{spark}}</g></g><g id=\"e3\"><g transform=\"translate(750 380) scale(0.3)\">{{spark}}</g></g><g id=\"e4\"><g transform=\"translate(250 620) scale(0.3)\">{{spark}}</g></g><g id=\"e5\"><g transform=\"translate(500 620) scale(0.3)\">{{spark}}</g></g><g id=\"e6\"><g transform=\"translate(750 620) scale(0.3)\">{{spark}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 250,
+       "oy": 380
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.13,
+       "b": 0.33,
+       "e": "back",
+       "ox": 500,
+       "oy": 380
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.21000000000000002,
+       "b": 0.41000000000000003,
+       "e": "back",
+       "ox": 750,
+       "oy": 380
+      },
+      {
+       "id": "e4",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.29,
+       "b": 0.49,
+       "e": "back",
+       "ox": 250,
+       "oy": 620
+      },
+      {
+       "id": "e5",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.37,
+       "b": 0.5700000000000001,
+       "e": "back",
+       "ox": 500,
+       "oy": 620
+      },
+      {
+       "id": "e6",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.45,
+       "b": 0.65,
+       "e": "back",
+       "ox": 750,
+       "oy": 620
+      }
+     ]
+    },
+    {
+     "say": "Man sieht sie nur im Sommer, kurz nach Sonnenuntergang, wenn die Sonne knapp unter dem Horizont steht.",
+     "cap": [
+      "Nur im Sommer,",
+      "in der Dämmerung."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#f2a65a\"/><rect width=\"1000\" height=\"420\" fill=\"#e07b5a\"/><path d=\"M0 760 L120 700 L120 640 L160 620 L200 640 L200 700 L300 690 L320 600 L360 600 L380 690 L520 700 L540 620 L580 600 L620 620 L640 700 L800 690 L820 640 L880 640 L900 700 L1000 710 L1000 1000 L0 1000 Z\" fill=\"#5a3a3a\"/><g id=\"e1\"><g transform=\"translate(500 250) scale(0.9)\">{{nlc}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25
+      }
+     ]
+    },
+    {
+     "say": "Lange glaubte man, der Vulkan habe sie mit seinem Wasserdampf ausgelöst.",
+     "cap": [
+      "Lag es",
+      "am Vulkan?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 200) scale(0.6)\">{{cloud}}</g><g transform=\"translate(220 260) scale(0.45)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><g transform=\"translate(500 700) scale(1.1)\">{{volcano}}</g></g><g id=\"e2\"><g transform=\"translate(500 520)\">{{vapor}}</g></g><g id=\"e3\"><g transform=\"translate(800 260) scale(0.6)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "y",
+       "f": 0,
+       "t": -150,
+       "a": 0.05,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 800,
+       "oy": 260
+      },
+      {
+       "id": "e3",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Doch sie blieben, und sie werden seitdem sogar häufiger. Warum genau, darüber streiten Forscher noch.",
+     "cap": [
+      "Sie werden häufiger.",
+      "Warum? Umstritten."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#1b2a4a\"/>{{stars}}<path d=\"M0 760 Q250 700 500 740 T1000 730 L1000 1000 L0 1000 Z\" fill=\"#24402c\"/><g id=\"e1\"><g transform=\"translate(500 260)\">{{nlc}}</g></g><g id=\"e2\"><g transform=\"translate(500 650) scale(0.8)\">{{chart}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25
+      },
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.4,
+       "b": 0.6000000000000001,
+       "e": "back",
+       "ox": 500,
+       "oy": 650
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Der Feuerball von 1972",
+   "short": true,
+   "short_title": "Prallte dieser Meteor einfach ab?",
+   "scenes": [
+    {
+     "say": "Zehnter August neunzehnhundertzweiundsiebzig, mitten am Nachmittag über Utah.",
+     "cap": [
+      "10. August 1972:",
+      "Nachmittag über Utah."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><path d=\"M0 700 Q500 640 1000 700 L1000 1000 L0 1000 Z\" fill=\"#7fb05a\"/><g id=\"e1\"><g transform=\"translate(350 720) scale(1.1)\">{{mountain}}</g></g><g id=\"e2\"><g transform=\"translate(720 740) scale(0.9)\">{{mountain}}</g></g><g id=\"e3\"><g transform=\"translate(820 200) scale(0.7)\">{{sun}}</g></g>",
+     "anim": [
+      {
+       "id": "e3",
+       "p": "spin",
+       "f": 15,
+       "ox": 820,
+       "oy": 200
+      }
+     ]
+    },
+    {
+     "say": "Ein Feuerball rast über den hellen Himmel nach Norden.",
+     "cap": [
+      "Ein Feuerball",
+      "am hellen Himmel."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><path d=\"M0 700 Q500 640 1000 700 L1000 1000 L0 1000 Z\" fill=\"#7fb05a\"/><g id=\"e1\"><g transform=\"translate(500 760) scale(1.2)\">{{mountain}}</g></g><g id=\"e2\"><g transform=\"translate(150 300) scale(0.7)\">{{meteor}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 0,
+       "t": 600,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Am Jackson Lake in Wyoming wird er fotografiert und gefilmt.",
+     "cap": [
+      "Jackson Lake:",
+      "er wird gefilmt."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><path d=\"M0 700 Q500 640 1000 700 L1000 1000 L0 1000 Z\" fill=\"#7fb05a\"/><g id=\"e1\"><ellipse cx=\"500\" cy=\"820\" rx=\"400\" ry=\"80\" fill=\"#3d8fd0\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g id=\"e2\"><g transform=\"translate(300 640) scale(0.7)\">{{camera}}</g></g><g id=\"e3\"><g transform=\"translate(700 260) scale(0.5)\">{{meteor}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 300,
+       "oy": 640
+      },
+      {
+       "id": "e3",
+       "p": "x",
+       "f": 0,
+       "t": 200,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Er ist vielleicht so groß wie ein Lastwagen.",
+     "cap": [
+      "Vielleicht so groß",
+      "wie ein Lastwagen."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(600 420) scale(1.2)\">{{meteor}}</g></g><g id=\"e2\"><rect x=\"300\" y=\"720\" width=\"260\" height=\"110\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"560\" y=\"760\" width=\"110\" height=\"70\" fill=\"#e94b3c\" stroke=\"#2a0f22\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"360\" cy=\"840\" r=\"30\" fill=\"#222\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"610\" cy=\"840\" r=\"30\" fill=\"#222\" stroke=\"#2a0f22\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 600,
+       "oy": 420
+      },
+      {
+       "id": "e2",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0.3,
+       "b": 0.5
+      }
+     ]
+    },
+    {
+     "say": "Rund hundert Sekunden lang zieht er durch die Lufthülle.",
+     "cap": [
+      "Rund 100 Sekunden",
+      "in der Atmosphäre."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0c1226\"/>{{stars}}<circle cx=\"500\" cy=\"1500\" r=\"800\" fill=\"#2f78c4\" stroke=\"#8fd0ff\" stroke-width=\"16\"/><g id=\"e2\"><rect x=\"335\" y=\"200\" width=\"330\" height=\"230\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e1\" x=\"500\" y=\"336\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"110\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"394\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#f4ead5\">Sekunden</text></g><g id=\"e3\"><g transform=\"translate(250 700) scale(0.6)\">{{meteor}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.15,
+       "e": "back",
+       "ox": 500,
+       "oy": 300
+      },
+      {
+       "id": "e1",
+       "p": "num",
+       "f": 0,
+       "t": 100,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      },
+      {
+       "id": "e3",
+       "p": "x",
+       "f": 0,
+       "t": 400,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Doch er schlägt nicht ein. Warum?",
+     "cap": [
+      "Kein Einschlag.",
+      "Warum?"
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><path d=\"M0 700 Q500 640 1000 700 L1000 1000 L0 1000 Z\" fill=\"#7fb05a\"/><g id=\"e1\"><g transform=\"translate(500 760) scale(1.2)\">{{mountain}}</g></g><g id=\"e2\"><g transform=\"translate(500 330) scale(1.2)\">{{question}}</g></g>",
+     "anim": [
+      {
+       "id": "e2",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.1,
+       "b": 0.30000000000000004,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "e2",
+       "p": "float",
+       "f": 8,
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "say": "Er kommt in einem sehr flachen Winkel. Nur siebenundfünfzig Kilometer über dem Boden ist er der Erde am nächsten.",
+     "cap": [
+      "Am tiefsten Punkt:",
+      "57 km über dem Boden."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0c1226\"/>{{stars}}<circle cx=\"500\" cy=\"1500\" r=\"800\" fill=\"#2f78c4\" stroke=\"#8fd0ff\" stroke-width=\"16\"/><g id=\"e1\"><path d=\"M60 300 Q500 1060 940 300\" stroke=\"#ffb24a\" stroke-width=\"12\" fill=\"none\" stroke-dasharray=\"30 20\"/></g><g id=\"e3\"><rect x=\"340\" y=\"240\" width=\"320\" height=\"210\" rx=\"30\" fill=\"#121d33\" stroke=\"#ffd23f\" stroke-width=\"8\"/><text id=\"e2\" x=\"500\" y=\"360\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"90\" text-anchor=\"middle\" fill=\"#ffd23f\">0</text><text x=\"500\" y=\"418\" font-family=\"Poppins\" font-weight=\"bold\" font-size=\"44\" text-anchor=\"middle\" fill=\"#f4ead5\">km</text></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.3
+      },
+      {
+       "id": "e3",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.15,
+       "e": "back",
+       "ox": 500,
+       "oy": 330
+      },
+      {
+       "id": "e2",
+       "p": "num",
+       "f": 0,
+       "t": 57,
+       "a": 0.05,
+       "b": 0.75,
+       "e": "o",
+       "fmt": "{:.0f}"
+      }
+     ]
+    },
+    {
+     "say": "Dann steigt er wieder auf und verlässt die Atmosphäre über Kanada.",
+     "cap": [
+      "Er steigt wieder auf.",
+      "Raus über Kanada."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#0c1226\"/>{{stars}}<circle cx=\"500\" cy=\"1500\" r=\"800\" fill=\"#2f78c4\" stroke=\"#8fd0ff\" stroke-width=\"16\"/><g id=\"e1\"><g transform=\"translate(500 650) scale(0.6) rotate(-40)\">{{meteor}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "y",
+       "f": 0,
+       "t": -400,
+       "a": 0.05,
+       "b": 1,
+       "e": "io"
+      },
+      {
+       "id": "e1",
+       "p": "x",
+       "f": 0,
+       "t": 380,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Wie ein flacher Stein, der über das Wasser springt.",
+     "cap": [
+      "Wie ein Stein",
+      "über das Wasser."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#8fd0f0\"/><g transform=\"translate(780 200) scale(0.6)\">{{cloud}}</g><g transform=\"translate(220 260) scale(0.45)\">{{cloud}}</g><g transform=\"translate(0 700)\">{{sea}}</g><g id=\"e1\"><path d=\"M100 650 Q250 520 400 690 Q520 590 640 700 Q730 640 820 705\" stroke=\"#ffffff\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"20 16\"/></g><g id=\"e2\"><g transform=\"translate(120 650) scale(0.6)\">{{stone}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "o",
+       "f": 0,
+       "t": 1,
+       "a": 0,
+       "b": 0.4
+      },
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 0,
+       "t": 700,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    },
+    {
+     "say": "Ein Besucher aus dem All, der einfach weiterflog. Ein Fall für die Akte Vergessen.",
+     "cap": [
+      "Er flog einfach weiter.",
+      "Ein Fall für die Akte."
+     ],
+     "svg": "<rect width=\"1000\" height=\"1000\" fill=\"#121d33\"/>{{stars}}<g id=\"e1\"><g transform=\"translate(500 560) scale(1.4) rotate(-5)\">{{folder}}</g></g><g id=\"e2\"><g transform=\"translate(300 250) scale(0.5)\">{{meteor}}</g></g>",
+     "anim": [
+      {
+       "id": "e1",
+       "p": "s",
+       "f": 0,
+       "t": 1,
+       "a": 0.05,
+       "b": 0.25,
+       "e": "back",
+       "ox": 500,
+       "oy": 560
+      },
+      {
+       "id": "e2",
+       "p": "x",
+       "f": 0,
+       "t": 400,
+       "a": 0.05,
+       "b": 1,
+       "e": "l"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
