@@ -4,8 +4,8 @@ Jedes Thema wird ein langes Video aus 15 bis 18 Kettenfragen. Keine Anlageberatu
 
 1. Warum ist ein Stück Papier eigentlich Geld wert? Von Steingeld bis zum letzten Cent (v01)
 2. Wer war der reichste Mensch der Geschichte? Könige, Kaufleute und Familien (v02)
-3. Warum ist Gold so wertvoll? Vom Fluss Paktolos bis in die Tresore der Notenbanken
-4. Die verrücktesten Spekulationsblasen: Tulpen, Südsee und Mississippi
+3. Warum ist Gold so wertvoll? Vom Fluss Paktolos bis in die Tresore der Notenbanken (v03)
+4. Die verrücktesten Spekulationsblasen: Tulpen, Südsee und Mississippi (v04)
 5. Die seltsamsten Steuern der Geschichte: Fenster, Bärte und Urin
 6. Warum gibt es manche Firmen seit über tausend Jahren?
 7. Wie wurden die Medici, Fugger und Welser zu den Bankiers Europas?
