@@ -29,5 +29,10 @@ Noch keine 10 gewerteten Beiträge: Stil bleibt.
 - Offene Themen: bekannte Namen und Orte aus Sagen und Schatzsuchen nach vorne.
 - Test bei 2 Videos: Shorts 30 bis 40 Sekunden.
 
+### Stilwechsel ab 26.12.2026
+- Ab heute 3D Stil (stil html in kanaele.json, Wunsch Alexander). Das ist die eine Änderung für die nächsten Beiträge.
+- Deshalb kein zweiter Test gleichzeitig: der Test mit Shorts 30 bis 40 Sekunden wartet, bis 10 Beiträge im 3D Stil gewertet sind.
+- Vergleich beim nächsten Lauf: Median der 3D Shorts gegen den Median im alten Stil (237 Aufrufe).
+
 ### Vorhersage
 Sagenorte und Schätze mit bekanntem Namen schaffen über 350 Aufrufe pro Short. Themen ohne bekannten Namen bleiben bei rund 200.

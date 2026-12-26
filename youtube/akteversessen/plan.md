@@ -18,7 +18,7 @@ Gewinner Muster (bekannter Name aus Sage oder Schatzsuche):
 12. 10 rätselhafte Funde, die nicht in ihre Zeit passen
 13. 10 Höhlen und Tunnel mit ungelösten Rätseln
 
-Gewinner mit genau einer Änderung (Shorts 30 bis 40 Sekunden):
+Gewinner mit genau einer Änderung (Shorts 30 bis 40 Sekunden, erst nach 10 gewerteten 3D Beiträgen, bis dahin normale Länge):
 14. 10 verschollene Kunstwerke und Kronjuwelen
 15. 10 versunkene Schiffe voller Gold, die nie gehoben wurden
 

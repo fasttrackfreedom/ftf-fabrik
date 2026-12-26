@@ -19,7 +19,7 @@ Gewinner Muster der Schwesterkanäle (Person, Rätsel, Verbot, Zahl):
 10. Die reichsten Familien der Geschichte, die alles verloren haben
 11. Wie wurden die Medici, Fugger und Welser zu den Bankiers Europas?
 
-Mit genau einer Änderung (Shorts 30 bis 40 Sekunden):
+Mit genau einer Änderung (Shorts 30 bis 40 Sekunden, erst nach 10 gewerteten 3D Beiträgen, bis dahin normale Länge):
 12. Seltsame Zahlungsmittel: Käse, Zigaretten und Tee als Geld
 13. Warum enden Preise auf 99? Die Psychologie hinter Preisen
 

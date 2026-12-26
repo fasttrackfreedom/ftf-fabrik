@@ -17,5 +17,10 @@ Kein Muster möglich. Erst nach 10 gewerteten Beiträgen wird am Stil etwas geä
 - Was steckt dahinter?: "Er erfand Coca Cola. Reich wurde ein anderer." 1.136 bei 662 Schnitt (1,7 mal, kein Ausreißer).
 - Format mit Wendung: Person, Reichtum, dann eine überraschende Wendung.
 
+### Stilwechsel ab 26.12.2026
+- Ab heute 3D Stil (stil html in kanaele.json, Wunsch Alexander). Das ist die eine Änderung für die nächsten Beiträge.
+- Deshalb kein zweiter Test gleichzeitig: der Test mit Shorts 30 bis 40 Sekunden wartet, bis 10 Beiträge im 3D Stil gewertet sind.
+- Vergleich beim nächsten Lauf: Median der 3D Shorts gegen den Median im alten Stil (keine Zahlen im alten Stil, daher nur Verlauf ab jetzt).
+
 ### Vorhersage
 Themen mit konkreter Person und Wendung (Fälscher, Pleiten, Zufallsprodukte) holen mehr als Erklärthemen (Börse, Kreditkarte).
