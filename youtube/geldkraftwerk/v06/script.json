@@ -1,0 +1,297 @@
+{
+ "title": "15 Fehler, die Firmen ein Vermögen kosteten",
+ "hook": "Zehn Prozent von Apple für achthundert Dollar, ein Tippfehler für vierzig Milliarden Yen und eine Raumsonde, die an Zolleinheiten verglühte. Fünfzehn der teuersten Fehler der Wirtschaftsgeschichte und was wirklich dahintersteckt.",
+ "thumb": {
+  "lines": [
+   "800 DOLLAR",
+   "FÜR APPLE?"
+  ],
+  "badge": "15",
+  "time": 6.0
+ },
+ "sources": [
+  "Wikipedia: Ronald Wayne https://en.wikipedia.org/wiki/Ronald_Wayne",
+  "Fortune: Apple cofounder Ronald Wayne sold his 10 percent stake for 800 dollars https://fortune.com/article/apple-cofounder-sold-10-percent-stake-for-800-dollars-would-be-worth-400-billion-today/",
+  "Wikipedia: The Beatles' Decca audition https://en.wikipedia.org/wiki/The_Beatles%27_Decca_audition",
+  "Fortune 2010: Excite passed up buying Google for 750,000 dollars in 1999 https://fortune.com/2010/09/29/excite-passed-up-buying-google-for-750000-in-1999/",
+  "Internet History Podcast: The real reason Excite turned down buying Google https://www.internethistorypodcast.com/2014/11/the-real-reason-excite-turned-down-buying-google-for-750000-in-1999/",
+  "Inc. 2019: Blockbuster could have bought Netflix for 50 million dollars https://www.inc.com/minda-zetlin/netflix-blockbuster-meeting-marc-randolph-reed-hastings-john-antioco.html",
+  "CNBC 2017: Verizon completes its 4.48 billion dollar acquisition of Yahoo https://www.cnbc.com/2017/06/13/verizon-completes-yahoo-acquisition-marissa-mayer-resigns.html",
+  "Wikipedia: Steven Sasson https://en.wikipedia.org/wiki/Steven_Sasson",
+  "Wikipedia: Vasa (ship) https://en.wikipedia.org/wiki/Vasa_(ship)",
+  "Wikipedia: Mizuho Securities, J-Com Fehlorder 2005 https://en.wikipedia.org/wiki/Mizuho_Securities",
+  "New York Times DealBook 2012: Knight Capital says trading glitch cost it 440 million dollars https://dealbook.nytimes.com/2012/08/02/knight-capital-says-trading-mishap-cost-it-440-million/",
+  "SEC Order gegen Knight Capital 2013 https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf",
+  "US Court of Appeals Second Circuit 2022: In re Citibank August 11, 2020 Wire Transfers https://ww3.ca2.uscourts.gov/decisions/OPN/21-487_amd_con_opn.pdf",
+  "JPMorgan Task Force Report 2013 zum London Whale, zusammengefasst bei https://www.prosperspark.com/the-6-billion-excel-error/",
+  "Wikipedia: Mars Climate Orbiter https://en.wikipedia.org/wiki/Mars_Climate_Orbiter",
+  "NASA Lessons Learned: Mars Climate Orbiter Mishap Investigation Board https://llis.nasa.gov/lesson/641",
+  "Wikipedia: Ariane flight V88 https://en.wikipedia.org/wiki/Ariane_flight_V88",
+  "New York Times 2006: The Airbus saga, crossed wires and a multibillion euro delay https://www.nytimes.com/2006/12/11/business/worldbusiness/11iht-airbus.3860198.html",
+  "Investopedia: Bitcoin Pizza Day https://www.investopedia.com/news/bitcoin-pizza-day-celebrating-20-million-pizza-order/"
+ ],
+ "hashtags": "#geld #wirtschaft #fakten",
+ "parts": [
+  {
+   "title": "Apple für achthundert Dollar",
+   "short": true,
+   "short_title": "Er verkaufte Apple für 800 Dollar",
+   "lines": [
+    "Ein Mann verkaufte zehn Prozent von Apple für achthundert Dollar.",
+    "Das war im April neunzehnhundertsechsundsiebzig, nur zwölf Tage nach der Gründung.",
+    "Er hieß Ronald Wayne und war der dritte Gründer neben Steve Jobs und Steve Wozniak.",
+    "Heute wären zehn Prozent von Apple viele hundert Milliarden Dollar wert.",
+    "Warum gibt jemand so etwas freiwillig her?",
+    "Jeder Partner haftete mit seinem privaten Vermögen für alle Schulden der Firma.",
+    "Wayne war über vierzig und besaß Ersparnisse, die beiden jungen Partner hatten kaum etwas.",
+    "Also stieg er aus und kassierte später noch fünfzehnhundert Dollar für den Verzicht auf alle Ansprüche.",
+    "Aus Angst vor Schulden verpasste er eines der größten Vermögen der Geschichte.",
+    "Doch der nächste Fehler hatte nichts mit Angst zu tun, sondern mit einer Meinung über Gitarren."
+   ]
+  },
+  {
+   "title": "Die Band, die keiner wollte",
+   "short": true,
+   "short_title": "Diese Plattenfirma lehnte Beatles ab",
+   "lines": [
+    "Eine Plattenfirma hörte sich die Beatles an und sagte einfach nein.",
+    "Es war der erste Januar neunzehnhundertzweiundsechzig, und die Band spielte in London fünfzehn Lieder vor.",
+    "Wer bekam den Vertrag statt der Beatles?",
+    "Laut Überlieferung fiel der Satz, Gitarrengruppen seien sowieso bald aus der Mode.",
+    "Sicher ist nur, wen Decca nahm, nämlich Brian Poole und die Tremeloes.",
+    "Die Beatles gingen zu einer anderen Firma und verkauften Hunderte Millionen Tonträger.",
+    "Die Pointe kommt zum Schluss, denn ausgerechnet George Harrison empfahl Decca später eine andere Band.",
+    "Es waren die Rolling Stones, und diesmal griff Decca sofort zu.",
+    "Ein Nein kann also teuer sein, aber was ist mit einem Nein zu einem ganzen Internet?"
+   ]
+  },
+  {
+   "title": "Google für dreiviertel Million",
+   "short": false,
+   "lines": [
+    "Google stand einmal zum Verkauf, für weniger als eine Million Dollar.",
+    "Im Jahr neunzehnhundertneunundneunzig war die Suchmaschine nur ein kleines Projekt zweier Studenten.",
+    "Der größte Interessent hieß Excite, damals eine der bekanntesten Seiten im Netz.",
+    "Ein Geldgeber verhandelte den Preis zuerst auf eine Million und dann auf siebenhundertfünfzigtausend Dollar herunter.",
+    "Warum hat Excite trotzdem abgelehnt?",
+    "Laut dem Chef von Excite wollten die Gründer, dass Excite seine eigene Suchtechnik komplett durch ihre ersetzt.",
+    "Das war ihm zu riskant, und Excite rutschte in den folgenden Jahren immer weiter ab.",
+    "Google wuchs zu einem Konzern, der heute mehr als zwei Billionen Dollar wert ist.",
+    "Die Angst vor dem Umbau war also teurer als jeder Umbau.",
+    "Und ein Jahr später saßen zwei andere Gründer in einem Büro in Texas und boten ihre Firma an."
+   ]
+  },
+  {
+   "title": "Blockbuster lacht",
+   "short": true,
+   "short_title": "Blockbuster lachte über Netflix",
+   "lines": [
+    "Blockbuster hätte Netflix für fünfzig Millionen Dollar kaufen können.",
+    "Im September zweitausend saßen die Netflix Gründer in der Zentrale in Dallas.",
+    "Netflix verschickte damals DVDs per Post und machte hohe Verluste.",
+    "Was antwortete der Chef von Blockbuster auf das Angebot?",
+    "Laut einem der Gründer hielt er das Ganze für einen Witz und musste sich das Lachen verkneifen.",
+    "Zehn Jahre später, im September zweitausendzehn, meldete Blockbuster Insolvenz an.",
+    "Heute ist von Blockbuster nur noch eine einzige Filiale in Oregon übrig.",
+    "Der Witz von Dallas wurde also zu einer der teuersten Pointen der Wirtschaft.",
+    "Doch es geht noch größer, denn eine Firma lehnte einmal fast fünfundvierzig Milliarden Dollar ab."
+   ]
+  },
+  {
+   "title": "Fünfundvierzig Milliarden zu wenig",
+   "short": false,
+   "lines": [
+    "Yahoo lehnte ein Angebot über vierundvierzig Komma sechs Milliarden Dollar ab.",
+    "Im Februar zweitausendacht wollte Microsoft die Internetfirma für einunddreißig Dollar pro Aktie kaufen.",
+    "Doch die Führung von Yahoo fand das Angebot zu niedrig.",
+    "Wie viel war Yahoo am Ende tatsächlich wert?",
+    "Statt zu verkaufen, verlor Yahoo Jahr für Jahr Nutzer an Google und an soziale Netzwerke.",
+    "Im Juni zweitausendsiebzehn kaufte der Telefonkonzern Verizon das Kerngeschäft von Yahoo.",
+    "Der Preis lag bei vier Komma vier acht Milliarden Dollar.",
+    "Das ist ungefähr ein Zehntel dessen, was Microsoft neun Jahre vorher geboten hatte.",
+    "Zwar behielten die Aktionäre wertvolle Beteiligungen in Asien, doch das Internetgeschäft selbst war fast entwertet.",
+    "Zögern kostete Yahoo also den größten Teil seines Werts.",
+    "Manche Firmen lehnen fremde Ideen ab, aber eine Firma lehnte ausgerechnet ihre eigene Erfindung ab."
+   ]
+  },
+  {
+   "title": "Die Kamera im Schrank",
+   "short": false,
+   "lines": [
+    "Die erste Digitalkamera der Welt wurde ausgerechnet bei Kodak gebaut.",
+    "Im Jahr neunzehnhundertfünfundsiebzig baute der Ingenieur Steven Sasson einen Kasten von dreieinhalb Kilo.",
+    "Er machte Bilder in Schwarz und Weiß mit gerade einmal zehntausend Bildpunkten.",
+    "Jedes Foto brauchte dreiundzwanzig Sekunden, bis es auf einer Kassette gespeichert war.",
+    "Warum hat Kodak aus dieser Erfindung kein Weltgeschäft gemacht?",
+    "Sasson erzählte später, die Reaktion der Chefs sei freundlich gewesen, aber verbunden mit dem Rat, nicht darüber zu reden.",
+    "Eine Kamera ohne Film bedrohte genau das, womit Kodak reich geworden war.",
+    "Im Januar zweitausendzwölf meldete Kodak Insolvenz an.",
+    "Die Erfindung lag also nicht im falschen Labor, sondern im falschen Geschäftsmodell.",
+    "Doch noch lange vor Kodak versenkte ein König einen ganzen Staatsschatz in wenigen Minuten."
+   ]
+  },
+  {
+   "title": "Das Schiff des Königs",
+   "short": false,
+   "lines": [
+    "Das Prunkschiff eines Königs sank nach nur eintausenddreihundert Metern.",
+    "Es war der zehnte August sechzehnhundertachtundzwanzig, im Hafen von Stockholm.",
+    "Die Vasa trug vierundsechzig Kanonen und Hunderte geschnitzter Figuren.",
+    "Dann kam eine leichte Windböe, das Schiff neigte sich, und Wasser lief durch die Kanonenluken.",
+    "Wie kann ein so teures Schiff so schnell untergehen?",
+    "Die Vasa war oben zu schwer und unten zu schmal gebaut.",
+    "Vor der Fahrt ließ man dreißig Männer quer über das Deck laufen, um die Stabilität zu prüfen.",
+    "Das Schiff schaukelte so stark, dass der Test abgebrochen wurde, und trotzdem legte es ab.",
+    "Historiker vermuten, dass niemand dem König widersprechen wollte.",
+    "Rund dreißig Menschen starben, und eines der größten Projekte des Königreichs lag auf dem Meeresgrund.",
+    "Die Ursache war also nicht der Wind, sondern das Schweigen.",
+    "Manchmal reicht aber schon ein einziger falscher Tastendruck."
+   ]
+  },
+  {
+   "title": "Der Tippfehler von Tokio",
+   "short": true,
+   "short_title": "Ein Tippfehler für 40 Milliarden Yen",
+   "lines": [
+    "Ein einziger Tippfehler kostete eine Bank über vierzig Milliarden Yen.",
+    "Im Dezember zweitausendfünf ging in Tokio die kleine Firma J Com an die Börse.",
+    "Ein Händler von Mizuho Securities sollte eine Aktie für sechshundertzehntausend Yen verkaufen.",
+    "Er tippte aber sechshundertzehntausend Aktien für jeweils einen Yen.",
+    "Warum hat niemand die Order einfach gestoppt?",
+    "Das System zeigte eine Warnung, doch die wurde weggeklickt.",
+    "Danach versuchte die Bank mehrmals zu stornieren, aber die Computer der Börse nahmen den Abbruch nicht an.",
+    "Mizuho musste die Papiere teuer zurückkaufen und verlor rund vierzig Komma sieben Milliarden Yen.",
+    "Der teuerste Teil war also nicht der Tippfehler, sondern der fehlende Notausschalter.",
+    "Doch sieben Jahre später verlor eine Firma in New York noch mehr, in fünfundvierzig Minuten."
+   ]
+  },
+  {
+   "title": "Fünfundvierzig Minuten",
+   "short": false,
+   "lines": [
+    "Eine Firma verlor an einem Vormittag vierhundertvierzig Millionen Dollar.",
+    "Es war der erste August zweitausendzwölf, und die Börse in New York hatte gerade geöffnet.",
+    "Techniker hatten neue Software auf acht Rechner gespielt, aber auf einem fehlte sie.",
+    "Auf diesem einen Rechner erwachte ein uralter, eigentlich abgeschalteter Programmteil zum Leben.",
+    "Was macht ein vergessenes Programm, wenn es plötzlich echtes Geld bekommt?",
+    "Laut der Börsenaufsicht entstanden in dieser Zeit mehr als vier Millionen Geschäfte in über hundertfünfzig Aktien.",
+    "Erst nach etwa fünfundvierzig Minuten fanden die Techniker den Fehler und zogen den Stecker.",
+    "Knight brauchte sofort Geld von Investoren und ging wenige Monate später in einem Konkurrenten auf.",
+    "Ein vergessener Rest im Code hatte also eine ganze Firma aufgefressen.",
+    "Doch eine andere Bank verlor fast eine Milliarde, obwohl drei Menschen alles geprüft hatten."
+   ]
+  },
+  {
+   "title": "Der falsche Haken",
+   "short": true,
+   "short_title": "Citibank überwies 900 Millionen falsch",
+   "lines": [
+    "Eine Bank überwies aus Versehen fast neunhundert Millionen Dollar.",
+    "Am elften August zweitausendzwanzig sollte die Citibank nur rund sieben Komma acht Millionen Dollar Zinsen weiterleiten.",
+    "In der Software musste dafür ein bestimmtes Häkchen gesetzt werden, und genau das ging schief.",
+    "Drei Mitarbeiter prüften die Eingabe, und alle drei gaben sie frei.",
+    "Durften die Empfänger das Geld einfach behalten?",
+    "Einige gaben es zurück, doch andere mit über fünfhundert Millionen weigerten sich und bekamen zunächst sogar recht.",
+    "Erst im September zweitausendzweiundzwanzig entschied ein höheres Gericht, dass die Citibank das Geld zurückbekommt.",
+    "Der Fehler kostete also keine Milliarde, aber zwei Jahre Streit und viel Vertrauen.",
+    "Und manchmal versteckt sich der teuerste Fehler nicht in einem Klick, sondern in einer Tabelle."
+   ]
+  },
+  {
+   "title": "Die teuerste Tabelle",
+   "short": false,
+   "lines": [
+    "Eine einzige falsche Formel in einer Tabelle half mit, Milliarden zu verlieren.",
+    "Im Jahr zweitausendzwölf verlor die Großbank JPMorgan mindestens sechs Komma zwei Milliarden Dollar.",
+    "Ein Händler in London hatte so riesige Wetten aufgebaut, dass man ihn den Wal von London nannte.",
+    "Warum hat das Modell nicht laut Alarm geschlagen?",
+    "Der spätere Untersuchungsbericht der Bank fand heraus, dass das Modell in Tabellen lief, die per Hand befüllt wurden.",
+    "In einer Formel wurde durch die Summe zweier Werte geteilt statt durch ihren Durchschnitt.",
+    "Weil die Summe doppelt so groß ist wie der Durchschnitt, sah das Risiko nur etwa halb so groß aus.",
+    "Der Fehler lag also nicht im Markt, sondern in einer kleinen Zelle.",
+    "Und eine ähnlich kleine Verwechslung ließ eine Raumsonde auf dem Mars verglühen."
+   ]
+  },
+  {
+   "title": "Pfund gegen Newton",
+   "short": true,
+   "short_title": "Diese Sonde verglühte am Mars",
+   "lines": [
+    "Eine Raumsonde der NASA ging verloren, weil zwei Teams verschiedene Maßeinheiten benutzten.",
+    "Am dreiundzwanzigsten September neunzehnhundertneunundneunzig sollte der Mars Climate Orbiter in eine Umlaufbahn einschwenken.",
+    "Zusammen mit einer Schwestersonde kostete das Programm rund dreihundertsiebenundzwanzig Millionen Dollar.",
+    "Wie kann eine Raumfahrtbehörde ein Raumschiff mit Rechnen verlieren?",
+    "Eine Software der Herstellerfirma lieferte Schubwerte in amerikanischen Pfund Einheiten.",
+    "Die Navigation der NASA erwartete aber metrische Newton Einheiten.",
+    "Jeder Wert war dadurch um mehr als das Vierfache falsch, Monat für Monat.",
+    "Statt in sicherer Höhe flog die Sonde in nur etwa siebenundfünfzig Kilometern über den Mars.",
+    "Der Fehler steckte also nicht in der Rakete, sondern in einer fehlenden Umrechnung.",
+    "Und drei Jahre vorher war eine Rakete schon an einer viel kleineren Zahl gescheitert."
+   ]
+  },
+  {
+   "title": "Siebenunddreißig Sekunden",
+   "short": false,
+   "lines": [
+    "Eine neue europäische Rakete explodierte siebenunddreißig Sekunden nach dem Start.",
+    "Es war der vierte Juni neunzehnhundertsechsundneunzig, der allererste Flug der Ariane fünf.",
+    "Gängige Schätzungen nennen einen Schaden von rund dreihundertsiebzig Millionen Dollar.",
+    "Was bringt eine Rakete dazu, sich selbst zu zerstören?",
+    "Ein Teil der Steuerung stammte unverändert aus der kleineren Vorgängerrakete.",
+    "Die neue Rakete war aber viel schneller, und eine Geschwindigkeitszahl wurde zu groß.",
+    "Der Computer sollte diese große Zahl in ein viel kleineres Speicherfeld pressen, und sie passte nicht hinein.",
+    "Das Programm stürzte ab, die Ersatzsteuerung hatte denselben Fehler und stürzte ebenfalls ab.",
+    "Der Fehler war also alter Code, dem man zu sehr vertraute.",
+    "Und zehn Jahre später verhedderte sich ein Flugzeugbauer in seinen eigenen Kabeln."
+   ]
+  },
+  {
+   "title": "Fünfhundert Kilometer Kabel",
+   "short": false,
+   "lines": [
+    "Das größte Passagierflugzeug der Welt kam zu spät, wegen zu kurzer Kabel.",
+    "Im Airbus A dreihundertachtzig stecken rund hunderttausend Kabel mit zusammen etwa fünfhundertdreißig Kilometern Länge.",
+    "Die Teile wurden in Hamburg und in Toulouse geplant und sollten in Frankreich zusammenpassen.",
+    "Wie können zwei Werke derselben Firma aneinander vorbeiplanen?",
+    "Die Teams arbeiteten mit unterschiedlichen Versionen desselben Konstruktionsprogramms.",
+    "Beim Übertragen der Pläne gingen Angaben verloren, etwa wie sich Kabel um Kurven biegen.",
+    "Arbeiter mussten Tausende Leitungen von Hand neu verlegen, und die Auslieferung verschob sich um rund zwei Jahre.",
+    "Airbus rechnete im Jahr zweitausendsechs mit Gewinneinbußen von rund vier Komma acht Milliarden Euro.",
+    "Das Problem war also nicht die Technik, sondern zwei Programme, die nicht dieselbe Sprache sprachen.",
+    "Der seltsamste Fehler dieser Liste kostete dagegen nur zwei Pizzen."
+   ]
+  },
+  {
+   "title": "Die teuersten Pizzen",
+   "short": false,
+   "lines": [
+    "Zwei Pizzen wurden zu den teuersten Pizzen der Geschichte.",
+    "Am zweiundzwanzigsten Mai zweitausendzehn bezahlte ein Programmierer in Florida zwei Pizzen mit zehntausend Bitcoin.",
+    "Damals waren diese Münzen zusammen nur etwa einundvierzig Dollar wert.",
+    "War das wirklich ein Fehler?",
+    "Später stieg der Kurs so stark, dass diese Summe zeitweise mehr als eine Milliarde Dollar wert war.",
+    "Doch ohne solche ersten Käufe hätte niemand gewusst, ob man damit überhaupt bezahlen kann.",
+    "Der Kurs kann übrigens auch stark fallen, und das ist hier ausdrücklich keine Empfehlung.",
+    "Der Käufer selbst sagte in Interviews, er sehe den Kauf mit Humor.",
+    "Ob Fehler oder nicht, erkennt man also oft erst Jahre später.",
+    "Und genau das verbindet alle Geschichten dieses Videos auf eine überraschende Weise."
+   ]
+  },
+  {
+   "title": "Was alle gemeinsam haben",
+   "short": false,
+   "lines": [
+    "Fast keiner dieser Fehler war ein dummer Fehler.",
+    "Fünfzehn Geschichten, Hunderte Milliarden Dollar, und dahinter steckten oft kluge Leute.",
+    "Ronald Wayne schützte sein Erspartes, Excite schützte seine Technik, Kodak schützte sein Filmgeschäft.",
+    "Die Vasa, die Ariane und die Marssonde scheiterten an Prüfungen, die zu früh aufhörten.",
+    "Was ist also die eigentliche Lehre aus all diesen Pannen?",
+    "Die teuersten Fehler entstehen selten in einem Moment, sondern in einem System, das keinen Halt kennt.",
+    "Eine zweite Prüfung, eine ehrliche Stimme oder eine einfache Umrechnung hätte viele Milliarden gerettet.",
+    "Und manche Fehler sind nur im Rückblick Fehler, weil damals niemand die Zukunft kannte.",
+    "Wayne hat übrigens immer wieder gesagt, er bereue seinen Ausstieg nicht.",
+    "Vielleicht ist das die beste Antwort auf einen Fehler über achthundert Dollar, nämlich ihn als Geschichte zu erzählen."
+   ]
+  }
+ ]
+}
