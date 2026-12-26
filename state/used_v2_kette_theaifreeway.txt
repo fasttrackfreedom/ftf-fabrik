@@ -4,3 +4,6 @@ ki_en_cutoff
 ki_en_turing
 ki_en_captcha
 ki_en_bug
+ki_en_random
+ki_en_qwerty
+ki_en_spam
