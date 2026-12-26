@@ -5,6 +5,20 @@ Jeder Agent, der Skripte, Titel, Shorts oder Thumbnails schreibt, lädt vorher d
 Ist der Skill in einem Lauf nicht verfügbar, gelten diese Regeln allein. Quelle der Zahlen: references im YouTube Skill
 (shorts-playbook, retention-scripting-guide, seo-playbook).
 
+## Viral Pflicht (Alexanders Skills, ab 26.12.2026)
+Vor jedem Themenplan, Skript oder Format lädt jeder Agent zusätzlich diese gespeicherten Skills mit dem Skill Werkzeug:
+- `anthropic-skills:viral-chef`: auf Gewinnern aufbauen. Lernbuch youtube/<slug>/lernbuch.md lesen, Hook Prüfung (alle 4 Fragen Ja, sonst Thema verwerfen),
+  Plan Verteilung 7 Gewinner Muster, 2 Gewinner mit einer Änderung, 1 neues Format. Zahlen nur aus youtube/<slug>/analytics/, nie schätzen.
+- `anthropic-skills:youtube-outliers`: vor der Themenwahl, Ausreißer ab 3 mal Kanalschnitt in der Nische. Format übernehmen, nie Text, Bilder, Figuren.
+- `anthropic-skills:youtube-packaging`: für jedes Video und jeden Short 5 Paare aus Titel und Thumbnail, das stärkste nehmen.
+- `anthropic-skills:youtube-script`: Hook, Aufbau mit Spannung und Auflösung für jeden Teil.
+- `anthropic-skills:youtube-retention` und `anthropic-skills:youtube-comments-to-ideas`: sobald in youtube/<slug>/analytics/ Haltekurven oder Kommentare liegen.
+Unsere festen Regeln (Länge, keine Gedankenstriche, Zahlen als Wörter, KI Hinweis, eigene Designs) gehen vor.
+
+## 3D Vorrang (Wunsch Alexander)
+Wo die Technik es erlaubt, bewegte Tiefe statt flacher Bilder: Kamerafahrten, Parallax, 3D Szenen (three.js aus youtube/html/lib),
+Zoom und Drehung. Jede Szene braucht ein starkes erstes Bild.
+
 ## Shorts (wichtigstes Signal: wie viele schauen bis zum Ende)
 - Hook in den ersten 1 bis 3 Sekunden: der erste Satz ist sofort die überraschende Behauptung oder Frage. Nie mit Platzierung,
   Kanalname, Begrüßung oder Einleitung anfangen
