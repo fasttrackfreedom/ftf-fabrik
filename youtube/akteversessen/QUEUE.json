@@ -16,7 +16,7 @@
   "id": "SWG0iw83O_g",
   "done_link": false,
   "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
-  "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist, evtl. Telefonbestaetigung noetig"
+  "link_note": "Verknuepfen klappt nicht (kein Video waehlbar), vermutlich Bestaetigung noetig"
  },
  {
   "v": "akteversessen/v02",
@@ -35,7 +35,7 @@
   "id": "QggCmT4eN-M",
   "done_link": false,
   "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
-  "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist, evtl. Telefonbestaetigung noetig"
+  "link_note": "Verknuepfen klappt nicht (kein Video waehlbar), vermutlich Bestaetigung noetig"
  },
  {
   "v": "akteversessen/v03",
@@ -50,9 +50,12 @@
    "19:15",
    "19:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": false,
+  "id": "FaW-tNma-w0",
+  "done_link": false,
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal"
  },
  {
   "v": "akteversessen/v04",
@@ -67,9 +70,12 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 2,
+  "done_thumb": false,
+  "id": "Fupur5LNWLc",
+  "done_link": false,
+  "note": "Upload Limit erreicht nach short2, short3 bis short6 fehlen"
  },
  {
   "v": "akteversessen/v05",
