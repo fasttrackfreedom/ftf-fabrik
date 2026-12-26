@@ -102,7 +102,7 @@ json.dump(M, open(f"{SRC}/metadaten.json", "w"), ensure_ascii=False, indent=1)
 QF = f"{ROOT}/youtube/{SLUG}/QUEUE.json"
 Q = json.load(open(QF)) if os.path.exists(QF) else []
 key = f"{SLUG}/{V}"
-if not any(e["v"] == key for e in Q):
+if os.environ.get("QUEUE_LATER") != "1" and not any(e["v"] == key for e in Q):
     slots = KAN.get("slots", ["16:00"])
     now = dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).replace(tzinfo=None)
     last = max([dt.datetime.fromisoformat(e["date"] + "T" + e["long"]) for e in Q if e.get("long")] or [now])

@@ -119,10 +119,8 @@ jobs:
           V="${{ needs.find.outputs.v }}"; K=${V%%:*}; N=${V#*:}
           ls /tmp/render
           case "$K" in htmltest*) export HTML_NO_QUEUE=1;; esac
-          python3 youtube/html/html_produce.py . $K $N /tmp/wav /tmp/render
+          QUEUE_LATER=1 python3 youtube/html/html_produce.py . $K $N /tmp/wav /tmp/render
       - run: |
-          git config user.name "FTF Fabrik"; git config user.email "fabrik@users.noreply.github.com"
           rm -f youtube/html/_outro_run.html
-          git add -A site/yt youtube
-          git commit -m "YouTube HTML Stil produziert: ${{ needs.find.outputs.v }}" || exit 0
-          for i in 1 2 3; do git pull --rebase --autostash -q && git push && break; sleep 5; done
+          V="${{ needs.find.outputs.v }}"; K=${V%%:*}; case "$K" in htmltest*) export SKIP_QUEUE=1;; esac
+          bash youtube/safe_commit.sh $K ${V#*:} "YouTube HTML Stil produziert: $V"

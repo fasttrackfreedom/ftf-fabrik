@@ -80,9 +80,6 @@ jobs:
           path: /tmp/ytwork/${{ steps.p.outputs.k }}_${{ steps.p.outputs.n }}/out/audio
       - run: |
           ls /tmp/ytwork/${{ steps.p.outputs.k }}_${{ steps.p.outputs.n }}/out/audio | wc -l
-          ANIM_TTS=none python3 youtube/anim/anim_produce.py . ${{ steps.p.outputs.k }} ${{ steps.p.outputs.n }}
+          QUEUE_LATER=1 ANIM_TTS=none python3 youtube/anim/anim_produce.py . ${{ steps.p.outputs.k }} ${{ steps.p.outputs.n }}
       - run: |
-          git config user.name "FTF Fabrik"; git config user.email "fabrik@users.noreply.github.com"
-          git add -A site/yt youtube
-          git commit -m "YouTube animiert produziert: ${{ needs.find.outputs.v }}" || exit 0
-          for i in 1 2 3; do git pull --rebase --autostash -q && git push && break; sleep 5; done
+          V="${{ needs.find.outputs.v }}"; bash youtube/safe_commit.sh ${V%%:*} ${V#*:} "YouTube animiert produziert: $V"
