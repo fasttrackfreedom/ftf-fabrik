@@ -4,6 +4,22 @@ Ziel: insgesamt 15 Kanäle unter support@fasttrackfreedom.de, ein neuer Kanal pr
 Reihenfolge: youtube/kanal_plan.json von oben nach unten, nur Einträge, die noch nicht in youtube/kanaele.json stehen.
 
 Ablauf pro Lauf (eingebauter Browser auf Alexanders Mac):
+## Konzept Schritt (Pflicht vor Schritt 2, für jeden neuen Kanal außer "stil": "sim")
+Auftrag von Alexander (sein Prompt, für alle nächsten Kanäle):
+"Analysiere die angehängten Screenshots. Schreibe dir genau den Stil auf, die Storys und warum diese Videos viral gehen.
+Denke dir dann selber 10 Ideen aus und wähle selber die beste davon. Ich will das fertige Video haben, sodass ich es direkt auf YouTube hochladen kann."
+
+So setzt du das um:
+a) Lade den Skill anthropic-skills:youtube (strategy, ideate, shorts, hook) und lies youtube/YOUTUBE_REGELN.md.
+b) Sieh dir die Referenzen in youtube/referenzen/ mit dem Read Werkzeug an (Zack D. Films: realistische 3D Erklär Shorts über Körper und Was passiert wenn,
+   Ricks Clips: Cartoon Figuren mit großen Köpfen in kurzen Geschichten mit Pointe, His Story: lange Ich Geschichten mit wiederkehrender Hauptfigur,
+   20 Minuten, starke Gefühle und Wendungen). Prüfe die Kanäle zusätzlich per Websuche.
+c) Schreibe youtube/<slug>/konzept.md: Stil, Story Aufbau, warum es viral geht (Hook, offene Schleife, Wendung, Figur), dann 10 eigene Format Ideen für
+   die Nische aus kanal_plan.json, jede in 2 Sätzen, dann die beste Idee mit Begründung.
+d) Der Kanal bekommt "stil": "anim" (unsere Animations Engine, youtube/anim/ANLEITUNG.md) und eine eigene, wiederkehrende Hauptfigur als Figur in props
+   (eigenes Design, nie eine fremde Figur, Marke oder echte Person nachzeichnen). Schreibe youtube/<slug>/plan.md mit 20 Themen im gewählten Format.
+e) Danach normal mit Schritt 2 weiter. Bilder entstehen in unserer Engine als eigene Zeichnungen, nicht mit fremden Bildgeneratoren.
+
 1. Prüfen: Wurde heute schon ein Kanal angelegt (start in kanaele.json = heute)? Dann nichts tun. Stufenlimit erreicht? Dann nichts tun.
 2. https://www.youtube.com/channel_switcher?authuser=support@fasttrackfreedom.de öffnen. Steht der Name schon in der Liste, nicht neu anlegen, nur kanaele.json nachtragen.
 3. "Kanal erstellen": Name eintragen. Alias per JavaScript setzen (Feld per execCommand insertText füllen, Tastatur tippen geht schief). Wunsch Aliase der Reihe nach probieren, bis kein "nicht verfügbar" mehr erscheint. Dann "Kanal erstellen".
