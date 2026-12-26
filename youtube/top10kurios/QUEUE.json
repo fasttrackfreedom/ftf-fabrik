@@ -264,9 +264,10 @@
    "19:15",
    "19:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": false,
+  "id": "7hL06yFbpQ4"
  },
  {
   "v": "v17",
