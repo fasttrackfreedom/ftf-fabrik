@@ -40,7 +40,7 @@
  {
   "v": "akteversessen/v03",
   "kanal": "akteversessen",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "long": "18:00",
   "shorts": [
    "18:15",
@@ -57,7 +57,7 @@
  {
   "v": "akteversessen/v04",
   "kanal": "akteversessen",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "long": "11:00",
   "shorts": [
    "11:15",
@@ -75,23 +75,6 @@
   "v": "akteversessen/v05",
   "kanal": "akteversessen",
   "date": "2026-12-27",
-  "long": "11:00",
-  "shorts": [
-   "11:15",
-   "11:30",
-   "11:45",
-   "12:00",
-   "12:15",
-   "12:30"
-  ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
- },
- {
-  "v": "akteversessen/v06",
-  "kanal": "akteversessen",
-  "date": "2026-12-27",
   "long": "18:00",
   "shorts": [
    "18:15",
@@ -100,6 +83,23 @@
    "19:00",
    "19:15",
    "19:30"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "akteversessen/v06",
+  "kanal": "akteversessen",
+  "date": "2026-12-28",
+  "long": "11:00",
+  "shorts": [
+   "11:15",
+   "11:30",
+   "11:45",
+   "12:00",
+   "12:15",
+   "12:30"
   ],
   "done_long": false,
   "done_shorts": 0,
