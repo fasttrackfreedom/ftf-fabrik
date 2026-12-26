@@ -1,55 +1,55 @@
 {
- "duration": 38.351,
+ "duration": 39.832,
  "sentences": [
   {
-   "text": "A moth once got stuck inside a giant computer.",
+   "text": "A real moth once got stuck inside a giant computer.",
    "start": 0.0,
-   "end": 2.591
+   "end": 2.893
   },
   {
    "text": "It was nineteen forty seven, at Harvard, and the machine was called the Mark Two.",
-   "start": 2.711,
-   "end": 6.634
+   "start": 3.014,
+   "end": 7.499
   },
   {
    "text": "It kept making errors, so the team went looking inside.",
-   "start": 6.754,
-   "end": 9.615
+   "start": 7.619,
+   "end": 10.46
   },
   {
    "text": "And there it was. A real moth, trapped in a relay.",
-   "start": 9.735,
-   "end": 13.441
+   "start": 10.58,
+   "end": 13.849
   },
   {
    "text": "They taped it into the logbook and wrote: first actual case of bug being found.",
-   "start": 13.561,
-   "end": 18.318
+   "start": 13.969,
+   "end": 19.312
   },
   {
    "text": "But why actual? Because engineers had been calling faults bugs since the eighteen hundreds.",
-   "start": 18.438,
-   "end": 23.55
+   "start": 19.432,
+   "end": 25.084
   },
   {
    "text": "So the moth did not invent the word. It just turned an old joke into a real insect.",
-   "start": 23.67,
-   "end": 28.656
+   "start": 25.204,
+   "end": 30.24
   },
   {
-   "text": "And that page, moth included, is now in a museum in Washington.",
-   "start": 28.776,
-   "end": 32.396
+   "text": "And that page, with the moth on it, is now in a museum in Washington.",
+   "start": 30.36,
+   "end": 34.154
   },
   {
    "text": "This channel runs on AI autopilot.",
-   "start": 32.516,
-   "end": 34.963
+   "start": 34.274,
+   "end": 36.48
   },
   {
    "text": "Want to make money with it? Check the link in my bio.",
-   "start": 35.083,
-   "end": 37.831
+   "start": 36.599,
+   "end": 39.312
   }
  ]
 }
