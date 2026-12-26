@@ -6,19 +6,24 @@ Jedes Thema wird ein langes Video aus 15 bis 18 Kettenfragen. Keine Anlageberatu
 2. Wer war der reichste Mensch der Geschichte? Könige, Kaufleute und Familien (v02)
 3. Warum ist Gold so wertvoll? Vom Fluss Paktolos bis in die Tresore der Notenbanken (v03)
 4. Die verrücktesten Spekulationsblasen: Tulpen, Südsee und Mississippi (v04)
-5. Die seltsamsten Steuern der Geschichte: Fenster, Bärte und Urin
-6. Warum gibt es manche Firmen seit über tausend Jahren?
-7. Wie wurden die Medici, Fugger und Welser zu den Bankiers Europas?
-8. Die größten Fälscher der Geschichte und wie man sie erwischte
-9. Gewürze, Salz und Seide: als Handelswaren teurer als Gold waren
-10. Wie entstand die erste Börse der Welt in Amsterdam?
-11. Staaten, die pleitegingen: von Spanien bis Argentinien
-12. Die teuersten Fehler der Wirtschaftsgeschichte
+
+## Offene Themen (Viral Chef, Stand 26.12.2026, siehe lernbuch.md)
+Noch keine Zahlen auf diesem Kanal. Reihenfolge nach Hook Prüfung und Lehren der Schwesterkanäle: konkrete Person, Zahl, Wendung zuerst. Der zweite Satz bringt bis Sekunde 4 ein neues Bild oder eine Zahl.
+
+Gewinner Muster der Schwesterkanäle (Person, Rätsel, Verbot, Zahl):
+5. Die größten Fälscher der Geschichte und wie man sie erwischte
+6. Die teuersten Fehler der Wirtschaftsgeschichte
+7. Die seltsamsten Steuern der Geschichte: Fenster, Bärte und Urin
+8. Verschollene Schätze von Königen und Kaufleuten, und was wirklich bekannt ist
+9. Staaten, die pleitegingen: von Spanien bis Argentinien
+10. Die reichsten Familien der Geschichte, die alles verloren haben
+11. Wie wurden die Medici, Fugger und Welser zu den Bankiers Europas?
+
+Mit genau einer Änderung (Shorts 30 bis 40 Sekunden):
+12. Seltsame Zahlungsmittel: Käse, Zigaretten und Tee als Geld
 13. Warum enden Preise auf 99? Die Psychologie hinter Preisen
-14. Wie entstanden berühmte Produkte durch Zufall?
-15. Die mächtigsten Handelskompanien: Ostindien, Hudson's Bay und VOC
-16. Warum Diamanten teuer sind und Wasser billig: das Wertparadoxon
-17. Seltsame Zahlungsmittel: Käse, Zigaretten und Tee als Geld
-18. Wie Monopole entstanden und warum sie zerschlagen wurden
-19. Kreditkarte, Geldautomat, Überweisung: wer hat das erfunden?
-20. Verschollene Schätze von Königen und Kaufleuten, und was wirklich bekannt ist
+
+Neues Format aus der Marktprüfung (Person, Reichtum, Wendung im Titel, Vorbild Format "Er erfand X. Reich wurde ein anderer."):
+14. Sie erfanden es, reich wurden andere: 10 Erfinder, die leer ausgingen
+
+Später: Firmen über tausend Jahre, Gewürze, Salz und Seide, erste Börse, Handelskompanien, Wertparadoxon, Monopole, Kreditkarte und Geldautomat, Produkte durch Zufall (bei Top 10 Kurios war Zufall ein Verlierer Muster).

@@ -1,0 +1,350 @@
+{
+ "datum": "2026-12-26",
+ "kanal": "psychofakten",
+ "zeitraum": "letzte 28 Tage, Studio Daten bis 25.12.2026",
+ "quelle": "YouTube Studio, nur aggregierte Zahlen eigener Videos",
+ "felder": {
+  "aufrufe_28t": "Aufrufe im Zeitraum",
+  "angesehen_statt_weggewischt_prozent": "Studio Spalte \"Bis zum Ende angesehen\" mit Erklärung angesehen statt weggewischt",
+  "retention": "Prozent der Zuschauer, Shorts über 100 durch Wiederholungen"
+ },
+ "kanal_zahlen": {
+  "abonnenten_gesamt": 1,
+  "aufrufe_28t": 1854,
+  "wiedergabe_h_28t": 5.1,
+  "abos_28t": 1,
+  "aufrufe_letzte_48h": 1231
+ },
+ "median": {
+  "short": {
+   "median_letzte_20_gewertet": 146.0,
+   "anzahl_gewertet": 8
+  },
+  "lang": {
+   "median_letzte_20_gewertet": 3,
+   "anzahl_gewertet": 1
+  }
+ },
+ "summe_28t": {
+  "views": 1854.0,
+  "watch_h": 5.1,
+  "subs": 1.0,
+  "avd_s": 28,
+  "avp": 49.0,
+  "vtr": 28.6
+ },
+ "videos": [
+  {
+   "id": "Zk7kSoms65I",
+   "typ": "lang",
+   "titel": "10 Fakten über Träume, die du noch NICHT kanntest",
+   "veroeffentlicht_utc": "2026-12-26T16:00Z",
+   "alter_h": 1,
+   "laenge_s": 706,
+   "aufrufe_28t": 1,
+   "wiedergabe_h": 0.0,
+   "abos": 0,
+   "avg_dauer_s": 3,
+   "avg_prozent": 0.5,
+   "angesehen_statt_weggewischt_prozent": null
+  },
+  {
+   "id": "GnWQQPtiI6o",
+   "typ": "short",
+   "titel": "Der Trick hinter kostenlos testen",
+   "veroeffentlicht_utc": "2026-12-25T17:00Z",
+   "alter_h": 24,
+   "laenge_s": 57,
+   "aufrufe_28t": 139,
+   "wiedergabe_h": 0.2,
+   "abos": 1,
+   "avg_dauer_s": 17,
+   "avg_prozent": 30.8,
+   "angesehen_statt_weggewischt_prozent": 25.0
+  },
+  {
+   "id": "BVr-iY16r3U",
+   "typ": "short",
+   "titel": "Der Köder Trick bei Abos",
+   "veroeffentlicht_utc": "2026-12-25T16:45Z",
+   "alter_h": 24,
+   "laenge_s": 53,
+   "aufrufe_28t": 103,
+   "wiedergabe_h": 0.2,
+   "abos": null,
+   "avg_dauer_s": 17,
+   "avg_prozent": 33.4,
+   "angesehen_statt_weggewischt_prozent": 22.5
+  },
+  {
+   "id": "VbwdMJBqE00",
+   "typ": "short",
+   "titel": "Wie Musik im Laden deinen Einkauf lenkt",
+   "veroeffentlicht_utc": "2026-12-25T16:30Z",
+   "alter_h": 24,
+   "laenge_s": 57,
+   "aufrufe_28t": 61,
+   "wiedergabe_h": 0.1,
+   "abos": null,
+   "avg_dauer_s": 15,
+   "avg_prozent": 26.7,
+   "angesehen_statt_weggewischt_prozent": 26.5
+  },
+  {
+   "id": "p5xj2UdXyFI",
+   "typ": "short",
+   "titel": "Warum gratis dein Gehirn austrickst",
+   "veroeffentlicht_utc": "2026-12-25T16:15Z",
+   "alter_h": 25,
+   "laenge_s": 56,
+   "aufrufe_28t": 66,
+   "wiedergabe_h": 0.2,
+   "abos": null,
+   "avg_dauer_s": 39,
+   "avg_prozent": 70.2,
+   "angesehen_statt_weggewischt_prozent": 19.7
+  },
+  {
+   "id": "h6a8UrFceoY",
+   "typ": "lang",
+   "titel": "10 Psychotricks, die Werbung JEDEN Tag bei dir benutzt",
+   "veroeffentlicht_utc": "2026-12-25T16:00Z",
+   "alter_h": 25,
+   "laenge_s": 718,
+   "aufrufe_28t": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null
+  },
+  {
+   "id": "caRr8gd5Zp0",
+   "typ": "short",
+   "titel": "Das erschreckendste Experiment der Psychologie",
+   "veroeffentlicht_utc": "2026-12-24T17:00Z",
+   "alter_h": 48,
+   "laenge_s": 56,
+   "aufrufe_28t": 374,
+   "wiedergabe_h": 1.6,
+   "abos": 0,
+   "avg_dauer_s": 34,
+   "avg_prozent": 61.4,
+   "angesehen_statt_weggewischt_prozent": 47.8,
+   "retention": {
+    "rolle": "bester",
+    "start": 161,
+    "bei_3s": 138,
+    "bei_10s": 84,
+    "mitte": 77,
+    "ende": 61,
+    "abbrueche": [
+     "0:01-0:04 minus 46",
+     "0:06-0:09 minus 15",
+     "0:39-0:42 minus 8"
+    ]
+   },
+   "faktor_median": 2.56,
+   "klasse": "gewinner"
+  },
+  {
+   "id": "hEQt0aS-zhM",
+   "typ": "short",
+   "titel": "Würdest du der Gruppe folgen?",
+   "veroeffentlicht_utc": "2026-12-24T16:45Z",
+   "alter_h": 48,
+   "laenge_s": 57,
+   "aufrufe_28t": 118,
+   "wiedergabe_h": 0.2,
+   "abos": 0,
+   "avg_dauer_s": 26,
+   "avg_prozent": 45.7,
+   "angesehen_statt_weggewischt_prozent": 17.7,
+   "faktor_median": 0.81,
+   "klasse": "normal"
+  },
+  {
+   "id": "_aKvS0JC3eg",
+   "typ": "short",
+   "titel": "Warum in Gruppen niemand hilft",
+   "veroeffentlicht_utc": "2026-12-24T16:30Z",
+   "alter_h": 48,
+   "laenge_s": 56,
+   "aufrufe_28t": 118,
+   "wiedergabe_h": 0.1,
+   "abos": 0,
+   "avg_dauer_s": 16,
+   "avg_prozent": 29.3,
+   "angesehen_statt_weggewischt_prozent": 14.7,
+   "retention": {
+    "rolle": "schwaechster",
+    "start": 110,
+    "bei_3s": 100,
+    "bei_10s": 40,
+    "mitte": 25,
+    "ende": 10,
+    "abbrueche": [
+     "0:03-0:06 minus 40",
+     "0:08-0:11 minus 30",
+     "0:25-0:28 minus 5"
+    ]
+   },
+   "faktor_median": 0.81,
+   "klasse": "normal"
+  },
+  {
+   "id": "2KW3WB_-UCw",
+   "typ": "short",
+   "titel": "Die Hälfte hat den Gorilla nicht gesehen",
+   "veroeffentlicht_utc": "2026-12-24T16:15Z",
+   "alter_h": 49,
+   "laenge_s": 58,
+   "aufrufe_28t": 174,
+   "wiedergabe_h": 0.4,
+   "abos": 0,
+   "avg_dauer_s": 22,
+   "avg_prozent": 38.1,
+   "angesehen_statt_weggewischt_prozent": 28.7,
+   "retention": {
+    "rolle": "bester",
+    "start": 104,
+    "bei_3s": 104,
+    "bei_10s": 68,
+    "mitte": 30,
+    "ende": 6,
+    "abbrueche": [
+     "0:04-0:07 minus 28",
+     "0:09-0:12 minus 15",
+     "0:14-0:17 minus 9"
+    ]
+   },
+   "faktor_median": 1.19,
+   "klasse": "normal"
+  },
+  {
+   "id": "DCjhi58VUOg",
+   "typ": "lang",
+   "titel": "10 Experimente, die zeigen, wie Menschen WIRKLICH ticken",
+   "veroeffentlicht_utc": "2026-12-24T16:00Z",
+   "alter_h": 49,
+   "laenge_s": 732,
+   "aufrufe_28t": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null
+  },
+  {
+   "id": "SjDLy8Wi4O8",
+   "typ": "short",
+   "titel": "Diese Zahl manipuliert dich jeden Tag",
+   "veroeffentlicht_utc": "2026-12-23T17:00Z",
+   "alter_h": 72,
+   "laenge_s": 58,
+   "aufrufe_28t": 77,
+   "wiedergabe_h": 0.3,
+   "abos": 0,
+   "avg_dauer_s": 29,
+   "avg_prozent": 51.5,
+   "angesehen_statt_weggewischt_prozent": 52.7,
+   "retention": {
+    "rolle": "schwaechster",
+    "kurve": null,
+    "hinweis": "Studio: nicht genügend Daten"
+   },
+   "faktor_median": 0.53,
+   "klasse": "normal"
+  },
+  {
+   "id": "-bKQTv1ZRFE",
+   "typ": "short",
+   "titel": "Warum Schlechtes stärker wirkt als Gutes",
+   "veroeffentlicht_utc": "2026-12-23T16:45Z",
+   "alter_h": 72,
+   "laenge_s": 52,
+   "aufrufe_28t": 170,
+   "wiedergabe_h": 0.3,
+   "abos": 0,
+   "avg_dauer_s": 24,
+   "avg_prozent": 47.8,
+   "angesehen_statt_weggewischt_prozent": 22.2,
+   "faktor_median": 1.16,
+   "klasse": "normal"
+  },
+  {
+   "id": "-y9hwc3XYNA",
+   "typ": "short",
+   "titel": "26 Mal Schwarz beim Roulette",
+   "veroeffentlicht_utc": "2026-12-23T16:30Z",
+   "alter_h": 72,
+   "laenge_s": 56,
+   "aufrufe_28t": 328,
+   "wiedergabe_h": 0.9,
+   "abos": 1,
+   "avg_dauer_s": 25,
+   "avg_prozent": 46.3,
+   "angesehen_statt_weggewischt_prozent": 30.2,
+   "retention": {
+    "rolle": "bester",
+    "start": 121,
+    "bei_3s": 112,
+    "bei_10s": 68,
+    "mitte": 41,
+    "ende": 22,
+    "abbrueche": [
+     "0:03-0:06 minus 35",
+     "0:10-0:13 minus 13",
+     "0:15-0:18 minus 10"
+    ]
+   },
+   "faktor_median": 2.25,
+   "klasse": "gewinner"
+  },
+  {
+   "id": "MoYmc6E4sO0",
+   "typ": "short",
+   "titel": "Warum man nur die Gewinner sieht",
+   "veroeffentlicht_utc": "2026-12-23T16:15Z",
+   "alter_h": 73,
+   "laenge_s": 56,
+   "aufrufe_28t": 122,
+   "wiedergabe_h": 0.1,
+   "abos": 0,
+   "avg_dauer_s": 8,
+   "avg_prozent": 14.5,
+   "angesehen_statt_weggewischt_prozent": 13.9,
+   "retention": {
+    "rolle": "schwaechster",
+    "start": 100,
+    "bei_3s": 100,
+    "bei_10s": 100,
+    "mitte": 35,
+    "ende": 5,
+    "abbrueche": [
+     "0:19-0:22 minus 25",
+     "0:13-0:16 minus 20",
+     "0:28-0:31 minus 10"
+    ]
+   },
+   "faktor_median": 0.84,
+   "klasse": "normal"
+  },
+  {
+   "id": "E7CfglxNoHA",
+   "typ": "lang",
+   "titel": "10 Denkfehler, die dein Gehirn JEDEN Tag macht",
+   "veroeffentlicht_utc": "2026-12-23T16:00Z",
+   "alter_h": 73,
+   "laenge_s": 704,
+   "aufrufe_28t": 3,
+   "wiedergabe_h": 0.4,
+   "abos": 0,
+   "avg_dauer_s": 1407,
+   "avg_prozent": 200.0,
+   "angesehen_statt_weggewischt_prozent": null,
+   "faktor_median": 1.0,
+   "klasse": "normal"
+  }
+ ]
+}

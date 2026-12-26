@@ -6,17 +6,24 @@
 4. 10 Fakten über Träume, die du noch nicht kanntest (v04)
 5. 10 Dinge, die dein Gehirn heimlich ohne dich erledigt (v05)
 6. 10 Gründe, warum wir Dinge aufschieben (v06)
-7. 10 Fakten über Erinnerungen, die dich verunsichern werden
-8. 10 Wege, wie Farben deine Stimmung beeinflussen
-9. 10 Fakten über Gewohnheiten und wie sie entstehen
-10. 10 seltsame Effekte, die in Gruppen passieren
-11. 10 Fakten über Lügen und wie wir sie erkennen (oder nicht)
-12. 10 Wahrnehmungstäuschungen, die dein Gehirn austricksen
-13. 10 Fakten über Musik und das Gehirn
-14. 10 Gründe, warum uns erste Eindrücke so stark prägen
-15. 10 Fakten über Glück aus der Forschung
-16. 10 Fakten über Schlaf und das Gehirn
-17. 10 Wege, wie Sprache dein Denken formt
-18. 10 Fakten über Angst und warum sie uns schützt
-19. 10 Effekte, warum wir Geld irrational ausgeben
-20. 10 Fakten über Kreativität und wie sie entsteht
+
+## Offene Themen (Viral Chef, Stand 26.12.2026, siehe lernbuch.md)
+Alle Themen haben die Hook Prüfung bestanden. Der zweite Satz bringt bis Sekunde 4 ein neues Bild oder eine Zahl.
+
+Gewinner Muster (konkretes Experiment, Test oder Geschichte mit Zahl):
+7. 10 Experimente, die heute verboten wären
+8. 10 Psychotricks, mit denen Casinos dein Geld behalten
+9. 10 Wahrnehmungstests, bei denen fast jeder durchfällt
+10. 10 echte Fälle, in denen Menschen sich an Dinge erinnerten, die nie passiert sind
+11. 10 Studien, in denen ganz normale Menschen Unerwartetes taten
+12. 10 Lügen, die dein Gehirn dir jeden Tag erzählt
+13. 10 Experimente über Angst, die selbst die Forscher überrascht haben
+
+Gewinner mit genau einer Änderung (Shorts 30 bis 40 Sekunden):
+14. 10 Experimente mit Kindern, die unser Denken verändert haben
+15. 10 Momente, in denen Menschen einer Gruppe blind gefolgt sind
+
+Neues Format aus der Marktprüfung (Verbot plus du, Vorbild Format Psycholode "Neben diesem Menschen darfst du nie sitzen", 4.200 bei 748 Kanalschnitt, 5,6 mal):
+16. 10 Sätze, die du nie sagen solltest, laut Psychologie
+
+Später (Erklärthemen, nur als Geschichte erzählen): Farben und Stimmung, Gewohnheiten, Musik und Gehirn, Glück, Schlaf, Sprache, Kreativität, Geld irrational ausgeben.

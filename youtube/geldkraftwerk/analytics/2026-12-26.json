@@ -1,0 +1,19 @@
+{
+ "datum": "2026-12-26",
+ "kanal": "geldkraftwerk",
+ "zeitraum": "letzte 28 Tage, Studio Daten bis 25.12.2026",
+ "quelle": "YouTube Studio, nur aggregierte Zahlen eigener Videos",
+ "felder": {
+  "aufrufe_28t": "Aufrufe im Zeitraum",
+  "angesehen_statt_weggewischt_prozent": "Studio Spalte \"Bis zum Ende angesehen\" mit Erklärung angesehen statt weggewischt",
+  "retention": "Prozent der Zuschauer, Shorts über 100 durch Wiederholungen"
+ },
+ "kanal_zahlen": {
+  "abonnenten_gesamt": 0,
+  "aufrufe_28t": 0,
+  "wiedergabe_h_28t": 0.0,
+  "abos_28t": 0,
+  "hinweis": "noch nichts veröffentlicht, erstes langes Video geplant für 26.12. und 27.12."
+ },
+ "videos": []
+}
