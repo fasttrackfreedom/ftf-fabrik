@@ -267,7 +267,9 @@
   "done_long": true,
   "done_shorts": 6,
   "done_thumb": true,
-  "id": "7hL06yFbpQ4"
+  "id": "7hL06yFbpQ4",
+  "done_link": false,
+  "duplikat_hinweis": "Zweiter Upload durch parallelen Lauf: Shorts l2YJfCFNcgs und qqMSZIFzUdc, nicht geloescht"
  },
  {
   "v": "v17",
@@ -282,9 +284,12 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "qIrm72_ciZk",
+  "done_link": false,
+  "duplikat_hinweis": "Zweiter Upload durch parallelen Lauf: lang nQtTuUEiK60, Shorts vI320b-bXPQ und KqdGqcet4j4, nicht geloescht"
  },
  {
   "v": "v18",
@@ -299,9 +304,12 @@
    "19:15",
    "19:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 4,
+  "done_thumb": true,
+  "id": "nv6Aeb3OOg4",
+  "done_link": false,
+  "note": "short5 und short6 fehlen, Lauf gestoppt wegen parallelem Upload Lauf"
  },
  {
   "v": "v19",
