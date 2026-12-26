@@ -414,12 +414,14 @@ def main():
 
     # Langes Video
     if not only or only == "long":
-        items, total = seq(flat)
+        items, total = seq([x for x in flat if A["parts"][x["part"]].get("outro") != "short"])
         build_track(items, sr, f"{OUT}/long.f32")
         print("lang", round(total), "s", flush=True)
         render(items, LAYOUT["long"], pal, brand, f"{OUT}/long.mp4", f"{OUT}/long.f32", sr, total, lib_defs, progress=False, label="lang")
         t = 0
         for pi, part in enumerate(A["parts"]):
+            if part.get("outro") == "short":
+                continue
             timing.append({"part": pi + 1, "title": part.get("title", ""), "start": round(t, 2)})
             t += sum(x["dur"] for x in flat if x["part"] == pi)
         os.remove(f"{OUT}/long.f32")
@@ -433,14 +435,14 @@ def main():
         if only and only not in (name, "shorts"):
             continue
         its = [dict(x) for x in flat if x["part"] == pi]
-        its += [dict(x) for x in flat if A["parts"][x["part"]].get("outro")]
+        its += [dict(x) for x in flat if A["parts"][x["part"]].get("outro") == "short"]
         its[0]["keep"] = False; its[0]["capnew"] = True
         items, total = seq(its)
         build_track(items, sr, f"{OUT}/{name}.f32")
         render(items, LAYOUT["short"], pal, brand, f"{OUT}/{name}.mp4", f"{OUT}/{name}.f32", sr, total, lib_defs, label=name)
         os.remove(f"{OUT}/{name}.f32")
         print(name, round(total, 1), "s", part.get("title", ""), flush=True)
-    json.dump({"parts": timing, "seconds": round(sum(x["dur"] for x in flat))}, open(f"{OUT}/timing.json", "w"), indent=1)
+    json.dump({"parts": timing, "seconds": round(sum(x["dur"] for x in flat if A["parts"][x["part"]].get("outro") != "short"))}, open(f"{OUT}/timing.json", "w"), indent=1)
 
 
 if __name__ == "__main__":

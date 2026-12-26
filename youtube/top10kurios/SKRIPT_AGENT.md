@@ -1,5 +1,7 @@
 # Skript Agent (alle YouTube Kanäle)
 
+> Pflicht vor dem Schreiben: Skill `anthropic-skills:youtube` laden (hook, shorts, metadata, thumbnail) und youtube/YOUTUBE_REGELN.md lesen. Hook, Titel, Shorts Auswahl und Thumbnail Text danach ausrichten.
+
 ## Mehrere Kanäle (seit 2026-12-21)
 Alle aktiven Kanäle stehen in youtube/kanaele.json. Für jeden aktiven Kanal gilt alles unten, mit diesen Änderungen:
 - Ordner: youtube/<slug>/vNN (v01, v02, ...). Top 10 Kurios bleibt bei youtube/top10kurios/vNN.

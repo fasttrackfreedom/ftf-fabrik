@@ -1,5 +1,7 @@
 # Animierte Kettenfrage Kanäle (Stil wie Zack D. Films)
 
+> Pflicht vor dem Schreiben: Skill `anthropic-skills:youtube` laden (hook, shorts, metadata, thumbnail) und youtube/YOUTUBE_REGELN.md lesen. Hook, Titel, Shorts Auswahl und Thumbnail Text danach ausrichten.
+
 Gilt für alle Kanäle mit `"stil": "anim"` in youtube/kanaele.json (zurzeit Akte Vergessen und Das Geldkraftwerk).
 Takt wie Top 10 Kurios: 2 lange Videos am Tag (11:00 und 18:00) mit je 6 Shorts, also 12 Shorts am Tag. Vorrat je Kanal: 4 Videos.
 Statt script.json schreibt der Skript Agent pro Video eine Datei `youtube/<slug>/vNN/anim.json`.

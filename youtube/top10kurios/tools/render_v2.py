@@ -33,15 +33,19 @@ def clip(img, d, out, w, h, idx):
 PROMO = os.environ.get("YT_PROMO", "Übrigens, dieser Kanal läuft komplett automatisch mit KI. Wie du mit deinem eigenen YouTube Kanal Geld verdienen kannst, erfährst du über den Link in der Bio.")
 
 
-def promo():
-    """Gesprochener Hinweis auf den KI Kanal, wird an jedes Video angehaengt."""
+PROMO_SHORT = "Dieser Kanal läuft komplett mit KI. Eigenen Kanal starten? Link in der Bio."
+
+
+def promo(short=False):
+    """Gesprochener Hinweis auf den KI Kanal, wird an jedes Video angehaengt (kurz bei Shorts)."""
     import wave
-    f = f"{D}/audio/promo.wav"
+    text = PROMO_SHORT if short else PROMO
+    f = f"{D}/audio/promo_short.wav" if short else f"{D}/audio/promo.wav"
     if not os.path.exists(f):
         voice = os.environ.get("YT_VOICE", os.path.expanduser("~/voices/de_DE-thorsten-high.onnx"))
-        subprocess.run([sys.executable, "-m", "piper", "-m", voice, "-f", f, "--length-scale", "0.95"], input=PROMO.encode(), check=True, capture_output=True)
+        subprocess.run([sys.executable, "-m", "piper", "-m", voice, "-f", f, "--length-scale", "0.95"], input=text.encode(), check=True, capture_output=True)
     with wave.open(f) as w:
-        return {"file": "promo.wav", "text": PROMO, "dur": round(w.getnframes() / w.getframerate(), 3), "promo": True}
+        return {"file": os.path.basename(f), "text": text, "dur": round(w.getnframes() / w.getframerate(), 3), "promo": True}
 
 
 def words(text, n):
@@ -68,6 +72,8 @@ def render(name, parts, W, H, title=None, styles=None, capw=6):
         segd = t - start
         if label:
             ev.append(("Num", start, t, "#" + label)); ev.append(("Name", start + 0.2, start + 5.5, disp.upper()))
+        if H > W:   # Short: alle 3 Sekunden ein Bildwechsel
+            n = max(len(imgs), int(segd // 3) + 1); imgs = [imgs[i % len(imgs)] for i in range(n)]
         per = segd / len(imgs)
         for i, im in enumerate(imgs):
             o = f"{TMP}/{name}_{sid}_{i}.mp4"; clips.append(o)
@@ -106,7 +112,7 @@ SHORT = [sty("Cap", 104, "&H00FFFFFF", -1, 1, 6, 2, 5, 70, 0), sty("Num", 1, "&H
 
 if __name__ == "__main__":
     parts = [(s["id"], T[s["id"]], PICK[s["id"]], s.get("label"), s.get("name", "")) for s in S["segments"]]
-    PR = promo()
+    PR = promo(); PRS = promo(True)
     parts[-1] = (parts[-1][0], parts[-1][1] + [PR], parts[-1][2], parts[-1][3], parts[-1][4])
     out, length = render("long", parts, 1920, 1080, S.get("title_card"), LONG, 6)
     print(out, round(length))
@@ -118,4 +124,4 @@ if __name__ == "__main__":
             if tot + s["dur"] + GAP > PLAN["max_seconds"]: break
             sents.append(s); tot += s["dur"] + GAP
         imgs = PICK.get("short_" + p["seg"], PICK[p["seg"]])
-        print(render(f"short{n}", [(p["seg"], sents + [PR], imgs, None, "")], 1080, 1920, p["hook"], SHORT, 3))
+        print(render(f"short{n}", [(p["seg"], sents + [PRS], imgs, None, "")], 1080, 1920, p["hook"], SHORT, 3))

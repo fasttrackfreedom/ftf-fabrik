@@ -18,7 +18,12 @@ SCENE = {"say": PROMO, "cap": ["Dieser Kanal läuft mit KI.", "Eigener Kanal? Li
          "outro": True}
 
 
+PROMO_SHORT = "Dieser Kanal läuft komplett mit KI. Eigenen Kanal starten? Link in der Bio."
+
+
 def add_outro(A):
+    """Teil outro=long fuer das lange Video, outro=short (kuerzer gesprochen) fuer jeden Short."""
     if not any(p.get("outro") for p in A["parts"]):
-        A["parts"].append({"title": "Dein eigener KI Kanal", "short": False, "outro": True, "scenes": [dict(SCENE)]})
+        A["parts"].append({"title": "Dein eigener KI Kanal", "short": False, "outro": "long", "scenes": [dict(SCENE)]})
+        A["parts"].append({"title": "", "short": False, "outro": "short", "scenes": [dict(SCENE, say=PROMO_SHORT)]})
     return A
