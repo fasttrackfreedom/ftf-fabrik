@@ -101,5 +101,35 @@
   "done_thumb": true,
   "id": "Pj2NAl_wBhM",
   "done_link": false
+ },
+ {
+  "v": "psychofakten/v07",
+  "kanal": "psychofakten",
+  "date": "2026-12-29",
+  "long": "17:00",
+  "shorts": [
+   "17:15",
+   "17:30",
+   "17:45",
+   "18:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "psychofakten/v08",
+  "kanal": "psychofakten",
+  "date": "2026-12-30",
+  "long": "17:00",
+  "shorts": [
+   "17:15",
+   "17:30",
+   "17:45",
+   "18:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
