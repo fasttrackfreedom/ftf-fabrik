@@ -1,9 +1,0 @@
-<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../html/lib/base.css"></head><body><canvas id="c"></canvas>
-<script src="../../html/lib/kit.js"></script><script>
-const c=document.getElementById('c'),g=c.getContext('2d');
-window.setup=async(T,o)=>{K.T=T;c.width=o.width;c.height=o.height};
-window.seek=t=>{const W=c.width,H=c.height;const P=K.part(t);g.fillStyle=['#f3efe6','#e6f0f3','#f3e6ec'][P.i%3];g.fillRect(0,0,W,H);
- const s=K.back(K.seg(P.local,0,0.6));g.save();g.translate(W/2,H*0.4);g.scale(s,s);g.fillStyle='#14302a';g.font='900 120px "Archivo Black"';g.textAlign='center';g.fillText(P.part.title,0,0);g.restore();
- g.strokeStyle='#d94f2b';g.lineWidth=12;g.beginPath();g.arc(W/2,H*0.55,100,-Math.PI/2,-Math.PI/2+Math.PI*2*P.p);g.stroke();
- K.caption(g,t)};
-</script></body></html>
