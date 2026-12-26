@@ -27,7 +27,7 @@ Noch keine 10 gewerteten Beiträge: Stil bleibt.
 
 ### Was sich ändert
 - Offene Themen: bekannte Namen und Orte aus Sagen und Schatzsuchen nach vorne.
-- Test bei 2 Videos: Shorts 30 bis 40 Sekunden.
+- Test mit Shorts 30 bis 40 Sekunden verschoben, siehe Stilwechsel.
 
 ### Stilwechsel ab 26.12.2026
 - Ab heute 3D Stil (stil html in kanaele.json, Wunsch Alexander). Das ist die eine Änderung für die nächsten Beiträge.
