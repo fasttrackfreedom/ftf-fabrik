@@ -1,0 +1,37 @@
+{
+ "id": "gratis",
+ "acct": "dasgeldkraftwerk",
+ "lang": "de",
+ "title": "Was das Wort gratis mit dir macht",
+ "caption": "Was das Wort gratis mit dir macht\n\nNur ein Cent Unterschied, und die Mehrheit greift plötzlich anders zu.",
+ "tags": [
+  "#geld",
+  "#sparen",
+  "#psychologie",
+  "#einkaufen",
+  "#fakten"
+ ],
+ "sources": [
+  "Shampanier, Mazar, Ariely, Zero as a Special Price, Marketing Science 2007"
+ ],
+ "sentences": [
+  "Ein Wort verdreht dir beim Einkaufen den Kopf: gratis.",
+  "Forscher verkauften dafür Schokolade an einem Stand.",
+  "Die feine Praline kostete fünfzehn Cent, das einfache Stück nur einen.",
+  "Dreiundsiebzig Prozent der Käufer nahmen die feine Praline.",
+  "Dann wurde beides genau einen Cent billiger. Das einfache Stück war jetzt gratis.",
+  "Plötzlich wollten neunundsechzig Prozent das einfache Stück.",
+  "Dabei war der Preisunterschied immer noch derselbe: vierzehn Cent.",
+  "Gratis fühlt sich einfach zu gut an. Frag dich also: Würdest du es auch für einen Euro nehmen?",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "2": "Die feine Praline kostete 15 Cent, das einfache Stück nur einen.",
+  "3": "73 Prozent der Käufer nahmen die feine Praline.",
+  "5": "Plötzlich wollten 69 Prozent das einfache Stück.",
+  "6": "Dabei war der Preisunterschied immer noch derselbe: 14 Cent.",
+  "7": "Gratis fühlt sich einfach zu gut an. Frag dich also: Würdest du es auch für 1 Euro nehmen?"
+ },
+ "datum": "2026-12-27-03"
+}

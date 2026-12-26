@@ -9,7 +9,7 @@ Ein Reel = ein Ordner `tools/studio/reels/<id>/` mit zwei Dateien:
    - display: {"Satznummer ab 0": "Text mit Ziffern"} für die Untertitel.
 2. `shots.js`: je Satz eine Szene, `await L.timeline(import.meta.url, [[Anzahl Sätze, szene], ...], { handle, accent, sky })`. Den Abspann hängt timeline selbst an. Vorlagen: alle Ordner unter reels/.
 
-Bausteine in core/src/lib.js: person (kid, long, shirt, hair, seed) mit act() und Posen, walk, robot, phone, coin, coinStack, bill, card, table, chair, clock, floppy, moth, book, arrow, skyline, ground, label (schwebende Zahl), panel (Text oder Zeichnung). Neue Requisiten kommen ins eigene shots.js, bei Wiederverwendung in lib.js.
+Bausteine in core/src/lib.js: person (kid, long, shirt, hair, seed) mit act() und Posen, walk, robot, phone, coin, coinStack, bill, card, table, chair, clock, floppy, moth, book, brain, arrow, skyline, ground, label (schwebende Zahl), panel (Text oder Zeichnung). Neue Requisiten kommen ins eigene shots.js, bei Wiederverwendung in lib.js.
 
 ## Regeln
 - Skill Kettenfrage: erster Satz zieht sofort rein, jede Antwort öffnet die nächste Frage, Auflösung am Schluss. Hook mit dem Skill hook-check prüfen.

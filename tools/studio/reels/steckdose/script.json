@@ -1,0 +1,35 @@
+{
+ "id": "steckdose",
+ "acct": "psychofakten",
+ "lang": "de",
+ "title": "Warum schaut dich diese Steckdose an?",
+ "caption": "Warum schaut dich diese Steckdose an?\n\nDein Gehirn sieht Gesichter, wo keine sind. Das nennt sich Pareidolie.",
+ "tags": [
+  "#psychologie",
+  "#gehirn",
+  "#gesichter",
+  "#wahrnehmung",
+  "#fakten"
+ ],
+ "sources": [
+  "Wardle et al., Nature Communications 2020",
+  "Wardle et al., PNAS 2022",
+  "UNSW Sydney, Palmer und Clifford 2020"
+ ],
+ "sentences": [
+  "Warum schaut dich diese Steckdose an?",
+  "Weil dein Gehirn überall nach Gesichtern sucht.",
+  "Zwei Punkte und ein Strich reichen schon.",
+  "Nach etwa hundertsechzig Millisekunden reagiert es fast wie bei einem echten Gesicht.",
+  "Erst einen Moment später merkt es: Das ist nur ein Ding.",
+  "Aber wozu dieser ständige Fehlalarm?",
+  "Forscher vermuten: Ein Gesicht zu viel zu sehen ist harmlos. Eines zu übersehen kann gefährlich sein.",
+  "Und das Kurioseste: Die meisten halten solche Gesichter für männlich.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "3": "Nach etwa 160 Millisekunden reagiert es fast wie bei einem echten Gesicht."
+ },
+ "datum": "2026-12-27-05"
+}

@@ -187,6 +187,11 @@ export function arrow(color = 0xe8262b) {
   const m = mat(color, { roughness: 0.35, clearcoat: 0.6 }), g = new THREE.Group(), s = cyl(0.07, 0.07, 1, m), h = put(new THREE.Mesh(new THREE.ConeGeometry(0.18, 0.32, 32), m), [0, 0, 0]);
   g.add(s, h); g.setLen = L => { s.scale.y = Math.max(L, 0.01); s.position.y = L / 2; h.position.y = L + 0.14; }; g.setLen(1); return g;
 }
+export function brain() { // Cartoon Gehirn mit Augen, etwa 0.8 breit, Gesicht nach +z
+  const g = new THREE.Group(), m = mat(0xff8fa8, { roughness: 0.45, clearcoat: 0.5 }); for (const s of [-1, 1]) for (let i = 0; i < 26; i++) { const y = 1 - (i + 0.5) / 13, r = Math.sqrt(1 - y * y), a = i * 2.4, b = new THREE.Mesh(new THREE.TorusGeometry(0.1, 0.055, 8, 18, 4.2), m); b.position.set(s * 0.17 + Math.cos(a) * r * 0.2, y * 0.27, Math.sin(a) * r * 0.36); b.lookAt(s * 0.17 + Math.cos(a) * r * 2, y * 2.7, Math.sin(a) * r * 3.6); g.add(b); }
+  for (const s of [-1, 1]) g.add(ball(0.24, m, [s * 0.16, 0, 0], [0.95, 1.1, 1.5]));
+  g.eyes = [-1, 1].map(x => { const e = group(ball(0.1, mat(0xffffff, { clearcoat: 1, roughness: 0.1 })), ball(0.05, mat(0x15181f), [0, 0, 0.07])); e.position.set(x * 0.15, 0.05, 0.42); g.add(e); return e; }); return shadow(g);
+}
 export function book(w = 1.3, h = 0.95) { // aufgeschlagen, liegt flach (y oben)
   const g = new THREE.Group(); g.add(box(w * 1.05, 0.03, h * 1.05, mat(0x5a3a24), [0, 0.015, 0]));
   for (const x of [-1, 1]) g.add(box(w * 0.5, 0.06, h, mat(0xf3ead2, { roughness: 0.9 }), [x * w * 0.252, 0.055, 0], [0, 0, x * 0.03], 0.015)); return shadow(g);

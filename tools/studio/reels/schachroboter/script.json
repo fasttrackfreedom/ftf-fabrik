@@ -1,0 +1,34 @@
+{
+ "id": "schachroboter",
+ "acct": "theaifreeway",
+ "lang": "en",
+ "title": "The chess robot from 1770",
+ "caption": "The chess robot from 1770\n\nIt fooled audiences for decades. The secret was sitting inside the box.",
+ "tags": [
+  "#ai",
+  "#history",
+  "#chess",
+  "#robot",
+  "#facts"
+ ],
+ "sources": [
+  "Wikipedia, Mechanical Turk",
+  "History.com, How a Phony 18th Century Chess Robot Fooled the World"
+ ],
+ "sentences": [
+  "In seventeen seventy, a robot started beating people at chess.",
+  "It toured for decades and won most of its games.",
+  "But there were no computers yet. So who was doing the thinking?",
+  "Before the show, the doors were opened. All you could see were gears.",
+  "What nobody saw was the chess master hiding inside.",
+  "He sat on a sliding seat. When a door opened, he slid out of sight.",
+  "Magnets in the pieces moved little discs under the board. That is how he followed the game.",
+  "So one of the first famous thinking machines was really just a guy in a box.",
+  "This channel runs on AI autopilot.",
+  "Want to make money with it? Check the link in my bio."
+ ],
+ "display": {
+  "0": "In 1770, a robot started beating people at chess."
+ },
+ "datum": "2026-12-27-01"
+}

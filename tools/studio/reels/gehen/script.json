@@ -1,0 +1,34 @@
+{
+ "id": "gehen",
+ "acct": "mindsetfabrik",
+ "lang": "de",
+ "title": "Dir fällt nichts ein? Steh auf.",
+ "caption": "Dir fällt nichts ein? Steh auf.\n\nGehen bringt mehr Ideen. Aber nicht bei jeder Aufgabe.",
+ "tags": [
+  "#mindset",
+  "#kreativität",
+  "#fokus",
+  "#gehirn",
+  "#fakten"
+ ],
+ "sources": [
+  "Oppezzo und Schwartz, Journal of Experimental Psychology 2014",
+  "Stanford News, 24.04.2014"
+ ],
+ "sentences": [
+  "Dir fällt nichts ein? Dann steh auf.",
+  "Forscher aus Stanford ließen Menschen Ideen sammeln, im Sitzen und im Gehen.",
+  "Beim Gehen kamen im Schnitt rund sechzig Prozent mehr kreative Ideen.",
+  "Lag das an der schönen Natur?",
+  "Nein. Sie liefen auf einem Laufband und schauten auf eine leere Wand.",
+  "Und kurz nach dem Hinsetzen sprudelten die Ideen sogar noch weiter.",
+  "Aber bei Aufgaben mit nur einer richtigen Lösung waren sie im Gehen etwas schlechter.",
+  "Also: Ideen sammelst du im Gehen. Gerechnet wird im Sitzen.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "2": "Beim Gehen kamen im Schnitt rund 60 Prozent mehr kreative Ideen."
+ },
+ "datum": "2026-12-27-02"
+}

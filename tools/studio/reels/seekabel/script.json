@@ -1,0 +1,37 @@
+{
+ "id": "seekabel",
+ "acct": "claudeweg",
+ "lang": "de",
+ "title": "Deine Nachricht reist über den Meeresboden",
+ "caption": "Deine Nachricht reist über den Meeresboden\n\nDas Internet zwischen den Kontinenten hängt an Kabeln, kaum dicker als ein Gartenschlauch.",
+ "tags": [
+  "#internet",
+  "#technik",
+  "#wissen",
+  "#meer",
+  "#fakten"
+ ],
+ "sources": [
+  "ITU, Submarine Cable Resilience (99 Prozent, über 170 Reparaturen 2025)",
+  "ICPC, Analyse zu Haibissen 2007 bis 2014",
+  "Engadget, How Transatlantic Internet Cables Work"
+ ],
+ "sentences": [
+  "Deine Nachricht nach Amerika fliegt fast nie durchs All.",
+  "Sie rast über den Meeresboden, durch ein Kabel.",
+  "Rund neunundneunzig Prozent des Internets zwischen den Kontinenten laufen so.",
+  "Und dieses Kabel ist oft kaum dicker als ein Gartenschlauch.",
+  "Aber beißen da nicht Haie rein?",
+  "Früher kam das vor. Doch von zweitausendsieben bis zweitausendvierzehn fanden Experten keinen einzigen Ausfall durch Haie.",
+  "Der wahre Feind kommt von oben: Anker und Fischernetze.",
+  "Reißt ein Kabel, holt ein Schiff es hoch und flickt es. Zweitausendfünfundzwanzig passierte das über hundertsiebzig Mal.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "2": "Rund 99 Prozent des Internets zwischen den Kontinenten laufen so.",
+  "5": "Früher kam das vor. Doch von 2007 bis 2014 fanden Experten keinen einzigen Ausfall durch Haie.",
+  "7": "Reißt ein Kabel, holt ein Schiff es hoch und flickt es. 2025 passierte das über 170 Mal."
+ },
+ "datum": "2026-12-27-00"
+}
