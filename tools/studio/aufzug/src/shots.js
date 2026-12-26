@@ -45,15 +45,15 @@ const MAT = {
   cable: new THREE.MeshStandardMaterial({ color: 0x222428, metalness: 0.6, roughness: 0.5 }),
   brake: new THREE.MeshStandardMaterial({ color: 0xd8342c, metalness: 0.5, roughness: 0.35 }),
 };
-const CW = 1.4, CH = 2.35, CD = 1.4;
-function cabin() {
+const CH = 2.35;
+function cabin(CW = 1.4, CD = 1.4) {
   const g = new THREE.Group();
   const fl = box(CW, 0.08, CD, MAT.floor, [0, 0.04, 0]); g.add(fl); g.userData.floor = fl;
   g.add(box(CW, CH, 0.05, MAT.wall, [0, CH / 2, -CD / 2]));
   g.add(box(0.05, CH, CD, MAT.wall, [-CW / 2, CH / 2, 0]));
   g.add(box(0.05, CH, CD, MAT.wall, [CW / 2, CH / 2, 0]));
-  g.add(box(CW + 0.1, 0.1, CD + 0.1, MAT.frame, [0, CH + 0.05, 0]));
-  g.add(box(0.7, 0.02, 0.5, MAT.lamp, [0, CH - 0.01, 0]));
+  const roof = box(CW + 0.1, 0.1, CD + 0.1, MAT.frame, [0, CH + 0.05, 0]); g.add(roof);
+  const lamp = box(0.7, 0.02, 0.5, MAT.lamp, [0, CH - 0.01, 0]); g.add(lamp); g.userData.top = [roof, lamp];
   for (const s of [-1, 1]) g.add(box(0.1, CH, 0.1, MAT.frame, [s * (CW / 2), CH / 2, CD / 2]));
   g.add(box(0.06, 0.6, 0.06, MAT.cable, [0, CH + 0.4, 0]));
   const l = new THREE.PointLight(0xfff1da, 1.6, 4); l.position.set(0, CH - 0.25, 0.1); g.add(l);
@@ -127,9 +127,9 @@ function shotSame({ makeStage }) {
   const scene = makeStage({ shadowSize: 3 }); noGround(scene);
   const tw = tower(40); scene.add(tw);
   const cb = cabin(); scene.add(cb);
-  const man = makeHuman('casual', { shirt: SHIRT }); man.root.rotation.y = 0.9; cb.add(man.root);
+  const man = makeHuman('casual', { shirt: SHIRT }); man.root.rotation.y = 0.35; cb.add(man.root);
   const a1 = arrow(MAT.red), a2 = arrow(MAT.red);
-  a1.rotation.z = Math.PI; a2.rotation.z = Math.PI; a1.position.set(-1.25, 2.2, 0.5); a2.position.set(0.25, 2.6, 0.55);
+  a1.rotation.z = Math.PI; a2.rotation.z = Math.PI; a1.position.set(-1.5, 2.2, 1.25); a2.position.set(0.42, 2.6, 0.95);
   scene.add(a1, a2);
   const c = cam(40);
   return {
@@ -139,8 +139,8 @@ function shotSame({ makeStage }) {
       man.setPose(SCARED); man.setMouth(0.4);
       const k = easeOut(range(t, 0.3, 1.2));
       a1.setLen(1.4 * k); a2.setLen(1.4 * k);
-      a1.position.y = 2.2 + 1.4 * k + 0.32; a2.position.y = 0.6 + 1.4 * k + 0.32;
-      place(c, [3.6, 1.6, 3.4], [-0.2, 1.3, 0]);
+      a1.position.y = 1.0 + 1.4 * k + 0.32; a2.position.y = 0.6 + 1.4 * k + 0.32;
+      place(c, [1.3, 1.8, 5.6], [-0.35, 1.35, 0]);
       return { dof: dofOn(c, V(0, 1.3, 0), 0.002), bloom: 0.45 };
     },
   };
@@ -207,7 +207,7 @@ function shotImpact({ makeStage }) {
       if (t > TI) { man.setPose(mix(CROUCH, SCARED, smooth(range(t, TI + 0.4, TI + 1.4)))); man.root.position.y = 0; }
       man.setMouth(t > TI ? 0.9 : 0.5);
       sp.update(t - TI); sp2.update(t - TI);
-      sp.position.set(0, 0.05, CD / 2); sp2.position.set(0, 0.05, -CD / 2);
+      sp.position.set(0, 0.05, 0.7); sp2.position.set(0, 0.05, -0.7);
       const it = t - TI;
       rip.material.uniforms.uCenter.value.set(0, 0, 0); rip.material.uniforms.uRadius.value = it > 0 ? easeOut(range(it, 0, 0.6)) * 1.2 : 0;
       rip.material.uniforms.uAmp.value = it > 0 ? 1 - range(it, 0.6, 1.6) : 0; rip.material.uniforms.uTime.value = t;
@@ -221,9 +221,9 @@ function shotImpact({ makeStage }) {
 // ============ 7: flach hinlegen, Aufprall verteilt sich ============
 function shotFlat({ makeStage }) {
   const scene = makeStage({ shadowSize: 3, sunDir: [-1, 8, 2] });
-  const cb = cabin(); scene.add(cb);
+  const cb = cabin(2.0, 2.3); scene.add(cb); cb.userData.top.forEach(o => (o.visible = false));
   const man = makeHuman('casual', { shirt: SHIRT });
-  man.root.rotation.x = -Math.PI / 2; man.root.position.set(0, 0.2, 0.6); cb.add(man.root);
+  man.root.rotation.x = -Math.PI / 2; man.root.position.set(0, 0.2, 0.85); cb.add(man.root);
   man.setPose({ lSh: [0, 0, 0.9], rSh: [0, 0, -0.9], lHip: [0, 0, 0.15], rHip: [0, 0, -0.15] });
   const rip = rippleOverlay(cb.userData.floor);
   const c = cam(40);
@@ -232,9 +232,9 @@ function shotFlat({ makeStage }) {
     update(t) {
       man.setMouth(0.1);
       const k = range(t, 0.8, 2.6);
-      rip.material.uniforms.uCenter.value.set(0, 0, 0); rip.material.uniforms.uRadius.value = easeOut(k) * 1.4;
+      rip.material.uniforms.uCenter.value.set(0, 0, 0); rip.material.uniforms.uRadius.value = easeOut(k) * 1.6;
       rip.material.uniforms.uAmp.value = k > 0 ? 0.9 : 0; rip.material.uniforms.uTime.value = t; rip.material.uniforms.uRings.value = 60;
-      place(c, [0.0, 4.2 - t * 0.15, 0.9], [0, 0, 0.05], 0);
+      c.position.set(0.35, 3.3 - t * 0.12, 0.6); c.up.set(0, 0, -1); c.lookAt(0, 0, -0.05);
       return { bloom: 0.45 };
     },
   };
@@ -265,8 +265,9 @@ function shotBrake({ makeStage }) {
       man.setPose(mix(SCARED, { ...STAND, neck: [0.05, 0, 0], drop: 0 }, calm)); man.setMouth(lerp(0.6, 0.15, calm));
       const sh = t > TB && t < TB + 0.7 ? shake(t * 6, 8, 5) : [0, 0, 0];
       const k2 = smooth(range(t, TB + 1.2, TB + 3));
-      place(c, [lerp(1.4, 0.5, k2) + sh[0] * 3, lerp(0.5, 1.5, k2) + sh[1] * 3, lerp(2.6, 2.9, k2)], [0, lerp(0.3, 1.4, k2), 0]);
-      return { dof: dofOn(c, V(0, lerp(0.2, 1.4, k2), 0)), bloom: 0.6 };
+      const look = [lerp(0.82, 0, k2), lerp(0.08, 1.45, k2), lerp(-0.1, 0, k2)];
+      place(c, [lerp(1.45, 0.45, k2) + sh[0] * 3, lerp(0.3, 1.55, k2) + sh[1] * 3, lerp(0.85, 2.9, k2)], look);
+      return { dof: dofOn(c, V(...look)), bloom: 0.6 };
     },
   };
 }
