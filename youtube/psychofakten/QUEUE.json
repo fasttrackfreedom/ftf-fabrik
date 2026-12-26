@@ -12,11 +12,9 @@
   ],
   "done_long": true,
   "done_shorts": 4,
-  "done_thumb": false,
+  "done_thumb": true,
   "id": "E7CfglxNoHA",
-  "done_link": false,
-  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
-  "link_note": "Verknuepfen braucht Telefonbestaetigung auf diesem Kanal"
+  "done_link": true
  },
  {
   "v": "psychofakten/v02",
@@ -31,12 +29,9 @@
   ],
   "done_long": true,
   "done_shorts": 4,
-  "done_thumb": false,
+  "done_thumb": true,
   "id": "DCjhi58VUOg",
-  "done_link": false,
-  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
-  "note": "Alter Entwurf \"short2\" vom Verbindungsabbruch liegt noch im Studio, nicht geloescht",
-  "link_note": "Verknuepfen braucht Telefonbestaetigung auf diesem Kanal"
+  "done_link": true
  },
  {
   "v": "psychofakten/v03",
@@ -51,11 +46,9 @@
   ],
   "done_long": true,
   "done_shorts": 4,
-  "done_thumb": false,
+  "done_thumb": true,
   "id": "h6a8UrFceoY",
-  "done_link": false,
-  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
-  "link_note": "Verknuepfen braucht Telefonbestaetigung auf diesem Kanal"
+  "done_link": true
  },
  {
   "v": "psychofakten/v04",
@@ -73,9 +66,7 @@
   "done_thumb": true,
   "id": "Zk7kSoms65I",
   "done_link": false,
-  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
-  "link_note": "Verknuepfen braucht Telefonbestaetigung auf diesem Kanal",
-  "note": "short4 (18:00) wegen Upload Limit abgebrochen, Dialog geschlossen, liegt evtl. als Entwurf"
+  "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
  },
  {
   "v": "psychofakten/v05",
@@ -105,8 +96,10 @@
    "17:45",
    "18:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 4,
+  "done_thumb": true,
+  "id": "Pj2NAl_wBhM",
+  "done_link": false
  }
 ]
