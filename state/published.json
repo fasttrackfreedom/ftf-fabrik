@@ -2721,7 +2721,8 @@
  },
  "https://claudeweg.vercel.app/m/2026-12-26/claudeweg/car1/s01.jpg": {
   "tries": 1,
-  "error": "{\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AyhlITVtF0yw0pa_iQ_tQmg\"}}"
+  "media_id": "17897122749686668",
+  "published_at": "2026-12-26T08:33:19.939557+00:00"
  },
  "https://claudeweg.vercel.app/m/2026-12-26/claudeweg/reel1.mp4": {
   "tries": 0,
