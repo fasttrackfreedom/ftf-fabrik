@@ -1,0 +1,248 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Tabellen machen dich *wahnsinnig*? Die KI schreibt dir die *Formel* und erklärt sie.",
+    "sub": "Die *7 Prompts* dafür:",
+    "img": "spreadsheet laptop",
+    "slides": [
+     [
+      "1. Ziel beschreiben",
+      "\"In Spalte A stehen Daten, in Spalte B Beträge. Ich will die Summe pro Monat. Welche Formel brauche ich?\" Beschreib, was du willst, nicht wie."
+     ],
+     [
+      "2. Programm nennen",
+      "Sag dazu, ob du Excel, Google Tabellen oder Numbers nutzt. Die Formeln unterscheiden sich manchmal im Detail."
+     ],
+     [
+      "3. Erklären lassen",
+      "\"Erklär mir diese Formel Schritt für Schritt, als hätte ich sie noch nie gesehen.\" So verstehst du, was du einfügst."
+     ],
+     [
+      "4. Fehler finden",
+      "\"Meine Formel zeigt #WERT! an. Hier ist sie. Woran kann das liegen?\" Kopiere die Formel und die Fehlermeldung mit."
+     ],
+     [
+      "5. Aufräumen",
+      "\"Wie entferne ich doppelte Einträge und Leerzeichen in dieser Liste?\" Saubere Daten sparen dir später Ärger."
+     ],
+     [
+      "6. Auswerten",
+      "\"Welche Auswertung passt zu diesen Spalten? Schlag mir eine Pivot Tabelle oder ein Diagramm vor.\""
+     ],
+     [
+      "7. Selbst prüfen",
+      "Teste jede Formel an zwei, drei Zeilen, die du im Kopf nachrechnen kannst. Erst dann auf die ganze Tabelle ziehen."
+     ],
+     [
+      "Merke",
+      "Keine Kundendaten oder Kontodaten in den Chat kopieren. Nimm Beispielzeilen mit erfundenen Namen."
+     ]
+    ]
+   },
+   {
+    "title": "Das neue Jahr beginnt in *4 Tagen*. So planst du mit KI dein *erstes digitales Produkt*.",
+    "sub": "Ein *4 Wochen Plan*:",
+    "img": "calendar desk",
+    "slides": [
+     [
+      "Woche 1: Thema",
+      "\"Welche Fragen stellen mir Freunde und Kollegen immer wieder?\" Lass die KI deine Antworten in 5 mögliche Produktthemen sortieren."
+     ],
+     [
+      "Woche 1: Prüfen",
+      "Such zu jedem Thema echte Fragen in Foren und Kommentaren. Gibt es keine, ist das Thema vielleicht zu klein."
+     ],
+     [
+      "Woche 2: Gliederung",
+      "\"Mach aus diesem Thema eine Gliederung mit 5 Kapiteln, jedes löst ein Teilproblem.\" Streiche alles, was nur Füllstoff ist."
+     ],
+     [
+      "Woche 2: Schreiben",
+      "Jeden Tag ein Kapitel. Du lieferst Wissen und Beispiele, die KI hilft beim Formulieren und Kürzen."
+     ],
+     [
+      "Woche 3: Gegenlesen",
+      "\"Lies das wie ein Anfänger. Wo verstehst du etwas nicht?\" Danach liest ein echter Mensch aus der Zielgruppe."
+     ],
+     [
+      "Woche 3: Seite",
+      "Eine einfache Verkaufsseite: Problem, was drin ist, für wen es nicht passt, Preis. Keine Versprechen, die du nicht halten kannst."
+     ],
+     [
+      "Woche 4: Zeigen",
+      "Erzähl öffentlich, woran du arbeitest. Frag nach Feedback, bevor du es groß ankündigst."
+     ],
+     [
+      "Merke",
+      "Fertig ist besser als perfekt. Version 1 darf klein sein, du verbesserst sie mit echten Rückmeldungen."
+     ]
+    ]
+   },
+   {
+    "title": "Was passiert, wenn bei dieser Seite *etwas schiefgeht*? Kein Mensch *drückt auf Neu laden*.",
+    "sub": "So geht das *System mit Fehlern* um:",
+    "img": "server room",
+    "slides": [
+     [
+      "1. Jeder Versuch wird notiert",
+      "Jeder Beitrag bekommt einen Eintrag: wann geplant, wann online, wie viele Versuche."
+     ],
+     [
+      "2. Nochmal versuchen",
+      "Ist ein Bild oder Video bei Instagram noch nicht fertig, versucht es das System beim nächsten Takt erneut."
+     ],
+     [
+      "3. Grenze ziehen",
+      "Nach drei Fehlversuchen hört es auf. Endlos wiederholen würde nur Sperren riskieren."
+     ],
+     [
+      "4. Fehler sammeln",
+      "Die Fehlermeldung wird gespeichert, nicht weggeworfen. So sieht man später, ob es am Code oder an der Plattform lag."
+     ],
+     [
+      "5. Täglicher Bericht",
+      "Jeden Abend wird geprüft: Ist alles Fällige online? Wenn nicht, steht es ganz oben im Bericht."
+     ],
+     [
+      "6. Code reparieren",
+      "Liegt die Ursache im Code, wird sie behoben. Liegt sie bei der Plattform, wird sie benannt und beobachtet."
+     ],
+     [
+      "7. Mensch entscheidet",
+      "Zugänge, Verknüpfungen und Geld bleiben beim Menschen. Das System meldet nur, was zu tun ist."
+     ],
+     [
+      "Selbst bauen?",
+      "Wie so ein System aufgebaut ist, steht im Bauplan. Link in der Bio."
+     ]
+    ]
+   }
+  ],
+  "hooks": [],
+  "tip": "Lass dir jede Formel von der KI erklären, bevor du sie einfügst. Dann findest du Fehler später selbst."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Spreadsheets drive you *crazy*? AI writes the *formula* and explains it.",
+    "sub": "The *7 prompts* for it:",
+    "img": "spreadsheet laptop",
+    "slides": [
+     [
+      "1. Describe the goal",
+      "\"Column A has dates, column B has amounts. I want the total per month. Which formula do I need?\" Say what you want, not how."
+     ],
+     [
+      "2. Name the app",
+      "Say whether you use Excel, Google Sheets or Numbers. Formulas sometimes differ in the details."
+     ],
+     [
+      "3. Get it explained",
+      "\"Explain this formula step by step as if I had never seen it.\" That way you understand what you paste."
+     ],
+     [
+      "4. Find errors",
+      "\"My formula shows #VALUE!. Here it is. What could cause this?\" Copy the formula and the error message."
+     ],
+     [
+      "5. Clean up",
+      "\"How do I remove duplicate entries and extra spaces in this list?\" Clean data saves you trouble later."
+     ],
+     [
+      "6. Analyze",
+      "\"Which analysis fits these columns? Suggest a pivot table or a chart.\""
+     ],
+     [
+      "7. Check it yourself",
+      "Test every formula on two or three rows you can work out in your head. Only then fill it down."
+     ],
+     [
+      "Remember",
+      "Don't paste customer or bank data into the chat. Use sample rows with made up names."
+     ]
+    ]
+   },
+   {
+    "title": "The new year starts in *4 days*. Plan your *first digital product* with AI.",
+    "sub": "A *4 week plan*:",
+    "img": "calendar desk",
+    "slides": [
+     [
+      "Week 1: Topic",
+      "\"What do friends and coworkers keep asking me?\" Let AI sort your answers into 5 possible product topics."
+     ],
+     [
+      "Week 1: Check",
+      "Look for real questions about each topic in forums and comments. If there are none, the topic may be too small."
+     ],
+     [
+      "Week 2: Outline",
+      "\"Turn this topic into an outline with 5 chapters, each solving one part of the problem.\" Cut anything that's just filler."
+     ],
+     [
+      "Week 2: Write",
+      "One chapter a day. You bring the knowledge and examples, AI helps with wording and cutting."
+     ],
+     [
+      "Week 3: Review",
+      "\"Read this like a beginner. Where do you get lost?\" Then a real person from your audience reads it."
+     ],
+     [
+      "Week 3: Page",
+      "A simple sales page: the problem, what's inside, who it's not for, the price. No promises you can't keep."
+     ],
+     [
+      "Week 4: Show it",
+      "Talk publicly about what you're building. Ask for feedback before a big announcement."
+     ],
+     [
+      "Remember",
+      "Done beats perfect. Version 1 can be small. You improve it with real feedback."
+     ]
+    ]
+   },
+   {
+    "title": "What happens when something *goes wrong* on this page? Nobody *hits refresh*.",
+    "sub": "How the *system handles errors*:",
+    "img": "server room",
+    "slides": [
+     [
+      "1. Every attempt is logged",
+      "Each post gets an entry: when it was planned, when it went live, how many tries it took."
+     ],
+     [
+      "2. Try again",
+      "If an image or video isn't ready on Instagram yet, the system tries again on the next run."
+     ],
+     [
+      "3. Set a limit",
+      "After three failed tries it stops. Retrying forever would only risk getting blocked."
+     ],
+     [
+      "4. Keep the error",
+      "The error message is saved, not thrown away. Later you can see whether it was the code or the platform."
+     ],
+     [
+      "5. Daily report",
+      "Every evening it checks: is everything that was due online? If not, it goes to the top of the report."
+     ],
+     [
+      "6. Fix the code",
+      "If the cause is in the code, it gets fixed. If it's the platform, it gets named and watched."
+     ],
+     [
+      "7. A human decides",
+      "Access, account links and money stay with a human. The system only reports what needs doing."
+     ],
+     [
+      "Build your own?",
+      "How a system like this is set up is in the blueprint. Link in bio."
+     ]
+    ]
+   }
+  ],
+  "hooks": [],
+  "tip": "Have AI explain every formula before you paste it. Then you can spot errors yourself later."
+ }
+}
