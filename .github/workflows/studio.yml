@@ -57,7 +57,7 @@ jobs:
       - name: Speichern
         run: |
           git config user.name "ftf-studio" && git config user.email "studio@users.noreply.github.com"
-          rm -f tools/studio/*/node_modules
-          git add site/m/sample/studio tools/studio/*/audio 2>/dev/null; git add site/m/sample/studio
+          find tools/studio -maxdepth 2 -name node_modules -type l -delete
+          git add -f tools/studio/*/audio 2>/dev/null || true; git add site/m/sample/studio
           git commit -qm "Studio Render ${{ github.event.inputs.projekt }} ${{ github.event.inputs.modus }}" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
