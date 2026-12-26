@@ -2718,5 +2718,54 @@
   "tries": 0,
   "media_id": "17956800600354516",
   "published_at": "2026-12-26T07:37:07.641805+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-26/claudeweg/car1/s01.jpg": {
+  "tries": 1,
+  "error": "{\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AyhlITVtF0yw0pa_iQ_tQmg\"}}"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-26/claudeweg/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18059631725816867",
+  "published_at": "2026-12-26T08:06:37.700496+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-26/mindsetfabrik/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18404752858163926",
+  "published_at": "2026-12-26T08:06:37.700496+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-26/mindsetfabrik/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18030673007930389",
+  "published_at": "2026-12-26T08:06:37.700496+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-26/dasgeldkraftwerk/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18117569465176386",
+  "published_at": "2026-12-26T08:06:37.700496+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-26/dasgeldkraftwerk/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18020068061989092",
+  "published_at": "2026-12-26T08:06:37.700496+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-26/geldwissenkompakt/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18123382573993824",
+  "published_at": "2026-12-26T08:06:37.700496+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-26/geldwissenkompakt/reel1.mp4": {
+  "tries": 0,
+  "media_id": "17995652925094841",
+  "published_at": "2026-12-26T08:06:37.700496+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-26/psychofakten/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18146614993715184",
+  "published_at": "2026-12-26T08:06:37.700496+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-26/psychofakten/reel1.mp4": {
+  "tries": 0,
+  "media_id": "18345547348278572",
+  "published_at": "2026-12-26T08:06:37.700496+00:00"
  }
 }
