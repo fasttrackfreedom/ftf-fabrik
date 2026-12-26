@@ -1,0 +1,45 @@
+{
+ "duration": 25.523,
+ "sentences": [
+  {
+   "text": "Wenn dein Aufzug abstürzt, springst du kurz vor dem Aufprall hoch.",
+   "start": 0.0,
+   "end": 3.341
+  },
+  {
+   "text": "Viele glauben, das rettet dich.",
+   "start": 3.461,
+   "end": 5.283
+  },
+  {
+   "text": "Aber du fällst genauso schnell wie die Kabine.",
+   "start": 5.403,
+   "end": 7.525
+  },
+  {
+   "text": "Dein Sprung bremst dich nur um ein paar Kilometer pro Stunde.",
+   "start": 7.645,
+   "end": 10.386
+  },
+  {
+   "text": "Bei einem Sturz aus vielen Stockwerken merkst du davon fast nichts.",
+   "start": 10.506,
+   "end": 13.574
+  },
+  {
+   "text": "Und den richtigen Moment triffst du sowieso nicht.",
+   "start": 13.694,
+   "end": 15.916
+  },
+  {
+   "text": "Besser ist es, dich flach auf den Boden zu legen. So verteilt sich der Aufprall.",
+   "start": 16.036,
+   "end": 20.22
+  },
+  {
+   "text": "Und die gute Nachricht: Moderne Aufzüge haben eine Fangbremse, die vorher stoppt.",
+   "start": 20.34,
+   "end": 25.003
+  }
+ ]
+}
