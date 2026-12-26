@@ -1,0 +1,47 @@
+name: studio
+# Rendert ein 3D Reel Projekt aus tools/studio/<projekt> (three.js in Chromium, Software WebGL)
+on:
+  workflow_dispatch:
+    inputs:
+      projekt: { description: "Ordner unter tools/studio", default: "zach_demo" }
+      modus: { description: "stills oder video", default: "stills" }
+      zeiten: { description: "Zeitpunkte fuer stills", default: "1,4,8,12,16,20,25" }
+concurrency: { group: studio-${{ github.event.inputs.projekt }}, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Pakete
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          cd tools/studio/kit && npm install --silent --ignore-scripts && npx playwright install --with-deps chromium
+      - name: Render
+        env: { GL: swiftshader }
+        run: |
+          P=tools/studio/${{ github.event.inputs.projekt }}
+          ln -sfn "$PWD/tools/studio/kit/node_modules" "$P/node_modules"
+          OUT=site/m/sample/studio/${{ github.event.inputs.projekt }}
+          mkdir -p "$OUT"
+          cd "$P"
+          if [ "${{ github.event.inputs.modus }}" = "video" ]; then
+            node render.mjs video silent.mp4 30
+            if [ -f audio/vo.wav ]; then
+              ffmpeg -y -v error -i silent.mp4 -i audio/vo.wav -map 0:v -map 1:a -vf scale=1080:1920:flags=lanczos -c:v libx264 -crf 19 -pix_fmt yuv420p -af "apad,loudnorm=I=-14:TP=-1.5" -c:a aac -b:a 192k -shortest "$GITHUB_WORKSPACE/$OUT/reel.mp4"
+            else
+              ffmpeg -y -v error -i silent.mp4 -vf scale=1080:1920:flags=lanczos -c:v libx264 -crf 19 -pix_fmt yuv420p "$GITHUB_WORKSPACE/$OUT/reel.mp4"
+            fi
+          else
+            node render.mjs stills "${{ github.event.inputs.zeiten }}" "$GITHUB_WORKSPACE/$OUT/stills"
+          fi
+      - name: Speichern
+        run: |
+          git config user.name "ftf-studio" && git config user.email "studio@users.noreply.github.com"
+          rm -f tools/studio/*/node_modules
+          git add site/m/sample/studio
+          git commit -qm "Studio Render ${{ github.event.inputs.projekt }} ${{ github.event.inputs.modus }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
