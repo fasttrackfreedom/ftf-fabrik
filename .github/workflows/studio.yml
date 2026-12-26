@@ -6,7 +6,9 @@ on:
       projekt: { description: "Ordner unter tools/studio", default: "zach_demo" }
       modus: { description: "stills oder video", default: "stills" }
       zeiten: { description: "Zeitpunkte fuer stills", default: "1,4,8,12,16,20,25" }
-concurrency: { group: studio-${{ github.event.inputs.projekt }}, cancel-in-progress: false }
+concurrency:
+  group: studio-${{ github.event.inputs.projekt }}
+  cancel-in-progress: false
 permissions: { contents: write }
 jobs:
   render:
