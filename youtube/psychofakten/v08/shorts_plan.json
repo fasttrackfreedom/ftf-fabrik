@@ -1,0 +1,26 @@
+{
+ "per_video": 4,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "DU VERTEIDIGST FREMDE ENTSCHEIDUNGEN",
+   "title": "Vertauschte Fotos, niemand merkt es"
+  },
+  {
+   "seg": "p2",
+   "hook": "DER MANN WURDE AUSGETAUSCHT",
+   "title": "Niemand merkte den Austausch"
+  },
+  {
+   "seg": "p3",
+   "hook": "DIESE HAND IST AUS GUMMI",
+   "title": "Die Gummihand fühlt sich echt an"
+  },
+  {
+   "seg": "p7",
+   "hook": "WEISS GOLD ODER BLAU SCHWARZ?",
+   "title": "Das Kleid, das alle spaltete"
+  }
+ ]
+}

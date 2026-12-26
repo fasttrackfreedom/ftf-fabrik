@@ -11,9 +11,9 @@
 Alle Themen haben die Hook Prüfung bestanden. Der zweite Satz bringt bis Sekunde 4 ein neues Bild oder eine Zahl.
 
 Gewinner Muster (konkretes Experiment, Test oder Geschichte mit Zahl):
-7. 10 Experimente, die heute verboten wären
-8. 10 Psychotricks, mit denen Casinos dein Geld behalten
-9. 10 Wahrnehmungstests, bei denen fast jeder durchfällt
+7. 10 Experimente, die heute verboten wären (zurückgestellt, überschneidet sich stark mit v02)
+8. 10 Psychotricks, mit denen Casinos dein Geld behalten (v07)
+9. 10 Wahrnehmungstests, bei denen fast jeder durchfällt (v08)
 10. 10 echte Fälle, in denen Menschen sich an Dinge erinnerten, die nie passiert sind
 11. 10 Studien, in denen ganz normale Menschen Unerwartetes taten
 12. 10 Lügen, die dein Gehirn dir jeden Tag erzählt

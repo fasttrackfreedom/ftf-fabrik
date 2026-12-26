@@ -1,0 +1,26 @@
+{
+ "per_video": 4,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "FAST GEWONNEN IST EINE FALLE",
+   "title": "Dein Gehirn jubelt beim Verlieren"
+  },
+  {
+   "seg": "p8",
+   "hook": "DIESER DUFT KOSTET DICH GELD",
+   "title": "Der geheime Duft im Casino"
+  },
+  {
+   "seg": "p4",
+   "hook": "DER AUTOMAT LÜGT DICH AN",
+   "title": "Verloren, aber der Automat jubelt"
+  },
+  {
+   "seg": "p6",
+   "hook": "DEIN LOS IST NICHT MEHR WERT",
+   "title": "Das Experiment mit den Losen"
+  }
+ ]
+}

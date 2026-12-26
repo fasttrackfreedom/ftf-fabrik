@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "ZWEI PUTZMITTEL, EIN GIFTGAS",
+   "title": "Diese Putzmittel niemals mischen"
+  },
+  {
+   "seg": "p2",
+   "hook": "DIESE BATTERIE ÄTZT VON INNEN",
+   "title": "Warum Knopfzellen so gefährlich sind"
+  },
+  {
+   "seg": "p6",
+   "hook": "EINE NUSS KANN DICH VERGIFTEN",
+   "title": "Das giftige Gewürz in deiner Küche"
+  },
+  {
+   "seg": "p8",
+   "hook": "FÜNF ROHE BOHNEN REICHEN",
+   "title": "Rohe Bohnen sind giftig"
+  },
+  {
+   "seg": "p5",
+   "hook": "SOGAR DAS VASENWASSER IST GIFTIG",
+   "title": "Die giftigste Blume im Frühling"
+  },
+  {
+   "seg": "p3",
+   "hook": "SCHOKOLADE KANN DEINEN HUND TÖTEN",
+   "title": "Schokolade ist Gift für Hunde"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "DIESEN STOLLEN DARF KEINE ARMEE ANGREIFEN",
+   "title": "Der geheimste Stollen Deutschlands"
+  },
+  {
+   "seg": "p3",
+   "hook": "HUNDERTTAUSEND FÄSSER ATOMMÜLL",
+   "title": "Das Atommüll Bergwerk in Niedersachsen"
+  },
+  {
+   "seg": "p2",
+   "hook": "ELF TAGE IN TAUSEND METERN TIEFE",
+   "title": "Gefangen tausend Meter unter der Erde"
+  },
+  {
+   "seg": "p9",
+   "hook": "NUR EIN MENSCH DARF HIER WOHNEN",
+   "title": "Die Insel, die niemand betreten darf"
+  },
+  {
+   "seg": "p5",
+   "hook": "LIEGEN HIER ATOMBOMBEN?",
+   "title": "Atombomben neben einem Eifeldorf?"
+  },
+  {
+   "seg": "p4",
+   "hook": "DIE VERBOTENE HALBINSEL",
+   "title": "Geisterstadt an der Ostsee"
+  }
+ ]
+}

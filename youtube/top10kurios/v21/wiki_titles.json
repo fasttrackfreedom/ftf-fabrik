@@ -1,0 +1,47 @@
+{
+ "intro": [
+  "Household chemicals",
+  "Kitchen"
+ ],
+ "p10": [
+  "Sambucus nigra"
+ ],
+ "p9": [
+  "Solanine",
+  "Potato"
+ ],
+ "p8": [
+  "Phytohaemagglutinin",
+  "Kidney bean"
+ ],
+ "p7": [
+  "Cinnamomum cassia",
+  "Coumarin"
+ ],
+ "p6": [
+  "Nutmeg",
+  "Myristicin"
+ ],
+ "p5": [
+  "Lily of the valley",
+  "Allium ursinum"
+ ],
+ "p4": [
+  "Almond",
+  "Amygdalin"
+ ],
+ "p3": [
+  "Theobromine poisoning",
+  "Dark chocolate"
+ ],
+ "p2": [
+  "Button cell"
+ ],
+ "p1": [
+  "Sodium hypochlorite",
+  "Chlorine"
+ ],
+ "outro": [
+  "Kitchen"
+ ]
+}
