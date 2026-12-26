@@ -1,0 +1,4 @@
+{"title":"Testvideo HTML Pipeline","hook":"Test.","min_seconds":10,"thumb":{"lines":["HTML","TEST"],"badge":"1"},"sources":["Test"],
+ "parts":[{"title":"Teil eins","short":true,"short_title":"Test Short eins","lines":["Das ist der erste Satz vom Test.","Und hier kommt der zweite Satz."]},
+          {"title":"Teil zwei","lines":["Teil zwei hat nur einen Satz."]},
+          {"title":"Teil drei","short":true,"short_title":"Test Short zwei","lines":["Der dritte Teil wird auch ein Short.","Ende vom Test."]}]}

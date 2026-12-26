@@ -43,6 +43,285 @@
   "beschreibung_en": "Satisfying physics simulations. One ball, one circle, a different outcome every time. New shorts every day."
  },
  {
+  "slug": "geschichtekompakt",
+  "name": "Geschichte Kompakt",
+  "brand": "GESCHICHTE KOMPAKT",
+  "alias_wunsch": [
+   "geschichtekompakt",
+   "geschichte.kompakt",
+   "geschichtekompakt.tv",
+   "diegeschichtekompakt"
+  ],
+  "nische": "Wahre, absurde Geschichten aus der Geschichte, erzählt mit eigenen Cartoon Figuren in einer bunten 3D Welt. Keine Gewaltdetails, keine echten Personen als Gesicht",
+  "stil": "html",
+  "skill": "cartoon-3d-short",
+  "sprache": "de",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#geschichte #history #fakten #wissen",
+  "palette": {
+   "bg": "#3d8fe0",
+   "band": "#2a1a2e",
+   "accent": "#ffd23f"
+  },
+  "claim": "Wahre Geschichten, die keiner glaubt",
+  "profil_lines": [
+   "GESCHICHTE",
+   "KOMPAKT"
+  ]
+ },
+ {
+  "slug": "weltallwissen",
+  "name": "Weltall Wissen",
+  "brand": "WELTALL WISSEN",
+  "alias_wunsch": [
+   "weltallwissen",
+   "weltall.wissen",
+   "weltallwissen.tv",
+   "dasweltallwissen"
+  ],
+  "nische": "Planeten, Sterne, Raumfahrt und Was wäre wenn im All, als echte 3D Szenen mit Kamerafahrten",
+  "stil": "html",
+  "skill": "explainer-video",
+  "sprache": "de",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#weltall #space #astronomie #wissen",
+  "palette": {
+   "bg": "#0b1026",
+   "band": "#0b1026",
+   "accent": "#7fd6ff"
+  },
+  "claim": "Das Universum in 3D",
+  "profil_lines": [
+   "WELTALL",
+   "WISSEN"
+  ]
+ },
+ {
+  "slug": "waswaerewenn",
+  "name": "Was wäre wenn",
+  "brand": "WAS WÄRE WENN",
+  "alias_wunsch": [
+   "waswaerewenn",
+   "was.waere.wenn",
+   "waswaerewenn.tv",
+   "waswärewenn"
+  ],
+  "nische": "Wissenschaftliche Was wäre wenn Szenarien mit echter Physik und Mathe, als klare mathematische Animationen mit Formeln, Kurven und Diagrammen",
+  "stil": "html",
+  "skill": "manim-skill",
+  "sprache": "de",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#waswaerewenn #physik #wissenschaft #wissen",
+  "palette": {
+   "bg": "#14141f",
+   "band": "#14141f",
+   "accent": "#ff8c42"
+  },
+  "claim": "Echte Physik, verrückte Fragen",
+  "profil_lines": [
+   "WAS WÄRE",
+   "WENN"
+  ]
+ },
+ {
+  "slug": "sprachfakten",
+  "name": "Sprachfakten",
+  "brand": "SPRACHFAKTEN",
+  "alias_wunsch": [
+   "sprachfakten",
+   "sprach.fakten",
+   "sprachfakten.tv",
+   "diesprachfakten"
+  ],
+  "nische": "Herkunft von Wörtern, Redewendungen und Sprachen der Welt, mit animierter Typografie wie bei Remotion Videos",
+  "stil": "html",
+  "skill": "remotion-best-practices",
+  "sprache": "de",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#sprache #deutsch #wörter #fakten",
+  "palette": {
+   "bg": "#1b1035",
+   "band": "#1b1035",
+   "accent": "#ff6fb5"
+  },
+  "claim": "Woher unsere Wörter kommen",
+  "profil_lines": [
+   "SPRACH",
+   "FAKTEN"
+  ]
+ },
+ {
+  "slug": "essenfakten",
+  "name": "Essen Fakten",
+  "brand": "ESSEN FAKTEN",
+  "alias_wunsch": [
+   "essenfakten",
+   "essen.fakten",
+   "essenfakten.tv",
+   "dieessenfakten"
+  ],
+  "nische": "Herkunft von Lebensmitteln, Essensgeschichte und kuriose Gerichte weltweit, gezeichnet als Whiteboard Animation. Keine Diät oder Abnehmratschläge",
+  "stil": "html",
+  "skill": "whiteboard-animation",
+  "sprache": "de",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#essen #food #fakten #wissen",
+  "palette": {
+   "bg": "#f7f5ef",
+   "band": "#1d3a8a",
+   "accent": "#c0392b"
+  },
+  "claim": "Was wirklich auf deinem Teller liegt",
+  "profil_lines": [
+   "ESSEN",
+   "FAKTEN"
+  ]
+ },
+ {
+  "slug": "sportrekorde",
+  "name": "Sport Rekorde",
+  "brand": "SPORT REKORDE",
+  "alias_wunsch": [
+   "sportrekorde",
+   "sport.rekorde",
+   "sportrekorde.tv",
+   "diesportrekorde"
+  ],
+  "nische": "Kuriose Sportgeschichte, Rekorde und Olympia Fakten mit animierten Diagrammen, Zahlen und Vergleichen. Keine Bilder echter Sportler",
+  "stil": "html",
+  "skill": "diagram-animation",
+  "sprache": "de",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#sport #rekorde #olympia #fakten",
+  "palette": {
+   "bg": "#f3efe6",
+   "band": "#14302a",
+   "accent": "#2f8f5b"
+  },
+  "claim": "Rekorde in Zahlen",
+  "profil_lines": [
+   "SPORT",
+   "REKORDE"
+  ]
+ },
+ {
+  "slug": "techfakten",
+  "name": "Techfakten",
+  "brand": "TECHFAKTEN",
+  "alias_wunsch": [
+   "techfakten",
+   "tech.fakten",
+   "techfakten.tv",
+   "dietechfakten"
+  ],
+  "nische": "Wie Maschinen, Gebäude und Erfindungen von innen funktionieren, als isometrische 2.5D Explosionszeichnungen",
+  "stil": "html",
+  "skill": "isometric-animation",
+  "sprache": "de",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#technik #erfindungen #wissen #fakten",
+  "palette": {
+   "bg": "#121d33",
+   "band": "#121d33",
+   "accent": "#3fa7d6"
+  },
+  "claim": "So funktioniert es von innen",
+  "profil_lines": [
+   "TECH",
+   "FAKTEN"
+  ]
+ },
+ {
+  "slug": "koerperwunder",
+  "name": "Körperwunder",
+  "brand": "KÖRPERWUNDER",
+  "alias_wunsch": [
+   "koerperwunder",
+   "koerper.wunder",
+   "koerperwunder.tv",
+   "körperwunder"
+  ],
+  "nische": "Erstaunliche Fakten über den menschlichen Körper, erklärt mit einem einfachen Bild aus dem Alltag pro Video. Keine medizinischen Ratschläge, keine Diagnosen",
+  "stil": "html",
+  "skill": "iart-explainer-video",
+  "sprache": "de",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#körper #wissen #biologie #fakten",
+  "palette": {
+   "bg": "#f4ede1",
+   "band": "#2b2118",
+   "accent": "#d94f2b"
+  },
+  "claim": "Dein Körper kann mehr, als du denkst",
+  "profil_lines": [
+   "KÖRPER",
+   "WUNDER"
+  ]
+ },
+ {
+  "slug": "erdeextrem",
+  "name": "Erde Extrem",
+  "brand": "ERDE EXTREM",
+  "alias_wunsch": [
+   "erdeextrem",
+   "erde.extrem",
+   "erdeextrem.tv",
+   "dieerdeextrem"
+  ],
+  "nische": "Extreme Orte, Länder Rekorde und Naturphänomene als Ranglisten mit großen Zahlen im Stil von Jahresrückblicken",
+  "stil": "html",
+  "skill": "wrapped-video",
+  "sprache": "de",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#erde #rekorde #geografie #fakten",
+  "palette": {
+   "bg": "#3a0ca3",
+   "band": "#3a0ca3",
+   "accent": "#06d6a0"
+  },
+  "claim": "Die extremsten Orte der Erde",
+  "profil_lines": [
+   "ERDE",
+   "EXTREM"
+  ]
+ },
+ {
   "slug": "akteversessen",
   "name": "Akte Vergessen",
   "brand": "AKTE VERGESSEN",
@@ -72,20 +351,6 @@
   "hashtags": "#geld #wirtschaft #fakten"
  },
  {
-  "slug": "techfakten",
-  "name": "Techfakten",
-  "brand": "TECHFAKTEN",
-  "alias_wunsch": [
-   "dietechfakten",
-   "techfakten.tv"
-  ],
-  "nische": "Erfindungen, Technikgeschichte, Zukunftstechnik, Raumfahrttechnik, KI erklärt",
-  "slots": [
-   "14:00"
-  ],
-  "hashtags": "#technik #erfindungen #wissen"
- },
- {
   "slug": "tierweltextrem",
   "name": "Tierwelt Extrem",
   "brand": "TIERWELT EXTREM",
@@ -98,118 +363,6 @@
    "13:00"
   ],
   "hashtags": "#tiere #natur #fakten"
- },
- {
-  "slug": "weltallwissen",
-  "name": "Weltall Wissen",
-  "brand": "WELTALL WISSEN",
-  "alias_wunsch": [
-   "weltallwissen",
-   "weltall.wissen"
-  ],
-  "nische": "Planeten, Sterne, Raumfahrt, Universum, Was wäre wenn Szenarien",
-  "slots": [
-   "20:00"
-  ],
-  "hashtags": "#weltall #astronomie #wissen"
- },
- {
-  "slug": "geschichtekompakt",
-  "name": "Geschichte Kompakt",
-  "brand": "GESCHICHTE KOMPAKT",
-  "alias_wunsch": [
-   "geschichtekompakt",
-   "geschichte.kompakt"
-  ],
-  "nische": "Imperien, Herrscher, historische Wendepunkte, Alltag in früheren Zeiten. Sachlich, keine Verherrlichung, keine Gewaltdetails",
-  "slots": [
-   "19:00"
-  ],
-  "hashtags": "#geschichte #history #wissen"
- },
- {
-  "slug": "koerperwunder",
-  "name": "Körperwunder",
-  "brand": "KÖRPERWUNDER",
-  "alias_wunsch": [
-   "koerperwunder",
-   "koerper.wunder"
-  ],
-  "nische": "Erstaunliche Fakten über den menschlichen Körper, Sinne, Organe, Rekorde. Keine medizinischen Ratschläge, keine Diagnosen",
-  "slots": [
-   "12:00"
-  ],
-  "hashtags": "#körper #biologie #fakten"
- },
- {
-  "slug": "erdeextrem",
-  "name": "Erde Extrem",
-  "brand": "ERDE EXTREM",
-  "alias_wunsch": [
-   "erdeextrem",
-   "erde.extrem"
-  ],
-  "nische": "Extreme Orte, Naturphänomene, Wetter, Vulkane, Länder Rekorde",
-  "slots": [
-   "21:00"
-  ],
-  "hashtags": "#natur #erde #fakten"
- },
- {
-  "slug": "waswaerewenn",
-  "name": "Was wäre wenn",
-  "brand": "WAS WÄRE WENN",
-  "alias_wunsch": [
-   "waswaerewenn.de",
-   "waswaerewenn.kanal"
-  ],
-  "nische": "Wissenschaftliche Was wäre wenn Szenarien, sauber erklärt mit echter Physik und Biologie",
-  "slots": [
-   "10:00"
-  ],
-  "hashtags": "#waswaerewenn #wissenschaft #wissen"
- },
- {
-  "slug": "essenfakten",
-  "name": "Essen Fakten",
-  "brand": "ESSEN FAKTEN",
-  "alias_wunsch": [
-   "essenfakten",
-   "essen.fakten"
-  ],
-  "nische": "Herkunft von Lebensmitteln, Essensgeschichte, kuriose Gerichte weltweit. Keine Diät oder Abnehmratschläge",
-  "slots": [
-   "09:00"
-  ],
-  "hashtags": "#essen #food #fakten"
- },
- {
-  "slug": "sprachfakten",
-  "name": "Sprachfakten",
-  "brand": "SPRACHFAKTEN",
-  "alias_wunsch": [
-   "sprachfakten",
-   "sprach.fakten"
-  ],
-  "nische": "Herkunft von Wörtern, Sprachen der Welt, Redewendungen erklärt",
-  "slots": [
-   "08:00"
-  ],
-  "hashtags": "#sprache #deutsch #wissen"
- },
- {
-  "slug": "sportrekorde",
-  "name": "Sport Rekorde",
-  "brand": "SPORT REKORDE",
-  "alias_wunsch": [
-   "sportrekorde.de",
-   "sport.rekorde"
-  ],
-  "nische": "Kuriose Sportgeschichte, Rekorde, Olympia Fakten, keine aktuellen Spielerbilder von Personen ohne freie Lizenz",
-  "slots": [
-   "22:00"
-  ],
-  "hashtags": "#sport #rekorde #fakten"
  },
  {
   "slug": "zukunftsfakten",

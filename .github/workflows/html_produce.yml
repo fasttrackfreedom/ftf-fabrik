@@ -1,0 +1,128 @@
+name: YouTube HTML Stil produzieren
+on:
+  push:
+    branches: [main]
+    paths: ["youtube/*/v*/script.json"]
+  schedule:
+    - cron: "17 1-23/3 * * *"
+  workflow_dispatch:
+    inputs:
+      v:
+        description: "kanal:vNN (leer = das naechste offene)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: html-produce
+  cancel-in-progress: false
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    outputs:
+      v: ${{ steps.f.outputs.v }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: f
+        run: |
+          if [ -n "${{ github.event.inputs.v }}" ]; then L="${{ github.event.inputs.v }}"; else
+            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); [ -f $d/script.json ] && [ -f $d/index.html ] && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -1); fi
+          echo "v=$L" >> $GITHUB_OUTPUT; echo "Offen: $L"
+  tts:
+    needs: find
+    if: needs.find.outputs.v != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq sox libsox-fmt-all
+      - run: pip install -q qwen-tts soundfile && pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: qwen3-tts-base-1.7b-v1
+      - run: |
+          V="${{ needs.find.outputs.v }}"; K=${V%%:*}; N=${V#*:}
+          python3 youtube/html/html_tts_chunk.py . $K $N ${{ matrix.chunk }} 16 /tmp/wav
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wav-${{ matrix.chunk }}
+          path: /tmp/wav
+          if-no-files-found: ignore
+          retention-days: 2
+  render:
+    needs: [find, tts]
+    if: needs.find.outputs.v != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q soundfile && cd youtube/html && npm i --silent
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: wav-*
+          merge-multiple: true
+          path: /tmp/wav
+      - run: |
+          V="${{ needs.find.outputs.v }}"; K=${V%%:*}; N=${V#*:}
+          python3 youtube/html/html_render_job.py . $K $N ${{ matrix.job }} 12 /tmp/wav /tmp/render
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.job }}
+          path: /tmp/render/*.mp4
+          if-no-files-found: ignore
+          retention-days: 2
+  assemble:
+    needs: [find, tts, render]
+    if: needs.find.outputs.v != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig
+      - run: pip install -q soundfile numpy pillow && cd youtube/html && npm i --silent
+      - run: mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: wav-*
+          merge-multiple: true
+          path: /tmp/wav
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          merge-multiple: true
+          path: /tmp/render
+      - run: |
+          V="${{ needs.find.outputs.v }}"; K=${V%%:*}; N=${V#*:}
+          ls /tmp/render
+          case "$K" in htmltest*) export HTML_NO_QUEUE=1;; esac
+          python3 youtube/html/html_produce.py . $K $N /tmp/wav /tmp/render
+      - run: |
+          git config user.name "FTF Fabrik"; git config user.email "fabrik@users.noreply.github.com"
+          rm -f youtube/html/_outro_run.html
+          git add -A site/yt youtube
+          git commit -m "YouTube HTML Stil produziert: ${{ needs.find.outputs.v }}" || exit 0
+          for i in 1 2 3; do git pull --rebase --autostash -q && git push && break; sleep 5; done

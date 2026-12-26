@@ -1,0 +1,5 @@
+@font-face{font-family:"Archivo Black";src:url(fonts/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:"DM Sans";src:url(fonts/DMSans.ttf);font-weight:100 1000}
+@font-face{font-family:"Comic Relief";src:url(fonts/ComicRelief-Bold.ttf)}
+html,body{margin:0;padding:0;overflow:hidden;width:100vw;height:100vh}
+canvas,svg{display:block}

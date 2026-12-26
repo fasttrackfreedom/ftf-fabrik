@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="lib/base.css"></head><body><canvas id="c"></canvas>
+<script src="lib/kit.js"></script><script>
+// Fester Schluss fuer alle HTML Videos. PAL und TXT werden von html_produce.py eingesetzt.
+const PAL={"bg":"#121d33","accent":"#ffd23f"};const TXT=["Dieser Kanal läuft mit KI.","Eigener Kanal? Link in Bio."];
+const c=document.getElementById('c'),g=c.getContext('2d');
+window.setup=async(T,o)=>{K.T=T;c.width=o.width;c.height=o.height};
+window.seek=t=>{const W=c.width,H=c.height,por=H>W,s=Math.min(W,H)/1080;g.fillStyle=PAL.bg;g.fillRect(0,0,W,H);
+ const cx=por?W/2:W*0.3,cy=por?H*0.42:H*0.5,k=K.back(K.seg(t,0,0.6));
+ g.save();g.translate(cx,cy);g.scale(s*k,s*k);g.fillStyle='#f4ead5';g.strokeStyle='#111';g.lineWidth=10;g.beginPath();g.roundRect(-170,-280,340,560,46);g.fill();g.stroke();
+ g.fillStyle='#e94b3c';g.beginPath();g.roundRect(-140,-230,280,420,16);g.fill();g.fillStyle='#f4ead5';g.beginPath();g.moveTo(-35,-80);g.lineTo(-35,40);g.lineTo(65,-20);g.closePath();g.fill();g.restore();
+ for(let i=0;i<5;i++){const a=K.seg(t,0.3+i*0.15,0.8+i*0.15),x=cx+(i-2)*170*s,y=cy+330*s-(1-K.eo(a))*400*s+Math.sin(t*3+i)*8*s;g.globalAlpha=a;g.fillStyle=PAL.accent;g.strokeStyle='#111';g.lineWidth=6*s;g.beginPath();g.arc(x,y,48*s,0,7);g.fill();g.stroke();g.globalAlpha=1}
+ g.textAlign='center';g.fillStyle='#fff';const tx=por?W/2:W*0.68,f=(por?60:70)*s;g.font=`900 ${f}px "Archivo Black",sans-serif`;
+ g.globalAlpha=K.seg(t,0.4,0.9);g.fillText(TXT[0],tx,por?H*0.12:H*0.42);g.fillStyle=PAL.accent;g.globalAlpha=K.seg(t,0.9,1.4);g.fillText(TXT[1],tx,por?H*0.12+f*1.4:H*0.42+f*1.5);g.globalAlpha=1;
+};</script></body></html>
