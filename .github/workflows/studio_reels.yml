@@ -50,7 +50,7 @@ jobs:
       - name: Pakete
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-fmt-all >/dev/null
-          pip install -q soundfile numpy qwen-tts faster-whisper && pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q soundfile numpy qwen-tts faster-whisper librosa && pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           cd tools/studio/kit && npm install --silent --ignore-scripts && npx playwright install --with-deps chromium >/dev/null
       - name: Stimme A
         run: python3 tools/studio/voice.py "tools/studio/reels/$R"

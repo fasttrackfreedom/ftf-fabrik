@@ -4,7 +4,7 @@ import json, os, sys, re, difflib
 P = sys.argv[1]; D = json.load(open(f"{P}/script.json", encoding="utf-8")); LANG = D.get("lang", "de")
 os.environ["QWEN_LANG"] = "English" if LANG == "en" else "German"
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "youtube", "anim", "voice"))
-import qwen_voice, soundfile as sf, numpy as np
+import qwen_voice, librosa, soundfile as sf, numpy as np
 from faster_whisper import WhisperModel
 W = WhisperModel("small", device="cpu", compute_type="int8")
 norm = lambda s: re.sub(r"[^a-zäöüß0-9]", "", s.lower())
@@ -18,7 +18,7 @@ for i, text in enumerate(D["sentences"]):
     for k in range(4):
         f = f"{P}/audio/s/{i:02d}_{k}.wav"; qwen_voice.synth([(text, f)])
         w, sr = sf.read(f); w = trim(w.mean(1) if w.ndim > 1 else w, sr); sec = len(w) / sr; rate = len(text) / max(sec, .1)
-        heard = " ".join(s.text for s in W.transcribe(f, language=LANG, beam_size=3)[0])
+        heard = " ".join(s.text for s in W.transcribe(librosa.resample(w.astype(np.float32), orig_sr=sr, target_sr=16000), language=LANG, beam_size=3)[0])
         sim = max(difflib.SequenceMatcher(None, norm(heard), norm(x)).ratio() for x in (text, disp))
         score = sim - (0 if 8 <= rate <= 26 else .5)
         print(f"{i}.{k} sim {sim:.2f} tempo {rate:.0f} | {heard}", flush=True)
