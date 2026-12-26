@@ -305,11 +305,10 @@
    "19:30"
   ],
   "done_long": true,
-  "done_shorts": 4,
+  "done_shorts": 6,
   "done_thumb": true,
   "id": "nv6Aeb3OOg4",
-  "done_link": false,
-  "note": "short5 und short6 fehlen, Lauf gestoppt wegen parallelem Upload Lauf"
+  "done_link": false
  },
  {
   "v": "v19",
@@ -324,8 +323,10 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "2GhX9bVWFXA",
+  "done_link": false
  }
 ]
