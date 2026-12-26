@@ -1,0 +1,35 @@
+{
+ "id": "marshmallow",
+ "acct": "mindsetfabrik",
+ "lang": "de",
+ "title": "Der Marshmallow Test misst etwas anderes",
+ "caption": "Der Marshmallow Test misst etwas anderes\n\nGeduld hat oft weniger mit Disziplin zu tun, als alle sagen.",
+ "tags": [
+  "#mindset",
+  "#psychologie",
+  "#geduld",
+  "#disziplin",
+  "#fakten"
+ ],
+ "sources": [
+  "Watts, Duncan, Quan, Psychological Science 2018",
+  "Mischel et al., Stanford 1960er bis 1970er",
+  "Kidd, Palmeri, Aslin, Cognition 2013"
+ ],
+ "sentences": [
+  "Ein Kind, ein Marshmallow und ein leerer Raum.",
+  "Wenn es wartet, bekommt es zwei.",
+  "Angeblich verrät dieser Test, wie erfolgreich du später wirst. Stimmt das?",
+  "Zweitausendachtzehn wurde er mit über neunhundert Kindern wiederholt.",
+  "Und der berühmte Effekt schrumpfte stark.",
+  "Warum? Viel davon erklärten Herkunft und Umfeld.",
+  "Stell dir vor, bei dir zu Hause werden Versprechen ständig gebrochen. Würdest du warten?",
+  "Geduld ist also oft kein Talent, sondern Vertrauen.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "3": "2018 wurde er mit über 900 Kindern wiederholt."
+ },
+ "datum": "2026-12-26-03"
+}

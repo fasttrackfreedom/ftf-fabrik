@@ -1,15 +1,16 @@
 // Usage:
 //   node render.mjs stills 0.5,3,7.2 out_dir      -> PNG stills
 //   node render.mjs video out.mp4 [fps] [from] [to] -> frames piped to ffmpeg (no audio)
-import { chromium } from 'playwright';
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(new URL('../kit/package.json', import.meta.url))('playwright');
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-const ROOT = path.dirname(fileURLToPath(import.meta.url)); // decodes %20 etc., so paths with spaces work
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.woff2': 'font/woff2', '.m4a': 'audio/mp4' };
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'); const REEL = process.env.REEL; // decodes %20 etc., so paths with spaces work
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2', '.m4a': 'audio/mp4' };
 const server = http.createServer((req, res) => {
   let p;
   try { p = path.resolve(ROOT, '.' + path.posix.normalize('/' + decodeURIComponent(req.url.split('?')[0]))); } catch { res.writeHead(400); res.end(); return; }
@@ -25,7 +26,7 @@ const GL = process.env.GL === 'swiftshader' ? ['--use-angle=swiftshader', '--ena
 // On Windows use the installed Chrome, falling back to Playwright's Chromium when it isn't there.
 // ANIM_BROWSER=msedge / chrome / bundled picks one (not BROWSER: many Linux shells already set that to e.g. firefox).
 const BR = process.env.ANIM_BROWSER || (process.platform === 'win32' ? 'chrome' : 'bundled');
-const launch = br => chromium.launch({ ...(br === 'bundled' ? {} : { channel: br }), args: [...GL, '--ignore-gpu-blocklist'] });
+const launch = br => chromium.launch({ ...(process.env.CHROME ? { executablePath: process.env.CHROME } : br === 'bundled' ? {} : { channel: br }), args: [...GL, '--ignore-gpu-blocklist'] });
 const browser = await launch(BR).catch(e => {
   if (process.env.ANIM_BROWSER || BR === 'bundled') throw e;
   console.log(`[render] could not start ${BR}; using Playwright's Chromium`);
@@ -34,10 +35,10 @@ const browser = await launch(BR).catch(e => {
 const page = await browser.newPage({ viewport: { width: 720, height: 1280 } });
 page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.log('[page]', m.text()); });
 page.on('pageerror', e => console.log('[pageerror]', e.message));
-await page.goto(`http://127.0.0.1:${port}/index.html?render=1`);
+await page.goto(`http://127.0.0.1:${port}/core/index.html?render=1&reel=${REEL}`);
 await page.waitForFunction(() => window.renderAt && window.ready);
 await page.evaluate(() => window.ready);
-const shot = () => page.screenshot({ clip: { x: 0, y: 0, width: 720, height: 1280 }, type: 'png' });
+const shot = () => page.screenshot({ clip: { x: 0, y: 0, width: 720, height: 1280 }, type: 'jpeg', quality: 95 });
 
 const [mode, a, b, c, d, e] = process.argv.slice(2);
 if (mode === 'stills') {
@@ -45,14 +46,14 @@ if (mode === 'stills') {
   for (const t of a.split(',').map(Number)) {
     const t0 = Date.now();
     await page.evaluate(t => window.renderAt(t), t);
-    fs.writeFileSync(path.join(b, `t_${t.toFixed(2)}.png`), await shot());
+    fs.writeFileSync(path.join(b, `t_${t.toFixed(2)}.jpg`), await shot());
     console.log('still', t, Date.now() - t0, 'ms');
   }
 } else {
   const fps = Number(b || 30), dur = await page.evaluate(() => window.DURATION);
   const from = Number(c || 0), to = Math.min(Number(d || dur), dur);
   const n0 = Math.round(from * fps), n1 = Math.floor(to * fps);
-  const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'png', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', a], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', a], { stdio: ['pipe', 'inherit', 'inherit'] });
   const T0 = Date.now();
   for (let n = n0; n < n1; n++) {
     await page.evaluate(t => window.renderAt(t), n / fps);

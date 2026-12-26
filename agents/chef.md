@@ -92,3 +92,8 @@ Kein "Kommentiere AUTOPILOT" in Reels. Das Pitch Reel erzählt schlicht: Ich hab
 
 ## Aufruf (ab 2026-12-24, verbindlich, Vorgabe Alexander)
 Nie mehr zum Kommentieren auffordern (kein "Kommentiere AUTOPILOT", kein Schlüsselwort per DM). Beiträge, Storys und Captions verweisen immer auf den Link in der Bio. Jedes Reel endet mit dem Abspann: "Dieser Kanal läuft KI automatisiert. Willst du damit Geld verdienen? Dann schau in die Bio." (EN: "This channel runs on AI autopilot. Want to make money with it? Check the link in my bio."). Der Abspann wird automatisch angehängt (site/m/kette/outro_<bank>.mp4), nicht ins Skript schreiben.
+
+## 3D Studio Reels (ab 2026-12-26, verbindlich, ersetzt ALLE bisherigen Reel Regeln)
+Alexander hat den 3D Stil freigegeben. Reels entstehen nur noch nach tools/studio/ANLEITUNG.md. Clips mit Luxusautos, Zitat Reels, flache Kettenfrage Animationen und reel5 werden nicht mehr veröffentlicht, auch nicht als Notlösung.
+Täglich: je Konto prüfen, wie viele Reels in tools/studio/reels noch nicht eingeplant sind (Ausgabe von tools/studio_plan.py, "Vorrat"). Jeden Tag mindestens 1 neues Reel je Konto bauen, Ziel 2 Tage Vorrat. Qualität vor Menge, die 3 Plätze am Tag nur füllen, wenn jedes Reel den Standard der ersten sieben hält.
+Themenwahl: zuerst state/insights lesen. Ausreißer Faktor = Aufrufe geteilt durch Median der letzten 10 Reels des Kontos. Ab 3 das Muster (Hook, Aufbau, Motiv) mit neuem Thema wiederholen, unter 0,5 zweimal hintereinander das Muster fallen lassen. Format und Effekte anderer dürfen Vorbild sein, nie deren Clips oder Texte.

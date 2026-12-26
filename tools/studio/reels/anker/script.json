@@ -1,0 +1,33 @@
+{
+ "id": "anker",
+ "acct": "psychofakten",
+ "lang": "de",
+ "title": "Ein Glücksrad verändert deine Meinung",
+ "caption": "Ein Glücksrad verändert deine Meinung\n\nWer die erste Zahl nennt, steuert dein Gefühl für den Preis.",
+ "tags": [
+  "#psychologie",
+  "#denkfehler",
+  "#verhandlung",
+  "#gehirn",
+  "#fakten"
+ ],
+ "sources": [
+  "Tversky und Kahneman, Science 1974"
+ ],
+ "sentences": [
+  "Ein Glücksrad kann deine Meinung verändern.",
+  "Bei einer Gruppe blieb es auf zehn stehen, bei der anderen auf fünfundsechzig.",
+  "Danach sollten alle schätzen, wie viel Prozent der UN Länder in Afrika liegen.",
+  "Die mit der Zehn schätzten fünfundzwanzig Prozent. Die mit der Fünfundsechzig schätzten fünfundvierzig.",
+  "Dabei hatte das Rad mit der Frage gar nichts zu tun.",
+  "Dein Gehirn klammert sich an die erste Zahl, die es hört. Das ist der Ankereffekt.",
+  "Deshalb zeigt dir ein guter Verkäufer gern zuerst das teuerste Teil.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "1": "Bei einer Gruppe blieb es auf 10 stehen, bei der anderen auf 65.",
+  "3": "Die mit der 10 schätzten 25 Prozent. Die mit der 65 schätzten 45."
+ },
+ "datum": "2026-12-26-06"
+}

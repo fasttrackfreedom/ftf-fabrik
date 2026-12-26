@@ -1,0 +1,37 @@
+{
+ "id": "diskette",
+ "acct": "claudeweg",
+ "lang": "de",
+ "title": "So viele Disketten passen in dein Handy",
+ "caption": "So viele Disketten passen in dein Handy\n\nRund 87.000 Stück für 128 Gigabyte. Und trotzdem ist die Diskette bis heute das Symbol für Speichern.",
+ "tags": [
+  "#technik",
+  "#ki",
+  "#wusstestdu",
+  "#nostalgie",
+  "#fakten"
+ ],
+ "sources": [
+  "Eigene Rechnung: 128 GB geteilt durch 1.474.560 Byte je Diskette, 3,3 mm Dicke",
+  "IBM History: Floppy disk storage"
+ ],
+ "sentences": [
+  "Ein Handy mit hundertachtundzwanzig Gigabyte Speicher.",
+  "Wie viele Disketten bräuchtest du dafür?",
+  "Auf eine Diskette passten nur eins Komma vier vier Megabyte.",
+  "Du bräuchtest also rund siebenundachtzigtausend Stück.",
+  "Übereinander gestapelt sind das über zweihundertachtzig Meter. Fast so hoch wie der Eiffelturm.",
+  "Aber warum ist ausgerechnet die Diskette noch heute das Symbol für Speichern?",
+  "In den Neunzigern trug man seine Dateien darauf mit sich herum.",
+  "Die Diskette verschwand, das Bild blieb. Heute klicken Menschen darauf, die nie eine in der Hand hatten.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "0": "Ein Handy mit 128 Gigabyte Speicher.",
+  "2": "Auf eine Diskette passten nur 1,44 Megabyte.",
+  "3": "Du bräuchtest also rund 87.000 Stück.",
+  "4": "Übereinander gestapelt sind das über 280 Meter. Fast so hoch wie der Eiffelturm."
+ },
+ "datum": "2026-12-26-01"
+}

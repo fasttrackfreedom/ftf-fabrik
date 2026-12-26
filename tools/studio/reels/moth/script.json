@@ -1,0 +1,35 @@
+{
+ "id": "moth",
+ "acct": "theaifreeway",
+ "lang": "en",
+ "title": "The first computer bug was a real bug",
+ "caption": "The first computer bug was a real bug\n\nHarvard, 1947. The moth is still taped to the page.",
+ "tags": [
+  "#tech",
+  "#ai",
+  "#history",
+  "#didyouknow",
+  "#facts"
+ ],
+ "sources": [
+  "Smithsonian National Museum of American History: Log Book With Computer Bug, September 9, 1947, Harvard Mark II",
+  "Computer History Museum"
+ ],
+ "sentences": [
+  "A moth once got stuck inside a giant computer.",
+  "It was nineteen forty seven, at Harvard, and the machine was called the Mark Two.",
+  "It kept making errors, so the team went looking inside.",
+  "And there it was. A real moth, trapped in a relay.",
+  "They taped it into the logbook and wrote: first actual case of bug being found.",
+  "But why actual? Because engineers had been calling faults bugs since the eighteen hundreds.",
+  "So the moth did not invent the word. It just turned an old joke into a real insect.",
+  "And that page, moth included, is now in a museum in Washington.",
+  "This channel runs on AI autopilot.",
+  "Want to make money with it? Check the link in my bio."
+ ],
+ "display": {
+  "1": "It was 1947, at Harvard, and the machine was called the Mark II.",
+  "5": "But why actual? Because engineers had been calling faults bugs since the 1800s."
+ },
+ "datum": "2026-12-26-02"
+}

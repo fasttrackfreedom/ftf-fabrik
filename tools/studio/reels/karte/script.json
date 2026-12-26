@@ -1,0 +1,33 @@
+{
+ "id": "karte",
+ "acct": "dasgeldkraftwerk",
+ "lang": "de",
+ "title": "Mit Karte zahlst du mehr, ohne es zu merken",
+ "caption": "Mit Karte zahlst du mehr, ohne es zu merken\n\nGleiches Ticket, gleiches Spiel, mehr als doppelt so hohes Gebot.",
+ "tags": [
+  "#geld",
+  "#sparen",
+  "#finanzen",
+  "#psychologie",
+  "#geldtipps"
+ ],
+ "sources": [
+  "Prelec und Simester, Marketing Letters 2001"
+ ],
+ "sentences": [
+  "Mit Karte zahlst du oft mehr, ohne es zu merken.",
+  "Forscher am MIT versteigerten Tickets für ein Basketballspiel.",
+  "Die eine Gruppe musste bar zahlen.",
+  "Die andere durfte mit Kreditkarte zahlen.",
+  "Die Kartengruppe bot im Schnitt mehr als doppelt so viel.",
+  "Aber wieso? Es ist doch dasselbe Geld.",
+  "Bei Bargeld siehst du, wie es verschwindet. Das tut ein bisschen weh, und genau das bremst dich.",
+  "Bei der Karte piept es nur. Und die Bremse ist weg.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "1": "Forscher am MIT versteigerten Tickets für ein Basketballspiel."
+ },
+ "datum": "2026-12-26-04"
+}

@@ -5,8 +5,8 @@ import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
-import { SHOTS, CAPTIONS, DURATION, FADES } from './shots.js';
 
+const qs = new URLSearchParams(location.search), REEL = (qs.get('reel') || '').replace(/[^\w-]/g, '');
 const W = 720, H = 1280;
 const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
 renderer.setPixelRatio(1);
@@ -28,11 +28,12 @@ const SKY_FRAG = `
     gl_FragColor = vec4(c,1.0);
     #include <colorspace_fragment>
   }`;
+let SKY = [0x2b78d6, 0x5b9fea, 0x92c3f2, 0xa9cdf1];
 export function skyMaterial() {
   return new THREE.ShaderMaterial({
     uniforms: {
-      top: { value: new THREE.Color(0x2b78d6) }, mid: { value: new THREE.Color(0x5b9fea) },
-      horizon: { value: new THREE.Color(0x92c3f2) }, floorC: { value: new THREE.Color(0xa9cdf1) },
+      top: { value: new THREE.Color(SKY[0]) }, mid: { value: new THREE.Color(SKY[1]) },
+      horizon: { value: new THREE.Color(SKY[2]) }, floorC: { value: new THREE.Color(SKY[3]) },
     },
     vertexShader: `varying vec3 vDir; void main(){ vDir = (modelMatrix*vec4(position,1.)).xyz - cameraPosition; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); gl_Position.z = gl_Position.w; }`,
     fragmentShader: SKY_FRAG, side: THREE.BackSide, depthWrite: false, toneMapped: false,
@@ -71,7 +72,7 @@ export function makeStage({ shadowSize = 3, sunDir = [-3, 6, 4], sun = 2.3 } = {
   key.position.set(...sunDir); key.castShadow = true;
   key.shadow.mapSize.set(1536, 1536);
   const c = key.shadow.camera; c.left = c.bottom = -shadowSize; c.right = c.top = shadowSize; c.near = 0.5; c.far = 30;
-  key.shadow.bias = -0.0004; key.shadow.normalBias = 0.02; key.shadow.radius = 4;
+  key.shadow.bias = -0.0012; key.shadow.normalBias = 0.035; key.shadow.radius = 4;
   scene.add(key, key.target);
   const rim = new THREE.DirectionalLight(0xdbe9ff, 1.2); rim.position.set(4, 3, -5); scene.add(rim);
   scene.userData.key = key;
@@ -86,13 +87,14 @@ const renderPass = new RenderPass(dummyScene, dummyCam);
 const bokeh = new BokehPass(dummyScene, dummyCam, { focus: 2, aperture: 0.002, maxblur: 0.01 });
 const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), 0.25, 0.4, 1.6);
 const grade = new ShaderPass({
-  uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uVig: { value: 0.28 } },
+  uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uVig: { value: 0.15 } },
   vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
   fragmentShader: `uniform sampler2D tDiffuse; uniform float uTime, uVig; varying vec2 vUv;
     float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + uTime*7.13) * 43758.5453); }
     void main(){ vec4 c = texture2D(tDiffuse, vUv);
       vec2 q = vUv - 0.5; q.x *= 0.5625;
       c.rgb *= 1.0 - uVig * smoothstep(0.18, 0.62, length(q));
+      float lu = dot(c.rgb, vec3(0.299,0.587,0.114)); c.rgb = mix(vec3(lu), c.rgb, 1.22);
       c.rgb += (h(vUv*1280.0) - 0.5) * 0.018;
       gl_FragColor = c; }`,
 });
@@ -103,6 +105,9 @@ composer.addPass(new OutputPass());
 composer.addPass(grade);
 
 // ---------- timeline ----------
+await document.fonts.load('800 40px Cap');
+const { SHOTS, CAPTIONS, DURATION, FADES, META } = await import(`../../reels/${REEL}/shots.js`);
+if (META?.sky) SKY = META.sky;
 const capEl = document.getElementById('cap');
 const fadeEl = document.getElementById('fade');
 const hud = document.getElementById('hud');
@@ -121,7 +126,7 @@ window.renderAt = (t) => {
   const lt = t - def.start;
   const r = shot.update(lt, t) || {};
   const cam = shot.camera;
-  cam.aspect = W / H; cam.updateProjectionMatrix();
+  cam.aspect = W / H; cam.zoom = r.zoom ?? 0.84; cam.updateProjectionMatrix();
   shot.scene.userData.sky.position.copy(cam.position);
   renderPass.scene = bokeh.scene = shot.scene;
   renderPass.camera = bokeh.camera = cam;
@@ -137,7 +142,8 @@ window.renderAt = (t) => {
   composer.render();
   // captions + fades
   const c = CAPTIONS.filter(c => t >= c[0]).pop();
-  capEl.textContent = c && (c[2] == null || t < c[2]) ? c[1] : '';
+  capEl.textContent = c ? c[1] : '';
+  const ck = c && c[1] ? Math.min(1, (t - c[0]) / 0.1) : 1; capEl.style.transform = `scale(${0.86 + 0.14 * ck})`;
   let f = 0;
   for (const [a, b, c2, d] of FADES) if (t >= a && t < d) f = Math.max(f, t < b ? (t - a) / (b - a) : t < c2 ? 1 : (d - t) / (d - c2));
   fadeEl.style.opacity = f;
@@ -146,7 +152,6 @@ window.renderAt = (t) => {
 };
 
 // interactive preview: ?t=12.3 for a still, otherwise realtime playback
-const qs = new URLSearchParams(location.search);
 window.ready = document.fonts.ready.then(() => true);
 if (qs.has('t')) window.ready.then(() => window.renderAt(parseFloat(qs.get('t'))));
 else if (!qs.has('render')) {

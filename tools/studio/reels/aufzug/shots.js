@@ -1,35 +1,6 @@
-import * as THREE from 'three';
-import { makeHuman } from './human.js';
-import { glowSprite, sparks, streak, rippleOverlay } from './props.js';
-import { kf, lerp, smooth, easeOut, easeIn, easeInOut, range, clamp, V, cam, place, shake } from './anim.js';
-
-// ---------- Timing aus der Stimme (audio/timing.json) ----------
-let TM;
-try { TM = await (await fetch('./audio/timing.json')).json(); }
-catch { TM = { duration: 30, sentences: Array.from({ length: 8 }, (_, i) => ({ text: '', start: i * 3.7, end: i * 3.7 + 3.4 })) }; }
-const S = TM.sentences;
-export const DURATION = TM.duration;
-const st = i => (i === 0 ? 0 : (S[i - 1].end + S[i].start) / 2);
-const en = i => (i === S.length - 1 ? DURATION + 1 : st(i + 1));
-
-// Untertitel: 1 bis 3 Woerter, nach Zeichenlaenge verteilt
-export const CAPTIONS = [];
-for (const s of S) {
-  const words = s.text.split(/\s+/).filter(Boolean), chunks = [];
-  let cur = [];
-  for (const w of words) {
-    cur.push(w);
-    const L = cur.join(' ').length;
-    if (cur.length >= 3 || L >= 13 || /[.,:!?]$/.test(w)) { chunks.push(cur.join(' ')); cur = []; }
-  }
-  if (cur.length) chunks.push(cur.join(' '));
-  const total = chunks.reduce((a, c) => a + c.length + 2, 0);
-  let t = s.start;
-  for (const c of chunks) { CAPTIONS.push([t, c.replace(/[.,:]$/, '')]); t += (s.end - s.start) * (c.length + 2) / total; }
-  CAPTIONS.push([s.end + 0.05, '']);
-}
-export const FADES = [[st(2) - 0.16, st(2) - 0.04, st(2) + 0.04, st(2) + 0.2]];
-
+import * as L from '../../core/src/lib.js';
+const { THREE, person, glowSprite, sparks, streak, label, pop, kf, lerp, smooth, easeOut, easeIn, easeInOut, range, clamp, V, cam, place, shake } = L;
+import { rippleOverlay } from '../../core/src/props.js';
 // ---------- Bausteine ----------
 const shadow = o => { o.traverse(c => { if (c.isMesh) { c.castShadow = true; c.receiveShadow = true; } }); return o; };
 const box = (w, h, d, mat, p = [0, 0, 0]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(...p); return m; };
@@ -96,17 +67,17 @@ const dofOn = (c, p, a = 0.004) => ({ focus: c.position.distanceTo(p), aperture:
 
 // ============ 1: Kabine stuerzt, Mann springt ============
 function shotFall(variant) {
-  return ({ makeStage }) => {
+  return ({ makeStage, dur }) => {
     const scene = makeStage({ shadowSize: 3, sun: 2.4 }); noGround(scene);
     const tw = tower(40); scene.add(tw);
     const cb = cabin(); scene.add(cb);
-    const man = makeHuman('casual', { shirt: SHIRT }); man.root.rotation.y = 0.15; cb.add(man.root);
+    const man = person({ shirt: SHIRT, hair: 0x2b1c12, beard: false }); man.root.rotation.y = 0.15; cb.add(man.root);
     const lines = []; for (let i = 0; i < 14; i++) { const s = streak(0xffffff); scene.add(s); lines.push(s); }
     const c = cam(variant ? 30 : 36);
     return {
       scene, camera: c,
       update(t) {
-        const L = en(variant) - st(variant);
+        const L = dur;
         tw.position.y = -110 + t * 9;                      // Gerüst rauscht nach oben = Kabine faellt
         const jk = variant === 0 ? range(t, L * 0.45, L * 0.95) : range(t, 0.2, L * 0.7);
         jumpPose(man, jk);
@@ -127,9 +98,10 @@ function shotSame({ makeStage }) {
   const scene = makeStage({ shadowSize: 3 }); noGround(scene);
   const tw = tower(40); scene.add(tw);
   const cb = cabin(); scene.add(cb);
-  const man = makeHuman('casual', { shirt: SHIRT }); man.root.rotation.y = 0.35; cb.add(man.root);
+  const man = person({ shirt: SHIRT, hair: 0x2b1c12, beard: false }); man.root.rotation.y = 0.35; cb.add(man.root);
   const a1 = arrow(MAT.red), a2 = arrow(MAT.red);
-  a1.rotation.z = Math.PI; a2.rotation.z = Math.PI; a1.position.set(-1.5, 2.2, 1.25); a2.position.set(0.42, 2.6, 0.95);
+  a1.rotation.z = Math.PI; a2.rotation.z = Math.PI; a1.position.set(-1.02, 2.2, 0.95); a2.position.set(0.3, 2.6, 0.95);
+  const eq = label('gleich schnell', 0.2, '#ffc400'); scene.add(eq);
   scene.add(a1, a2);
   const c = cam(40);
   return {
@@ -139,8 +111,8 @@ function shotSame({ makeStage }) {
       man.setPose(SCARED); man.setMouth(0.4);
       const k = easeOut(range(t, 0.3, 1.2));
       a1.setLen(1.4 * k); a2.setLen(1.4 * k);
-      a1.position.y = 1.0 + 1.4 * k + 0.32; a2.position.y = 0.6 + 1.4 * k + 0.32;
-      place(c, [1.3, 1.8, 5.6], [-0.35, 1.35, 0]);
+      a1.position.y = a2.position.y = 0.75 + 1.4 * k + 0.32; eq.position.set(-0.25, 3.0, 1); eq.scale.setScalar(pop(t, 0.7));
+      place(c, [0.7, 1.8, 6.0], [-0.25, 1.5, 0]); eq.face(c);
       return { dof: dofOn(c, V(0, 1.3, 0), 0.002), bloom: 0.45 };
     },
   };
@@ -149,7 +121,7 @@ function shotSame({ makeStage }) {
 // ============ 4: kleiner gruener Pfeil hoch gegen riesigen roten runter ============
 function shotArrows({ makeStage }) {
   const scene = makeStage({ shadowSize: 2.5 });
-  const man = makeHuman('casual', { shirt: SHIRT }); scene.add(man.root);
+  const man = person({ shirt: SHIRT, hair: 0x2b1c12, beard: false }); scene.add(man.root);
   const up = arrow(MAT.green), dn = arrow(MAT.red);
   up.position.set(-0.75, 0.2, 0.2); dn.rotation.z = Math.PI; dn.position.set(0.75, 4.2, 0.2);
   scene.add(up, dn);
@@ -192,7 +164,7 @@ function shotImpact({ makeStage }) {
   const scene = makeStage({ shadowSize: 3 });
   const tw = tower(4); scene.add(tw);
   const cb = cabin(); scene.add(cb);
-  const man = makeHuman('casual', { shirt: SHIRT }); man.root.rotation.y = 0.2; cb.add(man.root);
+  const man = person({ shirt: SHIRT, hair: 0x2b1c12, beard: false }); man.root.rotation.y = 0.2; cb.add(man.root);
   const sp = sparks(140, { speed: 3, spread: 1.6, dir: V(0, 0.3, 1), seed: 4 }); scene.add(sp);
   const sp2 = sparks(120, { speed: 3, spread: 1.6, dir: V(0, 0.3, -1), seed: 7 }); scene.add(sp2);
   const rip = rippleOverlay(cb.userData.floor);
@@ -222,7 +194,7 @@ function shotImpact({ makeStage }) {
 function shotFlat({ makeStage }) {
   const scene = makeStage({ shadowSize: 3, sunDir: [-1, 8, 2] });
   const cb = cabin(2.0, 2.3); scene.add(cb); cb.userData.top.forEach(o => (o.visible = false));
-  const man = makeHuman('casual', { shirt: SHIRT });
+  const man = person({ shirt: SHIRT, hair: 0x2b1c12, beard: false });
   man.root.rotation.x = -Math.PI / 2; man.root.position.set(0, 0.2, 0.85); cb.add(man.root);
   man.setPose({ lSh: [0, 0, 0.9], rSh: [0, 0, -0.9], lHip: [0, 0, 0.15], rHip: [0, 0, -0.15] });
   const rip = rippleOverlay(cb.userData.floor);
@@ -245,10 +217,11 @@ function shotBrake({ makeStage }) {
   const scene = makeStage({ shadowSize: 3 }); noGround(scene);
   const tw = tower(40); scene.add(tw);
   const cb = cabin(); scene.add(cb);
-  const man = makeHuman('casual', { shirt: SHIRT }); man.root.rotation.y = 0.25; cb.add(man.root);
+  const man = person({ shirt: SHIRT, hair: 0x2b1c12, beard: false }); man.root.rotation.y = 0.25; cb.add(man.root);
   const jaws = [];
   for (const x of [-0.82, 0.82]) for (const s of [-1, 1]) { const j = box(0.08, 0.22, 0.1, MAT.brake); j.position.set(x + s * 0.12, 0.05, -0.1); cb.add(j); jaws.push([j, x, s]); }
   const sps = [-0.82, 0.82].map((x, i) => { const p = sparks(90, { speed: 2.2, spread: 1.2, dir: V(0, -1, 0.6), seed: 11 + i, gravity: -5 }); p.position.set(x, 0.05, -0.05); scene.add(p); return p; });
+  const fb = label('FANGBREMSE', 0.04, '#ffc400'); scene.add(fb); jaws.forEach(([j]) => { const p = box(0.05, 0.1, 0.12, MAT.wall, [0, 0.16, 0]); j.add(p); });
   const c = cam(38);
   const TB = 0.9;
   return {
@@ -266,19 +239,11 @@ function shotBrake({ makeStage }) {
       const sh = t > TB && t < TB + 0.7 ? shake(t * 6, 8, 5) : [0, 0, 0];
       const k2 = smooth(range(t, TB + 1.2, TB + 3));
       const look = [lerp(0.82, 0, k2), lerp(0.08, 1.45, k2), lerp(-0.1, 0, k2)];
-      place(c, [lerp(1.45, 0.45, k2) + sh[0] * 3, lerp(0.3, 1.55, k2) + sh[1] * 3, lerp(0.85, 2.9, k2)], look);
+      place(c, [lerp(0.93, 0.45, k2) + sh[0] * 3, lerp(0.3, 1.55, k2) + sh[1] * 3, lerp(1.15, 2.9, k2)], look);
+      fb.position.set(0.84, 0.36, 0.1); fb.scale.setScalar(pop(t, TB) * (1 - k2) + 0.0001); fb.face(c);
       return { dof: dofOn(c, V(...look)), bloom: 0.6 };
     },
   };
 }
 
-export const SHOTS = [
-  { start: st(0), end: en(0), build: shotFall(0) },
-  { start: st(1), end: en(1), build: shotFall(1) },
-  { start: st(2), end: en(2), build: shotSame },
-  { start: st(3), end: en(3), build: shotArrows },
-  { start: st(4), end: en(4), build: shotWide },
-  { start: st(5), end: en(5), build: shotImpact },
-  { start: st(6), end: en(6), build: shotFlat },
-  { start: st(7), end: en(7), build: shotBrake },
-];
+export const { SHOTS, CAPTIONS, DURATION, FADES, META } = await L.timeline(import.meta.url, [shotFall(0), shotFall(1), shotSame, shotArrows, shotWide, shotImpact, shotFlat, shotBrake].map(x => [1, x]), { handle: '@claudeweg', accent: 0xff7a3c });

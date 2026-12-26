@@ -144,6 +144,7 @@ def produce(date, offline=False, only=None, keep=None):
 
         # Reels: Wechsel aus Erfolgszitat und Pitch (2 Zitate, 1 Pitch bei 3 am Tag)
         # Ab 2026-12-24: alle Reels sind Reichweite (Kettenfrage), verkauft wird über Beiträge und Storys
+        n_reel = 0  # Reels kommen seit 2026-12-26 nur noch aus dem 3D Studio (tools/studio_plan.py)
         kinds = ["quote"] * n_reel
         hooks = list(p.get("hooks") or [])
         if hooks:
@@ -297,6 +298,8 @@ def produce(date, offline=False, only=None, keep=None):
     os.makedirs(os.path.join(ROOT, "state/schedule"), exist_ok=True)
     with open(os.path.join(ROOT, f"state/schedule/{date.isoformat()}.json"), "w", encoding="utf-8") as f:
         json.dump(sorted(schedule, key=lambda x: x["at"]), f, ensure_ascii=False, indent=1)
+    import studio_plan
+    studio_plan.apply(date.isoformat())
     mroot = os.path.join(ROOT, "site/m")
     for d in os.listdir(mroot):
         try:

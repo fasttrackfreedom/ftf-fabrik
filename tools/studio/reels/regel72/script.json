@@ -1,0 +1,36 @@
+{
+ "id": "regel72",
+ "acct": "geldwissenkompakt",
+ "lang": "de",
+ "title": "Wann verdoppelt sich dein Geld?",
+ "caption": "Wann verdoppelt sich dein Geld?\n\nTeile 72 durch den Zinssatz. Faustregel, genau gerechnet sind es bei drei Prozent etwa 23,4 Jahre.",
+ "tags": [
+  "#finanzen",
+  "#geldwissen",
+  "#zinseszins",
+  "#inflation",
+  "#mathe"
+ ],
+ "sources": [
+  "Regel von 72, Näherung an ln(2) / ln(1 + r)"
+ ],
+ "sentences": [
+  "Du legst tausend Euro an. Wann werden daraus zweitausend?",
+  "Dafür brauchst du nur eine Zahl: zweiundsiebzig.",
+  "Teile sie durch den Zinssatz. Bei sechs Prozent sind es zwölf Jahre.",
+  "Bei zwei Prozent dauert es sechsunddreißig Jahre.",
+  "Und das Gemeine? Die Regel funktioniert auch rückwärts.",
+  "Bei drei Prozent Inflation ist dein Geld nach rund vierundzwanzig Jahren nur noch die Hälfte wert.",
+  "Unter dem Kopfkissen schrumpft es also, während du schläfst.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "0": "Du legst 1.000 Euro an. Wann werden daraus 2.000?",
+  "1": "Dafür brauchst du nur eine Zahl: 72.",
+  "2": "Teile sie durch den Zinssatz. Bei 6 Prozent sind es 12 Jahre.",
+  "3": "Bei 2 Prozent dauert es 36 Jahre.",
+  "5": "Bei 3 Prozent Inflation ist dein Geld nach rund 24 Jahren nur noch die Hälfte wert."
+ },
+ "datum": "2026-12-26-05"
+}
