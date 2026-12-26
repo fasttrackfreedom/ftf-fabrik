@@ -22,6 +22,20 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           cd tools/studio/kit && npm install --silent --ignore-scripts && npx playwright install --with-deps chromium
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: qwen3-tts-base-1.7b-v1
+      - name: Stimme A
+        run: |
+          P=tools/studio/${{ github.event.inputs.projekt }}
+          if [ -f "$P/script.json" ] && [ ! -f "$P/audio/vo.wav" ]; then
+            sudo apt-get install -y -qq sox libsox-fmt-all >/dev/null
+            pip install -q soundfile numpy qwen-tts && pip install -q --force-reinstall --no-deps torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            python3 tools/studio/voice.py "$P"
+          fi
       - name: Render
         env: { GL: swiftshader }
         run: |
@@ -44,6 +58,6 @@ jobs:
         run: |
           git config user.name "ftf-studio" && git config user.email "studio@users.noreply.github.com"
           rm -f tools/studio/*/node_modules
-          git add site/m/sample/studio
+          git add site/m/sample/studio tools/studio/*/audio 2>/dev/null; git add site/m/sample/studio
           git commit -qm "Studio Render ${{ github.event.inputs.projekt }} ${{ github.event.inputs.modus }}" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 7; done
