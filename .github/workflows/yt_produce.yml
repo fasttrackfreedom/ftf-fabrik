@@ -42,7 +42,7 @@ jobs:
         id: todo
         run: |
           if [ -n "${{ github.event.inputs.v }}" ]; then L="${{ github.event.inputs.v }}"; else
-            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); [ -f $d/script.json ] && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -4 | tr '\n' ' '); fi
+            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); [ -f $d/script.json ] && [ ! -f $d/index.html ] && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -4 | tr '\n' ' '); fi
           echo "list=$L" >> $GITHUB_OUTPUT; echo "Offen: $L"
       - name: Produzieren
         if: steps.todo.outputs.list != ''
