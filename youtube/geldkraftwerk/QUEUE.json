@@ -17,7 +17,8 @@
   "done_thumb": false,
   "id": "gTfq5vtTG3Y",
   "done_link": false,
-  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal"
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
+  "link_note": "Verknuepfen klappt nicht (kein Video waehlbar), vermutlich Bestaetigung noetig"
  },
  {
   "v": "geldkraftwerk/v02",
@@ -27,17 +28,18 @@
   "shorts": [
    "11:15",
    "11:30",
-   "11:45",
-   "12:00",
-   "12:15",
-   "12:30"
+   "13:15",
+   "13:30",
+   "13:45",
+   "14:00"
   ],
   "done_long": true,
-  "done_shorts": 2,
+  "done_shorts": 6,
   "done_thumb": false,
   "id": "aBJ4nd9e9Ps",
   "done_link": false,
-  "note": "Upload Limit erreicht nach short2, short3 bis short6 fehlen"
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
+  "link_note": "Verknuepfen klappt nicht (kein Video waehlbar), vermutlich Bestaetigung noetig"
  },
  {
   "v": "geldkraftwerk/v03",
@@ -52,9 +54,13 @@
    "19:15",
    "19:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 5,
+  "done_thumb": false,
+  "id": "sbLLq3uFJ2I",
+  "note": "Upload Limit erreicht nach short5, short6 fehlt",
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
+  "link_note": "Verknuepfen klappt nicht (kein Video waehlbar), vermutlich Bestaetigung noetig"
  },
  {
   "v": "geldkraftwerk/v04",
