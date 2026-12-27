@@ -1,0 +1,36 @@
+{
+ "id": "flugzeugtuer",
+ "acct": "claudeweg",
+ "lang": "de",
+ "title": "Geht die Flugzeugtür mitten im Flug auf?",
+ "caption": "Geht die Flugzeugtür mitten im Flug auf?\n\nDer Griff ist für jeden erreichbar. Trotzdem hält etwas die Tür zu, das du nicht sehen kannst.",
+ "tags": [
+  "#flugzeug",
+  "#physik",
+  "#wusstestdu",
+  "#flugangst",
+  "#fakten"
+ ],
+ "sources": [
+  "MiGFlug, Can You Really Open a Plane Door in Flight (A321: 7,46 psi, rund 7,8 Tonnen; Asiana 8124, 26.05.2023)",
+  "National Geographic, Interview mit einem Flugunfall Experten"
+ ],
+ "sentences": [
+  "Kann jemand mitten im Flug die Flugzeugtür aufreißen?",
+  "Der Griff ist für jeden erreichbar. Was hält sie also zu?",
+  "Die Luft. In der Kabine ist viel mehr Druck als draußen.",
+  "Und die Tür sitzt wie ein Stöpsel im Rahmen. Der Druck presst sie fest hinein.",
+  "Zum Öffnen müsstest du sie erst nach innen ziehen. Gegen fast acht Tonnen.",
+  "Das schafft kein Mensch. Auch zehn schaffen es nicht.",
+  "Trotzdem ging zweitausenddreiundzwanzig bei einem Flug eine Tür auf. Wie das?",
+  "Das Flugzeug war kurz vor der Landung. So tief unten fehlt der Druck, der sie zuhält. Es landete sicher.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "4": "Zum Öffnen müsstest du sie erst nach innen ziehen. Gegen fast 8 Tonnen.",
+  "5": "Das schafft kein Mensch. Auch 10 schaffen es nicht.",
+  "6": "Trotzdem ging 2023 bei einem Flug eine Tür auf. Wie das?"
+ },
+ "datum": "2026-12-28-00"
+}

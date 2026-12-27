@@ -1,0 +1,34 @@
+{
+ "id": "hunger",
+ "acct": "dasgeldkraftwerk",
+ "lang": "de",
+ "title": "Warum du nie hungrig einkaufen solltest",
+ "caption": "Warum du nie hungrig einkaufen solltest\n\nHunger macht Lust auf alles. Sogar auf Dinge, die man gar nicht essen kann.",
+ "tags": [
+  "#geld",
+  "#sparen",
+  "#einkaufen",
+  "#psychologie",
+  "#geldtipps"
+ ],
+ "sources": [
+  "Xu, Schwarz, Wyer, Hunger promotes acquisition of nonfood objects, PNAS 2015 (Studie 4: 3,93 gegen 2,31 Klammern; Studie 5: Kaufhaus)"
+ ],
+ "sentences": [
+  "Geh nie hungrig einkaufen. Nicht mal für Büroklammern.",
+  "Forscher baten Studenten, vier Stunden nichts zu essen.",
+  "Dann bekamen die einen Kuchen. Die anderen blieben hungrig.",
+  "Jetzt durfte jeder Büroklammern mitnehmen, so viele er wollte.",
+  "Die Hungrigen nahmen rund siebzig Prozent mehr. Dabei kann man die nicht mal essen.",
+  "Fanden sie die Klammern schöner? Nein. Sie wollten einfach mehr haben.",
+  "Im Kaufhaus war es genauso. Je hungriger die Kunden, desto mehr Geld gaben sie aus.",
+  "Denn Hunger ruft nur ein Wort: haben. Also iss zuerst, und kauf dann ein.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "1": "Forscher baten Studenten, 4 Stunden nichts zu essen.",
+  "4": "Die Hungrigen nahmen rund 70 Prozent mehr. Dabei kann man die nicht mal essen."
+ },
+ "datum": "2026-12-28-03"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "hundeschein",
+ "acct": "geldwissenkompakt",
+ "lang": "de",
+ "title": "Dein Hund frisst 50 Euro. Geld weg?",
+ "caption": "Dein Hund frisst 50 Euro. Geld weg?\n\nEs gibt eine Stelle, die kaputte Scheine rettet. Sogar verdaute.",
+ "tags": [
+  "#geld",
+  "#hund",
+  "#finanzwissen",
+  "#bargeld",
+  "#fakten"
+ ],
+ "sources": [
+  "Deutsche Bundesbank, Beschädigtes Geld",
+  "Stuttgarter Zeitung, Verbrannt, verdaut, zerfleddert, 08.08.2022",
+  "Tagesspiegel, Die Geldprüfer von Mainz"
+ ],
+ "sentences": [
+  "Dein Hund frisst fünfzig Euro. Ist das Geld weg?",
+  "Nicht unbedingt. Denn in Mainz gibt es eine Art Krankenhaus für Geldscheine.",
+  "Dort prüft die Bundesbank verbrannte, nasse und zerfetzte Scheine.",
+  "Die Regel ist einfach. Du brauchst mehr als die Hälfte vom Schein.",
+  "Dann wird er ersetzt, in der Regel sogar kostenlos.",
+  "Und wenn dein Hund mehr als die Hälfte erwischt hat?",
+  "Dann heißt es warten, bis der Rest wieder rauskommt. Kein Witz, auch verdaute Scheine werden eingeschickt.",
+  "Nur mit Absicht kaputt machen darfst du ihn nicht. Dann ist das Geld wirklich weg.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "0": "Dein Hund frisst 50 Euro. Ist das Geld weg?"
+ },
+ "datum": "2026-12-28-04"
+}

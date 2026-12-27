@@ -1,0 +1,38 @@
+{
+ "id": "stempel",
+ "acct": "mindsetfabrik",
+ "lang": "de",
+ "title": "Fang nie bei null an",
+ "caption": "Fang nie bei null an\n\nZwei geschenkte Stempel, und fast doppelt so viele halten durch.",
+ "tags": [
+  "#mindset",
+  "#ziele",
+  "#motivation",
+  "#gewohnheiten",
+  "#durchhalten"
+ ],
+ "sources": [
+  "Nunes und Drèze, The Endowed Progress Effect, Journal of Consumer Research 2006",
+  "Coglode, Endowed Progress Effect"
+ ],
+ "sentences": [
+  "Willst du durchhalten? Dann fang nie bei null an.",
+  "In einer Autowäsche bekamen dreihundert Kunden eine Stempelkarte.",
+  "Die einen brauchten acht Stempel für eine Gratiswäsche.",
+  "Die anderen brauchten zehn. Aber zwei waren schon drauf.",
+  "Rechne nach. Beide mussten genau acht Mal kommen.",
+  "Trotzdem machten nur neunzehn Prozent die erste Karte voll. Bei der zweiten waren es vierunddreißig.",
+  "Warum? Wer sich schon unterwegs fühlt, will auch ankommen.",
+  "Also schreib auf deine Liste zuerst, was du schon geschafft hast.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "1": "In einer Autowäsche bekamen 300 Kunden eine Stempelkarte.",
+  "2": "Die einen brauchten 8 Stempel für eine Gratiswäsche.",
+  "3": "Die anderen brauchten 10. Aber 2 waren schon drauf.",
+  "4": "Rechne nach. Beide mussten genau 8 Mal kommen.",
+  "5": "Trotzdem machten nur 19 Prozent die erste Karte voll. Bei der zweiten waren es 34."
+ },
+ "datum": "2026-12-28-02"
+}

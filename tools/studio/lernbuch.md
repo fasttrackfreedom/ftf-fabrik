@@ -11,3 +11,15 @@ Kurze Erkenntnisse mit Datum. Nur zusammengefasste eigene Zahlen, nichts geschä
 - Eine Frage pro Video, nach der Antwort sofort Schluss (Substack Analyse eines großen 3D Kanals).
 - Neu gebaut: seekabel, schachroboter, gehen, gratis, muenzrand, steckdose.
 - Technik: Schilder und Zahlen bei Kamera Abstand unter 4,5 werden am Rand schnell abgeschnitten. Labels nicht höher als y 2,9 und nicht in Höhe der Untertitel. act() braucht Posen als [[0, POSE]], nicht als nacktes Objekt.
+
+## 2026-12-27
+- Zahlen von 18:36 Uhr, die 3D Reels sind erst 4 bis 18 Stunden alt. Erste echte Werte, nach 48 Stunden neu bewerten.
+- Median der letzten 10 Reels (junge Konten 6): claudeweg 14, theaifreeway 3, mindsetfabrik 96,5, dasgeldkraftwerk 119, geldwissenkompakt 87,5, psychofakten 116,5.
+- Klarer Ausreißer: aufzug (claudeweg) mit 444 Aufrufen, Faktor 31,7. Bester Wert aller Konten. Muster: bekannte Alltagsangst, falscher Volksglaube, Physik in einem Bild, beruhigendes Ende. Wiederholt mit flugzeugtuer.
+- theaifreeway: moth 124 (Faktor 41) und schachroboter 126 (Faktor 42). Der Faktor ist hoch, weil der Median fast 0 ist. Muster Technikgeschichte mit kuriosem Gegenstand läuft auf Englisch zweimal gleich gut. Wiederholt mit kaffeekamera.
+- Übrige 3D Reels: regel72 143 (1,6), marshmallow 131 (1,4), anker 122 (1,0), diskette 51 (3,6), seekabel 31 (2,2, erst 4 Stunden alt).
+- Schwach: karte (dasgeldkraftwerk) 15 Aufrufe, Faktor 0,13. Einmal unter 0,5. Fällt gratis (28.12.) auch durch, das Muster "Bezahltrick im Laden" fallen lassen.
+- Die flachen Kettenfrage Reels vom 25. und 26.12. blieben auf drei der vier jungen Konten bei 0 bis 4 Aufrufen (Faktor unter 0,1, zweimal hintereinander bei mindsetfabrik, geldwissenkompakt und psychofakten, nicht bei dasgeldkraftwerk mit 119 und 120). Muster endgültig fallen gelassen.
+- Markt: 3D Erklärvideos mit "Was wäre wenn" und "Hält das" Fragen gelten weiter als stark, die gefundenen Zahlen stammen aber von Anbietern und sind nicht belegt.
+- Neu gebaut: flugzeugtuer, kaffeekamera, stempel, hunger, hundeschein, fleck. Drei davon starten mit einer Frage.
+- Technik: Liegt das Hauptmotiv am Boden, Blickpunkt der Kamera auf y 0,7 bis 1,0 senken, dann bleibt es über den Untertiteln. Glas über dunklem Inhalt braucht envMapIntensity 0,2, sonst wirkt der Inhalt grau.

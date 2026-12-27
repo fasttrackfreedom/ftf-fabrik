@@ -1,0 +1,31 @@
+{
+ "id": "fleck",
+ "acct": "psychofakten",
+ "lang": "de",
+ "title": "Wer sieht den Fleck auf deinem Shirt?",
+ "caption": "Wer sieht den Fleck auf deinem Shirt?\n\nViel weniger Leute, als du denkst. Und dafür gibt es einen Namen.",
+ "tags": [
+  "#psychologie",
+  "#selbstbewusstsein",
+  "#denkfehler",
+  "#peinlich",
+  "#fakten"
+ ],
+ "sources": [
+  "Gilovich, Medvec, Savitsky, The Spotlight Effect in Social Judgment, Journal of Personality and Social Psychology 2000 (geschätzt rund 46 Prozent, tatsächlich rund 23 Prozent)"
+ ],
+ "sentences": [
+  "Du hast einen Fleck auf dem Shirt. Wer merkt es?",
+  "Dein Gefühl sagt: alle starren dich an.",
+  "Forscher haben das getestet. Studenten mussten in einem peinlichen Shirt in einen vollen Raum.",
+  "Danach sollten sie schätzen, wie vielen es aufgefallen ist.",
+  "Sie tippten auf fast die Hälfte. In Wahrheit war es nicht mal jeder Vierte.",
+  "Warum liegen wir so daneben? Weil du selbst die ganze Zeit an den Fleck denkst.",
+  "Aber die anderen denken gerade an sich.",
+  "Das nennt man Spotlight Effekt. Der Scheinwerfer leuchtet nur in deinem Kopf.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {},
+ "datum": "2026-12-28-05"
+}

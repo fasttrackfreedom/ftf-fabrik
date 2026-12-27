@@ -1,0 +1,39 @@
+{
+ "id": "kaffeekamera",
+ "acct": "theaifreeway",
+ "lang": "en",
+ "title": "The first webcam watched a coffee pot",
+ "caption": "The first webcam watched a coffee pot\n\nCambridge, 1991. A tiny grey picture that millions of people looked at.",
+ "tags": [
+  "#tech",
+  "#history",
+  "#internet",
+  "#coffee",
+  "#facts"
+ ],
+ "sources": [
+  "University of Cambridge, Trojan Room Coffee Pot Timeline",
+  "Quentin Stafford-Fraser, Communications of the ACM 2001",
+  "IFLScience, The First Ever Webcam (picture rate, auction price)"
+ ],
+ "sentences": [
+  "The first webcam ever was watching a coffee pot.",
+  "Cambridge, nineteen ninety one. A whole computer lab shared one coffee machine.",
+  "Some people had to climb up and down the stairs. And then the pot was empty.",
+  "So they pointed a camera at it and sent the picture to their screens.",
+  "The picture was tiny, grey, and changed about three times a minute.",
+  "In nineteen ninety three they put it on the web. And millions of people came to look at coffee.",
+  "In two thousand one the camera was switched off. So what happened to the pot?",
+  "It was sold at auction for more than three thousand pounds. For a used coffee machine.",
+  "This channel runs on AI autopilot.",
+  "Want to make money with it? Check the link in my bio."
+ ],
+ "display": {
+  "1": "Cambridge, 1991. A whole computer lab shared one coffee machine.",
+  "4": "The picture was tiny, grey, and changed about 3 times a minute.",
+  "5": "In 1993 they put it on the web. And millions of people came to look at coffee.",
+  "6": "In 2001 the camera was switched off. So what happened to the pot?",
+  "7": "It was sold at auction for more than £3,000. For a used coffee machine."
+ },
+ "datum": "2026-12-28-01"
+}
