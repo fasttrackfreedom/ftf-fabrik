@@ -1,0 +1,248 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Du schreibst jede Caption *von Null*? Mit diesen Prompts klingt die KI *wie du*.",
+    "sub": "Die *7 Schritte* dafür:",
+    "img": "notebook coffee desk",
+    "slides": [
+     [
+      "1. Beispiele geben",
+      "Kopiere 3 deiner besten Captions in den Chat. \"Beschreib meinen Ton in 5 Punkten.\" So lernt die KI deinen Stil statt eines Standardtons."
+     ],
+     [
+      "2. Regeln festhalten",
+      "\"Schreib mir aus diesen 5 Punkten eine kurze Stilregel.\" Speichere sie und füge sie jedes Mal oben ein."
+     ],
+     [
+      "3. Erster Satz zuerst",
+      "\"Gib mir 10 erste Sätze zu diesem Thema, jeder unter 10 Wörtern.\" Der erste Satz entscheidet, ob weitergelesen wird."
+     ],
+     [
+      "4. Ein Gedanke pro Caption",
+      "\"Kürze diesen Text auf einen einzigen Gedanken. Streich alles, was nicht dazu gehört.\""
+     ],
+     [
+      "5. Absätze statt Block",
+      "\"Teile den Text in kurze Absätze mit höchstens 2 Sätzen.\" Auf dem Handy liest sich das viel leichter."
+     ],
+     [
+      "6. Klarer Abschluss",
+      "\"Schlag mir 3 Schlusssätze vor, die sagen, was der Leser als Nächstes tun kann.\" Ohne Druck, ohne Übertreibung."
+     ],
+     [
+      "7. Gegenlesen lassen",
+      "\"Lies das als Fremder. Was ist unklar, was klingt nach Werbung?\" Dann selbst entscheiden, was bleibt."
+     ],
+     [
+      "Merke",
+      "Die KI liefert Entwürfe. Deine eigene Erfahrung und deine Meinung kann sie nicht erfinden. Die gehören immer rein."
+     ]
+    ]
+   },
+   {
+    "title": "Du weißt nicht, was deine Zielgruppe *wirklich fragt*? Die Antworten liegen *schon da*.",
+    "sub": "So findest du sie mit KI in *7 Schritten*:",
+    "img": "question marks paper",
+    "slides": [
+     [
+      "1. Fragen sammeln",
+      "Kopiere echte Fragen aus Kommentaren, Nachrichten, Foren oder Rezensionen zu deinem Thema in eine Liste. Nur Text, ohne Namen."
+     ],
+     [
+      "2. Sortieren lassen",
+      "\"Sortiere diese Fragen in Gruppen nach dem Problem dahinter.\" Meist bleiben 4 bis 6 große Themen übrig."
+     ],
+     [
+      "3. Häufigkeit zeigen",
+      "\"Welche Gruppe kommt am häufigsten vor?\" Das ist dein stärkstes Thema, nicht das, was dich selbst am meisten interessiert."
+     ],
+     [
+      "4. Wörter übernehmen",
+      "\"Welche Wörter benutzen die Leute selbst?\" Nimm genau diese Wörter in Titel und Texte, nicht Fachbegriffe."
+     ],
+     [
+      "5. Lücken finden",
+      "\"Welche Fragen bleiben in den Antworten meist offen?\" Dort fehlt gute Hilfe, dort lohnt sich Inhalt."
+     ],
+     [
+      "6. Inhalte planen",
+      "\"Mach aus jeder Gruppe 3 Beitragsideen und eine Idee für ein kleines digitales Produkt.\""
+     ],
+     [
+      "7. Prüfen",
+      "Poste eine Idee als Frage in deine Story oder deinen Beitrag. Die echten Reaktionen sind wichtiger als jede Vermutung."
+     ],
+     [
+      "Merke",
+      "Die KI erfindet keine Zielgruppe für dich. Sie ordnet nur, was echte Menschen schon gefragt haben. Darum zuerst sammeln."
+     ]
+    ]
+   },
+   {
+    "title": "Woher kommen die *Bilder* auf dieser Seite? Kein Fotograf, *keine geklauten Fotos*.",
+    "sub": "So entsteht jedes *Deckblatt*:",
+    "img": "camera lens",
+    "slides": [
+     [
+      "1. Ein Suchbegriff",
+      "Zu jedem Karussell gehört ein kurzer englischer Suchbegriff wie \"camera lens\". Er beschreibt die Stimmung, nicht eine Person."
+     ],
+     [
+      "2. Lizenzfreie Quelle",
+      "Das System sucht damit in einer lizenzfreien Bilddatenbank. Keine Fotos aus fremden Profilen, keine Bilder aus der Google Suche."
+     ],
+     [
+      "3. Keine echten Personen",
+      "Bewusst keine Promis, keine Namen, keine Marken als Aufhänger. Das schützt vor Ärger und bleibt ehrlich."
+     ],
+     [
+      "4. Zuschneiden",
+      "Das Bild wird automatisch auf das Format zugeschnitten und oben auf das Deckblatt gesetzt."
+     ],
+     [
+      "5. Headline darunter",
+      "Darunter kommt die Headline. Die gelben Stellen sind im Text mit Sternchen markiert und werden automatisch hervorgehoben."
+     ],
+     [
+      "6. Folien im gleichen Stil",
+      "Alle Inhaltsfolien nutzen dieselbe Schrift und dieselben Farben. So erkennt man die Seite sofort wieder."
+     ],
+     [
+      "7. Ein Mensch setzt den Rahmen",
+      "Was erlaubt ist, steht in festen Regeln. Die Maschine arbeitet täglich, die Regeln macht ein Mensch."
+     ],
+     [
+      "Mehr dazu",
+      "Wie das ganze System aufgebaut ist, steht im Bauplan. Den Link findest du in der Bio."
+     ]
+    ]
+   }
+  ],
+  "hooks": [],
+  "tip": "Gib der KI 3 deiner besten Texte und lass sie deinen Ton beschreiben. Diese Beschreibung fügst du ab jetzt jedem Auftrag hinzu."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Writing every caption *from scratch*? With these prompts AI sounds *like you*.",
+    "sub": "The *7 steps*:",
+    "img": "notebook coffee desk",
+    "slides": [
+     [
+      "1. Give examples",
+      "Paste 3 of your best captions into the chat. \"Describe my tone in 5 points.\" Now AI learns your style instead of a generic one."
+     ],
+     [
+      "2. Save the rules",
+      "\"Turn these 5 points into a short style guide.\" Save it and paste it at the top of every request."
+     ],
+     [
+      "3. First line first",
+      "\"Give me 10 opening lines on this topic, each under 10 words.\" The first line decides if anyone keeps reading."
+     ],
+     [
+      "4. One idea per caption",
+      "\"Cut this text down to a single idea. Remove everything that doesn't serve it.\""
+     ],
+     [
+      "5. Short paragraphs",
+      "\"Split the text into short paragraphs, 2 sentences max.\" Much easier to read on a phone."
+     ],
+     [
+      "6. Clear ending",
+      "\"Suggest 3 closing lines that tell the reader what to do next.\" No pressure, no hype."
+     ],
+     [
+      "7. Get a second read",
+      "\"Read this as a stranger. What's unclear, what sounds like an ad?\" Then you decide what stays."
+     ],
+     [
+      "Remember",
+      "AI gives you drafts. It can't invent your own experience or opinion. Those always belong in there."
+     ]
+    ]
+   },
+   {
+    "title": "Not sure what your audience *really asks*? The answers are *already out there*.",
+    "sub": "How to find them with AI in *7 steps*:",
+    "img": "question marks paper",
+    "slides": [
+     [
+      "1. Collect questions",
+      "Copy real questions from comments, messages, forums or reviews about your topic into a list. Text only, no names."
+     ],
+     [
+      "2. Group them",
+      "\"Sort these questions into groups by the problem behind them.\" Usually 4 to 6 big themes remain."
+     ],
+     [
+      "3. Find the biggest",
+      "\"Which group shows up most often?\" That's your strongest topic, not the one you personally like most."
+     ],
+     [
+      "4. Use their words",
+      "\"Which words do people use themselves?\" Put exactly those words in your titles, not jargon."
+     ],
+     [
+      "5. Spot the gaps",
+      "\"Which questions usually stay unanswered?\" That's where good help is missing and content pays off."
+     ],
+     [
+      "6. Plan content",
+      "\"Turn each group into 3 post ideas and one idea for a small digital product.\""
+     ],
+     [
+      "7. Test it",
+      "Post one idea as a question in your story or a post. Real reactions beat any guess."
+     ],
+     [
+      "Remember",
+      "AI doesn't invent an audience for you. It sorts what real people already asked. So collect first."
+     ]
+    ]
+   },
+   {
+    "title": "Where do the *images* on this page come from? No photographer, *no stolen photos*.",
+    "sub": "How every *cover* is made:",
+    "img": "camera lens",
+    "slides": [
+     [
+      "1. One search term",
+      "Every carousel has a short search term like \"camera lens\". It describes a mood, never a person."
+     ],
+     [
+      "2. Royalty free source",
+      "The system uses it to search a royalty free image library. No photos from other profiles, no images grabbed from search engines."
+     ],
+     [
+      "3. No real people",
+      "No celebrities, no names, no brands as hooks. That avoids trouble and keeps it honest."
+     ],
+     [
+      "4. Crop",
+      "The image is cropped to size automatically and placed at the top of the cover."
+     ],
+     [
+      "5. Headline below",
+      "The headline goes underneath. The yellow parts are marked with asterisks in the text and highlighted automatically."
+     ],
+     [
+      "6. Same style everywhere",
+      "Every slide uses the same font and colors. That's how you recognize the page instantly."
+     ],
+     [
+      "7. A human sets the rules",
+      "What's allowed is written down in fixed rules. The machine works daily, a human makes the rules."
+     ],
+     [
+      "Learn more",
+      "How the whole system is built is in the blueprint. The link is in my bio."
+     ]
+    ]
+   }
+  ],
+  "hooks": [],
+  "tip": "Give AI 3 of your best texts and let it describe your tone. Add that description to every request from now on."
+ }
+}
