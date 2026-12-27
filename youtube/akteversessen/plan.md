@@ -12,8 +12,8 @@ Alle Themen haben die Hook Prüfung bestanden. Der zweite Satz bringt bis Sekund
 Gewinner Muster (bekannter Name aus Sage oder Schatzsuche):
 7. 10 verschollene Schätze, nach denen bis heute gesucht wird
 8. 10 Sagenorte in Deutschland und was wirklich dahintersteckt
-9. 10 Städte aus Legenden, die man wirklich gefunden hat
-10. 10 Phantominseln, die auf alten Karten standen
+9. 10 Städte aus Legenden, die man wirklich gefunden hat (v09, 15 Städte)
+10. 10 Phantominseln, die auf alten Karten standen (v10, 15 Inseln)
 11. 10 Geisterstädte, die über Nacht verlassen wurden
 12. 10 rätselhafte Funde, die nicht in ihre Zeit passen
 13. 10 Höhlen und Tunnel mit ungelösten Rätseln

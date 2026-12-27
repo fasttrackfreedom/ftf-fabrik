@@ -13,9 +13,9 @@ Noch keine Zahlen auf diesem Kanal. Reihenfolge nach Hook Prüfung und Lehren de
 Gewinner Muster der Schwesterkanäle (Person, Rätsel, Verbot, Zahl):
 5. Die größten Fälscher der Geschichte und wie man sie erwischte
 6. Die teuersten Fehler der Wirtschaftsgeschichte
-7. Die seltsamsten Steuern der Geschichte: Fenster, Bärte und Urin
+7. Die seltsamsten Steuern der Geschichte: Fenster, Bärte und Urin (v07)
 8. Verschollene Schätze von Königen und Kaufleuten, und was wirklich bekannt ist
-9. Staaten, die pleitegingen: von Spanien bis Argentinien
+9. Staaten, die pleitegingen: von Spanien bis Argentinien (v08)
 10. Die reichsten Familien der Geschichte, die alles verloren haben
 11. Wie wurden die Medici, Fugger und Welser zu den Bankiers Europas?
 
