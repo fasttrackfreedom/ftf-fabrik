@@ -2863,5 +2863,55 @@
   "tries": 0,
   "media_id": "18123298202323159",
   "published_at": "2026-12-27T07:36:20.678324+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-27/claudeweg/car1/s01.jpg": {
+  "tries": 1,
+  "media_id": "18151839580586910",
+  "published_at": "2026-12-27T08:06:41.238568+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-27/mindsetfabrik/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18037152509865921",
+  "published_at": "2026-12-27T08:06:41.238568+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-27/dasgeldkraftwerk/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18125605352594123",
+  "published_at": "2026-12-27T08:06:41.238568+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-27/geldwissenkompakt/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "17923876758468239",
+  "published_at": "2026-12-27T08:06:41.238568+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-27/psychofakten/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18157866466543240",
+  "published_at": "2026-12-27T08:06:41.238568+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/regel72.mp4": {
+  "tries": 0,
+  "media_id": "18659914870029545",
+  "published_at": "2026-12-27T08:06:41.238568+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/aufzug.mp4": {
+  "tries": 0,
+  "media_id": "18076658618788267",
+  "published_at": "2026-12-27T08:06:41.238568+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/marshmallow.mp4": {
+  "tries": 0,
+  "media_id": "18036950540879689",
+  "published_at": "2026-12-27T08:06:41.238568+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/karte.mp4": {
+  "tries": 0,
+  "media_id": "18004456002020463",
+  "published_at": "2026-12-27T08:06:41.238568+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/anker.mp4": {
+  "tries": 0,
+  "media_id": "18107437235467398",
+  "published_at": "2026-12-27T08:06:41.238568+00:00"
  }
 }
