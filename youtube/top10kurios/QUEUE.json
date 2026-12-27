@@ -150,7 +150,7 @@
   "done_shorts": 6,
   "done_thumb": true,
   "id": "38A-rJKaL2Q",
-  "done_link": false
+  "done_link": true
  },
  {
   "v": "v11",
@@ -169,7 +169,7 @@
   "done_shorts": 6,
   "done_thumb": true,
   "id": "9js09tEymEg",
-  "done_link": false
+  "done_link": true
  },
  {
   "v": "v12",
@@ -188,7 +188,7 @@
   "done_shorts": 6,
   "done_thumb": true,
   "id": "ESFJxXsemhA",
-  "done_link": false,
+  "done_link": true,
   "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist"
  },
  {
@@ -208,7 +208,7 @@
   "done_shorts": 6,
   "done_thumb": true,
   "id": "XoSs2aQWAvo",
-  "done_link": false,
+  "done_link": true,
   "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist"
  },
  {
@@ -247,7 +247,7 @@
   "done_long": true,
   "done_shorts": 6,
   "done_thumb": true,
-  "done_link": false,
+  "done_link": true,
   "id": "c98z6JuPcfs",
   "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist"
  },
@@ -342,9 +342,10 @@
    "19:15",
    "19:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "Kt0izT94inA"
  },
  {
   "v": "v21",
@@ -359,8 +360,9 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "UkdIghGxDYU"
  }
 ]
