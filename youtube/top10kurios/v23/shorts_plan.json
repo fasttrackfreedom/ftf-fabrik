@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "SIE FIEL DREITAUSEND METER",
+   "title": "Sie fiel in den Regenwald"
+  },
+  {
+   "seg": "p7",
+   "hook": "SECHZIG STUNDEN AUF DEM MEERESGRUND",
+   "title": "Gefangen im gesunkenen Schiff"
+  },
+  {
+   "seg": "p2",
+   "hook": "ZEHN KILOMETER OHNE FALLSCHIRM",
+   "title": "Der höchste Sturz ohne Fallschirm"
+  },
+  {
+   "seg": "p5",
+   "hook": "ER ÜBERLEBTE BEIDE ATOMBOMBEN",
+   "title": "Er überlebte zwei Atombomben"
+  },
+  {
+   "seg": "p6",
+   "hook": "DREIZEHN GRAD KÖRPERTEMPERATUR",
+   "title": "Achtzig Minuten unter dem Eis"
+  },
+  {
+   "seg": "p10",
+   "hook": "SIEBEN MAL VOM BLITZ GETROFFEN",
+   "title": "Sieben Blitze, ein Mann"
+  }
+ ]
+}

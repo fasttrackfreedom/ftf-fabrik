@@ -14,10 +14,10 @@ Gewinner Muster (konkretes Experiment, Test oder Geschichte mit Zahl):
 7. 10 Experimente, die heute verboten wären (zurückgestellt, überschneidet sich stark mit v02)
 8. 10 Psychotricks, mit denen Casinos dein Geld behalten (v07)
 9. 10 Wahrnehmungstests, bei denen fast jeder durchfällt (v08)
-10. 10 echte Fälle, in denen Menschen sich an Dinge erinnerten, die nie passiert sind
+10. 10 echte Fälle, in denen Menschen sich an Dinge erinnerten, die nie passiert sind (v09)
 11. 10 Studien, in denen ganz normale Menschen Unerwartetes taten
 12. 10 Lügen, die dein Gehirn dir jeden Tag erzählt
-13. 10 Experimente über Angst, die selbst die Forscher überrascht haben
+13. 10 Experimente über Angst, die selbst die Forscher überrascht haben (v10)
 
 Gewinner mit genau einer Änderung (Shorts 30 bis 40 Sekunden):
 14. 10 Experimente mit Kindern, die unser Denken verändert haben

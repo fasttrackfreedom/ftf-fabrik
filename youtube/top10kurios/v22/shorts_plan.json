@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "IN DER PYRAMIDE IST EIN LEERER RAUM",
+   "title": "Der Raum, den niemand betrat"
+  },
+  {
+   "seg": "p10",
+   "hook": "KLEOPATRA WAR NÄHER AN DER MONDLANDUNG",
+   "title": "Kleopatra und die Mondlandung"
+  },
+  {
+   "seg": "p2",
+   "hook": "DIESEN GANG SAH NIEMAND",
+   "title": "Geheimer Gang in der Pyramide"
+  },
+  {
+   "seg": "p3",
+   "hook": "HINTER DER TÜR IST NOCH EINE TÜR",
+   "title": "Die Türen in der Pyramide"
+  },
+  {
+   "seg": "p9",
+   "hook": "DIE PYRAMIDEN WAREN WEISS",
+   "title": "Die Pyramiden waren einst weiß"
+  },
+  {
+   "seg": "p6",
+   "hook": "KEINE SKLAVEN BAUTEN DIE PYRAMIDEN",
+   "title": "Wer die Pyramiden wirklich baute"
+  }
+ ]
+}

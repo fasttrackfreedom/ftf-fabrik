@@ -7,11 +7,11 @@ Für alle: der zweite Satz bringt spätestens bei Sekunde 4 ein neues Bild oder 
 ## Gewinner Muster (Verbot, Gefahr, Rätsel, Selbstbezug), neues Thema
 1. 10 Orte in Deutschland, die du niemals betreten darfst (v20)
 2. 10 Dinge in deinem Haushalt, die giftiger sind, als du denkst (v21)
-3. 10 Geheimnisse der Pyramiden, die bis heute niemand erklären kann
+3. 10 Geheimnisse der Pyramiden, die bis heute niemand erklären kann (v22)
 4. Was passiert mit deinem Körper, wenn die Erde aufhört, sich zu drehen?
-5. 10 Menschen, die überlebt haben, was eigentlich niemand überlebt
+5. 10 Menschen, die überlebt haben, was eigentlich niemand überlebt (v23)
 6. 10 Dinge aus dem Weltall, die die Erde jederzeit treffen könnten
-7. 10 Schätze, die bis heute niemand gefunden hat
+7. 10 Schätze, die bis heute niemand gefunden hat (zurückgestellt, Akte Vergessen v07 hat das Thema)
 
 ## Gewinner mit genau einer Änderung (Shorts 30 bis 40 Sekunden statt 55)
 8. 10 Inseln, die du niemals betreten darfst
