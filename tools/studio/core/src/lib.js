@@ -206,6 +206,14 @@ export const ground = (color = 0x8ccf7a, r = 40) => { const m = new THREE.Mesh(n
 export const dof = (c, p, a = 0.003) => ({ focus: c.position.distanceTo(Array.isArray(p) ? V(...p) : p), aperture: a, maxblur: 0.01 });
 export const noGround = s => s.traverse(o => { if (o.material?.isShadowMaterial) o.visible = false; });
 
+// ---------- Haeufige Helfer ----------
+// Szene kurz: sc({fov, sh}, (scene, cam, dur, at) => t => {...})
+export const sc = (o, f) => ({ makeStage, dur, at }) => { const s = makeStage({ shadowSize: o.sh || 3 }), c = cam(o.fov || 38), u = f(s, c, dur, at); return { scene: s, camera: c, update: t => u(t) || {} }; };
+export function cross(sz = 0.8) { const X = new THREE.Group(), m = mat(0xe8262b, { clearcoat: 1, roughness: 0.3 }); for (const r of [0.8, -0.8]) X.add(box(sz, sz * 0.2, 0.1, m, [0, 0, 0], [0, 0, r])); return shadow(X); }
+export const room = (s, z = -1.2, wall = 0xbfd9f7, floor = 0xb98a5e) => { s.add(box(9, 5, 0.1, mat(wall, { roughness: 0.9 }), [0, 2.5, z]), box(9, 0.16, 0.06, mat(0xffffff), [0, 0.08, z + 0.07]), ground(floor)); };
+// Sprechblase, Spitze unten (tip -1 links, 1 rechts). Schaut nach +z
+export function bubble(text, w = 0.9, h = 0.42, color = '#1b2130', tip = -1, bg = 0xffffff) { const g = new THREE.Group(), m = mat(bg, { roughness: 0.5, clearcoat: 0.4 }); g.add(box(w, h, 0.08, m, [0, 0, 0], null, 0.038)); const c = new THREE.Mesh(new THREE.ConeGeometry(0.08, 0.24, 4), m); c.position.set(tip * w * 0.28, -h / 2 - 0.07, 0); c.rotation.z = Math.PI + tip * 0.35; g.add(c); const p = panel(w * 0.9, h * 0.86, text, { color }); p.position.z = 0.045; g.add(p); return shadow(g); }
+
 // ---------- Abspann: Kanal laeuft KI automatisiert, Bio ----------
 function outro({ makeStage, meta, lang, dur }) {
   const de = lang !== 'en', scene = makeStage({ shadowSize: 3 });

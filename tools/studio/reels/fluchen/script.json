@@ -1,0 +1,36 @@
+{
+ "id": "fluchen",
+ "acct": "mindsetfabrik",
+ "lang": "de",
+ "title": "Fluchen hilft wirklich gegen Schmerz",
+ "caption": "Fluchen hilft wirklich gegen Schmerz\n\nForscher haben es mit Eiswasser getestet. Ein Quatschwort reicht nicht.",
+ "tags": [
+  "#mindset",
+  "#psychologie",
+  "#schmerz",
+  "#gehirn",
+  "#fakten"
+ ],
+ "sources": [
+  "Stephens und Robertson, Frontiers in Psychology 2020 (92 Teilnehmer, 74,28 gegen 55,87 Sekunden)",
+  "Stephens und Umland, Journal of Pain 2011; The Psychologist (tägliches Fluchen)"
+ ],
+ "sentences": [
+  "Zeh gestoßen? Dann fluch ruhig laut. Das hilft wirklich.",
+  "Forscher ließen zweiundneunzig Leute eine Hand in Eiswasser halten.",
+  "Mit einem normalen Wort hielten sie im Schnitt sechsundfünfzig Sekunden durch.",
+  "Mit einem Schimpfwort waren es vierundsiebzig.",
+  "Reicht dafür auch ein lustiges Quatschwort? Nein. Das brachte gar nichts.",
+  "Es muss ein echtes Schimpfwort sein. Warum genau, ist noch nicht ganz geklärt.",
+  "Aber Vorsicht. Wer jeden Tag viel flucht, bei dem wirkt es schwächer.",
+  "Also heb dir dein bestes Schimpfwort auf. Für den Moment, in dem du es brauchst.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "1": "Forscher ließen 92 Leute eine Hand in Eiswasser halten.",
+  "2": "Mit einem normalen Wort hielten sie im Schnitt 56 Sekunden durch.",
+  "3": "Mit einem Schimpfwort waren es 74."
+ },
+ "datum": "2026-12-29-02"
+}

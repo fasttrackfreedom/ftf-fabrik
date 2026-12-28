@@ -1,0 +1,34 @@
+{
+ "id": "popcorn",
+ "acct": "dasgeldkraftwerk",
+ "lang": "de",
+ "title": "Warum ist Popcorn im Kino so teuer?",
+ "caption": "Warum ist Popcorn im Kino so teuer?\n\nDahinter steckt ein Trick, der dein Ticket günstiger macht.",
+ "tags": [
+  "#geld",
+  "#kino",
+  "#popcorn",
+  "#wirtschaft",
+  "#fakten"
+ ],
+ "sources": [
+  "Gil und Hartmann, Stanford Graduate School of Business 2009 (Daten einer spanischen Kinokette)",
+  "Phys.org, Why Does Popcorn Cost So Much at the Movies"
+ ],
+ "sentences": [
+  "Warum ist Popcorn im Kino so teuer?",
+  "Weil das Kino am Film weniger verdient, als du denkst.",
+  "Das Geld fürs Ticket muss es mit dem Filmverleih teilen. Das Geld fürs Popcorn darf es behalten.",
+  "Snacks bringen nur ein Fünftel der Einnahmen. Aber rund vierzig Prozent vom Gewinn.",
+  "Warum macht das Kino dann nicht einfach das Ticket teurer?",
+  "Dann bleiben viele zu Hause. Und ein leerer Sitz kauft kein Popcorn.",
+  "Also bleibt das Ticket lieber günstiger, und das Geld kommt an der Theke rein.",
+  "Heißt für dich: Wer Popcorn kauft, zahlt dein Ticket ein Stück mit.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "3": "Snacks bringen nur ein Fünftel der Einnahmen. Aber rund 40 Prozent vom Gewinn."
+ },
+ "datum": "2026-12-29-03"
+}

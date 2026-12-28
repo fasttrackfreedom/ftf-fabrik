@@ -1,0 +1,36 @@
+{
+ "id": "holzmaus",
+ "acct": "theaifreeway",
+ "lang": "en",
+ "title": "The first computer mouse was made of wood",
+ "caption": "The first computer mouse was made of wood\n\nCalifornia, 1964. One little block of wood, and the inventor never got a cent in royalties.",
+ "tags": [
+  "#tech",
+  "#history",
+  "#computer",
+  "#invention",
+  "#facts"
+ ],
+ "sources": [
+  "ETHW, IEEE Milestone: SRI Computer Mouse (1964 prototype, 1965 tests)",
+  "Computer History Museum (name)",
+  "Smithsonian Magazine (royalties)",
+  "Scientific American (patent expired)"
+ ],
+ "sentences": [
+  "The first computer mouse was made of wood.",
+  "California, nineteen sixty four. A small block, two metal wheels, one button.",
+  "The cable looked like a tail. So everyone in the lab just called it a mouse.",
+  "But was it any good? They tested it against joysticks, light pens and even a knee paddle.",
+  "The wooden block beat them all. It was faster and more accurate.",
+  "So the inventor got rich, right? No. He never got a cent in royalties.",
+  "The patent ran out before most people had even touched a mouse.",
+  "Then it landed on desks all over the world. And it all started with a block of wood.",
+  "This channel runs on AI autopilot.",
+  "Want to make money with it? Check the link in my bio."
+ ],
+ "display": {
+  "1": "California, 1964. A small block, two metal wheels, one button."
+ },
+ "datum": "2026-12-29-01"
+}

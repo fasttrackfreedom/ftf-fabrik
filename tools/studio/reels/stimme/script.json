@@ -1,0 +1,34 @@
+{
+ "id": "stimme",
+ "acct": "psychofakten",
+ "lang": "de",
+ "title": "Warum klingt deine Stimme auf Aufnahmen so komisch?",
+ "caption": "Warum klingt deine Stimme auf Aufnahmen so komisch?\n\nDu hörst dich anders als alle anderen. Und heimlich magst du deine Stimme sogar.",
+ "tags": [
+  "#psychologie",
+  "#stimme",
+  "#gehirn",
+  "#wusstestdu",
+  "#fakten"
+ ],
+ "sources": [
+  "Hughes und Harrison, Perception 2013 (80 Teilnehmer); ScienceDaily, 12.09.2013",
+  "Scientific American, Why does my voice sound different; Studie zur Knochenleitung, PMC9929504"
+ ],
+ "sentences": [
+  "Warum klingt deine Stimme auf Aufnahmen so komisch?",
+  "Weil du dich sonst ganz anders hörst als alle anderen.",
+  "Wenn du sprichst, kommt der Ton durch die Luft in dein Ohr. Und gleichzeitig durch deinen Schädel.",
+  "Der Knochen macht deine Stimme tiefer und voller. Aber das hörst nur du.",
+  "Auf der Aufnahme fehlt der Schädel. Plötzlich klingst du dünn und fremd.",
+  "Ist deine Stimme also wirklich schlimm? Forscher haben das heimlich getestet.",
+  "Achtzig Leute bewerteten fremde Stimmen. Die eigene war versteckt dabei, und die meisten merkten es nicht.",
+  "Und welche Stimme fanden sie schöner als die anderen? Ihre eigene.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "6": "80 Leute bewerteten fremde Stimmen. Die eigene war versteckt dabei, und die meisten merkten es nicht."
+ },
+ "datum": "2026-12-29-05"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "goldwuerfel",
+ "acct": "geldwissenkompakt",
+ "lang": "de",
+ "title": "Alles Gold der Welt in einem Würfel",
+ "caption": "Alles Gold der Welt in einem Würfel\n\nSo klein ist der Würfel wirklich. Und so schwer.",
+ "tags": [
+  "#gold",
+  "#geld",
+  "#finanzwissen",
+  "#wusstestdu",
+  "#fakten"
+ ],
+ "sources": [
+  "World Gold Council, How much gold has been mined, Stand Ende September 2026 (224.200 Tonnen, 22,6 Meter, 44 Prozent Schmuck, 18 Prozent Zentralbanken)",
+  "Stockwerke und Milchpackung: eigene Rechnung, 3 Meter je Stockwerk, Dichte 19,3"
+ ],
+ "sentences": [
+  "Alles Gold der Welt in einem Würfel. Wie groß wird er?",
+  "So groß wie ein Berg? Nicht mal annähernd.",
+  "Jede Seite wäre nur rund dreiundzwanzig Meter lang. Etwa so hoch wie ein Haus mit sieben Stockwerken.",
+  "Dabei wiegt er über zweihundertzwanzigtausend Tonnen. Wie passt das zusammen?",
+  "Gold ist extrem schwer. Eine Milchpackung voll Gold würde neunzehn Kilo wiegen.",
+  "Und wo steckt das ganze Gold? Fast die Hälfte tragen Menschen als Schmuck.",
+  "Nicht mal ein Fünftel liegt bei den Zentralbanken.",
+  "Und jetzt das Verrückte: Rund zwei Drittel vom Würfel kamen erst nach neunzehnhundertfünfzig aus der Erde.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "2": "Jede Seite wäre nur rund 23 Meter lang. Etwa so hoch wie ein Haus mit 7 Stockwerken.",
+  "3": "Dabei wiegt er über 220.000 Tonnen. Wie passt das zusammen?",
+  "4": "Gold ist extrem schwer. Eine Milchpackung voll Gold würde 19 Kilo wiegen.",
+  "7": "Und jetzt das Verrückte: Rund zwei Drittel vom Würfel kamen erst nach 1950 aus der Erde."
+ },
+ "datum": "2026-12-29-04"
+}
