@@ -390,7 +390,7 @@ window.seek=t=>{
   else if(lab)card(lab,lp,llt,j%2,pi,j);
   chapter(pi,lt);hud(pi);
   // Körnung
-  const ox=Math.floor((t*97)%256),oy=Math.floor((t*61)%256);g.save();g.globalAlpha=1;for(let x=-ox;x<W;x+=256)for(let y=-oy;y<H;y+=256)g.drawImage(GRAIN,x,y);g.restore();
+  /* Filmkorn entfernt: unkomprimierbar */
   K.caption(g,t,{hi:AC,box:'rgba(10,15,30,.72)'});
 };
 </script></body></html>
