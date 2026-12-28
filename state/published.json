@@ -3098,5 +3098,15 @@
   "tries": 0,
   "media_id": "18137679694772766",
   "published_at": "2026-12-28T19:34:29.533090+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-28/theaifreeway/car3/s01.jpg": {
+  "tries": 1,
+  "media_id": "18131953837928169",
+  "published_at": "2026-12-28T23:35:41.319348+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/holzmaus.mp4": {
+  "tries": 0,
+  "media_id": "17921825295503217",
+  "published_at": "2026-12-28T23:35:41.319348+00:00"
  }
 }
