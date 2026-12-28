@@ -1,0 +1,248 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Dein Vorsatz für 2027 ist *zu groß*? Die KI zerlegt ihn in *kleine Wochenschritte*.",
+    "sub": "Die *7 Prompts* dafür:",
+    "img": "calendar notebook pen",
+    "slides": [
+     [
+      "1. Ziel klar machen",
+      "\"Hier ist mein Vorsatz: [Ziel]. Stell mir 5 Fragen, bis klar ist, woran ich am Jahresende merke, dass ich es geschafft habe.\""
+     ],
+     [
+      "2. Auf 12 Wochen schneiden",
+      "\"Was wäre ein realistisches Zwischenziel nach 12 Wochen, wenn ich [Stunden] pro Woche Zeit habe?\" Kurze Strecken lassen sich besser planen als ein ganzes Jahr."
+     ],
+     [
+      "3. Wochenschritte bauen",
+      "\"Teile das Zwischenziel in 12 Wochenschritte. Jeder Schritt muss in einer Woche machbar sein.\""
+     ],
+     [
+      "4. Kleinster Anfang",
+      "\"Was ist der kleinste Schritt, den ich heute in 15 Minuten erledigen kann?\" Der erste Schritt soll fast zu leicht sein."
+     ],
+     [
+      "5. Hindernisse vorher sehen",
+      "\"Woran scheitert so ein Plan meistens? Gib mir zu jedem Punkt eine Gegenmaßnahme.\""
+     ],
+     [
+      "6. Wochenrückblick",
+      "\"Ich schreibe dir jeden Sonntag 3 Sätze, was lief. Frag mich, was ich nächste Woche anpasse.\""
+     ],
+     [
+      "7. Plan anpassen statt aufgeben",
+      "\"Ich bin 2 Wochen hinten. Mach den Plan kleiner, ohne das Ziel zu ändern.\""
+     ],
+     [
+      "Merke",
+      "Die KI plant mit dir, die Woche erledigen musst du selbst. Ein kleiner Plan, den du hältst, schlägt einen großen, den du abbrichst."
+     ]
+    ]
+   },
+   {
+    "title": "Besucher entscheiden *schnell*, ob sie bleiben. Mit KI schreibst du eine Bio, die *sofort klar* ist.",
+    "sub": "So gehst du vor, in *7 Schritten*:",
+    "img": "smartphone hand screen",
+    "slides": [
+     [
+      "1. Für wen?",
+      "\"Beschreib in einem Satz, für wen meine Seite ist: [Thema].\" Eine Bio für alle spricht niemanden an."
+     ],
+     [
+      "2. Was bekommt man?",
+      "\"Was hat ein Besucher davon, mir zu folgen? Gib mir 5 Varianten, jede unter 8 Wörtern.\""
+     ],
+     [
+      "3. Ohne Fachwörter",
+      "\"Schreib das so, dass es jemand versteht, der das Thema nicht kennt.\""
+     ],
+     [
+      "4. Eine Zeile Beweis",
+      "Schreib etwas Echtes dazu, zum Beispiel was du machst oder seit wann. Lass die KI keine Erfolge erfinden."
+     ],
+     [
+      "5. Ein klarer nächster Schritt",
+      "\"Formuliere eine kurze Zeile, die sagt, was hinter dem Link wartet.\" Ein Link, ein Ziel."
+     ],
+     [
+      "6. Kürzen",
+      "\"Kürze die Bio auf das Nötigste. Streich jedes Wort, das nichts sagt.\" Auf dem Handy zählt jede Zeile."
+     ],
+     [
+      "7. Testen",
+      "\"Lies die Bio als Fremder. Weißt du sofort, worum es geht?\" Wenn nicht, wieder zu Schritt 1."
+     ],
+     [
+      "Merke",
+      "Die Bio ist die Tür zu allem anderen. Klar schlägt kreativ."
+     ]
+    ]
+   },
+   {
+    "title": "Um *9 Uhr* erscheint hier ein Beitrag. *Niemand* stellt dafür einen Wecker.",
+    "sub": "So entscheidet diese Seite, *wann gepostet wird*:",
+    "img": "alarm clock morning",
+    "slides": [
+     [
+      "1. Feste Zeiten",
+      "Für jede Seite stehen die Postzeiten in einer Datei. Beiträge, Reels und Storys haben eigene Plätze am Tag."
+     ],
+     [
+      "2. Zwei Tage im Voraus",
+      "Der Inhalt für übermorgen wird heute geplant. Am Abend davor werden daraus fertige Bilder und Videos."
+     ],
+     [
+      "3. Ein Fahrplan pro Tag",
+      "Aus dem Plan entsteht eine Liste: was, für welches Konto, um welche Uhrzeit."
+     ],
+     [
+      "4. Ein Taktgeber",
+      "Zu jeder Postzeit gibt ein geplanter Auftrag das Startsignal. Erst dann läuft die Veröffentlichung los."
+     ],
+     [
+      "5. Nur was fällig ist",
+      "Das System prüft die Liste und veröffentlicht nur Einträge, deren Zeit erreicht ist. Alles andere wartet."
+     ],
+     [
+      "6. Neuer Versuch bei Fehlern",
+      "Klappt etwas nicht, wird es beim nächsten Takt wieder versucht. Jeder Versuch wird mitgezählt."
+     ],
+     [
+      "7. Abhaken",
+      "Was online ist, wird mit Datum gespeichert. So wird nichts doppelt gepostet."
+     ],
+     [
+      "Merke",
+      "Automatisch heißt nicht zufällig. Jede Uhrzeit wurde vorher festgelegt, das System hält sich nur daran."
+     ]
+    ]
+   }
+  ],
+  "hooks": [],
+  "tip": "Lies deine Bio wie ein Fremder. Wenn du nicht sofort weißt, worum es geht, kürze sie."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Your goal for 2027 is *too big*? AI breaks it into *small weekly steps*.",
+    "sub": "Here are the *7 prompts*:",
+    "img": "calendar notebook pen",
+    "slides": [
+     [
+      "1. Make it clear",
+      "\"Here is my goal: [goal]. Ask me 5 questions until it's clear how I'll know at year end that I made it.\""
+     ],
+     [
+      "2. Cut it to 12 weeks",
+      "\"What's a realistic milestone after 12 weeks if I have [hours] per week?\" Short stretches are easier to plan than a whole year."
+     ],
+     [
+      "3. Build weekly steps",
+      "\"Split the milestone into 12 weekly steps. Each step must be doable in one week.\""
+     ],
+     [
+      "4. Smallest start",
+      "\"What's the smallest step I can finish today in 15 minutes?\" The first step should feel almost too easy."
+     ],
+     [
+      "5. See obstacles early",
+      "\"Where do plans like this usually fail? Give me a countermeasure for each point.\""
+     ],
+     [
+      "6. Weekly review",
+      "\"Every Sunday I'll send you 3 sentences on how it went. Ask me what I'll adjust next week.\""
+     ],
+     [
+      "7. Adjust instead of quitting",
+      "\"I'm 2 weeks behind. Make the plan smaller without changing the goal.\""
+     ],
+     [
+      "Remember",
+      "AI plans with you, the week is still yours to do. A small plan you keep beats a big one you drop."
+     ]
+    ]
+   },
+   {
+    "title": "Visitors decide *fast* whether to stay. With AI you write a bio that's *instantly clear*.",
+    "sub": "Here's how, in *7 steps*:",
+    "img": "smartphone hand screen",
+    "slides": [
+     [
+      "1. Who is it for?",
+      "\"Describe in one sentence who my page is for: [topic].\" A bio for everyone speaks to no one."
+     ],
+     [
+      "2. What do they get?",
+      "\"What does a visitor get from following me? Give me 5 versions, each under 8 words.\""
+     ],
+     [
+      "3. No jargon",
+      "\"Write it so someone who doesn't know the topic understands it.\""
+     ],
+     [
+      "4. One line of proof",
+      "Add something real, like what you do or since when. Don't let AI invent results."
+     ],
+     [
+      "5. One clear next step",
+      "\"Write a short line that says what waits behind the link.\" One link, one goal."
+     ],
+     [
+      "6. Cut it down",
+      "\"Shorten the bio to the essentials. Remove every word that says nothing.\" On a phone every line counts."
+     ],
+     [
+      "7. Test it",
+      "\"Read the bio as a stranger. Do you know right away what it's about?\" If not, back to step 1."
+     ],
+     [
+      "Remember",
+      "Your bio is the door to everything else. Clear beats clever."
+     ]
+    ]
+   },
+   {
+    "title": "A post goes up here at *9 am*. *Nobody* sets an alarm for it.",
+    "sub": "How this page decides *when to post*:",
+    "img": "alarm clock morning",
+    "slides": [
+     [
+      "1. Fixed times",
+      "Each page has its posting times in a file. Posts, reels and stories each have their own slots."
+     ],
+     [
+      "2. Two days ahead",
+      "Content for the day after tomorrow is planned today. The evening before, it becomes finished images and videos."
+     ],
+     [
+      "3. One schedule per day",
+      "The plan turns into a list: what, for which account, at what time."
+     ],
+     [
+      "4. A clock signal",
+      "At every posting time a scheduled job gives the start signal. Only then does publishing begin."
+     ],
+     [
+      "5. Only what's due",
+      "The system checks the list and publishes only entries whose time has come. Everything else waits."
+     ],
+     [
+      "6. Retry on errors",
+      "If something fails, it's tried again at the next signal. Every attempt is counted."
+     ],
+     [
+      "7. Check it off",
+      "What's online is saved with its date. That way nothing gets posted twice."
+     ],
+     [
+      "Remember",
+      "Automatic doesn't mean random. Every time was set in advance, the system just sticks to it."
+     ]
+    ]
+   }
+  ],
+  "hooks": [],
+  "tip": "Read your bio like a stranger. If it's not instantly clear what it's about, cut it down."
+ }
+}
