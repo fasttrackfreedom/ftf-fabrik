@@ -73,3 +73,6 @@ How does this page know what works? It measures itself, every day.
 Spreadsheets drive you crazy? AI writes the formula and explains it.
 The new year starts in 4 days. Plan your first digital product with AI.
 What happens when something goes wrong on this page? Nobody hits refresh.
+Writing every caption from scratch? With these prompts AI sounds like you.
+Not sure what your audience really asks? The answers are already out there.
+Where do the images on this page come from? No photographer, no stolen photos.
