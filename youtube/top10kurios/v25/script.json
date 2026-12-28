@@ -1,0 +1,120 @@
+{
+ "title": "10 Wetterextreme, gegen die du KEINE Chance hast",
+ "title_card": "10 WETTEREXTREME OHNE CHANCE",
+ "min_seconds": 630,
+ "thumb": {
+  "lines": [
+   "STÄRKSTER",
+   "WIND JEMALS"
+  ],
+  "badge": "TOP 10"
+ },
+ "segments": [
+  {
+   "id": "intro",
+   "label": "",
+   "q": [
+    "tornado supercell storm"
+   ],
+   "text": "Der schnellste Wind, der je auf der Erde gemessen wurde, kam nicht aus einem Hurrikan. Er war über fünfhundert Kilometer pro Stunde schnell, und er dauerte nur wenige Augenblicke. Wetter fühlt sich meistens harmlos an. Ein bisschen Regen, ein bisschen Wind, vielleicht mal ein Gewitter. Doch es gibt Wetterextreme, gegen die kein Haus, kein Auto und kein Mensch eine Chance hat. Hagel so schwer wie ein Ziegelstein, Schnee so hoch wie ein Haus und Hitze, die der Körper nicht mehr ausgleichen kann. Heute zeige ich dir zehn davon, alle wirklich gemessen und belegt. Bleib bis zum Schluss, denn auf Platz eins erfährst du, woher dieser Rekordwind kam. Fangen wir an mit Platz zehn."
+  },
+  {
+   "id": "p10",
+   "label": "10",
+   "name": "Der Eissturm von Kanada",
+   "q": [
+    "ice storm frozen trees power lines"
+   ],
+   "text": "Platz zehn. Regen, der beim Aufprall zu Eis wird, legte ein ganzes Land lahm. Im Januar neunzehnhundertachtundneunzig fiel in Kanada fast eine Woche lang gefrierender Regen. Die Tropfen waren noch flüssig, gefroren aber sofort, sobald sie etwas berührten. Bäume, Autos und Stromleitungen verschwanden unter einem Panzer aus Eis. Mancherorts kamen bis zu hundert Millimeter Eis und Niederschlag zusammen, mehr als doppelt so viel wie sonst in einem ganzen Jahr. Unter diesem Gewicht knickten Strommasten aus Stahl ein wie Streichhölzer. In Quebec waren fast eins Komma vier Millionen Haushalte ohne Strom, mitten im kanadischen Winter. Für viele dauerte das Wochen. Kanada schickte über fünfzehntausend Soldaten, der größte Einsatz der Armee in Friedenszeiten in der Geschichte des Landes. Hunderttausende Menschen mussten ihre Wohnungen vorübergehend verlassen. Das Gefährliche daran ist, dass es kaum nach Gefahr aussieht. Es regnet einfach. Und am nächsten Morgen glitzert alles wunderschön. Doch Eis ist nicht das Einzige, was den Himmel verdunkeln kann. Auf Platz neun wurde es mitten am Tag stockdunkel, und zwar nicht durch Wolken."
+  },
+  {
+   "id": "p9",
+   "label": "9",
+   "name": "Der Schwarze Sonntag",
+   "q": [
+    "dust storm wall desert"
+   ],
+   "text": "Platz neun. An einem Sonntag wurde es mitten am Nachmittag plötzlich Nacht. Am vierzehnten April neunzehnhundertfünfunddreißig rollte eine gewaltige Wand aus Staub über die Great Plains der USA. Der Sturm war nach Berichten rund eintausendsechshundert Kilometer lang. Augenzeugen erzählten, es sei so dunkel geworden, dass sie ihre eigene Hand vor dem Gesicht nicht mehr sehen konnten. Die Ursache war kein Rauch, sondern Ackerboden. Jahrelange Dürre und das großflächige Umpflügen der Prärie hatten den Boden ausgetrocknet. Der Wind hob die oberste Erdschicht einfach ab und trug sie davon. Nach Schätzungen wurden an diesem einen Tag Hunderttausende Tonnen Erde bewegt. Ein Reporter der Nachrichtenagentur AP schrieb danach über die Region und prägte so ein Wort, das bis heute in jedem Geschichtsbuch steht, die Dust Bowl, die Staubschüssel. Der Staub drang durch Fensterritzen und Türspalten in die Häuser. Viele Familien verließen ihre Farmen und zogen nach Westen. Doch genau an diesem Datum, dem vierzehnten April, fiel einige Jahrzehnte später am anderen Ende der Welt etwas vom Himmel, das noch viel härter war. Platz acht."
+  },
+  {
+   "id": "p8",
+   "label": "8",
+   "name": "Der schwerste Hagel",
+   "q": [
+    "giant hailstones in hand"
+   ],
+   "text": "Platz acht. Diese Hagelkörner wogen so viel wie eine Packung Mehl. Am vierzehnten April neunzehnhundertsechsundachtzig zog ein schweres Unwetter über den Bezirk Gopalganj in Bangladesch. Dabei fielen Hagelkörner mit einem Gewicht von bis zu eins Komma null zwei Kilogramm. Das ist bis heute der schwerste Hagel, den die Weltorganisation für Meteorologie offiziell anerkannt hat. Wie entsteht so etwas? In einer Gewitterwolke reißen starke Aufwinde kleine Eiskörner immer wieder nach oben. Jedes Mal frieren neue Schichten Wasser an, wie bei einer Zwiebel. Erst wenn das Korn zu schwer für den Aufwind wird, fällt es nach unten. Große Hagelkörner können dabei mit weit über hundert Kilometern pro Stunde auf den Boden schlagen. Sie durchschlagen Dächer, zerbeulen Autos und zerstören ganze Ernten in Minuten. Nach Berichten kamen bei dem Unwetter in Gopalganj zweiundneunzig Menschen ums Leben. In Deutschland sind Hagelkörner von mehreren Zentimetern zum Glück eher selten. Doch es gibt eine Gefahr aus Gewitterwolken, die man nicht einmal sieht. Sie hat sogar Flugzeuge vom Himmel geholt. Platz sieben."
+  },
+  {
+   "id": "p7",
+   "label": "7",
+   "name": "Die Fallböe",
+   "q": [
+    "microburst thunderstorm rain shaft"
+   ],
+   "text": "Platz sieben. Es gibt einen Wind, der wie ein Hammer von oben auf den Boden schlägt. Meteorologen nennen ihn Fallböe oder Microburst. In einer Gewitterwolke stürzt dabei kalte, schwere Luft plötzlich nach unten. Am Boden prallt sie auf und schießt in alle Richtungen auseinander. Der amerikanische Wetterdienst gibt an, dass solche Böen mehr als hundertsechzig Kilometer pro Stunde erreichen können. Das Tückische ist, dass alles auf kleinem Raum und in wenigen Minuten passiert. Für startende und landende Flugzeuge ist das extrem gefährlich. Erst bekommen sie starken Gegenwind und steigen, dann plötzlich Rückenwind und Fallwind, und sie verlieren an Höhe. Am zweiten August neunzehnhundertfünfundachtzig geriet ein Flugzeug der Delta Air Lines beim Landeanflug auf Dallas in genau so eine Fallböe. Das Unglück veränderte die Luftfahrt. Danach wurden an großen Flughäfen spezielle Wetterradare aufgestellt, und Flugzeuge bekamen Warnsysteme für solche Scherwinde. Seitdem sind solche Unfälle sehr selten geworden. Eine Fallböe trifft nur einen kleinen Fleck. Doch auf Platz sechs traf ein Sturm ein ganzes Land, und er brachte Schnee in einer Menge, die kaum vorstellbar ist."
+  },
+  {
+   "id": "p6",
+   "label": "6",
+   "name": "Der Schneesturm im Iran",
+   "q": [
+    "blizzard deep snow village mountains"
+   ],
+   "text": "Platz sechs. Hier lag der Schnee so hoch wie ein dreistöckiges Haus. Ausgerechnet im Iran, einem Land, das viele mit Wüste und Hitze verbinden. Im Februar neunzehnhundertzweiundsiebzig tobte dort fast eine Woche lang ein Schneesturm. In manchen ländlichen Gebieten fielen nach Berichten bis zu acht Meter Schnee. Ganze Dörfer verschwanden unter der weißen Decke. Fachleute schätzen, dass rund zweihundert Dörfer regelrecht begraben wurden. Rettungskräfte kamen tagelang nicht durch, weil Straßen und Pässe komplett zugeschneit waren. Über viertausend Menschen kamen ums Leben. Es gilt als der tödlichste Schneesturm, der je aufgezeichnet wurde. Dass Schnee so gefährlich werden kann, liegt an seiner Masse. Frischer Pulverschnee ist leicht, doch nasser, zusammengedrückter Schnee kann mehrere Hundert Kilogramm pro Kubikmeter wiegen. Bei acht Metern Höhe lastet auf jedem Dach ein enormes Gewicht. Der Iran zeigt also, dass Kälte selbst dort zuschlagen kann, wo man sie am wenigsten erwartet. Doch was passiert, wenn statt Schnee Feuer vom Himmel kommt und sich zu einem Wirbel dreht? Platz fünf."
+  },
+  {
+   "id": "p5",
+   "label": "5",
+   "name": "Der Feuertornado",
+   "q": [
+    "wildfire fire whirl smoke"
+   ],
+   "text": "Platz fünf. Ein Waldbrand erschuf einen Tornado aus Feuer. Am sechsundzwanzigsten Juli zweitausendachtzehn wütete in Kalifornien das Carr Feuer nahe der Stadt Redding. Am Abend bildete sich über dem Brand ein riesiger, rotierender Wirbel. Die enorme Hitze ließ die Luft extrem schnell aufsteigen, und diese Luft begann sich immer schneller zu drehen, wie eine Eiskunstläuferin, die die Arme anzieht. Der amerikanische Wetterdienst schätzte die Windgeschwindigkeit später auf rund zweihundertdreißig Kilometer pro Stunde. Das entspricht einem starken Tornado der Stufe drei. Der Wirbel wurde etwa zweihundertsiebzig Meter breit und blieb rund eine halbe Stunde am Boden. Die Hitze darin wurde auf bis zu eintausendvierhundert Grad geschätzt. Er riss Strommasten um, entwurzelte Bäume und schleuderte einen großen Metallcontainer durch die Luft. Über dem Brand türmte sich dabei eine gewaltige Rauch und Gewitterwolke auf, die man aus großer Entfernung sehen konnte. Forscher untersuchen diesen Wirbel bis heute als einen der am besten dokumentierten seiner Art. Feuer kann man sehen. Doch auf Platz vier kommt eine Gefahr, die völlig harmlos aussieht. Und genau das macht sie so tödlich."
+  },
+  {
+   "id": "p4",
+   "label": "4",
+   "name": "Feuchte Hitze",
+   "q": [
+    "heatwave humid city sun"
+   ],
+   "text": "Platz vier. Es gibt eine Hitze, bei der selbst Schwitzen dich nicht mehr retten kann. Dein Körper kühlt sich ab, indem Schweiß auf der Haut verdunstet. Das funktioniert aber nur, wenn die Luft noch Feuchtigkeit aufnehmen kann. Ist sie heiß und gleichzeitig sehr feucht, bleibt der Schweiß einfach auf der Haut liegen. Forscher messen das mit der sogenannten Kühlgrenztemperatur. Dabei wird ein Thermometer mit einem nassen Tuch umwickelt. Im Jahr zweitausendzehn berechneten die Forscher Steven Sherwood und Matthew Huber eine Grenze von fünfunddreißig Grad auf diesem nassen Thermometer. Darüber kann selbst ein gesunder Mensch im Schatten, in Ruhe und mit genug Wasser seine Körperwärme nicht mehr loswerden. Lange galt dieser Wert als rein theoretisch. Doch im Jahr zweitausendzwanzig zeigte eine Studie unter Leitung von Colin Raymond, dass Wetterstationen am Persischen Golf und in Pakistan diese Grenze bereits kurz erreicht hatten. Jeweils nur für ein bis zwei Stunden, aber eben wirklich gemessen. Spätere Studien sehen die Grenze für viele Menschen sogar noch niedriger. Feuchte Hitze ist leise. Doch auf Platz drei kommt das lauteste Monster der Meere, und es wuchs schneller als jeder Sturm zuvor."
+  },
+  {
+   "id": "p3",
+   "label": "3",
+   "name": "Hurrikan Patricia",
+   "q": [
+    "hurricane eye satellite ocean"
+   ],
+   "text": "Platz drei. Dieser Hurrikan wurde an einem einzigen Tag fast zweihundert Kilometer pro Stunde stärker. Im Oktober zweitausendfünfzehn entstand vor der Pazifikküste von Mexiko Hurrikan Patricia. Innerhalb von vierundzwanzig Stunden stiegen seine Winde von rund hundertvierzig auf über dreihundertdreißig Kilometer pro Stunde. Das amerikanische Hurrikanzentrum hatte eine so schnelle Verstärkung noch nie beobachtet. Auf seinem Höhepunkt erreichte Patricia anhaltende Winde von etwa dreihundertfünfundvierzig Kilometern pro Stunde. Das ist der höchste Wert, der bei einem tropischen Wirbelsturm je zuverlässig gemessen wurde. Auch der Luftdruck im Auge fiel auf achthundertzweiundsiebzig Hektopascal, so tief wie bei keinem anderen Sturm der westlichen Erdhalbkugel. Das Erstaunliche ist, wie glimpflich es ausging. Patricia schwächte sich vor der Küste schnell ab, und ihr kleiner, zerstörerischer Kern traf vor allem dünn besiedeltes Gebiet. Rund achttausendfünfhundert Menschen waren rechtzeitig in Sicherheit gebracht worden. Die großen Städte Puerto Vallarta und Manzanillo blieben von einem direkten Treffer verschont. Patricia hält damit den Rekord für den stärksten Dauerwind. Doch der Rekord für die stärkste einzelne Böe liegt ganz woanders. Platz zwei."
+  },
+  {
+   "id": "p2",
+   "label": "2",
+   "name": "Die Rekordböe",
+   "q": [
+    "cyclone wind palm trees storm"
+   ],
+   "text": "Platz zwei. Auf dieser kleinen Insel wehte die stärkste Windböe, die je mit einem Messgerät aufgezeichnet wurde. Am zehnten April neunzehnhundertsechsundneunzig zog der Zyklon Olivia über Barrow Island vor der Westküste Australiens. Eine automatische Wetterstation maß dabei eine Böe von vierhundertacht Kilometern pro Stunde. Das ist schneller, als ein Rennwagen in der Formel eins fährt. Der Wert war so extrem, dass er jahrelang kaum beachtet wurde. Erst im Jahr zweitausendzehn prüfte die Weltorganisation für Meteorologie die Messung und erkannte sie offiziell als Weltrekord an. Damit fiel ein Rekord, der zweiundsechzig Jahre gehalten hatte. Er stammte vom Mount Washington in den USA, wo neunzehnhundertvierunddreißig eine Böe von rund dreihundertzweiundsiebzig Kilometern pro Stunde gemessen wurde. Der Berg gilt bis heute als einer der windigsten Orte der Welt. Vierhundertacht Kilometer pro Stunde, gemessen von einem Gerät, das fest am Boden steht. Höher geht es für ein normales Messgerät kaum. Doch es gibt einen Wind, der noch schneller war. Und der wurde nicht von einer Wetterstation gemessen, sondern von einem Radar auf einem Lastwagen. Und Platz eins."
+  },
+  {
+   "id": "p1",
+   "label": "1",
+   "name": "Der Tornado von Moore",
+   "q": [
+    "tornado oklahoma plains"
+   ],
+   "text": "Und Platz eins. Der schnellste Wind, der je auf der Erde gemessen wurde, steckte in einem Tornado. Am dritten Mai neunzehnhundertneunundneunzig zog ein riesiger Tornado durch Bridge Creek und Moore im amerikanischen Bundesstaat Oklahoma. Forscher fuhren mit einem mobilen Radar auf einem Lastwagen, dem sogenannten Doppler on Wheels, ganz nah an den Sturm heran. Ihr Gerät maß Winde von über fünfhundert Kilometern pro Stunde. Nach einer neuen Auswertung aus dem Jahr zweitausendeinundzwanzig waren es sogar rund fünfhundertsiebzehn Kilometer pro Stunde, knapp über dem Boden. Das ist die höchste Windgeschwindigkeit, die je mit einem Radar gemessen wurde. Kein Hurrikan und keine Böe einer Wetterstation kommt da heran. Der Tornado blieb etwa anderthalb Stunden am Boden und zog eine Spur von rund einundsechzig Kilometern. Er wurde in die höchste Stufe eingeordnet, die es für Tornados gibt. Und nur wenige Kilometer entfernt entstand vierzehn Jahre später, im Mai zweitausenddreizehn, bei El Reno der breiteste Tornado, der je gemessen wurde, über vier Kilometer breit. Oklahoma liegt in der sogenannten Tornado Alley, wo warme und kalte Luft besonders oft aufeinanderprallen. Genau dort entstehen die stärksten Winde unseres Planeten."
+  },
+  {
+   "id": "outro",
+   "label": "",
+   "q": [
+    "storm clouds sunset calm"
+   ],
+   "text": "Das waren zehn Wetterextreme, gegen die du keine Chance hast. Welches davon würde dir am meisten Angst machen, der Hagel, der Schnee oder die feuchte Hitze? Schreib es in die Kommentare. Und wenn du mehr solche Rekorde der Natur sehen willst, abonniere Top zehn Kurios. Bis zum nächsten Mal."
+  }
+ ]
+}

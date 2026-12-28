@@ -1,0 +1,12 @@
+{
+ "per_video": 6,
+ "max_seconds": 58,
+ "picks": [
+  {"seg": "p10", "hook": "DU FLIEGST MIT TAUSEND KM/H", "title": "Wenn die Erde plötzlich stoppt"},
+  {"seg": "p1", "hook": "HIER IST EIN TAG LÄNGER ALS EIN JAHR", "title": "Der Planet mit dem längsten Tag"},
+  {"seg": "p7", "hook": "DIE MEERE WANDERN ZU DEN POLEN", "title": "Die Weltkarte ohne Erddrehung"},
+  {"seg": "p9", "hook": "WIND SCHNELLER ALS DER SCHALL", "title": "Der Sturm, wenn die Erde stoppt"},
+  {"seg": "p6", "hook": "EIN HALBES JAHR OHNE NACHT", "title": "Ein Tag, der ein Jahr dauert"},
+  {"seg": "p4", "hook": "WARUM SICH JEDER HURRIKAN DREHT", "title": "Warum Hurrikane sich drehen"}
+ ]
+}

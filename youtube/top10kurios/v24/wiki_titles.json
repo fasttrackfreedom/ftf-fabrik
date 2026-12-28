@@ -1,0 +1,14 @@
+{
+ "intro": ["Earth's rotation", "Earth"],
+ "p10": ["Equator", "Earth's rotation"],
+ "p9": ["Tropical cyclone", "Speed of sound"],
+ "p8": ["Tsunami", "World Ocean"],
+ "p7": ["Equatorial bulge", "Arctic Ocean", "Southern Ocean"],
+ "p6": ["Sunrise", "Circadian rhythm", "Midnight sun"],
+ "p5": ["Polar night", "Desert"],
+ "p4": ["Coriolis force", "Hurricane Katrina", "Tropical cyclone"],
+ "p3": ["Weighing scale", "Guiana Space Centre"],
+ "p2": ["Aurora", "Earth's magnetic field", "MAVEN"],
+ "p1": ["Venus", "Atmosphere of Venus"],
+ "outro": ["Earth", "Blue Marble"]
+}

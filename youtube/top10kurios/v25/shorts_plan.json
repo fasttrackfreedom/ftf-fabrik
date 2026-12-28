@@ -1,0 +1,12 @@
+{
+ "per_video": 6,
+ "max_seconds": 40,
+ "picks": [
+  {"seg": "p1", "hook": "DER SCHNELLSTE WIND DER WELT", "title": "Der schnellste Wind aller Zeiten"},
+  {"seg": "p8", "hook": "HAGEL SO SCHWER WIE MEHL", "title": "Hagelkörner mit einem Kilo"},
+  {"seg": "p6", "hook": "ACHT METER SCHNEE IM IRAN", "title": "Acht Meter Schnee im Iran"},
+  {"seg": "p5", "hook": "EIN TORNADO AUS FEUER", "title": "Ein Tornado aus Feuer"},
+  {"seg": "p4", "hook": "HIER HILFT KEIN SCHWITZEN", "title": "Hitze, die Schwitzen besiegt"},
+  {"seg": "p9", "hook": "AM NACHMITTAG WURDE ES NACHT", "title": "Der Sonntag, der zur Nacht wurde"}
+ ]
+}
