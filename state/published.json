@@ -3138,5 +3138,55 @@
   "tries": 0,
   "media_id": "18125922877955149",
   "published_at": "2026-12-29T07:37:13.798950+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/claudeweg/car1/s01.jpg": {
+  "tries": 1,
+  "media_id": "18033461339871681",
+  "published_at": "2026-12-29T08:06:26.855220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/mindsetfabrik/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18137893885753888",
+  "published_at": "2026-12-29T08:06:26.855220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/dasgeldkraftwerk/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18189758968425862",
+  "published_at": "2026-12-29T08:06:26.855220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/geldwissenkompakt/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18360923938282627",
+  "published_at": "2026-12-29T08:06:26.855220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/psychofakten/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "17929032465448854",
+  "published_at": "2026-12-29T08:06:26.855220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/stempel.mp4": {
+  "tries": 0,
+  "media_id": "18662118814062230",
+  "published_at": "2026-12-29T08:06:26.855220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/hunger.mp4": {
+  "tries": 0,
+  "media_id": "18139648114882514",
+  "published_at": "2026-12-29T08:06:26.855220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/hundeschein.mp4": {
+  "tries": 0,
+  "media_id": "18177035422461505",
+  "published_at": "2026-12-29T08:06:26.855220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/fleck.mp4": {
+  "tries": 0,
+  "media_id": "18108995036438182",
+  "published_at": "2026-12-29T08:06:26.855220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/treibsand.mp4": {
+  "tries": 0,
+  "media_id": "18122532143124033",
+  "published_at": "2026-12-29T08:06:26.855220+00:00"
  }
 }
