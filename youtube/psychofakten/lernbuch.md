@@ -34,3 +34,36 @@ Noch keine 10 gewerteten Beiträge: Stil bleibt, nur die Themen werden nach Must
 
 ### Vorhersage
 Experiment und Test Themen schaffen mindestens 2 mal Median (über 290). Warum Erklärungen bleiben unter 150.
+
+## 29.12.2026
+
+**Status: ROT.** Median der 16 gewerteten Shorts (bis 26.12.): 119 Aufrufe, Vorlauf 146 (minus 18 Prozent, kein Alarm).
+Kanal 28 Tage: 2.744 Aufrufe, 8,6 Stunden, 2 Abonnenten. Angesehen statt weggewischt 27,2 Prozent, Ziel 60. Lange Videos 0 bis 10 Aufrufe.
+Noch keine 10 gewerteten Beiträge in einem neuen Stil: Stil bleibt.
+
+### Gewinner
+- Das erschreckendste Experiment der Psychologie: 376 (3,2 mal), 61 Prozent Wiedergabe, 48,5 Prozent angesehen
+- 26 Mal Schwarz beim Roulette: 322 (2,7 mal)
+- Unter 48 Stunden: Der blinde Fleck in jedem Auge 186, Der Cocktailparty Effekt 137
+
+### Verlierer
+- Warum du im Traum nicht wegläufst: 0, Warum Oma schwarz weiß träumt: 53 (0,45 mal)
+
+### Warum
+- Experiment: Angst, Superlativ, 56 s, 18:00
+- Roulette: Geschichte mit Zahl, Rätsel, 56 s, 17:30
+- Köder Trick bei Abos: Selbstbezug Geld, 53 s, 225 (1,9 mal), aber Abfall minus 48 bei Sekunde 4 bis 7
+- Traum Shorts (26.12.): Wissen ohne Gefühl, Warum Frage, 56 bis 57 s, 53 bis 118
+
+### Muster (mindestens 3 Beiträge)
+1. Traum Thema schwach: alle 4 Traum Shorts 0 bis 118, unter Median oder knapp daran. Wie im letzten Lauf: Erklären ohne Gefühl verliert.
+2. Konkretes Experiment oder Geschichte mit Zahl bleibt vorne (Experiment 376, Roulette 322, Gorilla 178).
+3. Haltekurve: größter Abfall bei Sekunde 3 bis 9 bei 5 von 5 gemessenen Shorts (minus 25 bis 48 Punkte).
+
+### Was sich ändert
+- Plan: Erklärthemen (Träume, Aufschieben, Gehirn heimlich) nicht wiederholen. Experimente, Tests und Dilemmas mit Bezug auf den Zuschauer nach vorne.
+- Neues Format aus der Marktprüfung: Dilemma Frage an den Zuschauer ("Was würdest du tun?"), Auflösung mit echter Studie.
+- Test mit Shorts 30 bis 40 Sekunden weiter offen, bei 2 Videos.
+
+### Vorhersage
+Casino (v07) und Wahrnehmungstests (v08) schaffen über 240 pro Short. Aufschieben (v06) bleibt unter 120.

@@ -7,23 +7,30 @@
 5. 10 Dinge, die dein Gehirn heimlich ohne dich erledigt (v05)
 6. 10 Gründe, warum wir Dinge aufschieben (v06)
 
-## Offene Themen (Viral Chef, Stand 26.12.2026, siehe lernbuch.md)
-Alle Themen haben die Hook Prüfung bestanden. Der zweite Satz bringt bis Sekunde 4 ein neues Bild oder eine Zahl.
+## Produziert seit 26.12.
+7. 10 Psychotricks, mit denen CASINOS dein Geld behalten (v07)
+8. 10 Wahrnehmungstests, bei denen fast JEDER durchfällt (v08)
+9. 10 falsche Erinnerungen, die sich komplett ECHT anfühlten (v09)
+10. 10 Angst Experimente, die selbst Forscher ÜBERRASCHTEN (v10)
+
+## Offene Themen (Viral Chef, Stand 29.12.2026, siehe lernbuch.md)
+Alle Themen haben die Hook Prüfung bestanden. Der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine Zahl (alle Shorts verlieren bei Sekunde 3 bis 9 am meisten).
+Erklärthemen ohne Gefühl (Träume, Aufschieben, Gehirn heimlich) werden nicht wiederholt.
 
 Gewinner Muster (konkretes Experiment, Test oder Geschichte mit Zahl):
-7. 10 Experimente, die heute verboten wären (zurückgestellt, überschneidet sich stark mit v02)
-8. 10 Psychotricks, mit denen Casinos dein Geld behalten (v07)
-9. 10 Wahrnehmungstests, bei denen fast jeder durchfällt (v08)
-10. 10 echte Fälle, in denen Menschen sich an Dinge erinnerten, die nie passiert sind (v09)
-11. 10 Studien, in denen ganz normale Menschen Unerwartetes taten
-12. 10 Lügen, die dein Gehirn dir jeden Tag erzählt
-13. 10 Experimente über Angst, die selbst die Forscher überrascht haben (v10)
+1. 10 Experimente, die heute verboten wären
+2. 10 Studien, in denen ganz normale Menschen Unerwartetes taten
+3. 10 Lügen, die dein Gehirn dir jeden Tag erzählt
+4. 10 Tests, die zeigen, wie leicht du zu beeinflussen bist
+5. 10 echte Fälle, in denen eine ganze Gruppe völlig falsch lag
+6. 10 Experimente mit Belohnung, die zeigen, warum wir schwach werden
+7. 10 Zahlentricks, mit denen Läden dich täuschen
 
 Gewinner mit genau einer Änderung (Shorts 30 bis 40 Sekunden):
-14. 10 Experimente mit Kindern, die unser Denken verändert haben
-15. 10 Momente, in denen Menschen einer Gruppe blind gefolgt sind
+8. 10 Experimente mit Kindern, die unser Denken verändert haben
+9. 10 Momente, in denen Menschen einer Gruppe blind gefolgt sind
 
-Neues Format aus der Marktprüfung (Verbot plus du, Vorbild Format Psycholode "Neben diesem Menschen darfst du nie sitzen", 4.200 bei 748 Kanalschnitt, 5,6 mal):
-16. 10 Sätze, die du nie sagen solltest, laut Psychologie
+Neues Format aus der Marktprüfung (Dilemma Frage an den Zuschauer, Auflösung mit echter Studie, Vorbild Format psychologie fakten kalle "... Ziehst du es an?", 68.238 bei 6.656 Schnitt der letzten 18 Shorts, 10,3 mal):
+10. Was würdest du tun? 10 Entscheidungen, die zeigen, wie du tickst
 
-Später (Erklärthemen, nur als Geschichte erzählen): Farben und Stimmung, Gewohnheiten, Musik und Gehirn, Glück, Schlaf, Sprache, Kreativität, Geld irrational ausgeben.
+Später: 10 Sätze, die du nie sagen solltest, laut Psychologie; Farben und Stimmung, Musik und Gehirn, Glück, Sprache, Geld irrational ausgeben (nur als Experiment erzählen).

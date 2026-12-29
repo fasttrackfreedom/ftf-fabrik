@@ -6,23 +6,30 @@
 5. 10 Leuchttürme und Inseln mit rätselhafter Geschichte (v05)
 6. 10 ungeklärte Lichter und Himmelsphänomene (v06)
 
-## Offene Themen (Viral Chef, Stand 26.12.2026, siehe lernbuch.md)
-Alle Themen haben die Hook Prüfung bestanden. Der zweite Satz bringt bis Sekunde 4 ein neues Bild oder eine Zahl. Keine echten Kriminalfälle mit lebenden Opfern, keine Gewaltdetails.
+## Produziert seit 26.12.
+7. 10 verschollene Schätze, nach denen bis heute gesucht wird (v07)
+8. 16 Sagenorte in Deutschland und was WIRKLICH dahintersteckt (v08)
+9. 15 Städte aus Legenden, die man WIRKLICH gefunden hat (v09)
+10. 15 Inseln, die es NIE gab, aber auf alten Karten standen (v10)
+11. 15 Geisterstädte, die über Nacht verlassen wurden (v11)
 
-Gewinner Muster (bekannter Name aus Sage oder Schatzsuche):
-7. 10 verschollene Schätze, nach denen bis heute gesucht wird
-8. 10 Sagenorte in Deutschland und was wirklich dahintersteckt
-9. 10 Städte aus Legenden, die man wirklich gefunden hat (v09, 15 Städte)
-10. 10 Phantominseln, die auf alten Karten standen (v10, 15 Inseln)
-11. 10 Geisterstädte, die über Nacht verlassen wurden
-12. 10 rätselhafte Funde, die nicht in ihre Zeit passen
-13. 10 Höhlen und Tunnel mit ungelösten Rätseln
+## Offene Themen (Viral Chef, Stand 29.12.2026, siehe lernbuch.md)
+Alle Themen haben die Hook Prüfung bestanden. Jeder Short trägt einen bekannten Namen im Titel (Ort, Schiff, Person, Schatz), keine Wie oder Warum Frage ohne Namen. Der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine Zahl. Keine echten Kriminalfälle mit lebenden Opfern, keine Gewaltdetails.
+
+Gewinner Muster (bekannter Name aus Sage, Legende oder Schatzsuche):
+1. 10 Sagen aus Europa, hinter denen ein echter Ort steckt
+2. 10 legendäre Bauwerke, die spurlos verschwunden sind
+3. 10 berühmte Geisterschiffe und was man an Bord fand
+4. 10 verlorene Bibliotheken und Bücher, die die Welt sucht
+5. 10 berühmte Verschwundene der Geschichte und ihre letzte Spur
+6. 10 verschollene Kunstwerke und Kronjuwelen
+7. 10 berühmte Höhlen und Tunnel mit ungelösten Rätseln
 
 Gewinner mit genau einer Änderung (Shorts 30 bis 40 Sekunden, erst nach 10 gewerteten 3D Beiträgen, bis dahin normale Länge):
-14. 10 verschollene Kunstwerke und Kronjuwelen
-15. 10 versunkene Schiffe voller Gold, die nie gehoben wurden
+8. 10 versunkene Schiffe voller Gold, die nie gehoben wurden
+9. 10 Steinkreise und Monumente, deren Zweck niemand kennt
 
-Neues Format aus der Marktprüfung (direkte Ansprache plus Angst, Vorbild Format Geheimcode X "Whatever was watching you in the woods is NOT an animal", 1.000 bei 188 Kanalschnitt, 5,3 mal):
-16. 10 Orte, an denen du dich beobachtet fühlen würdest, und was man dort fand
+Neues Format aus der Marktprüfung (Zahl plus verlassen plus Deutschland, Vorbild Format Verborgene Orte Deutschlands "15 verlassene ... mitten im Wald", 366.337 bei 47.719 Schnitt, 7,7 mal):
+10. 15 verlassene Orte in Deutschland, die sich der Wald zurückholt
 
-Später: unerklärliche Geräusche, verlorene Bücher, Steinkreise, Menschen aus dem Nichts, Signale aus dem All, Wüstenrätsel, verschwundene Heere.
+Später: unerklärliche Geräusche, Menschen aus dem Nichts, Signale aus dem All, Wüstenrätsel, verschwundene Heere (nur mit bekanntem Namen).

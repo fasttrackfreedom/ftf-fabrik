@@ -59,3 +59,48 @@ Wichtiger als diese Liste: die Spitze aller 28 Tage. Diese Shorts schafften 10 b
 
 ### Vorhersage
 Shorts aus Verbot oder Gefahr Themen (Inseln, verbotene Orte, Gift) holen mindestens 2 mal den Median, also über 140 Aufrufe. Neutrale Themen bleiben unter 100. Sinkt der Median beim nächsten Lauf erneut um mehr als die Hälfte: Alarm.
+
+## 29.12.2026
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (Stand 26.12. und älter): 59 Aufrufe, Vorlauf 68,5 (minus 14 Prozent, kein Alarm, Grenze wäre minus 50).
+Kanal 28 Tage: 28.802 Aufrufe, 111,5 Stunden, 27 Abonnenten. Angesehen statt weggewischt im Schnitt 37,9 Prozent, Ziel 60.
+Lange Videos holen jetzt Aufrufe: Pflanzen 127, Tiefsee 98, Weihnachten 82, Lebensmittel 55 (vorher Median 3). Mittlere Wiedergabe 14 bis 33 Prozent.
+
+### Gewinner (2 mal Median oder mehr)
+- Als Weihnachten unter Strafe stand: 233 (3,9 mal), 60 Prozent Wiedergabe
+- Der tiefste Punkt der Erde: 191 (3,2 mal)
+- Wo der Döner im Brot erfunden wurde: 158 (2,7 mal)
+- Der Dumbo Oktopus aus der Tiefe: 144 (2,4 mal)
+- Wann wurde Jesus wirklich geboren?: 128 (2,2 mal), 92 Prozent Wiedergabe
+- Noch unter 48 Stunden, aber stark: Am Grund des Marianengrabens 425, So lebt man im kältesten Dorf der Welt 223
+
+### Verlierer (unter 0,5 mal Median)
+- Wie Mais Wespen zu Hilfe ruft: 0, Woher der rote Weihnachtsmann kommt: 0, Das erste Lied im Weltall: 0, Die Titanwurz riecht nach Verwesung: 2, Wie ein Druckfehler den Weihnachtsmann zum Militär brachte: 8
+
+### Warum (Thema, Gefühl, Hook, Länge, Bild, Uhrzeit deutsche Zeit)
+- Weihnachten unter Strafe: Geschichte, Verbot, Aussage, 56 s, Foto, 19:00
+- Tiefster Punkt: Ort, Extrem und Angst, Superlativ, 58 s, 12:30
+- Döner: Essen mit Ortsbezug Deutschland, Neugier, Aussage, 56 s, 11:00 (erster Short des Tages)
+- Dumbo Oktopus: Tiefsee Tier, Ekel und Staunen, Aussage, 56 s, Grafik
+- Jesus geboren: Rätsel mit Frage, 54 s
+- Mais, Titanwurz: Pflanze, kein Gefühl, letzter und vorletzter Short am 26.12. abends
+- Weihnachtsmann, Lied im Weltall: letzter und vorletzter Short am 25.12. abends
+
+### Muster (jeweils bei mindestens 3 Beiträgen)
+1. Der 11. und 12. Short eines Tages bekommt fast nichts, jetzt auch am 25.12. (0, 0) und 26.12. (2, 0). Bestätigt zum dritten Mal.
+2. Tiefe, Extrem und Gefahr gewinnen weiter (Tiefster Punkt 191, Dumbo 144, Marianengraben 425, Hai 577). Herkunft von Lebensmitteln bleibt Mittelmaß (Ketchup 83, Pizza 58, Karotten 54, Schokolade 54, Glückskekse 49), einzige Ausnahme Döner mit Bezug auf Deutschland.
+3. Haltekurve: alle 4 gemessenen Shorts verlieren bei Sekunde 3 bis 7 am meisten (minus 31, 31, 50 Punkte), dazu Sekunde 9 bis 12 (minus 23, 36). Der zweite Satz bringt immer noch nichts Neues.
+4. Lange Videos: Abfall verteilt über die ersten 30 Sekunden (Pflanzen minus 13 bei 14 bis 21 s, Tiefsee minus 16 in den ersten 7 s). Haltekurven von 91 auf 13 bis 16 Prozent.
+
+### Fehler, die der Upload macht
+- Am 28.12. sind 6 Shorts doppelt hochgeladen (zum Beispiel "Warum dunkle Nächte gefährlich sind", "Der kosmische Zufall am Himmel"), am 27.12. zwei weitere ("Der Ballon von Laura Buxton", "Anthony Hopkins und das verlorene Buch", je beide Kopien 0 Aufrufe). Das lange Video "Was wäre, wenn der MOND plötzlich verschwindet?" steht zweimal online.
+- Am 28.12. gingen 18 Shorts online statt höchstens 10.
+- Shorts seit 27.12. sind 62 bis 67 Sekunden lang statt 20 bis 40. Der geplante Test mit kurzen Shorts (v25) ist noch nicht gelaufen.
+
+### Was sich ändert
+- Plan: Herkunft von Lebensmitteln und Pflanzen ohne Gefahr gestrichen. Mehr Tiefe, Extrem, Verbot und Deutschland Bezug.
+- Upload: höchstens 10 Shorts pro Tag, jeder Titel nur einmal. Shorts 11 und 12 auf den nächsten Morgen.
+- Eine Änderung als Test bleibt: Shorts 30 bis 40 Sekunden bei v25 und dem nächsten Video, sonst alles gleich.
+
+### Vorhersage
+Shorts mit Tiefe, Extrem oder Verbot schaffen über 120 Aufrufe (2 mal Median). Lebensmittel und Pflanzen ohne Gefahr bleiben unter 70. Doppelte Shorts holen beide unter 20.

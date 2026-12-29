@@ -7,23 +7,30 @@ Jedes Thema wird ein langes Video aus 15 bis 18 Kettenfragen. Keine Anlageberatu
 3. Warum ist Gold so wertvoll? Vom Fluss Paktolos bis in die Tresore der Notenbanken (v03)
 4. Die verrücktesten Spekulationsblasen: Tulpen, Südsee und Mississippi (v04)
 
-## Offene Themen (Viral Chef, Stand 26.12.2026, siehe lernbuch.md)
-Noch keine Zahlen auf diesem Kanal. Reihenfolge nach Hook Prüfung und Lehren der Schwesterkanäle: konkrete Person, Zahl, Wendung zuerst. Der zweite Satz bringt bis Sekunde 4 ein neues Bild oder eine Zahl.
+## Produziert seit 26.12.
+5. 9 Geldfälscher der Geschichte und wie man sie erwischte (v05)
+6. 15 Fehler, die Firmen ein Vermögen kosteten (v06)
+7. 15 Steuern, die es WIRKLICH gab: Fenster, Bärte und Urin (v07)
+8. 15 Staaten, die PLEITE gingen: von Spanien bis Argentinien (v08)
+Hinweis: v04 (Tulpe) ist für 28.12. geplant gewesen, steht aber nicht im Studio. v05 bis v08 fehlen in QUEUE.json.
 
-Gewinner Muster der Schwesterkanäle (Person, Rätsel, Verbot, Zahl):
-5. Die größten Fälscher der Geschichte und wie man sie erwischte
-6. Die teuersten Fehler der Wirtschaftsgeschichte
-7. Die seltsamsten Steuern der Geschichte: Fenster, Bärte und Urin (v07)
-8. Verschollene Schätze von Königen und Kaufleuten, und was wirklich bekannt ist
-9. Staaten, die pleitegingen: von Spanien bis Argentinien (v08)
-10. Die reichsten Familien der Geschichte, die alles verloren haben
-11. Wie wurden die Medici, Fugger und Welser zu den Bankiers Europas?
+## Offene Themen (Viral Chef, Stand 29.12.2026, siehe lernbuch.md)
+Erste Zahlen (6 gewertete Shorts, Median 71). Vorne: Person mit Wendung und Dinge, die der Zuschauer selbst in der Hand hat. Wortherkunft und ferne Geschichte nach hinten. Der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine Zahl. Keine Anlageberatung, keine Kaufempfehlungen, keine Krypto Tipps.
+
+Gewinner Muster (Person mit Wendung, Alltag des Zuschauers):
+1. Was steckt in deinem Portemonnaie? 10 Geheimnisse von Scheinen und Münzen
+2. 10 Menschen, die ein Vermögen verschenkten oder verloren
+3. Sie erfanden es, reich wurden andere: 10 Erfinder, die leer ausgingen
+4. Die reichsten Familien der Geschichte, die alles verloren haben
+5. Wie wurden die Medici, Fugger und Welser zu den Bankiers Europas?
+6. 10 Marken, die du jeden Tag siehst, und die Menschen dahinter
+7. Die teuersten Gegenstände, die je verloren gingen
 
 Mit genau einer Änderung (Shorts 30 bis 40 Sekunden, erst nach 10 gewerteten 3D Beiträgen, bis dahin normale Länge):
-12. Seltsame Zahlungsmittel: Käse, Zigaretten und Tee als Geld
-13. Warum enden Preise auf 99? Die Psychologie hinter Preisen
+8. Warum enden Preise auf 99? Die Psychologie hinter Preisen
+9. Verschollene Schätze von Königen und Kaufleuten, und was wirklich bekannt ist
 
-Neues Format aus der Marktprüfung (Person, Reichtum, Wendung im Titel, Vorbild Format "Er erfand X. Reich wurde ein anderer."):
-14. Sie erfanden es, reich wurden andere: 10 Erfinder, die leer ausgingen
+Neues Format aus der Marktprüfung (Familie plus Imperium, Vorbild Format Macht und Vermögen "Das ist die REICHSTE ... Familie in Deutschland", 716.981 bei 115.293 Schnitt, 6,2 mal):
+10. Die reichsten Familien Deutschlands und woher ihr Geld wirklich kommt
 
-Später: Firmen über tausend Jahre, Gewürze, Salz und Seide, erste Börse, Handelskompanien, Wertparadoxon, Monopole, Kreditkarte und Geldautomat, Produkte durch Zufall (bei Top 10 Kurios war Zufall ein Verlierer Muster).
+Später: Firmen über tausend Jahre, Gewürze, Salz und Seide, erste Börse, Handelskompanien, Monopole, Kreditkarte und Geldautomat. Seltsame Zahlungsmittel nur als Geschichte mit Person (Steine holten 57).

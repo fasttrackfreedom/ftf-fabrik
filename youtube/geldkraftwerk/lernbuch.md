@@ -24,3 +24,33 @@ Kein Muster möglich. Erst nach 10 gewerteten Beiträgen wird am Stil etwas geä
 
 ### Vorhersage
 Themen mit konkreter Person und Wendung (Fälscher, Pleiten, Zufallsprodukte) holen mehr als Erklärthemen (Börse, Kreditkarte).
+
+## 29.12.2026
+
+**Status: GELB (erste Zahlen).** Median der 6 gewerteten Shorts (26.12.): 71 Aufrufe. Kein Vergleich möglich, vorher keine Zahlen.
+Kanal 28 Tage (bis 27.12.): 289 Aufrufe, 0,9 Stunden, 0 Abonnenten. Angesehen statt weggewischt 33 Prozent, Ziel 60.
+Lange Videos: alle 3 bei 0 Aufrufen.
+
+### Gewinner und Verlierer
+- Gewinner: Woraus sind Geldscheine gemacht? 151 (2,1 mal)
+- Kein Verlierer unter 0,5 mal. Schwächste: Warum heißt der Dollar Dollar? 46, Warum zahlt man mit Steinen? 57
+- Unter 48 Stunden: Warum verschenkte er sein Vermögen? 158, Warum zerschlug man den Riesenklumpen? 91, Woher kommt das Gold überhaupt? 86
+
+### Warum
+- Geldscheine: Gegenstand in deiner Hand, Neugier, Warum Frage, 53 s, 19:00
+- Münzen Rillen: Gegenstand in deiner Hand, Neugier, 49 s, 116
+- Dollar, Steine: Wortherkunft und ferne Geschichte, wenig Gefühl, 47 bis 51 s
+
+### Muster
+- Noch keins mit 3 Beiträgen sicher. Erster Hinweis: Dinge, die der Zuschauer selbst in der Hand hat (Schein, Münze), vor fernen Geschichten. Person mit Wendung (Vermögen verschenkt 158) bestätigt die Startannahme, noch nicht gewertet.
+- Haltekurve: größter Abfall bei Sekunde 3 bis 8 bei allen 3 gemessenen Shorts (minus 33 bis 48 Punkte).
+
+### Fehler, die der Upload macht
+- Am 28.12. ging nichts online: v04 (Tulpe) fehlt im Studio, obwohl er für 28.12. 11 Uhr geplant war. v05 bis v08 sind produziert, stehen aber nicht in QUEUE.json.
+
+### Was sich ändert
+- Plan: Person plus Wendung und Dinge aus dem Alltag des Zuschauers nach vorne.
+- Neues Format aus der Marktprüfung: reichste Familien und ihr Imperium.
+
+### Vorhersage
+Shorts mit Person und Wendung (Fälscher v05, Fehler v06) holen über 140. Wortherkunft und ferne Geschichte bleiben unter 70.
