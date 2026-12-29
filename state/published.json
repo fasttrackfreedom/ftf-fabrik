@@ -3238,5 +3238,60 @@
   "tries": 0,
   "media_id": "18028330652941920",
   "published_at": "2026-12-29T12:05:32.215698+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/claudeweg/car3/s01.jpg": {
+  "tries": 1,
+  "media_id": "17881206903586352",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/claudeweg/story2.jpg": {
+  "tries": 0,
+  "media_id": "18001311984049535",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/theaifreeway/story1.jpg": {
+  "tries": 0,
+  "media_id": "18244018327324383",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/mindsetfabrik/car3/s01.jpg": {
+  "tries": 1,
+  "media_id": "17926887297525625",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/mindsetfabrik/story2.jpg": {
+  "tries": 0,
+  "media_id": "17869132062692260",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/dasgeldkraftwerk/car3/s01.jpg": {
+  "tries": 1,
+  "media_id": "18120079979127535",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/dasgeldkraftwerk/story2.jpg": {
+  "tries": 0,
+  "media_id": "18081438761473285",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/geldwissenkompakt/car3/s01.jpg": {
+  "tries": 1,
+  "media_id": "18043087091849357",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/geldwissenkompakt/story2.jpg": {
+  "tries": 0,
+  "media_id": "18128563435909614",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/psychofakten/car3/s01.jpg": {
+  "tries": 1,
+  "media_id": "18479742382191216",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/psychofakten/story2.jpg": {
+  "tries": 0,
+  "media_id": "18126418399960030",
+  "published_at": "2026-12-29T13:36:08.633609+00:00"
  }
 }
