@@ -444,5 +444,39 @@
   "id": "JAD8NpgShao",
   "done_link": false,
   "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist"
+ },
+ {
+  "v": "v26",
+  "kanal": "top10kurios",
+  "date": "2027-01-01",
+  "long": "18:00",
+  "shorts": [
+   "18:15",
+   "18:30",
+   "18:45",
+   "19:00",
+   "19:15",
+   "19:30"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "v27",
+  "kanal": "top10kurios",
+  "date": "2027-01-02",
+  "long": "11:00",
+  "shorts": [
+   "11:15",
+   "11:30",
+   "11:45",
+   "12:00",
+   "12:15",
+   "12:30"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
