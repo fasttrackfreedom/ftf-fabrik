@@ -1,0 +1,35 @@
+name: Viral Spion
+# Zieht Zahlen der Vorbild Konten und zerlegt die Ausreißer (tools/viral/spion.py)
+on:
+  push:
+    branches: [main]
+    paths: ["trigger/viral"]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency:
+  group: viral-spion
+  cancel-in-progress: false
+jobs:
+  spion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            config
+            state/viral
+            tools
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg tesseract-ocr tesseract-ocr-deu >/dev/null
+          pip install -q faster-whisper librosa soundfile
+          python3 tools/viral/spion.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - run: |
+          git config user.name "Viral Spion" && git config user.email "spion@users.noreply.github.com"
+          git add state/viral && git commit -qm "Viral Spion $(date -u +%F)" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 9; done; exit 1
