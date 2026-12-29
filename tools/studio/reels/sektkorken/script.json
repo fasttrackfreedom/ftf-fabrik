@@ -1,0 +1,34 @@
+{
+ "id": "sektkorken",
+ "acct": "claudeweg",
+ "lang": "de",
+ "title": "Der Sektkorken ist nicht das Schnellste",
+ "caption": "70 km/h, direkt aufs Auge? 🍾\n\nUnd etwas in der Flasche ist noch 20 mal schneller. Schick das dem, der an Silvester die Flasche öffnet.",
+ "tags": [
+  "#silvester",
+  "#sekt",
+  "#physik",
+  "#wissen",
+  "#wusstestdu"
+ ],
+ "sources": [
+  "TU Wien, Wagner, Braun, Scheichl 2023: Die Physik des Sektkorkenknallens"
+ ],
+ "sentences": [
+  "Du öffnest den Sekt, und der Korken zielt genau auf dein Auge.",
+  "In dieser Flasche steckt mehr Druck als in einem Autoreifen.",
+  "Der Korken schießt mit rund siebzig Kilometern pro Stunde raus.",
+  "Aber er ist gar nicht das Schnellste. Das Gas überholt ihn einfach.",
+  "Mit über eintausendvierhundert Kilometern pro Stunde. Schneller als der Schall.",
+  "Und jetzt der Fehler, den fast jeder macht: Warme Flasche, fast doppelter Druck.",
+  "Also kalt stellen, Korken festhalten und die Flasche drehen.",
+  "Schick das dem, der an Silvester die Flasche öffnet.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "2": "Der Korken schießt mit rund 70 km/h raus.",
+  "4": "Mit über 1.400 km/h. Schneller als der Schall."
+ },
+ "datum": "2026-12-00"
+}
