@@ -30,6 +30,12 @@ def caption(d, handle):
     return c + "\n\n" + " ".join(d["tags"][:5])
 
 
+def sound(d):
+    sp = load(f"{ROOT}/config/sound_pool.json"); L = sp.get((d.get("viral") or {}).get("stimmung"), sp["neugierig"])
+    sid, titel = L[sum(map(ord, d["id"])) % len(L)]
+    return {"id": sid, "titel": titel, "laut": sp["lautstaerke"]}
+
+
 def slots(cfg, day):
     pd = dict(cfg.get("per_day") or {})
     if cfg.get("live_since") and (day - datetime.date.fromisoformat(cfg["live_since"])).days >= cfg.get("ramp_days", 7):
@@ -57,7 +63,9 @@ def apply(day):
             if not free or at < now + datetime.timedelta(minutes=15) or any(e["kind"] == "reel" and e["acct"] == a and e["at"] == at.isoformat() for e in plan):
                 continue
             d = free.pop(0); used.add(d["id"]); n += 1
-            plan.append({"acct": a, "kind": "reel", "studio": d["id"], "url": f"{BASE}/m/studio/{d['id']}.mp4", "caption": caption(d, cfg["handle"]), "at": at.isoformat()})
+            plan.append({"acct": a, "kind": "reel", "studio": d["id"], "url": f"{BASE}/m/studio/{d['id']}.mp4", "caption": caption(d, cfg["handle"]), "at": at.isoformat(), "sound": sound(d)})
+    for e in plan:  # bereits geplante, noch nicht veröffentlichte Reels bekommen auch Musik
+        if e.get("studio") in st and not e.get("sound") and not done.get(e["url"], {}).get("media_id"): e["sound"] = sound(st[e["studio"]])
     json.dump(sorted(plan, key=lambda e: e["at"]), open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     rest = {a: sum(1 for d in st.values() if d["acct"] == a and d["id"] not in used) for a in acc}
     print(f"Studio Plan {day}: {n} Reels eingeplant, Vorrat {rest}")

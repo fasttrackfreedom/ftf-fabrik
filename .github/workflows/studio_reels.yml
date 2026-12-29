@@ -47,6 +47,8 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: qwen3-tts-base-1.7b-v1
+      - name: Viral Tor
+        run: python3 tools/viral/tor.py "$R"
       - name: Pakete
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-fmt-all >/dev/null

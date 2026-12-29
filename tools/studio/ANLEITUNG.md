@@ -11,6 +11,11 @@ Ein Reel = ein Ordner `tools/studio/reels/<id>/` mit zwei Dateien:
 
 Bausteine in core/src/lib.js: person (kid, long, shirt, hair, seed) mit act() und Posen, walk, robot, phone, coin, coinStack, bill, card, table, chair, clock, floppy, moth, book, brain, arrow, skyline, ground, label (schwebende Zahl), panel (Text oder Zeichnung). Neue Requisiten kommen ins eigene shots.js, bei Wiederverwendung in lib.js.
 
+## Pflicht vor jedem Skript
+Erst tools/viral/REGELBUCH.md und das neueste state/viral/briefing/*.md lesen. Jedes script.json bekommt den Block
+`"viral": {"muster": "welches Muster", "vorbild": "Link oder eigenes Reel mit Zahl", "schlagzeile": "Text im ersten Bild, genau so in shots.js", "stimmung": "spannend | neugierig | witzig | warm"}`.
+`python3 tools/viral/tor.py <id>` muss OK melden, sonst rendert der Workflow nicht. Vorlage für alles zusammen: reels/sektkorken.
+
 ## Regeln
 - Skill Kettenfrage: erster Satz zieht sofort rein, jede Antwort öffnet die nächste Frage, Auflösung am Schluss. Hook mit dem Skill hook-check prüfen.
 - Jeder Fakt per Websuche belegt, Quelle eintragen. Eigene Rechnungen als solche nennen.

@@ -1,0 +1,8 @@
+{
+ "hinweis": "Instrumentale Titel aus dem Instagram Katalog (tools/viral/spion.py, sounds.json). lautstaerke 1 bis 100, Stimme bleibt auf 100.",
+ "lautstaerke": 9,
+ "spannend": [["275476500527361","Evidence"],["1779628806546989","Suspended Story Arc"],["1594628785608732","The Eleventh Hour"],["1700926814543903","Breaking News"]],
+ "neugierig": [["1977874879324757","Puppet Picnic"],["24397587636541583","Check This Out (Instrumental)"],["2250132289170239","Take A Look"],["417592200857267","Harmonic Habitat"]],
+ "witzig": [["5996085227156818","In A Pickle (Instrumental)"],["911393795355607","Havana Pizzicato"],["3148422045547592","Autumn Tilt"]],
+ "warm": [["1573392124268298","Hopefully"],["2147640092820037","Lift"],["1671445394803952","Dream With Me"]]
+}

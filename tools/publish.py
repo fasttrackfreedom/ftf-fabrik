@@ -14,13 +14,13 @@ TOKEN = os.environ.get("IG_TOKEN", "")
 MAX_TRIES = 3
 
 
-def call(method, path, params):
+def call(method, path, params, api=None):
     params = dict({"access_token": TOKEN}, **params)
     data = urllib.parse.urlencode(params).encode()
     if method == "GET":
-        req = urllib.request.Request(f"{API}/{path}?{data.decode()}")
+        req = urllib.request.Request(f"{api or API}/{path}?{data.decode()}")
     else:
-        req = urllib.request.Request(f"{API}/{path}", data=data, method="POST")
+        req = urllib.request.Request(f"{api or API}/{path}", data=data, method="POST")
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read())
@@ -71,9 +71,28 @@ def publish(item, ig_id):
     elif item["kind"] == "story":
         c = call("POST", f"{ig_id}/media", {"image_url": item["url"], "media_type": "STORIES"})
     else:
-        c = call("POST", f"{ig_id}/media", {"video_url": item["url"], "caption": item["caption"],
-                                            "media_type": "REELS", "share_to_feed": "false"})
+        return reel(item, ig_id)
     wait_ready(c["id"])
+    return go_live(c, ig_id)
+
+
+def reel(item, ig_id, live=True):
+    """Reel mit leiser Musik aus dem Instagram Katalog. Klappt der Sound nicht, geht es ohne Musik raus."""
+    p = {"video_url": item["url"], "caption": item["caption"], "media_type": "REELS", "share_to_feed": "false"}
+    c = None
+    if item.get("sound"):
+        try:
+            snd = item["sound"]
+            c = call("POST", f"{ig_id}/media", dict(p, audio_configuration=json.dumps({"audio_id": snd["id"], "audio_volume": snd["laut"], "video_volume": 100})), "https://graph.facebook.com/v24.0")
+            wait_ready(c["id"]); print("Sound", snd["titel"])
+        except RuntimeError as e:
+            print("ohne Sound:", str(e)[:200]); c = None
+    if c is None:
+        c = call("POST", f"{ig_id}/media", p); wait_ready(c["id"])
+    return go_live(c, ig_id) if live else c["id"]
+
+
+def go_live(c, ig_id):
     for attempt in range(3):  # Meta meldet direkt nach FINISHED manchmal "nicht gefunden"
         try:
             return call("POST", f"{ig_id}/media_publish", {"creation_id": c["id"]})["id"]
@@ -97,6 +116,16 @@ def main():
     pub_path = os.path.join(ROOT, "state/published.json")
     done = json.load(open(pub_path)) if os.path.exists(pub_path) else {}
     now = datetime.datetime.now(datetime.timezone.utc)
+    if TOKEN and mode.startswith("soundtest"):  # soundtest:<reel id>  legt nur einen Entwurf an, veröffentlicht nichts
+        sp = json.load(open(os.path.join(ROOT, "config/sound_pool.json")))
+        for k in ("spannend", "neugierig", "witzig", "warm"):
+            for sid, titel in sp[k]:
+                try:
+                    c = call("POST", f"{accounts['claudeweg']['ig_user_id']}/media", {"video_url": f"https://claudeweg.vercel.app/m/studio/{mode.split(':')[1]}.mp4", "caption": "Test", "media_type": "REELS", "audio_configuration": json.dumps({"audio_id": sid, "audio_volume": 9, "video_volume": 100})}, "https://graph.facebook.com/v24.0")
+                    wait_ready(c["id"]); print("SOUND OK", k, titel)
+                except RuntimeError as e:
+                    print("SOUND FEHLER", k, titel, str(e)[:300])
+        return
     if TOKEN and mode.startswith("highlights"):
         # highlights  oder  highlights:konto:TITEL,TITEL
         parts = mode.split(":")
