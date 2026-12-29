@@ -1,0 +1,647 @@
+{
+ "stand": "2026-12-29T09:10:59.836706+00:00",
+ "konten": {
+  "zackdfilms": {
+   "nische": "wissen",
+   "follower": 11612453,
+   "reels": 43,
+   "median_views": 2139532,
+   "posts_pro_tag": 5.56,
+   "bio": "A Collection of Things That I Find Interesting",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "haiwayakte": {
+   "nische": "wissen",
+   "follower": 311,
+   "reels": 15,
+   "median_views": 4210,
+   "posts_pro_tag": 3.0,
+   "bio": "🦈 Echte Straßen-Storys & Auto-Fakten\n🎬 Jede Akte: eine wahre Geschichte\n🫵🏽 Folge für die nächste Akte\n👇🏽 Zur Community & zum Prompt 🦈",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "fakten_max": {
+   "nische": "wissen",
+   "follower": 749,
+   "reels": 14,
+   "median_views": 6701.0,
+   "posts_pro_tag": 2.0,
+   "bio": "🔥 3D Videos, Trends & Entertainment\n🎬 Follow für mehr!\n🚀 Jeden Tag neuer Content",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "doktorwhatson": {
+   "nische": "wissen",
+   "follower": 29861,
+   "reels": 8,
+   "median_views": 28872.5,
+   "posts_pro_tag": 0.33,
+   "bio": "🧠 Mach deinen Feed smarter!\n📊 Deine tägliche Wissensdosis\nImpressum: @twentytwo.film \n🔥 Zur Klimawandel-Doku ⬇️",
+   "bio_link": true,
+   "letzter_post": "2026-12-18"
+  },
+  "quarks.de": {
+   "nische": "wissen",
+   "follower": 1765488,
+   "reels": 10,
+   "median_views": 570746.5,
+   "posts_pro_tag": 1.61,
+   "bio": "Wissenschaft statt Bauchgefühl | ARD\nGemacht mit Hirn, Herz und unserem Rundfunkbeitrag.",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "terrax": {
+   "nische": "wissen",
+   "follower": 1008885,
+   "reels": 13,
+   "median_views": 91206,
+   "posts_pro_tag": 1.19,
+   "bio": "💚 Die Welt ist ein Wunder. 🌱\n🌍 Auf Entdeckungsreise mit #ZDF #TerraX. \n🔍 Hier Natur, Geschichte bei @terraxhistory \n⬇️ Unsere Dokus und weitere Infos:",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "galileo": {
+   "nische": "wissen",
+   "follower": 423038,
+   "reels": 27,
+   "median_views": 44411,
+   "posts_pro_tag": 2.78,
+   "bio": "Täglich um 19:05 Uhr auf ProSieben und kostenlos auf Joyn!📺\nGalileo und Galileo Kids gibt es auch als Podcast!🎧\nAlle Links & mehr👇",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "faktastisch": {
+   "nische": "wissen",
+   "follower": 7620784,
+   "reels": 0,
+   "median_views": null,
+   "posts_pro_tag": 3.33,
+   "bio": "Unnützes Wissen, Fakten, Nachrichten & mehr!\nImpressum: http://faktastisch.de/impressum\nFaktastisch gibt's auch als kostenlose App fürs Smartphone!",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "hashem.alghaili": {
+   "nische": "wissen",
+   "follower": 1230249,
+   "reels": 10,
+   "median_views": 13235.0,
+   "posts_pro_tag": 25.0,
+   "bio": "License: 2687312",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "interestingengineering": {
+   "nische": "wissen",
+   "follower": 4354527,
+   "reels": 44,
+   "median_views": 202500.5,
+   "posts_pro_tag": 6.25,
+   "bio": "Uncovering the stories behind the latest breakthroughs from engineering industry. For inquiries, reach us at sales@interestingengineering.com.🔬🚀",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "markrober": {
+   "nische": "wissen",
+   "follower": 3124892,
+   "reels": 42,
+   "median_views": 698906.0,
+   "posts_pro_tag": 0.12,
+   "bio": "Former NASA & Apple engineer. Current YouTuber and friend of science. Founder of @crunchlabs",
+   "bio_link": true,
+   "letzter_post": "2026-12-27"
+  },
+  "mrballen": {
+   "nische": "wissen",
+   "follower": 1702937,
+   "reels": 41,
+   "median_views": 271169,
+   "posts_pro_tag": 0.53,
+   "bio": "I tell strange, dark & mysterious stories.\n$2M+ donated through @mrballenfoundation",
+   "bio_link": true,
+   "letzter_post": "2026-12-20"
+  },
+  "howtown": {
+   "nische": "wissen",
+   "follower": 1166,
+   "reels": 24,
+   "median_views": 1123.5,
+   "posts_pro_tag": 0.07,
+   "bio": "Howtown Holiday Cottages - open all year. Stunning scenery & breathtaking views. \nHowtown Tearoom is now closed for 2026. \nRe-opens in March 2027",
+   "bio_link": true,
+   "letzter_post": "2026-12-24"
+  },
+  "cleoabram": {
+   "nische": "wissen",
+   "follower": 3290429,
+   "reels": 50,
+   "median_views": 407953.5,
+   "posts_pro_tag": 0.57,
+   "bio": "Video journalist making HUGE* If True, an optimistic show about science and tech. Prev: Vox, Netflix.\nWatch our new episode 👇",
+   "bio_link": true,
+   "letzter_post": "2026-12-26"
+  },
+  "hankgreen": {
+   "nische": "wissen",
+   "follower": 2225354,
+   "reels": 45,
+   "median_views": 209801,
+   "posts_pro_tag": 0.27,
+   "bio": "I may have taught you biology.\nSubscribe to my newsletter We’re Here!",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "jennyhoyos": {
+   "nische": "wissen",
+   "follower": 627564,
+   "reels": 49,
+   "median_views": 170494,
+   "posts_pro_tag": 2.78,
+   "bio": "📸 12M subscribers | 10B+ views \n📍 | miami \n💌 | Partnerships@JennyHoyos.com\n✝️ | ecclesiastes 11:4",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "mrwhosetheboss": {
+   "nische": "wissen",
+   "follower": 2266886,
+   "reels": 32,
+   "median_views": 1729127.0,
+   "posts_pro_tag": 0.12,
+   "bio": "23M YouTube subscribers - Let’s build the greatest tech community on the planet 🌍",
+   "bio_link": true,
+   "letzter_post": "2026-12-25"
+  },
+  "evolving.ai": {
+   "nische": "ki_technik",
+   "follower": 5003239,
+   "reels": 12,
+   "median_views": 894022.5,
+   "posts_pro_tag": 5.0,
+   "bio": "👉 The No.1 AI community on Instagram\n🔥 You'll wish you'd paid more attention to this page in 12 months time\n👇 Join +120,000 readers",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "rowancheung": {
+   "nische": "ki_technik",
+   "follower": 536248,
+   "reels": 48,
+   "median_views": 39393.5,
+   "posts_pro_tag": 0.82,
+   "bio": "The latest in AI and robotics, explained\nFounder & CEO @therundownai \nZurich 🇨🇭 / NYC 🇺🇸",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "chatgptricks": {
+   "nische": "ki_technik",
+   "follower": 2788308,
+   "reels": 22,
+   "median_views": 121771.5,
+   "posts_pro_tag": 7.14,
+   "bio": "🤖 Follow to stay one step ahead of the curve\n🚨 AI is moving fast. Don’t get left behind\n📩 Collabs: hello@chatgptricks.com",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "digitalsamaritan": {
+   "nische": "ki_technik",
+   "follower": 607974,
+   "reels": 46,
+   "median_views": 24367.5,
+   "posts_pro_tag": 0.68,
+   "bio": "Tech & AI for people who refuse to stay average\nFuture is Ambient Work & Infinite Creations\n📧Partnerships: kush@undercurrent.net",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "getintoai": {
+   "nische": "ki_technik",
+   "follower": 1002570,
+   "reels": 11,
+   "median_views": 102271,
+   "posts_pro_tag": 8.33,
+   "bio": "The AI page everyone wishes they found earlier\n👉🏻 Follow @getintoai to stay ahead\n📨 Collab: Partnerships@technology.io",
+   "bio_link": false,
+   "letzter_post": "2026-12-28"
+  },
+  "theaisurfer": {
+   "nische": "ki_technik",
+   "follower": 597713,
+   "reels": 50,
+   "median_views": 15739.5,
+   "posts_pro_tag": 0.31,
+   "bio": "🤙🏻 Riding The AI Wave\n🤖 Discovering The New Human Purpose \n♥️ Empowering You To Run An Empire From Your Phone.",
+   "bio_link": true,
+   "letzter_post": "2026-12-18"
+  },
+  "artificialintelligencenews.in": {
+   "nische": "ki_technik",
+   "follower": 50,
+   "reels": 6,
+   "median_views": 2318.5,
+   "posts_pro_tag": 1.0,
+   "bio": "Machine learning | Future Of AI | Neural Networks",
+   "bio_link": false,
+   "letzter_post": "2025-10-17"
+  },
+  "futurism": {
+   "nische": "ki_technik",
+   "follower": 1222446,
+   "reels": 1,
+   "median_views": null,
+   "posts_pro_tag": 0.91,
+   "bio": "Welcome to the future. Award-winning reporting on breathtaking scientific discoveries, wild tech innovations, and more.",
+   "bio_link": false,
+   "letzter_post": "2026-12-28"
+  },
+  "mkbhd": {
+   "nische": "ki_technik",
+   "follower": 5314225,
+   "reels": 36,
+   "median_views": 2256459.5,
+   "posts_pro_tag": 0.13,
+   "bio": "I promise I won't overdo the filters.",
+   "bio_link": true,
+   "letzter_post": "2026-12-23"
+  },
+  "mattvidpro": {
+   "nische": "ki_technik",
+   "follower": 1092,
+   "reels": 0,
+   "median_views": null,
+   "posts_pro_tag": 0.01,
+   "bio": "I make Youtube Videos about Technology",
+   "bio_link": true,
+   "letzter_post": "2024-05-20"
+  },
+  "finanzfluss": {
+   "nische": "geld",
+   "follower": 731273,
+   "reels": 38,
+   "median_views": 94207.0,
+   "posts_pro_tag": 4.55,
+   "bio": "🤝 Wir helfen dir, mehr aus deinem Geld zu machen\n👥 +1,6 Mio. YouTube, Spiegel Bestseller #1\n⬇️ Finde die richtigen Finanzprodukte: Konto, Depot uvm.",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "finanztip": {
+   "nische": "geld",
+   "follower": 497069,
+   "reels": 32,
+   "median_views": 67927.0,
+   "posts_pro_tag": 3.33,
+   "bio": "🫵 Finanzen kannst Du selbst – wir zeigen Dir wie\n✨ Teil der gemeinnützigen Finanztip Stiftung\n🧡 Female Finance: @finanztipwoman\n⬇️ Zu unseren Links",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "madamemoneypenny": {
+   "nische": "geld",
+   "follower": 328184,
+   "reels": 35,
+   "median_views": 189,
+   "posts_pro_tag": 2.38,
+   "bio": "💸 Zeit für finanzielle Selbstbestimmtheit.\n👭 Größte female finance Community im DACH-Raum.\n⤵️ Starte hier",
+   "bio_link": false,
+   "letzter_post": "2026-12-28"
+  },
+  "humphreytalks": {
+   "nische": "geld",
+   "follower": 907098,
+   "reels": 49,
+   "median_views": 128992,
+   "posts_pro_tag": 0.52,
+   "bio": "💵 Personal Finance and Money Videos\n📬 humphreytalks@gmail.com\n👇 Free Downloads and High Yield",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "marktilbury": {
+   "nische": "geld",
+   "follower": 2192799,
+   "reels": 47,
+   "median_views": 536901,
+   "posts_pro_tag": 0.26,
+   "bio": "🤵| Self-Made Millionaire Sharing Secrets\n💰| Follow For Money & Success Tips\n👇| I’m better on YouTube",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "herfirst100k": {
+   "nische": "geld",
+   "follower": 2262587,
+   "reels": 37,
+   "median_views": 36171,
+   "posts_pro_tag": 1.72,
+   "bio": "building 5M women’s net-worth + self-worth✨\nNYT bestseller/podcast: Financial Feminist\n➡️biz: partnerships@herfirst100k.com\n💸FREE MONEY PLAN👇",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "nischa.me": {
+   "nische": "geld",
+   "follower": 581973,
+   "reels": 46,
+   "median_views": 43901.0,
+   "posts_pro_tag": 0.51,
+   "bio": "Accountant & Ex-Banker\nSharing easy and actionable money tips \nEpisodes every Sunday on YouTube ↓ commercial@nischa.me",
+   "bio_link": true,
+   "letzter_post": "2026-05-29"
+  },
+  "personalfinanceclub": {
+   "nische": "geld",
+   "follower": 697524,
+   "reels": 22,
+   "median_views": 48001.5,
+   "posts_pro_tag": 0.52,
+   "bio": "😄 Retired at 36‎\n💵 Daily money and investing tips‎\n🎙️  New podcast every Thursday!\n🍑 Co-founder of @hello_nectarine",
+   "bio_link": true,
+   "letzter_post": "2026-12-27"
+  },
+  "thebudgetnista": {
+   "nische": "geld",
+   "follower": 702621,
+   "reels": 19,
+   "median_views": 20557,
+   "posts_pro_tag": 1.09,
+   "bio": "$ Educator/NYTBestseller Get Good with Money/ Owner @getgoodwithmoney & @mali_more\n🎁 DM CHALLENGE to join my FREE 2027 money classes!",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "daserfolgskraftwerk": {
+   "nische": "geld",
+   "follower": 250699,
+   "reels": 9,
+   "median_views": 27666,
+   "posts_pro_tag": 2.78,
+   "bio": "Die führende DACH-Plattform im Bereich Ki, Technologie und generelle News.\nFolge uns, um einen Schritt voraus zu sein👇",
+   "bio_link": false,
+   "letzter_post": "2026-12-28"
+  },
+  "aktienmitkopf": {
+   "nische": "geld",
+   "follower": 134294,
+   "reels": 33,
+   "median_views": 53114,
+   "posts_pro_tag": 0.41,
+   "bio": "Ich liebe Aktien  🗽",
+   "bio_link": true,
+   "letzter_post": "2026-12-26"
+  },
+  "hormozi": {
+   "nische": "mindset",
+   "follower": 5442187,
+   "reels": 22,
+   "median_views": 355368.0,
+   "posts_pro_tag": 4.17,
+   "bio": "Founder Acquisition.com, Co-Founder Skool.com.\nI talk about scaling businesses.\nGet the free $100M Sales Teams Training 👇",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "garyvee": {
+   "nische": "mindset",
+   "follower": 12567259,
+   "reels": 32,
+   "median_views": 7540.0,
+   "posts_pro_tag": 16.67,
+   "bio": "✈️CEO/Chairman @vaynermedia\n🐈‍⬛CEO/Founder   @veefriends\n🔮Investor FB,Venmo,Twitter,Liquid Death\n📲Text me 1-212-931-5731\n🍱@vcrgroup partner",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "jayshetty": {
+   "nische": "mindset",
+   "follower": 18953748,
+   "reels": 25,
+   "median_views": 2559138,
+   "posts_pro_tag": 2.78,
+   "bio": "Author,Podcaster,Speaker,Coach\n#1 @nytimes \n🎙️ @jayshettypodcast \n🎬 @perfectstrangersmedia \n🫧 @drinkjuni \n🧘‍♀️ @calm",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "melrobbins": {
+   "nische": "mindset",
+   "follower": 13426228,
+   "reels": 41,
+   "median_views": 118104,
+   "posts_pro_tag": 4.17,
+   "bio": "Hey 👋 I’m Mel\nHost @themelrobbinspodcast\nAuthor @letthemtheory, #1 sold book of 2025\nCo-founder @puregeniusprotein",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "dailystoic": {
+   "nische": "mindset",
+   "follower": 3440030,
+   "reels": 30,
+   "median_views": 79964.0,
+   "posts_pro_tag": 3.12,
+   "bio": "Ancient wisdom for everyday life.\n@ryanholiday \n@dailystoicpodcast \nSign Up For Daily Stoic Emails:",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "jamesclear": {
+   "nische": "mindset",
+   "follower": 1882508,
+   "reels": 0,
+   "median_views": null,
+   "posts_pro_tag": 0.72,
+   "bio": "Author of Atomic Habits (atomichabits.com). I write about building better habits. Over 3 million people read my free email newsletter (see link)",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "simonsinek": {
+   "nische": "mindset",
+   "follower": 5263203,
+   "reels": 0,
+   "median_views": null,
+   "posts_pro_tag": 0.86,
+   "bio": "To run & jump & laugh & cry & love & hope & imagine...to experience as much as I can for one purpose: to inspire.🇺🇦 \nFounder of The Optimism Company",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "hustlingfacts": {
+   "nische": "mindset",
+   "follower": 1164256,
+   "reels": 24,
+   "median_views": 329967.0,
+   "posts_pro_tag": 0.98,
+   "bio": "Hustling\n📩 | DM for paid promotions/ads.",
+   "bio_link": false,
+   "letzter_post": "2025-11-05"
+  },
+  "elevatestart": {
+   "nische": "mindset",
+   "follower": 1374776,
+   "reels": 20,
+   "median_views": 140910.5,
+   "posts_pro_tag": 0.19,
+   "bio": "✹ A daily reminder to fight mediocrity.\n•\nTools & resources ↓",
+   "bio_link": true,
+   "letzter_post": "2026-12-26"
+  },
+  "methodory": {
+   "nische": "mindset",
+   "follower": 5073,
+   "reels": 47,
+   "median_views": 849,
+   "posts_pro_tag": 3.33,
+   "bio": "Helping beginners build & sell digital products without showing their face.",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "matthias._hauser": {
+   "nische": "mindset",
+   "follower": 1479,
+   "reels": 41,
+   "median_views": 2258,
+   "posts_pro_tag": 0.08,
+   "bio": "💻 Ich baue digitale Produkte mit KI.\nDu willst dein eigenes? Ich zeig dir wie.\nGratis-Guide: Dein erstes digitales Produkt  \n↓ Story Highlight (📘)",
+   "bio_link": false,
+   "letzter_post": "2026-12-28"
+  },
+  "thegoodquote": {
+   "nische": "mindset",
+   "follower": 22378841,
+   "reels": 3,
+   "median_views": null,
+   "posts_pro_tag": 0.96,
+   "bio": "A soft landing for those rebuilding life.\nA project by @earthtoroxanne \nORDER THE NEW BOOK 👇🌻",
+   "bio_link": true,
+   "letzter_post": "2026-12-07"
+  },
+  "chriswillx": {
+   "nische": "mindset",
+   "follower": 3369861,
+   "reels": 43,
+   "median_views": 337724,
+   "posts_pro_tag": 2.78,
+   "bio": "Podcaster, writer, fake British accent.\nDrink @neutonic \nListen @modernwisdom \n⬇️ my list of 100 life-changing books",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "colinandsamir": {
+   "nische": "mindset",
+   "follower": 360536,
+   "reels": 44,
+   "median_views": 164105.5,
+   "posts_pro_tag": 1.04,
+   "bio": "About Creators, For Creators \n@colinrosenblum  x  @samirchaudry",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "successpictures": {
+   "nische": "mindset",
+   "follower": 677906,
+   "reels": 1,
+   "median_views": null,
+   "posts_pro_tag": 0.85,
+   "bio": "💙 1 AHA moment at a time\n💙 1 picture = 1️⃣0️⃣0️⃣0️⃣ words\n💙 Most life-changing minute from your day\n💙 Feel free to use our content",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "the.holistic.psychologist": {
+   "nische": "psychologie",
+   "follower": 8840053,
+   "reels": 23,
+   "median_views": 859827,
+   "posts_pro_tag": 0.86,
+   "bio": "I teach you how to heal and consciously create a new version  of yourself. \n👇🏼 Founder @selfhealerscircle",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  },
+  "charismaoncommand": {
+   "nische": "psychologie",
+   "follower": 61541,
+   "reels": 47,
+   "median_views": 13415,
+   "posts_pro_tag": 0.03,
+   "bio": "✨Become more confident, magnetic & charismatic\n↓ Check out Charisma University",
+   "bio_link": true,
+   "letzter_post": "2026-11-16"
+  },
+  "drjulie": {
+   "nische": "psychologie",
+   "follower": 2224088,
+   "reels": 49,
+   "median_views": 639121,
+   "posts_pro_tag": 0.12,
+   "bio": "Clinical Psychologist | NYT Bestselling Author | 10M+ Followers\n‘Open When...’ & multi-million copy bestseller\n‘Why Has Nobody Told Me This Before?’",
+   "bio_link": true,
+   "letzter_post": "2026-12-23"
+  },
+  "lewishowes": {
+   "nische": "psychologie",
+   "follower": 5306909,
+   "reels": 32,
+   "median_views": 36517.5,
+   "posts_pro_tag": 12.5,
+   "bio": "Host of The School of @greatness\n3x NY Times Bestseller\nDream = LA 2028 Olympics in Handball 🤾‍♂️ \nPresident of 2026 USA Champions @lateamhandball 🏆",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "therapyjeff": {
+   "nische": "psychologie",
+   "follower": 1408860,
+   "reels": 48,
+   "median_views": 193246.5,
+   "posts_pro_tag": 1.09,
+   "bio": "My relationship app needs testers. iPhone and Android. 1000 spots.\n@thecutieapp",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "hubermanlab": {
+   "nische": "psychologie",
+   "follower": 8185372,
+   "reels": 45,
+   "median_views": 950284,
+   "posts_pro_tag": 0.35,
+   "bio": "• Professor, Neurobiology & Ophthalmology @stanford \n• Host of the Huberman Lab podcast\n• Author of #1 NYT Bestseller: Protocols",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "jefferson_fisher": {
+   "nische": "psychologie",
+   "follower": 7337607,
+   "reels": 46,
+   "median_views": 85455.0,
+   "posts_pro_tag": 2.78,
+   "bio": "trial lawyer ⚖️\nI help people argue less so they can talk more⚡️\nmy tips👇",
+   "bio_link": true,
+   "letzter_post": "2026-12-28"
+  },
+  "theschooloflifelondon": {
+   "nische": "psychologie",
+   "follower": 973994,
+   "reels": 8,
+   "median_views": 83589.5,
+   "posts_pro_tag": 2.63,
+   "bio": "Ideas to help you Learn, Heal and Grow.\nClick for more on any post 👇",
+   "bio_link": true,
+   "letzter_post": "2026-12-29"
+  }
+ },
+ "nicht_abrufbar": {
+  "videobyberhanu": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen videobyberhanu kann nicht gefunden werden.",
+  "thefern.tv": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen thefern.tv kann nicht gefunden werden.",
+  "kurz_gesagt": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen kurz_gesagt kann nicht gefunden werden.",
+  "unnuetzes_wissen": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen unnuetzes_wissen kann nicht gefunden werden.",
+  "techinsider": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen techinsider kann nicht gefunden werden.",
+  "veritasium": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen veritasium kann nicht gefunden werden.",
+  "simplicissimus": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen simplicissimus kann nicht gefunden werden.",
+  "nickdigiovanni": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen nickdigiovanni kann nicht gefunden werden.",
+  "ai.revolutionx": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen ai.revolutionx kann nicht gefunden werden.",
+  "everlast.ai": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen everlast.ai kann nicht gefunden werden.",
+  "kikompakt": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen kikompakt kann nicht gefunden werden.",
+  "aiexplained": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen aiexplained kann nicht gefunden werden.",
+  "varunmayya": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen varunmayya kann nicht gefunden werden.",
+  "heykahn": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen heykahn kann nicht gefunden werden.",
+  "yourrichbff": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen yourrichbff kann nicht gefunden werden.",
+  "ramitsethi": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen ramitsethi kann nicht gefunden werden.",
+  "caleb.hammer": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen caleb.hammer kann nicht gefunden werden.",
+  "grahamstephan": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen grahamstephan kann nicht gefunden werden.",
+  "finanzwissen": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen finanzwissen kann nicht gefunden werden.",
+  "erichtejada": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen erichtejada kann nicht gefunden werden.",
+  "financian_": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen financian_ kann nicht gefunden werden.",
+  "stevenbartlett": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen stevenbartlett kann nicht gefunden werden.",
+  "6amsuccess": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen 6amsuccess kann nicht gefunden werden.",
+  "millionaire_mentor": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen millionaire_mentor kann nicht gefunden werden.",
+  "psych2go": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen psych2go kann nicht gefunden werden.",
+  "vanvanedwards": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen vanvanedwards kann nicht gefunden werden.",
+  "psychologyfacts": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen psychologyfacts kann nicht gefunden werden.",
+  "psychologie_fakten": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen psychologie_fakten kann nicht gefunden werden.",
+  "drorna": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen drorna kann nicht gefunden werden.",
+  "psychologylove": "110/2207013 Invalid user id Der Nutzer mit dem Benutzernamen psychologylove kann nicht gefunden werden."
+ }
+}
