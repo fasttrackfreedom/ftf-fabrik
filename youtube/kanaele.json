@@ -124,5 +124,37 @@
    "BUILT 3D"
   ],
   "beschreibung_en": "How the biggest things on Earth are built, how they work inside and how big they really are, explained as 3D animations. This channel runs 100% automatically: every video is researched, animated, voiced and uploaded by AI agents. Want a channel like this? Start here: https://fasttrackfreedom.de"
+ },
+ {
+  "slug": "unsolved3d",
+  "name": "Unsolved 3D",
+  "brand": "UNSOLVED 3D",
+  "channel_id": "UCni4fJttJr2ub_YvqA5zUdg",
+  "handle": "@unsolved.3d",
+  "konto": "office@rwxconsultingllc.com",
+  "sprache": "en",
+  "frueher": "The AI Shortcut (@The.AI.freeway)",
+  "nische": "Unsolved mysteries told as 3D documentaries: vanished ships and planes, strange places, unexplained events and lost expeditions, each case rebuilt as a 3D scene. Shorts show the strongest moment, long episodes go deep into one case. No real crimes with living victims, no gore, no real people as characters",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#unsolvedmysteries #mystery #3danimation #history",
+  "start": "2026-12-29",
+  "aktiv": false,
+  "stil": "html_pause",
+  "skill": "explainer-video",
+  "palette": {
+   "bg": "#0b1118",
+   "band": "#0b1118",
+   "accent": "#3ee6c1"
+  },
+  "claim": "Mysteries nobody solved, rebuilt in 3D",
+  "profil_lines": [
+   "UNSOLVED",
+   "3D"
+  ],
+  "beschreibung_en": "Mysteries nobody has solved, rebuilt as 3D documentaries: vanished ships and planes, strange places and unexplained events. This channel runs 100% automatically: every video is researched, animated, voiced and uploaded by AI agents. Want a channel like this? Start here: https://fasttrackfreedom.de"
  }
 ]
