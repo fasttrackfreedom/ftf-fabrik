@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T09:23:06.849465+00:00",
+ "stand": "2026-12-29T16:19:04.928842+00:00",
  "music": [
   {
    "id": "9759056157508092",
@@ -46,10 +46,10 @@
    "bpm": 125
   },
   {
-   "id": "1068365840977511",
-   "titel": "Manga (feat. Plum Soul)",
-   "von": "Jumbo",
-   "sek": 194,
+   "id": "1145187390558826",
+   "titel": "Ogaga (Make The People Happy) (feat. Peoples Darling)",
+   "von": "Afro Sound Machine",
+   "sek": 174,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -57,76 +57,21 @@
    "bpm": 117
   },
   {
-   "id": "728051719316795",
-   "titel": "Traveling Today",
-   "von": "Trout Recording",
-   "sek": 124,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 75
-  },
-  {
-   "id": "1103140660307837",
-   "titel": "Paddy's Green Shamrock Shore (feat. Mia Bertelli)",
-   "von": "Yann Falquet",
-   "sek": 186,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": true,
-   "start_leise": false,
-   "bpm": 117
-  },
-  {
-   "id": "1701824400271984",
-   "titel": "Thanks For That",
-   "von": "Trout Recording",
-   "sek": 136,
+   "id": "680586636886429",
+   "titel": "Somethin' For Nuthin'",
+   "von": "Elad Marish",
+   "sek": 197,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": true,
-   "bpm": 125
+   "bpm": 99
   },
   {
-   "id": "1114667132965000",
-   "titel": "Looking Back (Reels Sound - Photo Dump)",
-   "von": "The K Club",
-   "sek": 18,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 94
-  },
-  {
-   "id": "894998458735932",
-   "titel": "Habitual",
-   "von": "Adam Griffith",
-   "sek": 176,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 94
-  },
-  {
-   "id": "572342049078031",
-   "titel": "Bad News",
-   "von": "Sleeping Lion",
-   "sek": 186,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": true,
-   "start_leise": false,
-   "bpm": 170
-  },
-  {
-   "id": "1795095257827640",
-   "titel": "Tengo Fe (Instrumental)",
-   "von": "Daza",
-   "sek": 57,
+   "id": "1321574745845757",
+   "titel": "Euphoria",
+   "von": "Symphonic Planet",
+   "sek": 215,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -134,147 +79,202 @@
    "bpm": 110
   },
   {
-   "id": "1594628785608732",
-   "titel": "The Eleventh Hour",
-   "von": "Neon Avenue",
-   "sek": 62,
+   "id": "3946152348955759",
+   "titel": "Blessing On Me (Instrumental)",
+   "von": "Afro Sound Machine",
+   "sek": 171,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 125
+   "bpm": 117
   },
   {
-   "id": "417592200857267",
-   "titel": "Harmonic Habitat",
-   "von": "TrackTribe",
-   "sek": 187,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 156
-  },
-  {
-   "id": "2250132289170239",
-   "titel": "Take A Look",
-   "von": "Afterlight",
-   "sek": 62,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 144
-  },
-  {
-   "id": "923164959886912",
-   "titel": "Escape",
-   "von": "Tony Dark Eyes",
-   "sek": 160,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 125
-  },
-  {
-   "id": "833156914557613",
-   "titel": "Silent Night",
-   "von": "Nick Gallant",
-   "sek": 176,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 89
-  },
-  {
-   "id": "1211796443225865",
-   "titel": "Duele Quererte",
-   "von": "Villa",
-   "sek": 163,
+   "id": "660370140487666",
+   "titel": "A Helper",
+   "von": "Ruby Amanfu",
+   "sek": 182,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": true,
    "start_leise": false,
-   "bpm": 125
+   "bpm": 170
   },
   {
-   "id": "1573392124268298",
-   "titel": "Hopefully",
-   "von": "Magnetic Sirens",
-   "sek": 60,
+   "id": "2206809489794688",
+   "titel": "Relapse",
+   "von": "Ross Lara",
+   "sek": 143,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 144
+   "bpm": 117
   },
   {
-   "id": "1934370530408717",
-   "titel": "Falling Leaves",
-   "von": "Symphonic Planet",
-   "sek": 222,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 125
-  },
-  {
-   "id": "2147640092820037",
-   "titel": "Lift",
-   "von": "Vestevent",
-   "sek": 67,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 104
-  },
-  {
-   "id": "1779628806546989",
-   "titel": "Suspended Story Arc",
-   "von": "Auralux",
+   "id": "3984335248536720",
+   "titel": "Funk In The Trunk",
+   "von": "Bloom",
    "sek": 63,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 104
+   "bpm": 134
   },
   {
-   "id": "781490713807191",
-   "titel": "Texas Blues Bender",
-   "von": "TrackTribe",
-   "sek": 147,
+   "id": "1404359148248178",
+   "titel": "It'll Get Better",
+   "von": "Lightbox Music",
+   "sek": 66,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 170
+   "bpm": 117
   },
   {
-   "id": "732236582550998",
-   "titel": "Drive You Home (feat. Cullman Avenue)",
-   "von": "Bryan Todd",
-   "sek": 175,
+   "id": "894814365344163",
+   "titel": "Take Me Back",
+   "von": "Giulio Cercato",
+   "sek": 127,
    "suche": "trend",
    "werbung_ok": null,
-   "gesang": true,
+   "gesang": false,
    "start_leise": false,
    "bpm": 125
   },
   {
-   "id": "1096817982721979",
-   "titel": "Let Them",
-   "von": "Auralux",
-   "sek": 64,
+   "id": "907615518213880",
+   "titel": "Just Keep Being You (Reels Sound - Reaction)",
+   "von": "Neko Fuzz",
+   "sek": 25,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 99
+  },
+  {
+   "id": "714045883679982",
+   "titel": "Pickleball (feat. Sharkie J)",
+   "von": "Neko Fuzz",
+   "sek": 207,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 125
+  },
+  {
+   "id": "144656271808142",
+   "titel": "Love On Me",
+   "von": "Mike Floss",
+   "sek": 137,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
+   "bpm": 99
+  },
+  {
+   "id": "1232530197323594",
+   "titel": "Reflect And Rise",
+   "von": "Abby Posner",
+   "sek": 142,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 99
+  },
+  {
+   "id": "1745886579400877",
+   "titel": "Count On Me (Instrumental)",
+   "von": "Company Money",
+   "sek": 220,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 117
+  },
+  {
+   "id": "681666943785900",
+   "titel": "Plant Dad Meditations",
+   "von": "Janapriyan Levine",
+   "sek": 173,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
    "bpm": 134
+  },
+  {
+   "id": "299217862512347",
+   "titel": "Goodnight",
+   "von": "Mike Floss",
+   "sek": 137,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
+   "bpm": 144
+  },
+  {
+   "id": "967605852135634",
+   "titel": "Anvil Of Anxiety (feat. Pancho Tomaselli)",
+   "von": "Ecklectic Music",
+   "sek": 206,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 144
+  },
+  {
+   "id": "1928790777790582",
+   "titel": "Drive",
+   "von": "Bryan Todd",
+   "sek": 64,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 104
+  },
+  {
+   "id": "681196120006478",
+   "titel": "Lightyear (feat. Jacquire King, Spencer Thomson)",
+   "von": "The K Club",
+   "sek": 170,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 144
+  },
+  {
+   "id": "1679225476367739",
+   "titel": "It's Discount Time (Reels Sound - Photo Dump)",
+   "von": "SI TIAN",
+   "sek": 22,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 110
+  },
+  {
+   "id": "9063106063745165",
+   "titel": "Birthday Wish (Instrumental)",
+   "von": "Shuba",
+   "sek": 154,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 125
   },
   {
    "id": "976299230340697",
@@ -731,14 +731,6 @@
    "werbung_ok": null
   },
   {
-   "id": "1695904877896386",
-   "titel": "MEET ME HALFWAY X I FOLLOW RIVERS (ALTÉGO MIX)",
-   "von": "altego_music",
-   "sek": 40,
-   "suche": "trend",
-   "werbung_ok": null
-  },
-  {
    "id": "29390098587284565",
    "titel": "Original-Audio",
    "von": "limelite.club",
@@ -747,10 +739,10 @@
    "werbung_ok": null
   },
   {
-   "id": "1095751228583611",
-   "titel": "Chris Watson - This Is The 90s",
-   "von": "itischriswatson",
-   "sek": 90,
+   "id": "1695904877896386",
+   "titel": "MEET ME HALFWAY X I FOLLOW RIVERS (ALTÉGO MIX)",
+   "von": "altego_music",
+   "sek": 40,
    "suche": "trend",
    "werbung_ok": null
   },
@@ -771,10 +763,18 @@
    "werbung_ok": null
   },
   {
-   "id": "1016142193420494",
+   "id": "1095751228583611",
+   "titel": "Chris Watson - This Is The 90s",
+   "von": "itischriswatson",
+   "sek": 90,
+   "suche": "trend",
+   "werbung_ok": null
+  },
+  {
+   "id": "4824273211035600",
    "titel": "Original-Audio",
-   "von": "f1rstmotors",
-   "sek": 29,
+   "von": "zedsly",
+   "sek": 9,
    "suche": "trend",
    "werbung_ok": null
   },
