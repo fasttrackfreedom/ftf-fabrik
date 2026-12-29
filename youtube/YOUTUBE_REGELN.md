@@ -5,6 +5,11 @@ Jeder Agent, der Skripte, Titel, Shorts oder Thumbnails schreibt, lädt vorher d
 Ist der Skill in einem Lauf nicht verfügbar, gelten diese Regeln allein. Quelle der Zahlen: references im YouTube Skill
 (shorts-playbook, retention-scripting-guide, seo-playbook).
 
+## Viral Radar zuerst (Wunsch Alexander, ab 29.12.2026)
+Bevor ein Thema, Skript, Titel, Thumbnail, Beschreibung oder Short geschrieben wird: youtube/radar/AKTUELL.md lesen (täglich 18:47 neu, Muster der viralsten YouTube Creator je Nische).
+Übernehmen: Hook Formel und erstes Bild, Story Aufbau und psychologische Auslöser, Tempo und Schnitt, Texteinblendungen, Titel und Thumbnail Muster, Call to Action, Hashtags, Art der Musik und Soundeffekte (nur selbst erzeugt, nie fremde Songs).
+Nie übernehmen: Texte, Bilder, Figuren, Musik oder Videos anderer. Fehlt die Datei, normal weiter.
+
 ## Viral Pflicht (Alexanders Skills, ab 26.12.2026)
 Vor jedem Themenplan, Skript oder Format lädt jeder Agent zusätzlich diese gespeicherten Skills mit dem Skill Werkzeug:
 - `anthropic-skills:viral-chef`: auf Gewinnern aufbauen. Lernbuch youtube/<slug>/lernbuch.md lesen, Hook Prüfung (alle 4 Fragen Ja, sonst Thema verwerfen),
