@@ -1,0 +1,433 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../html/lib/base.css"></head><body><canvas id="c"></canvas>
+<script src="../../html/lib/kit.js"></script><script>
+// Megabuilt 3D v01: 15 tallest structures on Earth, compared in 3D.
+// Own canvas 2D 3D engine: orbit camera, perspective projection with near clipping, lofted prisms,
+// painter sorting, flat directional shading, fog, ground grid, soft ground shadows, blueprint overlays.
+const c=document.getElementById('c'),g=c.getContext('2d');
+const BG='#0e1a24',ACC='#ff9f1c',ACCR=[255,159,28],FOG=[28,46,61],WHITE='#f2efe8';
+let W=1920,H=1080,POR=false,F=1300,CX=960,CY=540;
+const E=K.eo,EIO=K.eio,cl=K.cl,sg=K.seg,lerp=K.lerp;
+
+// ================= ENGINE =================
+const NEAR=0.6;let CP=[0,0,0],CF=[0,0,-1],CR=[1,0,0],CU=[0,1,0],CAMD=100;
+const LD=(()=>{const v=[0.52,0.74,0.42],l=Math.hypot(...v);return v.map(x=>x/l)})();
+function norm(v){const l=Math.hypot(v[0],v[1],v[2])||1;return [v[0]/l,v[1]/l,v[2]/l]}
+function cross(a,b){return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]}
+function look(p,t){CP=p;CF=norm([t[0]-p[0],t[1]-p[1],t[2]-p[2]]);CR=norm(cross(CF,[0,1,0]));CU=cross(CR,CF)}
+function V(p){const dx=p[0]-CP[0],dy=p[1]-CP[1],dz=p[2]-CP[2];return [dx*CR[0]+dy*CR[1]+dz*CR[2],dx*CU[0]+dy*CU[1]+dz*CU[2],dx*CF[0]+dy*CF[1]+dz*CF[2]]}
+function S(v){return [CX+v[0]*F/v[2],CY-v[1]*F/v[2]]}
+function P2(p){const v=V(p);return v[2]>NEAR?S(v):null}
+function clipPoly(vs){const o=[];for(let i=0;i<vs.length;i++){const a=vs[i],b=vs[(i+1)%vs.length],ai=a[2]>NEAR,bi=b[2]>NEAR;if(ai)o.push(a);
+  if(ai!==bi){const k=(NEAR-a[2])/(b[2]-a[2]);o.push([a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,NEAR])}}return o}
+function clipSeg(a,b){if(a[2]<=NEAR&&b[2]<=NEAR)return null;if(a[2]<NEAR){const k=(NEAR-a[2])/(b[2]-a[2]);a=[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,NEAR]}
+  else if(b[2]<NEAR){const k=(NEAR-b[2])/(a[2]-b[2]);b=[b[0]+(a[0]-b[0])*k,b[1]+(a[1]-b[1])*k,NEAR]}return [S(a),S(b),(a[2]+b[2])/2]}
+function hx(h){return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)]}
+function rgb(c,a){return a==null?`rgb(${c[0]|0},${c[1]|0},${c[2]|0})`:`rgba(${c[0]|0},${c[1]|0},${c[2]|0},${a})`}
+function mixc(a,b,k){return [a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k]}
+function newell(ps){let x=0,y=0,z=0;for(let i=0;i<ps.length;i++){const a=ps[i],b=ps[(i+1)%ps.length];x+=(a[1]-b[1])*(a[2]+b[2]);y+=(a[2]-b[2])*(a[0]+b[0]);z+=(a[0]-b[0])*(a[1]+b[1])}return norm([x,y,z])}
+
+// ---- geometry builders (local coords, y up). A mesh = {faces:[[p..]], col:[r,g,b], id}
+function ring(n,r,y,rot=0,shape=null,sx=1,sz=1){const o=[];for(let i=0;i<n;i++){const a=rot+i/n*Math.PI*2,k=shape?shape(a):1;o.push([Math.cos(a)*r*k*sx,y,Math.sin(a)*r*k*sz])}return o}
+function orient(f,hint){const n=newell(f);let cx=0,cy=0,cz=0;for(const p of f){cx+=p[0];cy+=p[1];cz+=p[2]}cx/=f.length;cy/=f.length;cz/=f.length;
+  const d=[cx-hint[0],cy-hint[1],cz-hint[2]];if(n[0]*d[0]+n[1]*d[1]+n[2]*d[2]<0)f.reverse();return f}
+// loft through rings (each ring same n). axis gives the outward hint center. tri: split quads.
+function loft(rings,col,o={}){const faces=[],n=rings[0].length,ax=o.ax||[0,0];
+  for(let s=0;s<rings.length-1;s++){const A=rings[s],B=rings[s+1],my=(A[0][1]+B[0][1])/2;
+    for(let i=0;i<n;i++){const i2=(i+1)%n;if(o.tri){faces.push(orient([A[i],A[i2],B[i]],[ax[0],my,ax[1]]));faces.push(orient([A[i2],B[i2],B[i]],[ax[0],my,ax[1]]))}
+      else faces.push(orient([A[i],A[i2],B[i2],B[i]],[ax[0],my,ax[1]]))}}
+  if(o.top!==false){const T=rings[rings.length-1].slice();faces.push(orient(T,[ax[0],T[0][1]-50,ax[1]]))}
+  if(o.bot){const Bt=rings[0].slice();faces.push(orient(Bt,[ax[0],Bt[0][1]+50,ax[1]]))}
+  return {faces,col:hx(col),band:o.band||0}}
+// frustum / prism: n sides, y0..y1, r0..r1, segments, twist (radians across), shape fn
+function prism(n,y0,y1,r0,r1,col,o={}){const segs=o.segs||1,rings=[];for(let s=0;s<=segs;s++){const f=s/segs,y=lerp(y0,y1,f);
+  const r=o.rf?o.rf(f):lerp(r0,r1,f);rings.push(ring(n,Math.max(r,0.05),y,(o.rot||0)+(o.tw||0)*f,o.shape?(a=>o.shape(a,f)):null,o.sx||1,o.sz||1).map(p=>[p[0]+(o.cx||0),p[1],p[2]+(o.cz||0)]))}
+  return loft(rings,col,{...o,ax:[o.cx||0,o.cz||0]})}
+function boxM(x0,x1,y0,y1,z0,z1,col){const r0=[[x0,y0,z0],[x1,y0,z0],[x1,y0,z1],[x0,y0,z1]],r1=r0.map(p=>[p[0],y1,p[2]]);return loft([r0,r1],col,{ax:[(x0+x1)/2,(z0+z1)/2]})}
+// rotated box: wing from center along angle a, length L, half width w
+function wing(a,L,w,y0,y1,col,L1){L1=L1??L;const ca=Math.cos(a),sa=Math.sin(a),pt=(u,v,y)=>[u*ca-v*sa,y,u*sa+v*ca];
+  const r0=[pt(0,-w,y0),pt(L,-w,y0),pt(L,w,y0),pt(0,w,y0)],r1=[pt(0,-w,y1),pt(L1,-w,y1),pt(L1,w,y1),pt(0,w,y1)];
+  return loft([r0,r1],col,{ax:[ca*L*0.3,sa*L*0.3]})}
+// ghost wireframe as line list
+function ghostRings(n,y0,y1,r0,r1,o={}){const L=[],ys=o.ys||[0,0.5,1],rot=o.rot||0,cx=o.cx||0,cz=o.cz||0,tw=o.tw||0;
+  const at=(f,i)=>{const r=lerp(r0,r1,f),a=rot+tw*f+i/n*Math.PI*2;return [cx+Math.cos(a)*r,lerp(y0,y1,f),cz+Math.sin(a)*r]};
+  for(const f of ys)for(let i=0;i<n;i++)L.push([at(f,i),at(f,(i+1)%n)]);
+  for(let i=0;i<n;i++){const st=o.vs||4;for(let s=0;s<st;s++)L.push([at(s/st,i),at((s+1)/st,i)])}return L}
+
+// ---- per frame render lists
+let ITEMS=[],SHP=[];
+function addMesh(m,xf,C,ST){const col0=m.col;for(let fi=0;fi<m.faces.length;fi++){const f=m.faces[fi];const wp=new Array(f.length);
+  for(let i=0;i<f.length;i++){wp[i]=xf(f[i])}
+  if(ST.shadow){for(let i=0;i<wp.length;i++){const p=wp[i];if(p[1]>0.5)SHP.push([p[0]-LD[0]*p[1]/LD[1],p[2]-LD[2]*p[1]/LD[1]]);else SHP.push([p[0],p[2]])}continue}
+  const n=newell(wp);const p0=wp[0];if(n[0]*(CP[0]-p0[0])+n[1]*(CP[1]-p0[1])+n[2]*(CP[2]-p0[2])<=0)continue;
+  let vs=wp.map(V);let zs=0;for(const v of vs)zs+=v[2];zs/=vs.length;if(vs.some(v=>v[2]<=NEAR)){vs=clipPoly(vs);if(vs.length<3)continue}
+  const pts=vs.map(S);let dif=Math.max(0,n[0]*LD[0]+n[1]*LD[1]+n[2]*LD[2]);
+  let col=col0;if(m.band){const b=(fi%2)?1:0.93;col=[col[0]*b,col[1]*b,col[2]*b]}
+  let sh=0.34+0.78*dif+(n[1]>0.9?0.08:0);col=[col[0]*sh,col[1]*sh,col[2]*sh];
+  // sky bounce on faces turned away from light
+  col=mixc(col,[60,92,118],0.12*(1-dif));
+  if(C&&C.hl)col=mixc(col,ACCR,C.hl);
+  const fg=cl((zs-CAMD*0.9)/(CAMD*7))*0.8;col=mixc(col,FOG,fg);
+  ITEMS.push({z:zs,k:0,pts,fill:rgb(col),a:(C&&C.alpha!=null)?C.alpha:1})}}
+function addLine(a,b,col,w,alpha=1,dash=null){const r=clipSeg(V(a),V(b));if(!r)return;ITEMS.push({z:r[2],k:1,a0:r[0],b0:r[1],col,w,alpha,dash})}
+function addDot(p,r,col,alpha=1){const v=V(p);if(v[2]<=NEAR)return;const s=S(v);ITEMS.push({z:v[2]-0.5,k:2,s,r:Math.max(1.5,r*F/v[2]),col,alpha})}
+function flush(){ITEMS.sort((a,b)=>b.z-a.z);g.lineJoin='round';
+  for(const it of ITEMS){if(it.k===0){g.globalAlpha=it.a;g.beginPath();const p=it.pts;g.moveTo(p[0][0],p[0][1]);for(let i=1;i<p.length;i++)g.lineTo(p[i][0],p[i][1]);g.closePath();
+      g.fillStyle=it.fill;g.fill();g.strokeStyle=it.fill;g.lineWidth=1;g.stroke()}
+    else if(it.k===1){g.globalAlpha=it.alpha;g.strokeStyle=it.col;g.lineWidth=it.w;if(it.dash)g.setLineDash(it.dash);g.beginPath();g.moveTo(it.a0[0],it.a0[1]);g.lineTo(it.b0[0],it.b0[1]);g.stroke();if(it.dash)g.setLineDash([])}
+    else {g.globalAlpha=it.alpha;g.fillStyle=it.col;g.beginPath();g.arc(it.s[0],it.s[1],it.r,0,7);g.fill()}}
+  g.globalAlpha=1;ITEMS=[]}
+function hull(P){if(P.length<3)return P;P.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);const lo=[],up=[];
+  for(const p of P){while(lo.length>=2&&cr(lo[lo.length-2],lo[lo.length-1],p)<=0)lo.pop();lo.push(p)}
+  for(let i=P.length-1;i>=0;i--){const p=P[i];while(up.length>=2&&cr(up[up.length-2],up[up.length-1],p)<=0)up.pop();up.push(p)}up.pop();lo.pop();return lo.concat(up)}
+function groundPoly(pts2,fill){let vs=pts2.map(p=>V([p[0],0.05,p[1]]));vs=clipPoly(vs);if(vs.length<3)return;const s=vs.map(S);
+  g.beginPath();g.moveTo(s[0][0],s[0][1]);for(let i=1;i<s.length;i++)g.lineTo(s[i][0],s[i][1]);g.closePath();g.fillStyle=fill;g.fill()}
+function drawShadow(){if(SHP.length<3){SHP=[];return}const h=hull(SHP);SHP=[];
+  // soft shadow: expanded faint hull plus core
+  let cx=0,cz=0;for(const p of h){cx+=p[0];cz+=p[1]}cx/=h.length;cz/=h.length;
+  groundPoly(h.map(p=>[cx+(p[0]-cx)*1.06,cz+(p[1]-cz)*1.06]),'rgba(2,8,12,0.16)');groundPoly(h,'rgba(2,8,12,0.30)')}
+function skyGround(t){const hp=P2([CP[0]+CF[0]*1e6/Math.hypot(CF[0],CF[2]),0,CP[2]+CF[2]*1e6/Math.hypot(CF[0],CF[2])]);let hy=hp?hp[1]:H*0.6;
+  const gr=g.createLinearGradient(0,Math.min(0,hy-H),0,hy);gr.addColorStop(0,'#060f16');gr.addColorStop(0.7,'#0e1a24');gr.addColorStop(1,'#22384a');g.fillStyle=gr;g.fillRect(0,0,W,H);
+  // ground
+  const R=60000;groundPoly([[CP[0]-R,CP[2]-R],[CP[0]+R,CP[2]-R],[CP[0]+R,CP[2]+R],[CP[0]-R,CP[2]+R]],'#0f1f2b');
+  if(hy>-50&&hy<H+50){const hz=g.createLinearGradient(0,hy-H*0.08,0,hy+H*0.16);hz.addColorStop(0,'rgba(40,66,86,0)');hz.addColorStop(0.35,'rgba(40,66,86,0.55)');hz.addColorStop(1,'rgba(40,66,86,0)');g.fillStyle=hz;g.fillRect(0,hy-H*0.08,W,H*0.24)}
+  return hy}
+function grid(tgt){const lv=Math.log10(Math.max(4,CAMD*0.22)),b=Math.floor(lv),fr=lv-b;
+  for(const [step,al] of [[Math.pow(10,b),1-fr],[Math.pow(10,b+1),1]]){if(al<0.03)continue;const N=26,cx=Math.round(tgt[0]/step)*step,cz=Math.round(tgt[2]/step)*step,ext=N*step;
+    for(let i=-N;i<=N;i++){const fa=al*(1-Math.abs(i)/N)*0.5;if(fa<0.02)continue;const major=Math.round((cx/step+i))%5===0;
+      let r=clipSeg(V([cx+i*step,0,cz-ext]),V([cx+i*step,0,cz+ext]));if(r){g.globalAlpha=fa*(major?1:0.6);g.strokeStyle='#3d6f8d';g.lineWidth=major?1.6:1;g.beginPath();g.moveTo(r[0][0],r[0][1]);g.lineTo(r[1][0],r[1][1]);g.stroke()}
+      const mz=Math.round((cz/step+i))%5===0;r=clipSeg(V([cx-ext,0,cz+i*step]),V([cx+ext,0,cz+i*step]));if(r){g.globalAlpha=fa*(mz?1:0.6);g.strokeStyle='#3d6f8d';g.lineWidth=mz?1.6:1;g.beginPath();g.moveTo(r[0][0],r[0][1]);g.lineTo(r[1][0],r[1][1]);g.stroke()}}}
+  g.globalAlpha=1}
+// tiny human for scale (billboard silhouette, 1.7 m)
+function human(p,alpha=1,label=false){const v=V(p),v2=V([p[0],p[1]+1.7,p[2]]);if(v[2]<=NEAR||v2[2]<=NEAR)return;const a=S(v),b=S(v2);const h=a[1]-b[1];
+  g.globalAlpha=alpha;if(h<5){g.fillStyle=ACC;g.beginPath();g.arc(a[0],a[1]-2,3.5,0,7);g.fill();}
+  else{const x=a[0],y=a[1],s=h/1.7;g.fillStyle=ACC;g.strokeStyle='#0e1a24';g.lineWidth=Math.max(1,s*0.04);
+    g.beginPath();g.arc(x,y-s*1.56,s*0.12,0,7);g.fill();
+    g.beginPath();g.roundRect(x-s*0.2,y-s*1.4,s*0.4,s*0.62,s*0.1);g.fill();
+    g.fillRect(x-s*0.17,y-s*0.82,s*0.14,s*0.82);g.fillRect(x+s*0.03,y-s*0.82,s*0.14,s*0.82);
+    g.fillRect(x-s*0.32,y-s*1.36,s*0.1,s*0.55);g.fillRect(x+s*0.22,y-s*1.36,s*0.1,s*0.55)}
+  if(label){const lx=a[0]+Math.max(18,h*0.5),ly=a[1]-Math.max(h,10)*0.8;g.strokeStyle=ACC;g.lineWidth=2;g.beginPath();g.moveTo(a[0]+4,a[1]-Math.max(h*0.6,4));g.lineTo(lx,ly);g.lineTo(lx+70,ly);g.stroke();
+    txt('1.7 m',lx+6,ly-16,26,WHITE,'DM Sans','left',800)}
+  g.globalAlpha=1}
+function txt(s,x,y,size,col,font='Archivo Black',align='center',wt=400){g.font=`${font==='DM Sans'?wt+' ':''}${size}px "${font}"`;g.textAlign=align;g.textBaseline='middle';g.fillStyle=col;g.fillText(s,x,y)}
+function fitSize(s,font,size,maxw,wt=400){g.font=`${font==='DM Sans'?wt+' ':''}${size}px "${font}"`;const w=g.measureText(s).width;return w>maxw?size*maxw/w:size}
+// vertical dimension line with ticks every step (blueprint style)
+function dimension(x,z,h,label,alpha,step=100){if(alpha<0.02||h<1)return;const a=P2([x,0,z]),b=P2([x,h,z]);if(!a||!b)return;g.globalAlpha=alpha;
+  g.strokeStyle=ACC;g.lineWidth=3;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();
+  const ang=Math.atan2(b[1]-a[1],b[0]-a[0]);const ar=(p,d)=>{g.beginPath();g.moveTo(p[0],p[1]);g.lineTo(p[0]+Math.cos(ang+d*2.7)*16,p[1]+Math.sin(ang+d*2.7)*16);g.moveTo(p[0],p[1]);g.lineTo(p[0]+Math.cos(ang-d*2.7)*16,p[1]+Math.sin(ang-d*2.7)*16);g.stroke()};
+  ar(b,1);ar(a,-1);g.lineWidth=2;let last=-1e9;
+  for(let y=step;y<h-step*0.3;y+=step){const p=P2([x,y,z]);if(!p)continue;if(Math.abs(p[1]-last)<26)continue;last=p[1];g.beginPath();g.moveTo(p[0]-9,p[1]);g.lineTo(p[0]+9,p[1]);g.stroke();
+    txt(String(y),p[0]-14,p[1],20,'rgba(242,239,232,0.75)','DM Sans','right',700)}
+  if(label){g.fillStyle=ACC;const s=30;g.font=`${s}px "Archivo Black"`;const tw=g.measureText(label).width;g.beginPath();g.roundRect(b[0]-tw/2-14,b[1]-56,tw+28,44,8);g.fill();txt(label,b[0],b[1]-34,s,'#0e1a24')}
+  g.globalAlpha=1}
+function hline(x0,x1,y,z,col,alpha,label){const a=P2([x0,y,z]),b=P2([x1,y,z]);if(!a||!b)return;g.globalAlpha=alpha;g.setLineDash([14,10]);g.strokeStyle=col;g.lineWidth=2.5;
+  g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();g.setLineDash([]);if(label)txt(label,b[0]+12,b[1],24,col,'DM Sans','left',800);g.globalAlpha=1}
+
+// ================= WORLD: the 15 structures =================
+const GAP=260;
+const C_STONE='#cfae78',C_CON='#c9c3b6',C_GLASS='#8fb2c8',C_STEEL='#aeb8c0',C_DARK='#5d6c78',C_RED='#d86a2a',C_WHITE='#e8e6e0';
+const tri=(a)=>{const s=Math.PI*2/3,m=((a%s)+s)%s-s/2;return Math.cos(Math.PI/3)/Math.cos(m)};
+const ST=[];
+function def(o){o.X=ST.length*GAP;o.meshes=o.meshes||[];o.lines=o.lines||[];ST.push(o);return o}
+// helpers to push meshes with tags
+function M(s,m,tag){m.tag=tag||'';s.meshes.push(m);return m}
+// 0 Great Pyramid
+{const s=def({name:'GREAT PYRAMID',H:146.6,R:115,fz:115,hx:0,city:'GIZA'});const r0=115.2*Math.SQRT2,top=138.5,rt=r0*(1-top/146.6);
+  M(s,prism(4,0,top,r0,rt,C_STONE,{rot:Math.PI/4,segs:9,band:1}));M(s,prism(4,top,146.6,rt,0.05,C_STONE,{rot:Math.PI/4}),'tip')}
+// 1 Ostankino
+{const s=def({name:'OSTANKINO',H:540.1,R:30,fz:30,hx:6,city:'MOSCOW'});
+  M(s,prism(10,0,63,30,9,C_CON,{segs:2}));M(s,prism(10,63,385,9,4.6,C_CON,{segs:6,band:1}));M(s,prism(12,322,340,11,11,C_DARK,{bot:true}));M(s,prism(12,268,276,8,8,C_DARK,{bot:true}));
+  M(s,prism(6,385,540.1,3.2,0.6,C_STEEL,{segs:4,band:1}))}
+// 2 One World Trade Center
+{const s=def({name:'ONE WTC',H:541.3,R:43,fz:31,hx:8,city:'NEW YORK'});const r=30.5*Math.SQRT2;
+  M(s,prism(4,0,56,r,r,C_DARK,{rot:Math.PI/4}));M(s,prism(4,56,417,r,r*0.72,C_GLASS,{rot:Math.PI/4,tw:Math.PI/4,segs:8,band:1}));
+  M(s,prism(12,417,424,13,13,C_STEEL,{bot:true}));M(s,prism(6,424,541.3,2.4,0.7,C_STEEL,{segs:3}),'mast')}
+// 3 CN Tower
+{const s=def({name:'CN TOWER',H:553.3,R:30,fz:20,hx:10,city:'TORONTO'});
+  for(const a of [-Math.PI/2,-Math.PI/2+2.094,-Math.PI/2+4.189])M(s,wing(a,30,4.2,0,330,C_CON,8));
+  M(s,prism(6,0,447,7.5,5,C_CON,{segs:6,band:1}));M(s,prism(16,328,342,9,20,C_CON,{bot:true}));M(s,prism(16,342,362,20,20,C_DARK,{segs:2}));M(s,prism(16,362,370,20,11,C_CON));
+  M(s,prism(12,444,451,7.5,7.5,C_DARK,{bot:true}));M(s,prism(6,451,553.3,2.6,0.6,C_STEEL,{segs:3}),'ant')}
+// 4 Lotte World Tower
+{const s=def({name:'LOTTE WORLD',H:554.5,R:49,fz:35,hx:8,city:'SEOUL'});
+  M(s,prism(4,0,500,48.8,8,C_GLASS,{rot:Math.PI/4,segs:12,band:1,rf:f=>48.8*(1-0.84*Math.pow(f,1.5))}));
+  M(s,prism(4,500,554.5,4.2,0.4,C_GLASS,{rot:Math.PI/4,cx:-3.6}));M(s,prism(4,500,548,4.2,0.4,C_GLASS,{rot:Math.PI/4,cx:3.6}))}
+// 5 Ping An
+{const s=def({name:'PING AN',H:599.1,R:42,fz:39,hx:8,city:'SHENZHEN'});
+  M(s,prism(8,0,555,42,33,C_STEEL,{rot:Math.PI/8,segs:12,band:1}));M(s,prism(8,555,599.1,33,5,'#c6ced4',{rot:Math.PI/8,segs:2}))}
+// 6 Makkah Clock
+{const s=def({name:'MAKKAH CLOCK',H:601,R:60,fz:45,hx:10,city:'MECCA'});const r=32*Math.SQRT2;
+  M(s,boxM(-62,62,0,72,-45,45,'#d8cfbd'));M(s,prism(4,72,398,r,r,'#d8cfbd',{rot:Math.PI/4,segs:6,band:1}));
+  M(s,prism(4,398,452,36*Math.SQRT2,36*Math.SQRT2,'#cbbf9f',{rot:Math.PI/4,bot:true}),'clock');M(s,prism(8,452,486,26,13,'#d9c68f',{rot:Math.PI/8,segs:2}));
+  M(s,prism(8,486,601,6,0.4,'#e0c070',{segs:3}));
+  // clock discs on four sides
+  for(let q=0;q<4;q++){const a=q*Math.PI/2,nx=Math.cos(a),nz=Math.sin(a),tx=-nz,tz=nx,pts=[];for(let i=0;i<20;i++){const b=i/20*Math.PI*2;pts.push([nx*36.6+tx*Math.cos(b)*21.5,425+Math.sin(b)*21.5,nz*36.6+tz*Math.cos(b)*21.5])}
+    M(s,{faces:[orient(pts,[0,425,0])],col:hx('#efe8d4')},'disc')}}
+// 7 Canton Tower
+{const s=def({name:'CANTON',H:604,R:40,fz:30,hx:10,city:'GUANGZHOU'});
+  M(s,prism(10,0,450,10,9,C_DARK,{segs:5,sx:1.2}));M(s,prism(14,446,452,28,22,'#7f93a3',{sx:1.2,sz:0.8,bot:true}));M(s,prism(6,452,604,4.5,0.6,C_STEEL,{segs:3}));
+  const N=28,ph=Math.PI*0.75;const pb=i=>{const a=i/N*Math.PI*2;return [Math.cos(a)*40,0,Math.sin(a)*30]},pt=i=>{const a=i/N*Math.PI*2+ph;return [Math.cos(a)*27,450,Math.sin(a)*20]};
+  for(let i=0;i<N;i++){const A=pb(i),B=pt(i);for(let q=0;q<6;q++){const f0=q/6,f1=(q+1)/6;s.lines.push({a:[lerp(A[0],B[0],f0),lerp(0,450,f0),lerp(A[2],B[2],f0)],b:[lerp(A[0],B[0],f1),lerp(0,450,f1),lerp(A[2],B[2],f1)],col:'#d7e6ef',w:2})}}
+  for(const f of [0.1,0.25,0.4,0.55,0.7,0.85,1])for(let i=0;i<N;i++){const A=pb(i),B=pt(i),A2=pb(i+1),B2=pt(i+1);s.lines.push({a:[lerp(A[0],B[0],f),450*f,lerp(A[2],B[2],f)],b:[lerp(A2[0],B2[0],f),450*f,lerp(A2[2],B2[2],f)],col:'#9fc0d4',w:1.6})}}
+// 8 KVLY
+{const s=def({name:'KVLY MAST',H:628.8,R:6,fz:4,hx:5,city:'NORTH DAKOTA'});
+  for(let b=0;b<10;b++)M(s,prism(3,b*60.56,(b+1)*60.56,2.4,2.4,b%2?C_WHITE:C_RED));M(s,prism(4,605.6,628.8,1.1,0.5,C_RED),'ant');
+  for(const lv of [0.18,0.36,0.54,0.72,0.9])for(const a of [Math.PI/2,Math.PI/2+2.094,Math.PI/2+4.189]){const rr=lv<0.5?0.16*628:0.3*628;s.lines.push({a:[0,lv*605,0],b:[Math.cos(a)*rr,0,Math.sin(a)*rr],col:'#a9c2d3',w:1.4,tag:'guy'})}}
+// 9 Shanghai Tower
+{const s=def({name:'SHANGHAI',H:632,R:55,fz:50,hx:10,city:'SHANGHAI'});const sh=a=>1+0.1*Math.cos(3*a);
+  M(s,prism(15,0,580,54,31,'#8fbcc6',{segs:14,tw:Math.PI*2/3*580/632,shape:sh,band:1}),'tw');M(s,prism(15,580,632,31,24,'#a8cdd4',{segs:2,rot:Math.PI*2/3*580/632,tw:Math.PI*2/3*52/632,shape:sh,top:false}),'tw')}
+// 10 Tokyo Skytree
+{const s=def({name:'SKYTREE',H:634,R:42,fz:22,hx:10,city:'TOKYO'});
+  M(s,prism(12,0,340,42,12,'#dbe4ea',{segs:8,band:1,rot:Math.PI/2,shape:(a,f)=>lerp(tri(a-Math.PI/2),1,Math.pow(f,0.7))}));
+  M(s,prism(16,336,362,14,21,C_DARK,{bot:true,segs:1}));M(s,prism(16,362,368,21,13,'#dbe4ea'));M(s,prism(12,368,444,11.5,9.5,'#dbe4ea',{segs:2}));
+  M(s,prism(16,444,456,14,14,C_DARK,{bot:true}));M(s,prism(12,456,497,9,6.5,'#dbe4ea'));M(s,prism(8,497,634,4.2,0.8,C_STEEL,{segs:3}))}
+// 11 Warsaw radio mast (two halves for the collapse)
+{const s=def({name:'WARSAW MAST',H:646.4,R:6,fz:4,hx:5,city:'POLAND'});const h2=323.2;
+  for(let b=0;b<5;b++)M(s,prism(3,b*64.64,(b+1)*64.64,2.6,2.6,b%2?C_WHITE:C_RED),'lo');for(let b=5;b<10;b++)M(s,prism(3,b*64.64,(b+1)*64.64,2.6,2.6,b%2?C_WHITE:C_RED),'up');
+  for(const lv of [0.2,0.4,0.6,0.8,0.97])for(const a of [Math.PI/2,Math.PI/2+2.094,Math.PI/2+4.189]){const rr=lv<0.5?0.16*646:0.3*646;s.lines.push({a:[0,lv*646.4,0],b:[Math.cos(a)*rr,0,Math.sin(a)*rr],col:'#a9c2d3',w:1.4,tag:'guy',lv})}}
+// 12 Merdeka 118
+{const s=def({name:'MERDEKA 118',H:678.9,R:40,fz:36,hx:10,city:'KUALA LUMPUR'});const rings=[];
+  for(let i=0;i<=12;i++){const f=i/12,y=f*520,r=lerp(40,25,Math.pow(f,1.3));rings.push(ring(8,r*(i%2?0.94:1),y,(i%2)*Math.PI/8))}
+  M(s,loft(rings,'#93b4cf',{tri:true}));M(s,prism(8,520,575,25,8,'#a8c4da',{rot:0,segs:2}));M(s,prism(8,575,678.9,7,0.5,'#c7d6e2',{segs:3}))}
+// 13 Burj Khalifa
+{const s=def({name:'BURJ KHALIFA',H:828,R:42,fz:32,hx:12,city:'DUBAI'});
+  M(s,prism(6,0,585,14,9,'#b9c9d6',{segs:9,band:1}));
+  const Ls=[40,36,32,28,24,20,16,12,8];for(let w=0;w<3;w++){const a=-Math.PI/2+w*2.094;for(let m=0;m<Ls.length;m++){const y0=m===0?0:m*58+w*19,y1=(m+1)*58+w*19;if(y0>=y1)continue;M(s,wing(a,Ls[m],9,y0,Math.min(y1,585),'#c3d1dc'))}}
+  M(s,prism(6,585,828,8,0.4,'#d5dee6',{segs:4}),'spire')}
+// 14 Jeddah Tower
+{const s=def({name:'JEDDAH TOWER',H:1008,R:58,fz:40,hx:12,city:'JEDDAH'});const sh=a=>1+0.32*Math.cos(3*a);
+  const rf=f=>2+50*Math.pow(1-f,0.85);
+  M(s,prism(12,0,466,0,0,'#b4c3cf',{segs:9,shape:sh,rot:Math.PI/2,band:1,rf:f=>rf(f*466/1008)}));
+  s.ghost=[];for(let q=0;q<=10;q++){}
+  const at=(f,i)=>{const a=Math.PI/2+i/12*Math.PI*2,r=rf(f)*sh(a);return [Math.cos(a)*r,f*1008,Math.sin(a)*r]};
+  for(const f of [0.5,0.6,0.7,0.8,0.9])for(let i=0;i<12;i++)s.ghost.push([at(f,i),at(f,i+1)]);for(let i=0;i<12;i+=2)for(let q=0;q<6;q++){const f0=466/1008+q/6*(1-466/1008),f1=466/1008+(q+1)/6*(1-466/1008);s.ghost.push([at(f0,i),at(f1,i)])}}
+
+// ================= SCRIPT DIRECTION =================
+// beats per part, one per sentence: [camera, big number, label, fx]
+const B=[
+ [['rise','3,800 YRS','TALLEST THING HUMANS BUILT'],['allp','15 GIANTS','ONE LINEUP','preview'],['base','1.7 m','OUR SCALE HUMAN'],['allp','1 KM','STILL RISING','preview14'],
+  ['up','146.6 m','GREAT PYRAMID OF GIZA'],['rise2','2.3 MILLION','STONE BLOCKS','blocks'],['top','138.5 m','HEIGHT TODAY','worn'],['orbit','4,000 YRS','WHAT BEAT IT?','worn'],['pair','~150 m','MEDIEVAL SPIRES','spire']],
+ [['rise','1967','MOSCOW'],['up','540.1 m','OSTANKINO TOWER'],['mark:500','500 m','FIRST PAST THIS LINE','l500'],['line','8 YEARS','TALLEST FREESTANDING'],
+  ['top','AUG 2000','FIRE','fire'],['mark:460','460 m','WHERE IT STARTED','fire'],['orbit','SURVIVE?','','fire2'],['rise2','STANDING','AFTER REPAIRS'],['line','No. 1','TALLEST FREESTANDING IN EUROPE']],
+ [['rise','1,776 ft','ON PURPOSE'],['rise2','1776','YEAR OF INDEPENDENCE'],['up','541.3 m','ONE WORLD TRADE CENTER'],['line','+1.2 m','VS OSTANKINO','cmp'],
+  ['mark:417','417 m','ROOF HEIGHT','roof'],['top','MAST?','OR JUST AN ANTENNA','mast'],['top','IT COUNTS','SPIRE RULING, NOV 2013','mast2'],['line','No. 1','WESTERN HEMISPHERE']],
+ [['mark:356','356 m','EDGEWALK','edge'],['mark:356','RECORD','HIGHEST EXTERNAL WALK','edge'],['rise','553.3 m','CN TOWER'],['base','FEB 1973','WORK BEGINS'],
+  ['top','102 m','ANTENNA','ant'],['up','JUNE 1976','OPEN TO VISITORS'],['orbit','HOW LONG?','AS RECORD HOLDER'],['line','30+ YEARS','TALLEST FREESTANDING'],['line','2007','PASSED AT LAST']],
+ [['mark:478','478 m','GLASS FLOOR','glass'],['mark:478','RECORD','HIGHEST GLASS FLOOR DECK','glass'],['rise','554.5 m','LOTTE WORLD TOWER'],['up','123','FLOORS, FINISHED 2017'],
+  ['top','TAPER','WIDE BASE, SLIM CROWN'],['line','+1.2 m','VS CN TOWER','cmp'],['line','15 m','FOUR GIANTS, ONE BAND','band'],['orbit','NEXT JUMP?',''],['linen','+44.6 m','COMING UP NEXT','next']],
+ [['rise','60 m','LOST BEFORE OPENING','gspire'],['top','SPIRE','IN THE DESIGN','gspire'],['mark:640','660 m','PLANNED HEIGHT','gspire'],['top','2015','SPIRE DROPPED','dropspire'],
+  ['up','599.1 m','PING AN FINANCE CENTRE'],['orbit','THE COST?',''],['rise2','No. 2','IT COULD HAVE BEEN','gspire'],['mark:600','0.9 m','SHORT OF 600 m','l600'],['linen','+1.9 m','NEXT ON THE LIST','next']],
+ [['mark:425','43 m','EACH CLOCK FACE','clock'],['rise','601 m','MAKKAH ROYAL CLOCK TOWER'],['mark:425','RECORD','TALLEST CLOCK TOWER','clock'],['far','25 km','VISIBLE FROM'],
+  ['top','35 t','CRESCENT ON TOP','crescent'],['rise2','2006','FIRST PLANS'],['orbit','HOW HIGH?',''],['top734','734 m','ORIGINAL PLAN','g734'],['line','601 m','COMPLETED 2012']],
+ [['top','16','GLASS CABINS','tram'],['top','3.2 m','EACH CABIN','tram'],['rise','604 m','CANTON TOWER'],['up','2 ELLIPSES','ROTATED','ell'],
+  ['mark:225','WAIST','STRAIGHT LINES, CURVED FORM','waist'],['line','2010','ASIAN GAMES'],['rise2','No. 1','TALLEST TOWER, BRIEFLY'],['orbit','WHO?','TOOK THE TITLE'],['linen','+30 m','A TOWER IN TOKYO','next2']],
+ [['rise','30 DAYS','TO BUILD'],['base','GUY WIRES','HOLD IT UP','guy'],['up','628.8 m','KVLY TV MAST, 1963'],['linen','1974','RECORD LOST','nextw'],
+  ['linen','1991','RECORD BACK','nextwx'],['orbit','WHY?',''],['linen','COLLAPSE','THE TALLER MAST FELL','nextwx'],['top','2019','ANTENNA REMOVED','antoff'],['rise2','605.6 m','HEIGHT TODAY']],
+ [['rise','120°','TWIST','twist'],['up','632 m','SHANGHAI TOWER'],['top','WHY TWIST?',''],['rise2','24%','LESS WIND LOAD','wind'],
+  ['mark:300','2 SKINS','DOUBLE GLASS FACADE','skin'],['base','FASTEST','ELEVATORS','elev'],['mark:400','20.5 m/s','TOP SPEED','elev'],['orbit','HOW FAST?','','elev'],['rise','74 km/h','STRAIGHT UP','elev'],['line','2015','COMPLETED']],
+ [['rise','634','A HIDDEN WORD'],['top','6 · 3 · 4','MU · SA · SHI','digits'],['line','MUSASHI','OLD NAME OF THE REGION'],['up','634 m','TOKYO SKYTREE'],
+  ['base','QUAKES','SHAKING GROUND','quake'],['rise2','HOW?','','quake'],['mark:250','CORE','CONCRETE COLUMN AND DAMPERS','core'],['mark:250','50%','QUAKE ENERGY ABSORBED','core'],['line','No. 1','TALLEST TOWER']],
+ [['rise','GONE','TALLEST EVER BUILT'],['base','POLAND','WARSAW RADIO MAST'],['up','646 m','COMPLETED 1974'],['side','CABLES','GUY WIRES','guy'],
+  ['side','AUG 1991','CABLE REPAIRS','guy'],['side','1 CABLE','SWAPPED FOR 2','guy1'],['side','?',''],['side','WIND','ONE GUST','fall1'],['side','SNAP','AT HALF HEIGHT','fall2'],['line','2008','FINALLY PASSED']],
+ [['rise','2023','FINISHED'],['up','678.9 m','MERDEKA 118'],['mark:300','118','STOREYS'],['top','MERDEKA','MEANS INDEPENDENCE'],
+  ['mark:250','DIAMONDS','GLASS FACETS','facet'],['rise2','1957','A RAISED HAND'],['base','JAN 2024','OFFICIAL OPENING'],['line','+46.9 m','VS SHANGHAI TOWER','cmp9'],['orbit','No. 1?','HOW FAR AHEAD'],['top750','+149 m','ONE PYRAMID MORE','pyr1']],
+ [['rise','??? m','SECRET HEIGHT','secret'],['base','JAN 2010','OPENING DAY','secret'],['up','828 m','REVEALED'],['rise2','RENAMED','BURJ DUBAI TO BURJ KHALIFA'],
+  ['top','8 LIFTS','HYDRAULIC SPIRE','jack'],['base','487','TINY PEOPLE TALL','stack'],['line','16+ YEARS','UNBEATEN'],['orbit','NEXT?',''],['linen','RED SEA','ALREADY RISING','next']],
+ [['rise','1 KM','PLANNED'],['base','JEDDAH','RED SEA COAST'],['top','1,008 m','PLANNED HEIGHT'],['mark:466','116','FLOORS BY SEPT 2026','crane'],
+  ['mark:466','466 m','BUILT SO FAR','crane'],['rise2','2028','TARGET'],['orbit','1 KM?',''],['pyr7','7','GREAT PYRAMIDS TALL','pyr7'],['rise','~600','TINY PEOPLE TALL','stack']],
+ [['all','15','GIANTS'],['pyrz','150 m','FOR THOUSANDS OF YEARS','hl0'],['all','1963','PAST 600 m','hl8'],['all','MASTS','HELD BY CABLES','hlm'],
+  ['all','TOWERS','CONCRETE','hlt'],['all','2010','SKYSCRAPERS RULE','hlb'],['orbitall','HOW HIGH?',''],['all','3 ENEMIES','WIND, WEIGHT, THE RIDE UP'],['jtop','NEXT','JEDDAH TOWER','hl14'],['pyrbase','146.6 m','WHERE IT STARTED']]
+];
+const HEIGHTS=['146.6 m','540.1 m','541.3 m','553.3 m','554.5 m','599.1 m','601 m','604 m','628.8 m','632 m','634 m','646 m','678.9 m','828 m','1,008 m'];
+
+// ================= CAMERA =================
+let NEXTK=0;function fitH(h){return h*0.5*F/(H*(POR?0.215:0.35))}
+function fitW(w){return w*0.5*F/(W*(POR?0.44:0.36))}
+function preset(name,k){const s=ST[Math.min(k,14)],X=s.X,Hh=s.H;let m;
+  if(name.startsWith('mark:')){const y=+name.slice(5);return {t:[X,y,0],d:fitH(Math.max(POR?150:90,Hh*(POR?0.45:0.3))),yaw:0.32,pit:0.1}}
+  switch(name){
+  case 'rise':return {t:[X,Hh*0.5,0],d:fitH(Hh*1.12),yaw:0.4,pit:0.06};
+  case 'rise2':return {t:[X,Hh*0.5,0],d:fitH(Hh*1.08),yaw:-0.35,pit:0.12};
+  case 'up':{const ty=Hh*0.6,d=fitH(Hh*0.85);return {t:[X,ty,0],d,yaw:-0.5,pit:Math.asin(cl((5-ty)/d,-0.9,0))}}
+  case 'base':{const D=Math.max(POR?90:60,s.R*(POR?3:2.8));return fromPos([X+s.hx+D*0.35,1.7,s.fz+6+D],[X,1.7+Math.tan(POR?0.24:0.17)*(s.fz+6+D),0])}
+  case 'top':return {t:[X,Hh*0.86,0],d:fitH(Hh*0.38),yaw:0.28,pit:0.12};
+  case 'top734':return {t:[X,640,0],d:fitH(260),yaw:0.3,pit:0.1};
+  case 'top750':return {t:[X,700,0],d:fitH(380),yaw:0.3,pit:0.1};
+  case 'orbit':return {t:[X,Hh*0.5,0],d:fitH(Hh*1.15),yaw:-0.75,pit:0.14};
+  case 'side':return {t:[X+Hh*0.38,Hh*0.36,0],d:Math.max(fitH(Hh*1.1),fitW(Hh*1.2)),yaw:0.1,pit:0.24};
+  case 'far':return {t:[X,Hh*0.35,0],d:fitH(Hh*1.1)*2.6,yaw:0.15,pit:0.02};
+  case 'pair':return {t:[X-130,80,0],d:Math.max(fitH(200),fitW(560)),yaw:0.2,pit:0.1};
+  case 'pyr7':return {t:[X+120,520,0],d:Math.max(fitH(1120),fitW(500)),yaw:0.2,pit:0.06};
+  case 'line':case 'all':case 'orbitall':case 'allp':case 'linen':{const k0=name==='line'||name==='linen'?Math.max(0,k-3):0;let k1=Math.min(k,14);if(name==='allp')k1=14;if(name==='linen')k1=Math.min(14,NEXTK);let mh=0;for(let i=k0;i<=k1;i++)mh=Math.max(mh,ST[i].H);
+    const x0=ST[k0].X,x1=ST[k1].X,span=x1-x0+300,yaw=name==='orbitall'?-0.55:POR?0.95:(name==='line'||name==='linen')?0.18:0.1;const d=Math.max(fitH(mh*1.2),fitW(span*Math.abs(Math.cos(yaw))+span*0.18)*(POR?0.92:1));
+    return {t:[(x0+x1)/2,mh*0.42,0],d,yaw,pit:0.1}}
+  case 'pyrz':return {t:[ST[0].X+260,140,0],d:Math.max(fitH(320),fitW(800)),yaw:0.35,pit:0.12};
+  case 'pyrbase':return fromPos([ST[0].X+52,1.7,ST[0].fz+156],[ST[0].X,1.7+Math.tan(0.14)*(ST[0].fz+156),0]);
+  case 'jtop':return {t:[ST[14].X,700,0],d:fitH(700),yaw:0.4,pit:0.1};
+  }return {t:[X,Hh*0.5,0],d:fitH(Hh*1.1),yaw:0.3,pit:0.06}}
+function fromPos(C,T){const dx=C[0]-T[0],dy=C[1]-T[1],dz=C[2]-T[2],d=Math.hypot(dx,dy,dz);return {t:T,d,yaw:Math.atan2(dx,dz),pit:Math.asin(dy/d)}}
+function blend(a,b,e){return {t:[lerp(a.t[0],b.t[0],e),lerp(a.t[1],b.t[1],e),lerp(a.t[2],b.t[2],e)],d:Math.exp(lerp(Math.log(a.d),Math.log(b.d),e)),yaw:lerp(a.yaw,b.yaw,e),pit:lerp(a.pit,b.pit,e)}}
+function lineIdx(part,t){let j=0;for(let i=0;i<part.lines.length;i++)if(t>=part.lines[i].start-0.25)j=i;return j}
+function beatAt(i,j){const b=B[i]||B[B.length-1];return b[Math.min(j,b.length-1)]}
+function camFor(i,j,push){const b=beatAt(i,j);NEXTK=b[3]==='next2'?10:(b[3]||'').startsWith('nextw')?11:i+1;const p=preset(b[0],Math.min(i,14));p.d*=1-0.08*push;return p}
+
+// ================= STATE per frame =================
+function struct(k,C){ // returns per structure draw config
+  const s=ST[k];return s}
+function drawStruct(k,ctx,shadowOnly){const i=ctx.part;const s=ST[k],X=s.X;const gy=ctx.grow;const fall=ctx.fall||0;
+  const xfBase=p=>[X+p[0],p[1]*gy,p[2]];
+  const SHADOW={shadow:!!shadowOnly};
+  for(const m of s.meshes){if(m.tag==='tip'&&ctx.worn>0){if(ctx.worn>=1)continue}
+    if(m.tag==='ant'&&k===8&&ctx.antOff>=1)continue;
+    let xf=xfBase;
+    if(k===9&&m.tag==='tw'&&ctx.twist<1){const back=(1-ctx.twist)*Math.PI*2/3/632;xf=p=>{const a=-back*p[1],ca=Math.cos(a),sa=Math.sin(a);return [X+p[0]*ca-p[2]*sa,p[1]*gy,p[0]*sa+p[2]*ca]}}
+    if(k===13&&m.tag==='spire'&&ctx.jack<1){const off=(1-ctx.jack)*230;xf=p=>[X+p[0],Math.max(585-2,p[1]-off)*gy,p[2]]}
+    if(k===8&&m.tag==='ant'&&ctx.antOff>0){const off=ctx.antOff;xf=p=>[X+p[0]+off*60,p[1]+off*40,p[2]+off*30]}
+    if(k===11&&fall>=1&&i>11)continue;if(k===11&&fall>0){xf=warsawXf(m.tag,fall,X)}
+    addMesh(m,xf,{hl:ctx.hl||0,alpha:(m.tag==='ant'&&k===8&&ctx.antOff>0)?1-ctx.antOff:1},SHADOW)}
+  if(shadowOnly){drawShadow();return}
+  for(const L of s.lines){if(L.tag==='guy'&&fall>0.05)continue;const a=L.a,b=L.b;const hiw=ctx.guyHi?(L.tag==='guy'?ctx.guyHi:0):0;
+    const col=hiw?ACC:L.col;let w=L.w*(hiw?1.8:1);if(ctx.guyOne&&L.tag==='guy'&&L.lv===0.6&&Math.abs(L.b[2])>100){addLine([X+a[0],a[1]*gy,a[2]],[X+b[0],b[1]*gy,b[2]],'#ffffff',3.5,1,[10,8]);continue}
+    addLine([X+a[0],a[1]*gy,a[2]],[X+b[0],b[1]*gy,b[2]],col,w,ctx.lineA??0.9)}}
+function rotX(p,a,py){const y=p[1]-py,ca=Math.cos(a),sa=Math.sin(a);return [p[0]*ca+y*sa,py-p[0]*sa+y*ca,p[2]]}
+function warsawXf(tag,fall,X){const al=EIO(fall)*Math.PI/2*0.985,kink=Math.sin(fall*Math.PI)*0.6;
+  return p=>{let q=[p[0],p[1],p[2]];if(tag==='up'){q=rotX(q,kink,323.2)}q=rotX(q,al,0);return [X+q[0],Math.max(q[1],0.3),q[2]]}}
+function ghostEnv(k,alpha,col,w=2){const s=ST[k],X=s.X,R=s.R*0.75,h=s.H;g.globalAlpha=1;
+  const L=ghostRings(4,0,h*0.9,R,R*0.18,{rot:Math.PI/4,ys:[0,0.45,1],vs:3});for(const l of L)addLine([X+l[0][0],l[0][1],l[0][2]],[X+l[1][0],l[1][1],l[1][2]],col,w,alpha,[12,9]);
+  addLine([X,h*0.9,0],[X,h,0],col,w,alpha,[12,9])}
+function ghostLines(L,ox,oy,col,w,alpha,dash=[12,9]){for(const l of L)addLine([ox+l[0][0],oy+l[0][1],l[0][2]],[ox+l[1][0],oy+l[1][1],l[1][2]],col,w,alpha,dash)}
+function ghostPyr(x,y0,h,half,alpha){const b=[[x-half,y0,-half],[x+half,y0,-half],[x+half,y0,half],[x-half,y0,half]],ap=[x,y0+h,0];
+  for(let i=0;i<4;i++){addLine(b[i],b[(i+1)%4],ACC,2.5,alpha,[12,8]);addLine(b[i],ap,ACC,2.5,alpha,[12,8])}}
+
+// ================= HUD =================
+function hud(t,P,j,L){const i=P.i;const b=beatAt(i,j);const lt=t-(P.part.lines[j].start-0.25)+0.12;const pop=E(cl(lt/0.35));const fin=i>=15;
+  const rank=fin?'THE LINEUP':'No. '+(15-i);const name=fin?'15 TALLEST STRUCTURES':ST[i].name;let big=b[1],sub=b[2];
+  if(POR){let y=150;g.fillStyle=ACC;g.font='34px "Archivo Black"';const rw=g.measureText(rank).width;g.beginPath();g.roundRect(W/2-rw/2-22,y-30,rw+44,60,10);g.fill();txt(rank,W/2,y+1,34,'#0e1a24');
+    y+=88;txt(name,W/2,y,fitSize(name,'Archivo Black',64,W*0.88),WHITE);
+    g.globalAlpha=pop;const bs=fitSize(big,'Archivo Black',150,W*0.9)*(0.85+0.15*pop);y+=118;txt(big,W/2,y,bs,ACC);
+    if(sub){txt(sub,W/2,y+bs*0.62,fitSize(sub,'DM Sans',38,W*0.88,800),WHITE,'DM Sans','center',800)}g.globalAlpha=1}
+  else{let x=78,y=92;g.fillStyle=ACC;g.font='30px "Archivo Black"';const rw=g.measureText(rank).width;g.beginPath();g.roundRect(x,y-27,rw+40,54,9);g.fill();txt(rank,x+20,y+1,30,'#0e1a24','Archivo Black','left');
+    txt(name,x+rw+66,y+2,fitSize(name,'Archivo Black',46,W*0.4),WHITE,'Archivo Black','left');
+    g.globalAlpha=pop;const bs=fitSize(big,'Archivo Black',128,W*0.42)*(0.85+0.15*pop);y+=58+bs*0.5;txt(big,x-4,y,bs,ACC,'Archivo Black','left');
+    if(sub)txt(sub,x,y+bs*0.58+6,fitSize(sub,'DM Sans',34,W*0.4,800),WHITE,'DM Sans','left',800);g.globalAlpha=1}
+  // brand corner
+  g.globalAlpha=0.55;txt('MEGABUILT 3D',POR?W/2:W-60,POR?60:60,22,WHITE,'Archivo Black',POR?'center':'right');g.globalAlpha=1}
+function scaleBar(){ // blueprint scale bar bottom left/right: projected 100 m at target depth
+  const v=V(TG);if(v[2]<=NEAR)return;const px=100*F/v[2];let len=100,lab='100 m';const opts=[[1,'1 m'],[10,'10 m'],[50,'50 m'],[100,'100 m'],[200,'200 m'],[500,'500 m'],[1000,'1 km']];
+  for(const o of opts){if(o[0]*F/v[2]>=W*0.07){len=o[0];lab=o[1];break}}const L=len*F/v[2];if(L>W*0.3)return;
+  const x=POR?W*0.08:W*0.05,y=POR?H*0.69:H*0.745;g.strokeStyle=WHITE;g.globalAlpha=0.8;g.lineWidth=3;g.beginPath();g.moveTo(x,y-10);g.lineTo(x,y);g.lineTo(x+L,y);g.lineTo(x+L,y-10);g.moveTo(x+L/2,y);g.lineTo(x+L/2,y-6);g.stroke();
+  txt(lab,x+L/2,y-26,24,WHITE,'DM Sans','center',800);g.globalAlpha=1}
+
+// ================= MAIN =================
+let TG=[0,0,0];
+window.setup=async(T,o)=>{K.T=T;c.width=o.width;c.height=o.height;W=c.width;H=c.height;POR=H>W;F=Math.min(W,H)*1.25;CX=POR?W*0.5:W*0.6;CY=POR?H*0.55:H*0.55;
+  await document.fonts.load('40px "Archivo Black"');await document.fonts.load('800 40px "DM Sans"')};
+window.seek=t=>{const P=K.part(t),i=P.i,part=P.part,L=K.line(t);const j=lineIdx(part,t);const ln=part.lines[j];
+  const lp=cl((t-(ln.start-0.25))/Math.max(0.5,ln.end-ln.start+0.55));
+  // camera blend from previous beat
+  let cur=camFor(i,j,EIO(lp)),prev;const st=ln.start-0.25;
+  if(j>0)prev=camFor(i,j-1,1);else if(i>0)prev=camFor(i-1,K.T.parts[i-1].lines.length-1,1);else prev={...cur,d:cur.d*1.6,yaw:cur.yaw-0.5};
+  const dur=j===0?1.7:1.25;const e=EIO(cl((t-st)/dur));const cam=blend(prev,cur,e);
+  let yaw=cam.yaw+0.14*Math.sin(t*0.11)+0.05*Math.sin(t*0.43),pit=cam.pit+0.015*Math.sin(t*0.29),d=cam.d*(1+0.03*Math.sin(t*0.19));
+  const fx=beatAt(i,j)[3]||'';
+  let tg=cam.t.slice();if(fx==='quake'){const a=Math.min(3,d*0.004);tg[0]+=a*Math.sin(t*37);tg[1]+=a*0.6*Math.sin(t*29+1);}
+  TG=tg;let cpos=[tg[0]+d*Math.sin(yaw)*Math.cos(pit),tg[1]+d*Math.sin(pit),tg[2]+d*Math.cos(yaw)*Math.cos(pit)];if(cpos[1]<2.5)cpos[1]=2.5;
+  CAMD=d;look(cpos,tg);
+  g.setTransform(1,0,0,1,0,0);skyGround(t);grid(tg);
+  // which structures exist
+  const fin=i>=15,cur14=Math.min(i,14);
+  const gl=(k)=>k<cur14||fin?1:k===cur14?0.08+0.92*E(sg(t,part.start-0.35,part.start+2.6)):0;
+  // order structures far to near for shadows/painter within each structure
+  const ks=[];for(let k=0;k<=14;k++){if(gl(k)>0)ks.push(k)}
+  ks.sort((a,b)=>V([ST[b].X,ST[b].H*0.3,0])[2]-V([ST[a].X,ST[a].H*0.3,0])[2]);
+  // per structure context
+  const lpE=E(lp);const CTX={};
+  for(const k of ks){const ctx={grow:gl(k),hl:0,part:i};CTX[k]=ctx;
+    if(k===0){ctx.worn=i===0?(j>=6?(j===6?lpE:1):0):1}
+    if(k===8){ctx.antOff=i===8?(j===7?cl(lp*1.6):j>7?1:0):(i>8?1:0);if(i===8&&j===1)ctx.guyHi=1}
+    if(k===9){ctx.twist=i===9&&j===0?EIO(cl((t-part.start)/Math.max(1,ln.end-part.start))):1}
+    if(k===13){ctx.jack=i===13&&j===4?EIO(cl(lp*1.2)):1}
+    if(k===11){if(i===11){ctx.fall=j===7?0.1*lpE:j===8?0.1+0.9*EIO(cl(lp*1.05)):j>8?1:0;if(j>=3&&j<=5)ctx.guyHi=j===5?0:1;if(j===5)ctx.guyOne=1;if(j>=7&&j<=8)ctx.hl=0.5}else ctx.fall=i>11?1:0}
+    if(fin){const hlset={hl0:[0],hl8:[8],hlm:[8,11],hlt:[1,3,7,10],hlb:[2,4,5,6,9,12,13,14],hl14:[14]}[fx];if(hlset&&hlset.includes(k))ctx.hl=0.45*E(cl(lp*3))}
+  }
+  for(const k of ks)drawStruct(k,CTX[k],true);
+  for(const k of ks){const ctx=CTX[k];
+    drawStruct(k,ctx);
+    // ghosts
+    if(k===11&&ctx.fall>=1)ghostEnv(11,0.5,ACC,2);
+    if(k===14)ghostLines(ST[14].ghost,ST[14].X,0,ACC,2,0.75*ctx.grow);
+    if(k===0&&ctx.worn>0&&ctx.worn<1.01){const s=ST[0],rt=115.2*Math.SQRT2*(1-138.5/146.6);ghostLines(ghostRings(4,138.5,146.6,rt,0.01,{rot:Math.PI/4,ys:[0],vs:1}),0,0,ACC,2,ctx.worn)}
+    flush()}
+  // part specific effects (3D overlays)
+  fxDraw(fx,i,j,t,lp,ks);
+  flush();
+  // overlays: dimension line + human for current structure
+  if(!fin){const s=ST[cur14],h=s.H*gl(cur14);const showDim=!['line','linen','allp','all','orbitall','far'].includes(beatAt(i,j)[0]);
+    let lab=HEIGHTS[cur14];if(fx==='secret'){lab='???'}if(cur14===8&&(j>=8||(j===7&&lp>0.5)))lab='605.6 m';
+    const dh=cur14===8&&lab==='605.6 m'?605.6:cur14===11&&j>=8?0:h;
+    dimension(s.X+(POR?-1:1)*(s.R+Math.max(25,s.H*0.07)),0,dh,gl(cur14)>0.98?lab:null,showDim?1:0.0);
+    human([s.X+s.hx,0,s.fz+6],1,['base'].includes(beatAt(i,j)[0]))}
+  else{if(beatAt(i,j)[0]==='pyrbase')human([ST[0].X,0,ST[0].fz+6],1,true)}
+  // lineup labels
+  const bn=beatAt(i,j)[0];if(['line','linen','allp','all','orbitall','pyrz','far'].includes(bn)||fin){let lastX=-1e9;const lab=[];for(const k of ks){if(gl(k)<1)continue;const s=ST[k];const top=k===11&&(fin||i>11)?20:k===14?466:s.H;const p=P2([s.X,top,0]);if(p)lab.push([p,k])}
+    lab.sort((a,b)=>b[0][1]-a[0][1]);const boxes=[];const fs=POR?20:24;g.font=`${fs}px "Archivo Black"`;for(const [p,k] of lab){if(p[0]<0||p[0]>W)continue;if(!POR&&p[0]<W*0.5&&p[1]<H*0.36)continue;if(POR&&p[1]<H*0.3)continue;
+      const tw=g.measureText(HEIGHTS[k]).width+10,yy=p[1]-26,bx=[p[0]-tw/2,yy-fs*0.6,p[0]+tw/2,yy+fs*0.6];if(boxes.some(b=>!(bx[2]<b[0]||bx[0]>b[2]||bx[3]<b[1]||bx[1]>b[3])))continue;boxes.push(bx);
+      g.globalAlpha=0.95;txt(HEIGHTS[k],p[0],yy,fs,k===cur14&&!fin?ACC:WHITE,'Archivo Black');g.globalAlpha=1}}
+  scaleBar();
+  hud(t,P,j,L);
+  K.caption(g,t,{hi:ACC,box:'rgba(6,14,20,0.72)'});
+};
+function fxDraw(fx,i,j,t,lp,ks){const k=Math.min(i,14),s=ST[k],X=s.X,lpE=E(lp);
+  switch(fx){
+  case 'preview':for(let q=1;q<15;q++)ghostEnv(q,0.45*E(cl(lp*2-q*0.05)),'#9fc0d4',1.8);break;
+  case 'preview14':for(let q=1;q<15;q++)ghostEnv(q,q===14?0.95:0.3,q===14?ACC:'#9fc0d4',q===14?3:1.6);break;
+  case 'blocks':{const r=K.rng(7);for(let q=0;q<140;q++){const f=r(),a=r()*4|0,u=r()*2-1;const y=f*120,half=115*(1-y/146.6);const sides=[[u*half,half],[half,u*half],[u*half,-half],[-half,u*half]][a];
+      const on=sg(lp,q/160,q/160+0.1);if(on>0)addDot([sides[0],y+2,sides[1]],2.2,ACC,on*0.9)}}break;
+  case 'spire':{const x=-280;ghostLines([[[x-18,0,-12],[x+18,0,-12]],[[x+18,0,-12],[x+18,0,12]],[[x+18,0,12],[x-18,0,12]],[[x-18,0,12],[x-18,0,-12]],[[x-18,0,12],[x-18,70,12]],[[x+18,0,12],[x+18,70,12]],[[x-18,0,-12],[x-18,70,-12]],[[x+18,0,-12],[x+18,70,-12]],
+      [[x-18,70,12],[x+18,70,12]],[[x-18,70,-12],[x+18,70,-12]],[[x-18,70,12],[x,160,0]],[[x+18,70,12],[x,160,0]],[[x-18,70,-12],[x,160,0]],[[x+18,70,-12],[x,160,0]]],0,0,ACC,2.5,lpE>0?E(cl(lp*3)):0);
+    hline(-330,120,146.6,0,'#9fc0d4',0.8,null);break}
+  case 'l500':hline(X-260,X+120,500,0,ACC,E(cl(lp*3)),'500 m');break;
+  case 'l600':hline(X-280,X+120,600,0,ACC,E(cl(lp*3)),'600 m');hline(X-280,X+120,599.1,0,'#9fc0d4',0.6,null);break;
+  case 'fire':case 'fire2':{const p=P2([X,460,0]);if(p){const v=V([X,460,0]);const sc=F/v[2];const a=fx==='fire2'?0.5:1;g.globalCompositeOperation='lighter';
+      const gr=g.createRadialGradient(p[0],p[1],0,p[0],p[1],22*sc+18);gr.addColorStop(0,`rgba(255,170,60,${0.9*a})`);gr.addColorStop(1,'rgba(255,90,20,0)');g.fillStyle=gr;g.fillRect(p[0]-200*sc-60,p[1]-200*sc-60,400*sc+120,400*sc+120);
+      const r=K.rng(1+Math.floor(t*14));for(let q=0;q<26;q++){const u=r(),hh=r();const pp=P2([X+(u-0.5)*8,440+hh*60,4]);if(!pp)continue;g.fillStyle=`rgba(255,${120+r()*100|0},40,${0.7*a})`;g.beginPath();g.arc(pp[0],pp[1],(1.5+r()*3)*Math.max(0.6,sc*1.5),0,7);g.fill()}
+      g.globalCompositeOperation='source-over'}break}
+  case 'cmp':{const a=ST[k-1];hline(a.X-60,X+80,a.H,0,'#9fc0d4',0.9,null);hline(a.X-60,X+80,s.H,0,ACC,0.9,null);break}
+  case 'cmp9':{const a=ST[9];hline(a.X-60,X+80,a.H,0,'#9fc0d4',0.9,null);hline(a.X-60,X+80,s.H,0,ACC,0.9,null);break}
+  case 'band':{hline(ST[1].X-80,X+100,540.1,0,'#9fc0d4',0.9,'540 m');hline(ST[1].X-80,X+100,554.5,0,ACC,0.9,'555 m');break}
+  case 'roof':hline(X-120,X+60,417,0,ACC,E(cl(lp*3)),'ROOF');break;
+  case 'mast':case 'mast2':{const a=P2([X+16,417,0]),b=P2([X+16,541.3,0]);if(a&&b){g.strokeStyle=fx==='mast2'?ACC:'#ffffff';g.lineWidth=4;g.beginPath();g.moveTo(a[0]+8,a[1]);g.lineTo(a[0]+22,a[1]);g.lineTo(b[0]+22,b[1]);g.lineTo(b[0]+8,b[1]);g.stroke();
+      txt(fx==='mast2'?'COUNTS':'124 m',b[0]+34,(a[1]+b[1])/2,26,fx==='mast2'?ACC:WHITE,'Archivo Black','left')}break}
+  case 'edge':{const n=36;for(let q=0;q<n;q++){const a0=q/n*Math.PI*2,a1=(q+1)/n*Math.PI*2;addLine([X+Math.cos(a0)*21.5,356,Math.sin(a0)*21.5],[X+Math.cos(a1)*21.5,356,Math.sin(a1)*21.5],ACC,4,1)}
+      for(let q=0;q<6;q++){const a=t*0.25+q*1.047;addDot([X+Math.cos(a)*21.5,357.5,Math.sin(a)*21.5],0.9,'#ffffff',1)}break}
+  case 'ant':{const a=P2([X+12,451,0]),b=P2([X+12,553.3,0]);if(a&&b){g.strokeStyle=ACC;g.lineWidth=4;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(a[0]+14,a[1]);g.lineTo(b[0]+14,b[1]);g.lineTo(b[0],b[1]);g.stroke()}break}
+  case 'glass':{const n=24;for(let q=0;q<n;q++){const a0=q/n*Math.PI*2,a1=(q+1)/n*Math.PI*2;const r=48.8*(1-0.84*Math.pow(478/500,1.5))+6;addLine([X+Math.cos(a0)*r,478,Math.sin(a0)*r],[X+Math.cos(a1)*r,478,Math.sin(a1)*r],ACC,4,0.5+0.5*Math.sin(t*4)**2)}
+      hline(X-140,X-12,478,0,ACC,1,null);break}
+  case 'next':case 'next2':case 'nextw':case 'nextwx':{const q=fx==='next2'?10:fx==='nextw'||fx==='nextwx'?11:k+1;if(q<=14){ghostEnv(q,0.85*E(cl(lp*2)),ACC,2.5);if(fx==='nextwx'){const p=P2([ST[11].X,330,0]);if(p){g.strokeStyle=ACC;g.lineWidth=6;g.beginPath();g.moveTo(p[0]-30,p[1]-30);g.lineTo(p[0]+30,p[1]+30);g.moveTo(p[0]+30,p[1]-30);g.lineTo(p[0]-30,p[1]+30);g.stroke()}}}break}
+  case 'gspire':ghostLines(ghostRings(6,599.1,660,3,0.3,{ys:[0],vs:3}),X,0,ACC,3,0.95);hline(X-60,X+90,660,0,ACC,0.8,'660 m');break;
+  case 'dropspire':{const off=EIO(lp)*80;ghostLines(ghostRings(6,599.1,660,3,0.3,{ys:[0],vs:3}),X,-off,ACC,3,1-lpE);break}
+  case 'clock':{for(let q=0;q<4;q++){const a=q*Math.PI/2,nx=Math.cos(a),nz=Math.sin(a),tx=-nz,tz=nx;const c0=[X+nx*37.4,425,nz*37.4];
+      const hm=t*0.6+q,hh=t*0.05+q;addLine(c0,[c0[0]+tx*Math.sin(hm)*17,425+Math.cos(hm)*17,c0[2]+tz*Math.sin(hm)*17],'#1f2b33',3.2,1);addLine(c0,[c0[0]+tx*Math.sin(hh)*11,425+Math.cos(hh)*11,c0[2]+tz*Math.sin(hh)*11],'#1f2b33',4.5,1)}
+      const a=P2([X-36.6,403.5,38]),b=P2([X-36.6,446.5,38]);if(a&&b){g.strokeStyle=ACC;g.lineWidth=4;g.beginPath();g.moveTo(a[0]-10,a[1]);g.lineTo(a[0]-24,a[1]);g.lineTo(b[0]-24,b[1]);g.lineTo(b[0]-10,b[1]);g.stroke();txt('43 m',b[0]-34,(a[1]+b[1])/2,26,ACC,'Archivo Black','right')}break}
+  case 'crescent':{for(let q=0;q<18;q++){const a0=Math.PI*(0.15+q/18*1.7),a1=Math.PI*(0.15+(q+1)/18*1.7);addLine([X+Math.cos(a0)*7,592+Math.sin(a0)*7,0],[X+Math.cos(a1)*7,592+Math.sin(a1)*7,0],ACC,4,1)}break}
+  case 'g734':ghostLines(ghostRings(4,601,734,6,0.4,{ys:[0],vs:3}),X,0,ACC,3,0.95);hline(X-90,X+90,734,0,ACC,0.9,'734 m');hline(X-90,X+90,678.9,0,'#9fc0d4',0.6,'679 m');break;
+  case 'tram':{for(let q=0;q<16;q++){const a=q/16*Math.PI*2+t*0.06;addDot([X+Math.cos(a)*27.6,453.5,Math.sin(a)*18.8],1.6,q%2?'#ffffff':ACC,1)}break}
+  case 'ell':{const n=28;for(let q=0;q<n;q++){const a0=q/n*Math.PI*2,a1=(q+1)/n*Math.PI*2;addLine([X+Math.cos(a0)*40,1,Math.sin(a0)*30],[X+Math.cos(a1)*40,1,Math.sin(a1)*30],ACC,4,1);
+      const p0=a0+Math.PI*0.75,p1=a1+Math.PI*0.75;addLine([X+Math.cos(p0)*27,450,Math.sin(p0)*20],[X+Math.cos(p1)*27,450,Math.sin(p1)*20],ACC,4,1)}break}
+  case 'waist':hline(X-150,X-20,225,0,ACC,1,null);break;
+  case 'guy':break;
+  case 'twist':break;
+  case 'wind':{for(let q=0;q<14;q++){const y=60+q*38,ph=((t*90+q*53)%400)-200;addLine([X+ph-60,y,60],[X+ph+20,y,60],'#d7ecf5',2,0.6);addLine([X-ph-40,y+15,-60],[X-ph+30,y+15,-60],'#d7ecf5',2,0.45)}break}
+  case 'skin':ghostLines(ghostRings(15,40,560,58,35,{ys:[0,0.25,0.5,0.75,1],vs:4,tw:Math.PI*2/3*520/632,rot:Math.PI*2/3*40/632}),X,0,ACC,1.6,0.8);break;
+  case 'elev':{const st=K.T.parts[i].lines[5].start,en=K.T.parts[i].lines[8].end;const f=EIO(cl((t-st)/(en-st)));const y=10+f*580;const p=P2([X,y,0]);if(p){g.globalCompositeOperation='lighter';const gr=g.createRadialGradient(p[0],p[1],0,p[0],p[1],40);gr.addColorStop(0,'rgba(255,190,90,1)');gr.addColorStop(1,'rgba(255,159,28,0)');g.fillStyle=gr;g.fillRect(p[0]-40,p[1]-40,80,80);g.globalCompositeOperation='source-over'}
+      const a=P2([X,0,0]);if(a&&p){g.strokeStyle=ACC;g.lineWidth=2;g.setLineDash([6,6]);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(p[0],p[1]);g.stroke();g.setLineDash([])}break}
+  case 'digits':{const p=P2([X+60,560,0]);break}
+  case 'quake':break;
+  case 'core':{const a=P2([X,0,0]),b=P2([X,345,0]);if(a&&b){g.globalCompositeOperation='lighter';g.strokeStyle='rgba(255,159,28,0.9)';g.lineWidth=7;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();
+      for(let y=140;y<=380;y+=40){const p=P2([X,y,0]);if(!p)continue;const pul=0.5+0.5*Math.sin(t*6+y);g.fillStyle=`rgba(255,220,150,${0.5+0.5*pul})`;g.beginPath();g.arc(p[0],p[1],6+4*pul,0,7);g.fill()}g.globalCompositeOperation='source-over'}break}
+  case 'facet':break;
+  case 'pyr1':ghostPyr(X,678.9,146.6,115,0.9*E(cl(lp*2)));hline(X-140,X+140,828,0,'#9fc0d4',0.7,'828 m');break;
+  case 'pyr7':for(let q=0;q<7;q++)ghostPyr(X+230,q*146.6,146.6,60,0.9*E(cl(lp*3-q*0.25)));break;
+  case 'stack':{const top=k===14?1008:828;const n=k===14?60:49;for(let q=0;q<n;q++){const y=(q+0.5)/n*top;addDot([X+s.hx+30,y,s.fz+6],1.6,ACC,E(cl(lp*2-q/n)))}break}
+  case 'crane':{const yb=466;addLine([X+4,yb,0],[X+4,yb+60,0],ACC,4,1);addLine([X-30,yb+55,0],[X+80,yb+55,0],ACC,4,1);addLine([X+4,yb+60,0],[X+80,yb+55,0],ACC,2,0.8);
+      addLine([X+70,yb+55,0],[X+70,yb+20+8*Math.sin(t),0],'#ffffff',1.5,0.9);hline(X-150,X+150,466,0,ACC,0.9,null);break}
+  }}
+</script></body></html>
