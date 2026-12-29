@@ -93,5 +93,36 @@
   ],
   "skill": "cartoon-3d-short",
   "stil_seit": "2026-12-26"
+ },
+ {
+  "slug": "megabuilt3d",
+  "name": "Megabuilt 3D",
+  "brand": "MEGABUILT 3D",
+  "channel_id": "UC9VofKo63L9jh5Nhr3J9z_Q",
+  "handle": "@megabuilt.3d",
+  "konto": "office@rwxconsultingllc.com",
+  "sprache": "en",
+  "nische": "How the biggest things on Earth are built, how they work inside, and how big they really are: megaprojects, machines, engineering, size and scale comparisons, evolution of cities and structures, all as real 3D scenes. No real people as characters, no logos, no copied designs",
+  "slots": [
+   "11:00",
+   "18:00"
+  ],
+  "shorts_per_video": 6,
+  "hashtags": "#engineering #3danimation #howitsmade #megaprojects",
+  "start": "2026-12-29",
+  "aktiv": true,
+  "stil": "html",
+  "skill": "explainer-video",
+  "palette": {
+   "bg": "#0e1a24",
+   "band": "#0e1a24",
+   "accent": "#ff9f1c"
+  },
+  "claim": "How giant things are built, in 3D",
+  "profil_lines": [
+   "MEGA",
+   "BUILT 3D"
+  ],
+  "beschreibung_en": "How the biggest things on Earth are built, how they work inside and how big they really are, explained as 3D animations. This channel runs 100% automatically: every video is researched, animated, voiced and uploaded by AI agents. Want a channel like this? Start here: https://fasttrackfreedom.de"
  }
 ]

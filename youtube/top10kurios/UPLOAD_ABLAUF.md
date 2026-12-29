@@ -1,4 +1,5 @@
 # Upload Ablauf Top 10 Kurios (YouTube Studio, eingebauter Browser)
+Konto: Hat ein Kanal in youtube/kanaele.json das Feld "konto", überall statt authuser=support@fasttrackfreedom.de genau dieses Konto nehmen (zum Beispiel Megabuilt 3D: authuser=office@rwxconsultingllc.com). Nie anmelden, nie Passwörter eingeben.
 
 1. Studio öffnen: https://studio.youtube.com/channel/UCHZ2sOWW_i9nH7xCwvhjrAQ/videos/short?authuser=support@fasttrackfreedom.de
    (immer mit authuser, sonst landet man im Impera Konto. Nicht neu laden ohne authuser)
