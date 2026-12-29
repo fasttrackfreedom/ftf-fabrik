@@ -398,9 +398,10 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": false,
+  "id": "y7miPMR4_os"
  },
  {
   "v": "v24",
@@ -415,9 +416,10 @@
    "19:15",
    "19:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": false,
+  "id": "yayO0dv-I6A"
  },
  {
   "v": "v25",
@@ -432,8 +434,9 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": false,
+  "id": "JAD8NpgShao"
  }
 ]
