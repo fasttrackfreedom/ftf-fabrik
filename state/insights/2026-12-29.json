@@ -1,14 +1,31 @@
 {
- "generated": "2026-12-29T13:29:04.456868+00:00",
+ "generated": "2026-12-29T16:20:03.649062+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
     "id": "17841470620113460",
     "followers_count": 2,
-    "media_count": 106,
+    "media_count": 107,
     "username": "claudeweg"
    },
    "media": [
+    {
+     "id": "17881206903586352",
+     "caption": "Woher kommen die Bilder auf dieser Seite? Kein Fotograf, keine geklauten Fotos.\n\nSo entsteht jedes Deckblatt:\n\nSpeicher ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiMz4Gj93l/",
+     "timestamp": "2026-12-29T13:36:53+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18028330652941920",
      "caption": "70 km/h, direkt aufs Auge? 🍾\n\nUnd etwas in der Flasche ist noch 20 mal schneller. Schick das dem, der an Silvester die F",
@@ -19,13 +36,13 @@
      "permalink": "https://www.instagram.com/reel/DhiDTJFqfL7/",
      "timestamp": "2026-12-29T12:14:11+0000",
      "insights": {
-      "reach": 14,
+      "reach": 28,
       "saved": 0,
       "shares": 0,
-      "views": 19,
+      "views": 31,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 5158,
-      "reels_skip_rate": 37.5
+      "ig_reels_avg_watch_time": 6885,
+      "reels_skip_rate": 53.6
      }
     },
     {
@@ -55,13 +72,13 @@
      "permalink": "https://www.instagram.com/reel/Dhhn5-MB2KW/",
      "timestamp": "2026-12-29T08:14:51+0000",
      "insights": {
-      "reach": 110,
+      "reach": 111,
       "saved": 0,
       "shares": 0,
-      "views": 118,
+      "views": 119,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 12632,
-      "reels_skip_rate": 41.3
+      "ig_reels_avg_watch_time": 12526,
+      "reels_skip_rate": 41.8
      }
     },
     {
@@ -200,10 +217,10 @@
       "reach": 64,
       "saved": 0,
       "shares": 0,
-      "views": 65,
+      "views": 66,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 4884,
-      "reels_skip_rate": 62.5
+      "ig_reels_avg_watch_time": 4841,
+      "reels_skip_rate": 63.1
      }
     },
     {
@@ -711,25 +728,6 @@
       "views": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18032827136700266",
-     "caption": "Ziele ohne Plan sind Wünsche.\n\nSpeicher dir das für die Tage, an denen es schwer wird.\n\nFolge @claudeweg für tägliche Mo",
-     "comments_count": 0,
-     "like_count": 7,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DhSKBl0Syvt/",
-     "timestamp": "2026-12-23T08:05:05+0000",
-     "insights": {
-      "reach": 117,
-      "saved": 0,
-      "shares": 0,
-      "views": 137,
-      "total_interactions": 7,
-      "ig_reels_avg_watch_time": 4041,
-      "reels_skip_rate": 63.6
-     }
     }
    ]
   },
@@ -737,10 +735,27 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 87,
+    "media_count": 88,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18110708686997019",
+     "caption": "Writing every caption from scratch? With these prompts AI sounds like you.\n\nThe 7 steps:\n\nSave this post so you can find",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiQfznFLJE/",
+     "timestamp": "2026-12-29T14:09:06+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17921825295503217",
      "caption": "The first computer mouse was made of wood\n\nCalifornia, 1964. One little block of wood, and the inventor never got a cent",
@@ -1443,23 +1458,6 @@
       "ig_reels_avg_watch_time": 3251,
       "reels_skip_rate": 67.3
      }
-    },
-    {
-     "id": "18153841825603029",
-     "caption": "Voice notes, notes, meetings: How AI sums it all up for you so nothing gets lost.\n\nThe 6 prompts:\n\nSave this post so you",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DhQqG-4pUrE/",
-     "timestamp": "2026-12-22T18:06:45+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
     }
    ]
   },
@@ -1467,10 +1465,27 @@
    "info": {
     "id": "17841409929305056",
     "followers_count": 0,
-    "media_count": 11,
+    "media_count": 12,
     "username": "die.mindsetfabrik"
    },
    "media": [
+    {
+     "id": "17926887297525625",
+     "caption": "Wie diese Seite ohne Handy jeden Tag postet. Der Ablauf dahinter.\n\nIn 6 Schritten:\n\nSpeicher dir den Beitrag, damit du i",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiM6cckedj/",
+     "timestamp": "2026-12-29T13:37:47+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18135493168619926",
      "caption": "Fluchen hilft wirklich gegen Schmerz\n\nForscher haben es mit Eiswasser getestet. Ein Quatschwort reicht nicht.\n\nDieser Ka",
@@ -1481,13 +1496,13 @@
      "permalink": "https://www.instagram.com/reel/DhiC1iZBMVg/",
      "timestamp": "2026-12-29T12:10:29+0000",
      "insights": {
-      "reach": 31,
+      "reach": 38,
       "saved": 0,
       "shares": 1,
-      "views": 33,
+      "views": 41,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 7053,
-      "reels_skip_rate": 46.9
+      "ig_reels_avg_watch_time": 8957,
+      "reels_skip_rate": 42.1
      }
     },
     {
@@ -1829,10 +1844,27 @@
    "info": {
     "id": "17841411120905728",
     "followers_count": 2,
-    "media_count": 11,
+    "media_count": 12,
     "username": "dasgeldkraftwerk"
    },
    "media": [
+    {
+     "id": "18120079979127535",
+     "caption": "Wie diese Seite ohne Handy jeden Tag postet. Der Ablauf dahinter.\n\nIn 6 Schritten:\n\nSpeicher dir den Beitrag, damit du i",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiNAMIHEB_/",
+     "timestamp": "2026-12-29T13:38:33+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18119822972617714",
      "caption": "Warum ist Popcorn im Kino so teuer?\n\nDahinter steckt ein Trick, der dein Ticket günstiger macht.\n\nDieser Kanal läuft KI ",
@@ -1843,13 +1875,13 @@
      "permalink": "https://www.instagram.com/reel/DhiC8rhhLhu/",
      "timestamp": "2026-12-29T12:11:09+0000",
      "insights": {
-      "reach": 40,
+      "reach": 89,
       "saved": 0,
       "shares": 0,
-      "views": 63,
+      "views": 104,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 12780,
-      "reels_skip_rate": 28.6
+      "ig_reels_avg_watch_time": 11852,
+      "reels_skip_rate": 42.9
      }
     },
     {
@@ -2191,10 +2223,27 @@
    "info": {
     "id": "17841449805897142",
     "followers_count": 0,
-    "media_count": 11,
+    "media_count": 12,
     "username": "geld.wissenkompakt"
    },
    "media": [
+    {
+     "id": "18043087091849357",
+     "caption": "Wie diese Seite ohne Handy jeden Tag postet. Der Ablauf dahinter.\n\nIn 6 Schritten:\n\nSpeicher dir den Beitrag, damit du i",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiNFjIGpVB/",
+     "timestamp": "2026-12-29T13:39:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17984420118159062",
      "caption": "Alles Gold der Welt in einem Würfel\n\nSo klein ist der Würfel wirklich. Und so schwer.\n\nDieser Kanal läuft KI automatisie",
@@ -2205,13 +2254,13 @@
      "permalink": "https://www.instagram.com/reel/DhiDBnnxg7O/",
      "timestamp": "2026-12-29T12:11:51+0000",
      "insights": {
-      "reach": 113,
+      "reach": 114,
       "saved": 0,
       "shares": 0,
       "views": 124,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 15660,
-      "reels_skip_rate": 28.1
+      "ig_reels_avg_watch_time": 15868,
+      "reels_skip_rate": 28.9
      }
     },
     {
@@ -2241,13 +2290,13 @@
      "permalink": "https://www.instagram.com/reel/Dhhnr0QRUje/",
      "timestamp": "2026-12-29T08:12:49+0000",
      "insights": {
-      "reach": 13,
+      "reach": 14,
       "saved": 0,
       "shares": 0,
-      "views": 14,
+      "views": 15,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 11619,
-      "reels_skip_rate": 46.2
+      "ig_reels_avg_watch_time": 12948,
+      "reels_skip_rate": 42.9
      }
     },
     {
@@ -2553,10 +2602,27 @@
    "info": {
     "id": "17841457367965804",
     "followers_count": 0,
-    "media_count": 11,
+    "media_count": 12,
     "username": "psychofaktende"
    },
    "media": [
+    {
+     "id": "18479742382191216",
+     "caption": "Wie diese Seite ohne Handy jeden Tag postet. Der Ablauf dahinter.\n\nIn 6 Schritten:\n\nSpeicher dir den Beitrag, damit du i",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiNK3Cjype/",
+     "timestamp": "2026-12-29T13:40:01+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18134368645645704",
      "caption": "Warum klingt deine Stimme auf Aufnahmen so komisch?\n\nDu hörst dich anders als alle anderen. Und heimlich magst du deine ",
@@ -2567,13 +2633,13 @@
      "permalink": "https://www.instagram.com/reel/DhiDNFxK07p/",
      "timestamp": "2026-12-29T12:13:31+0000",
      "insights": {
-      "reach": 100,
+      "reach": 107,
       "saved": 0,
       "shares": 0,
-      "views": 117,
+      "views": 121,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7569,
-      "reels_skip_rate": 55.2
+      "ig_reels_avg_watch_time": 8223,
+      "reels_skip_rate": 57.9
      }
     },
     {
@@ -2603,13 +2669,13 @@
      "permalink": "https://www.instagram.com/reel/Dhhn09shboa/",
      "timestamp": "2026-12-29T08:14:10+0000",
      "insights": {
-      "reach": 110,
+      "reach": 111,
       "saved": 0,
       "shares": 1,
-      "views": 117,
+      "views": 118,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 10864,
-      "reels_skip_rate": 34.5
+      "ig_reels_avg_watch_time": 11038,
+      "reels_skip_rate": 34.2
      }
     },
     {
