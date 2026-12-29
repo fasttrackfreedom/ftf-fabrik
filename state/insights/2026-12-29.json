@@ -1,14 +1,50 @@
 {
- "generated": "2026-12-29T00:42:52.577816+00:00",
+ "generated": "2026-12-29T09:25:03.941487+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
     "id": "17841470620113460",
     "followers_count": 2,
-    "media_count": 104,
+    "media_count": 105,
     "username": "claudeweg"
    },
    "media": [
+    {
+     "id": "18122532143124033",
+     "caption": "Versinkst du im Treibsand ganz?\n\nIm Film zieht er dich komplett runter. Die Physik sagt etwas anderes, und die echte Gef",
+     "comments_count": 0,
+     "like_count": 2,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhhn5-MB2KW/",
+     "timestamp": "2026-12-29T08:14:51+0000",
+     "insights": {
+      "reach": 89,
+      "saved": 0,
+      "shares": 0,
+      "views": 110,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 12047,
+      "reels_skip_rate": 39.8
+     }
+    },
+    {
+     "id": "18033461339871681",
+     "caption": "Du schreibst jede Caption von Null? Mit diesen Prompts klingt die KI wie du.\n\nDie 7 Schritte dafür:\n\nSpeicher dir den Be",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhhnFMQnnOB/",
+     "timestamp": "2026-12-29T08:07:11+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18075401240788817",
      "caption": "Was passiert, wenn bei dieser Seite etwas schiefgeht? Kein Mensch drückt auf Neu laden.\n\nSo geht das System mit Fehlern ",
@@ -57,7 +93,9 @@
       "saved": 0,
       "shares": 0,
       "views": 113,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 11657,
+      "reels_skip_rate": 37.5
      }
     },
     {
@@ -91,7 +129,9 @@
       "saved": 0,
       "shares": 0,
       "views": 106,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 10110,
+      "reels_skip_rate": 48
      }
     },
     {
@@ -125,7 +165,9 @@
       "saved": 0,
       "shares": 0,
       "views": 65,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4884,
+      "reels_skip_rate": 62.5
      }
     },
     {
@@ -159,7 +201,9 @@
       "saved": 0,
       "shares": 0,
       "views": 580,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 13926,
+      "reels_skip_rate": 35
      }
     },
     {
@@ -193,7 +237,9 @@
       "saved": 0,
       "shares": 0,
       "views": 20,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7995,
+      "reels_skip_rate": 63.2
      }
     },
     {
@@ -227,7 +273,9 @@
       "saved": 0,
       "shares": 0,
       "views": 13,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3913,
+      "reels_skip_rate": 63.6
      }
     },
     {
@@ -261,7 +309,9 @@
       "saved": 0,
       "shares": 0,
       "views": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2375,
+      "reels_skip_rate": 0
      }
     },
     {
@@ -295,7 +345,9 @@
       "saved": 0,
       "shares": 0,
       "views": 3,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1107,
+      "reels_skip_rate": 100
      }
     },
     {
@@ -312,7 +364,9 @@
       "saved": 0,
       "shares": 0,
       "views": 7,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2447,
+      "reels_skip_rate": 71.4
      }
     },
     {
@@ -346,7 +400,9 @@
       "saved": 1,
       "shares": 0,
       "views": 15,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 2568,
+      "reels_skip_rate": 64.3
      }
     },
     {
@@ -380,7 +436,9 @@
       "saved": 0,
       "shares": 0,
       "views": 13,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1440,
+      "reels_skip_rate": 92.3
      }
     },
     {
@@ -414,7 +472,9 @@
       "saved": 0,
       "shares": 0,
       "views": 6,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1497,
+      "reels_skip_rate": 83.3
      }
     },
     {
@@ -431,7 +491,9 @@
       "saved": 0,
       "shares": 0,
       "views": 120,
-      "total_interactions": 3
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 3841,
+      "reels_skip_rate": 48.1
      }
     },
     {
@@ -465,7 +527,9 @@
       "saved": 0,
       "shares": 0,
       "views": 129,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4190,
+      "reels_skip_rate": 47.8
      }
     },
     {
@@ -499,7 +563,9 @@
       "saved": 0,
       "shares": 0,
       "views": 24,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2956,
+      "reels_skip_rate": 58.3
      }
     },
     {
@@ -533,7 +599,9 @@
       "saved": 0,
       "shares": 0,
       "views": 1,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 737,
+      "reels_skip_rate": 100
      }
     },
     {
@@ -550,7 +618,9 @@
       "saved": 0,
       "shares": 0,
       "views": 110,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3150,
+      "reels_skip_rate": 56.7
      }
     },
     {
@@ -584,7 +654,9 @@
       "saved": 0,
       "shares": 4,
       "views": 131,
-      "total_interactions": 6
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 3719,
+      "reels_skip_rate": 56.4
      }
     },
     {
@@ -618,7 +690,9 @@
       "saved": 0,
       "shares": 0,
       "views": 137,
-      "total_interactions": 7
+      "total_interactions": 7,
+      "ig_reels_avg_watch_time": 4041,
+      "reels_skip_rate": 63.6
      }
     },
     {
@@ -652,41 +726,9 @@
       "saved": 0,
       "shares": 0,
       "views": 3,
-      "total_interactions": 0
-     }
-    },
-    {
-     "id": "18007066791041196",
-     "caption": "Schweig, plane, setz um. Erzähl es, wenn es fertig ist.\n\nSpeicher dir das für die Tage, an denen es schwer wird.\n\nFolge ",
-     "comments_count": 1,
-     "like_count": 6,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DhQK4a_S2zO/",
-     "timestamp": "2026-12-22T13:34:09+0000",
-     "insights": {
-      "reach": 110,
-      "saved": 1,
-      "shares": 0,
-      "views": 129,
-      "total_interactions": 9
-     }
-    },
-    {
-     "id": "18108496034372034",
-     "caption": "Eine Seite, die von allein postet, braucht zuerst eine Inhaltsbank. So baust du deine erste.\n\nIn 6 Schritten:\n\nSpeicher ",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DhQK1w5GsBV/",
-     "timestamp": "2026-12-22T13:33:30+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1031,
+      "reels_skip_rate": 100
      }
     }
    ]
@@ -713,7 +755,9 @@
       "saved": 0,
       "shares": 0,
       "views": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "reels_skip_rate": 0
      }
     },
     {
@@ -777,11 +821,13 @@
      "permalink": "https://www.instagram.com/reel/DheIBjrOhUc/",
      "timestamp": "2026-12-27T23:38:33+0000",
      "insights": {
-      "reach": 80,
+      "reach": 81,
       "saved": 0,
       "shares": 0,
-      "views": 98,
-      "total_interactions": 1
+      "views": 100,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 16841,
+      "reels_skip_rate": 38.6
      }
     },
     {
@@ -832,7 +878,9 @@
       "saved": 0,
       "shares": 0,
       "views": 128,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 14380,
+      "reels_skip_rate": 39.4
      }
     },
     {
@@ -866,7 +914,9 @@
       "saved": 0,
       "shares": 0,
       "views": 124,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 14423,
+      "reels_skip_rate": 30.5
      }
     },
     {
@@ -917,7 +967,9 @@
       "saved": 0,
       "shares": 0,
       "views": 6,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4351,
+      "reels_skip_rate": 50
      }
     },
     {
@@ -951,7 +1003,9 @@
       "saved": 0,
       "shares": 0,
       "views": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 707,
+      "reels_skip_rate": 0
      }
     },
     {
@@ -985,7 +1039,9 @@
       "saved": 0,
       "shares": 0,
       "views": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "reels_skip_rate": 0
      }
     },
     {
@@ -1002,7 +1058,9 @@
       "saved": 0,
       "shares": 0,
       "views": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "reels_skip_rate": 0
      }
     },
     {
@@ -1036,7 +1094,9 @@
       "saved": 0,
       "shares": 0,
       "views": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4344,
+      "reels_skip_rate": 0
      }
     },
     {
@@ -1070,7 +1130,9 @@
       "saved": 0,
       "shares": 1,
       "views": 120,
-      "total_interactions": 7
+      "total_interactions": 7,
+      "ig_reels_avg_watch_time": 3056,
+      "reels_skip_rate": 63
      }
     },
     {
@@ -1104,7 +1166,9 @@
       "saved": 0,
       "shares": 0,
       "views": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "reels_skip_rate": 0
      }
     },
     {
@@ -1121,7 +1185,9 @@
       "saved": 0,
       "shares": 0,
       "views": 122,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4017,
+      "reels_skip_rate": 48.6
      }
     },
     {
@@ -1155,7 +1221,9 @@
       "saved": 0,
       "shares": 0,
       "views": 115,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3996,
+      "reels_skip_rate": 50.5
      }
     },
     {
@@ -1189,7 +1257,9 @@
       "saved": 1,
       "shares": 0,
       "views": 90,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 3419,
+      "reels_skip_rate": 58
      }
     },
     {
@@ -1223,7 +1293,9 @@
       "saved": 0,
       "shares": 0,
       "views": 8,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 802,
+      "reels_skip_rate": 100
      }
     },
     {
@@ -1240,7 +1312,9 @@
       "saved": 1,
       "shares": 0,
       "views": 108,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 3608,
+      "reels_skip_rate": 52.9
      }
     },
     {
@@ -1274,7 +1348,9 @@
       "saved": 0,
       "shares": 0,
       "views": 130,
-      "total_interactions": 5
+      "total_interactions": 5,
+      "ig_reels_avg_watch_time": 3509,
+      "reels_skip_rate": 60
      }
     },
     {
@@ -1308,7 +1384,9 @@
       "saved": 0,
       "shares": 0,
       "views": 114,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 3450,
+      "reels_skip_rate": 53.4
      }
     },
     {
@@ -1342,7 +1420,9 @@
       "saved": 0,
       "shares": 0,
       "views": 4,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1496,
+      "reels_skip_rate": 100
      }
     },
     {
@@ -1359,7 +1439,9 @@
       "saved": 0,
       "shares": 0,
       "views": 112,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3251,
+      "reels_skip_rate": 67.3
      }
     },
     {
@@ -1385,10 +1467,46 @@
    "info": {
     "id": "17841409929305056",
     "followers_count": 0,
-    "media_count": 9,
+    "media_count": 10,
     "username": "die.mindsetfabrik"
    },
    "media": [
+    {
+     "id": "18662118814062230",
+     "caption": "Fang nie bei null an\n\nZwei geschenkte Stempel, und fast doppelt so viele halten durch.\n\nDieser Kanal läuft KI automatisi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhhnYpXvgoz/",
+     "timestamp": "2026-12-29T08:10:17+0000",
+     "insights": {
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "views": 11,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 10437,
+      "reels_skip_rate": 11.1
+     }
+    },
+    {
+     "id": "18137893885753888",
+     "caption": "Fokus statt Multitasking: 6 Regeln für konzentriertes Arbeiten.\n\nMehr schaffen in weniger Zeit:\n\nSpeicher dir den Beitra",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhhnJ8GpP_P/",
+     "timestamp": "2026-12-29T08:07:50+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18142962484637850",
      "caption": "Dir fällt nichts ein? Steh auf.\n\nGehen bringt mehr Ideen. Aber nicht bei jeder Aufgabe.\n\nDieser Kanal läuft KI automatis",
@@ -1399,11 +1517,13 @@
      "permalink": "https://www.instagram.com/reel/DhfCmpTzdeB/",
      "timestamp": "2026-12-28T08:10:26+0000",
      "insights": {
-      "reach": 14,
+      "reach": 23,
       "saved": 0,
       "shares": 0,
-      "views": 15,
-      "total_interactions": 0
+      "views": 25,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 8274,
+      "reels_skip_rate": 30.4
      }
     },
     {
@@ -1437,7 +1557,9 @@
       "saved": 0,
       "shares": 0,
       "views": 131,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 10853,
+      "reels_skip_rate": 32.5
      }
     },
     {
@@ -1471,7 +1593,9 @@
       "saved": 0,
       "shares": 0,
       "views": 4,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1118,
+      "reels_skip_rate": 100
      }
     },
     {
@@ -1505,7 +1629,9 @@
       "saved": 0,
       "shares": 0,
       "views": 2,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 627,
+      "reels_skip_rate": 100
      }
     },
     {
@@ -1539,7 +1665,9 @@
       "saved": 1,
       "shares": 0,
       "views": 109,
-      "total_interactions": 2
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3706,
+      "reels_skip_rate": 53.5
      }
     },
     {
@@ -1573,7 +1701,9 @@
       "saved": 0,
       "shares": 0,
       "views": 84,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 2946,
+      "reels_skip_rate": 66.7
      }
     },
     {
@@ -1607,7 +1737,9 @@
       "saved": 0,
       "shares": 0,
       "views": 111,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2974,
+      "reels_skip_rate": 70.4
      }
     },
     {
@@ -1667,10 +1799,46 @@
    "info": {
     "id": "17841411120905728",
     "followers_count": 2,
-    "media_count": 9,
+    "media_count": 10,
     "username": "dasgeldkraftwerk"
    },
    "media": [
+    {
+     "id": "18139648114882514",
+     "caption": "Warum du nie hungrig einkaufen solltest\n\nHunger macht Lust auf alles. Sogar auf Dinge, die man gar nicht essen kann.\n\nDi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhhndfQhH1u/",
+     "timestamp": "2026-12-29T08:11:17+0000",
+     "insights": {
+      "reach": 117,
+      "saved": 0,
+      "shares": 0,
+      "views": 124,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 9339,
+      "reels_skip_rate": 46.2
+     }
+    },
+    {
+     "id": "18189758968425862",
+     "caption": "Die 24 Stunden Regel gegen Spontankäufe.\n\nSo funktioniert sie:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\nD",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhhnOQQDmVX/",
+     "timestamp": "2026-12-29T08:08:26+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18132809725914399",
      "caption": "Was das Wort gratis mit dir macht\n\nNur ein Cent Unterschied, und die Mehrheit greift plötzlich anders zu.\n\nDieser Kanal ",
@@ -1685,7 +1853,9 @@
       "saved": 0,
       "shares": 0,
       "views": 125,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 14668,
+      "reels_skip_rate": 31.6
      }
     },
     {
@@ -1719,7 +1889,9 @@
       "saved": 0,
       "shares": 0,
       "views": 25,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4854,
+      "reels_skip_rate": 60
      }
     },
     {
@@ -1753,7 +1925,9 @@
       "saved": 1,
       "shares": 0,
       "views": 120,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 8065,
+      "reels_skip_rate": 61.7
      }
     },
     {
@@ -1787,7 +1961,9 @@
       "saved": 0,
       "shares": 0,
       "views": 119,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 8284,
+      "reels_skip_rate": 48.2
      }
     },
     {
@@ -1821,7 +1997,9 @@
       "saved": 0,
       "shares": 0,
       "views": 119,
-      "total_interactions": 2
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3641,
+      "reels_skip_rate": 38.2
      }
     },
     {
@@ -1855,7 +2033,9 @@
       "saved": 1,
       "shares": 0,
       "views": 121,
-      "total_interactions": 3
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 3632,
+      "reels_skip_rate": 56.4
      }
     },
     {
@@ -1889,7 +2069,9 @@
       "saved": 0,
       "shares": 0,
       "views": 60,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3027,
+      "reels_skip_rate": 72.2
      }
     },
     {
@@ -1949,10 +2131,46 @@
    "info": {
     "id": "17841449805897142",
     "followers_count": 0,
-    "media_count": 9,
+    "media_count": 10,
     "username": "geld.wissenkompakt"
    },
    "media": [
+    {
+     "id": "18177035422461505",
+     "caption": "Dein Hund frisst 50 Euro. Geld weg?\n\nEs gibt eine Stelle, die kaputte Scheine rettet. Sogar verdaute.\n\nDieser Kanal läuf",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhhnr0QRUje/",
+     "timestamp": "2026-12-29T08:12:49+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 3,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3645,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "18360923938282627",
+     "caption": "Das magische Dreieck der Geldanlage.\n\n3 Ziele, die sich gegenseitig bremsen:\n\nSpeicher dir den Beitrag, damit du ihn wie",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhhnTEmDjX5/",
+     "timestamp": "2026-12-29T08:09:05+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18021670823996566",
      "caption": "Warum hat diese Münze Rillen?\n\nDie Rillen am Rand waren ein Schutz gegen Betrüger. Heute haben sie eine neue Aufgabe.\n\nD",
@@ -1963,11 +2181,13 @@
      "permalink": "https://www.instagram.com/reel/DhfCyMYpwUl/",
      "timestamp": "2026-12-28T08:12:11+0000",
      "insights": {
-      "reach": 62,
+      "reach": 100,
       "saved": 0,
       "shares": 0,
-      "views": 73,
-      "total_interactions": 1
+      "views": 113,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 12073,
+      "reels_skip_rate": 54.5
      }
     },
     {
@@ -2001,7 +2221,9 @@
       "saved": 0,
       "shares": 0,
       "views": 143,
-      "total_interactions": 1
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 7799,
+      "reels_skip_rate": 55.1
      }
     },
     {
@@ -2035,7 +2257,9 @@
       "saved": 0,
       "shares": 0,
       "views": 2,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 9155,
+      "reels_skip_rate": 100
      }
     },
     {
@@ -2069,7 +2293,9 @@
       "saved": 0,
       "shares": 0,
       "views": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4457,
+      "reels_skip_rate": 0
      }
     },
     {
@@ -2103,7 +2329,9 @@
       "saved": 0,
       "shares": 0,
       "views": 111,
-      "total_interactions": 4
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 3520,
+      "reels_skip_rate": 58
      }
     },
     {
@@ -2137,7 +2365,9 @@
       "saved": 0,
       "shares": 0,
       "views": 124,
-      "total_interactions": 4
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 2979,
+      "reels_skip_rate": 65.8
      }
     },
     {
@@ -2171,7 +2401,9 @@
       "saved": 0,
       "shares": 0,
       "views": 64,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2961,
+      "reels_skip_rate": 72.4
      }
     },
     {
@@ -2231,10 +2463,46 @@
    "info": {
     "id": "17841457367965804",
     "followers_count": 0,
-    "media_count": 9,
+    "media_count": 10,
     "username": "psychofaktende"
    },
    "media": [
+    {
+     "id": "18108995036438182",
+     "caption": "Wer sieht den Fleck auf deinem Shirt?\n\nViel weniger Leute, als du denkst. Und dafür gibt es einen Namen.\n\nDieser Kanal l",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhhn09shboa/",
+     "timestamp": "2026-12-29T08:14:10+0000",
+     "insights": {
+      "reach": 96,
+      "saved": 0,
+      "shares": 1,
+      "views": 115,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 11102,
+      "reels_skip_rate": 28.4
+     }
+    },
+    {
+     "id": "17929032465448854",
+     "caption": "Der Spotlight Effekt: Andere achten viel weniger auf dich, als du denkst.\n\n5 Folien, die entlasten:\n\nSpeicher dir den Be",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhhnXNlDYCr/",
+     "timestamp": "2026-12-29T08:09:39+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18617083687068066",
      "caption": "Warum schaut dich diese Steckdose an?\n\nDein Gehirn sieht Gesichter, wo keine sind. Das nennt sich Pareidolie.\n\nDieser Ka",
@@ -2249,7 +2517,9 @@
       "saved": 0,
       "shares": 0,
       "views": 110,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7419,
+      "reels_skip_rate": 47
      }
     },
     {
@@ -2283,7 +2553,9 @@
       "saved": 0,
       "shares": 0,
       "views": 123,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 13435,
+      "reels_skip_rate": 38.4
      }
     },
     {
@@ -2317,7 +2589,9 @@
       "saved": 0,
       "shares": 0,
       "views": 0,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 777,
+      "reels_skip_rate": 0
      }
     },
     {
@@ -2351,7 +2625,9 @@
       "saved": 0,
       "shares": 0,
       "views": 1,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6666,
+      "reels_skip_rate": 0
      }
     },
     {
@@ -2385,7 +2661,9 @@
       "saved": 0,
       "shares": 0,
       "views": 111,
-      "total_interactions": 2
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3358,
+      "reels_skip_rate": 51.9
      }
     },
     {
@@ -2419,7 +2697,9 @@
       "saved": 0,
       "shares": 0,
       "views": 122,
-      "total_interactions": 4
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 3440,
+      "reels_skip_rate": 60.9
      }
     },
     {
@@ -2453,7 +2733,9 @@
       "saved": 0,
       "shares": 0,
       "views": 123,
-      "total_interactions": 0
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3471,
+      "reels_skip_rate": 66
      }
     },
     {
