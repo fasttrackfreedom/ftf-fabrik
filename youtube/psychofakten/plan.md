@@ -18,7 +18,7 @@ Alle Themen haben die Hook Prüfung bestanden. Der zweite Satz bringt bis Sekund
 Erklärthemen ohne Gefühl (Träume, Aufschieben, Gehirn heimlich) werden nicht wiederholt.
 
 Gewinner Muster (konkretes Experiment, Test oder Geschichte mit Zahl):
-1. 10 Experimente, die heute verboten wären
+1. 10 Experimente, die heute verboten wären (v11 geschrieben 29.12.)
 2. 10 Studien, in denen ganz normale Menschen Unerwartetes taten
 3. 10 Selbsttests, bei denen dein Gehirn dich sofort belügt (Vorbild blinder Fleck 186: der Zuschauer macht mit)
 4. 10 Tests, die zeigen, wie leicht du zu beeinflussen bist
@@ -31,6 +31,6 @@ Gewinner mit genau einer Änderung (Shorts 30 bis 40 Sekunden):
 9. 10 Momente, in denen Menschen einer Gruppe blind gefolgt sind
 
 Neues Format aus der Marktprüfung (Dilemma Frage an den Zuschauer, Auflösung mit echter Studie, Vorbild Format psychologie fakten kalle "... Ziehst du es an?", 68.238 bei 6.656 Schnitt der letzten 18 Shorts, 10,3 mal):
-10. Was würdest du tun? 10 Entscheidungen, die zeigen, wie du tickst
+10. Was würdest du tun? 10 Entscheidungen, die zeigen, wie du tickst (v12 geschrieben 29.12., neues Format vorgezogen)
 
 Später: 10 Sätze, die du nie sagen solltest, laut Psychologie; Farben und Stimmung, Musik und Gehirn, Glück, Sprache, Geld irrational ausgeben (nur als Experiment erzählen).

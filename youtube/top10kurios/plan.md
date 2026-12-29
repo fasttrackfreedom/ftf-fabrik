@@ -5,8 +5,8 @@ Jedes Thema hat die Hook Prüfung bestanden: betrifft den Zuschauer oder löst A
 Für alle: der zweite Satz bringt spätestens bei Sekunde 3 ein neues Bild oder eine neue Zahl (dort verlieren alle Shorts 31 bis 50 Punkte). Jeder Short Titel nur einmal hochladen. Extrem Orte nur mit Alltag ("so lebt man dort": kältestes Dorf 223, nassestes Dorf 128).
 
 ## Gewinner Muster (Tiefe, Extrem, Verbot, Gefahr, Bezug auf Deutschland oder den Zuschauer), neues Thema
-1. 10 Inseln, die du niemals betreten darfst
-2. 10 Dinge, die am Grund des Meeres lauern
+1. 10 Inseln, die du niemals betreten darfst (v26 geschrieben 29.12.)
+2. 10 Dinge, die am Grund des Meeres lauern (v27 geschrieben 29.12.)
 3. 10 verbotene Orte in Europa, an die fast niemand darf
 4. 10 Dinge aus dem Mittelalter, die heute verboten wären
 5. 10 Tiere in Deutschland, die gefährlicher sind, als du denkst

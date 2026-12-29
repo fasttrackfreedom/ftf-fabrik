@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "MUNITION VOR DEUTSCHLAND",
+   "title": "Munition vor deutschen Stränden"
+  },
+  {
+   "seg": "p3",
+   "hook": "DIESE ATOMBOMBE FEHLT BIS HEUTE",
+   "title": "Diese Atombombe fehlt bis heute"
+  },
+  {
+   "seg": "p2",
+   "hook": "EIN REAKTOR AM MEERESGRUND",
+   "title": "Atom U Boot am Meeresgrund"
+  },
+  {
+   "seg": "p7",
+   "hook": "BAKTERIEN FRESSEN DIE TITANIC",
+   "title": "Bakterien fressen die Titanic"
+  },
+  {
+   "seg": "p4",
+   "hook": "EIN VULKAN UNTER DEM MEER",
+   "title": "Vulkan unter dem Meer explodiert"
+  },
+  {
+   "seg": "p6",
+   "hook": "DEIN INTERNET LIEGT IM MEER",
+   "title": "Dein Internet liegt im Meer"
+  }
+ ]
+}

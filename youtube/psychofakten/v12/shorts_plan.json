@@ -1,0 +1,26 @@
+{
+ "per_video": 4,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "BEHÄLTST DU DAS GELD?",
+   "title": "Geldbörse gefunden, was tust du?"
+  },
+  {
+   "seg": "p4",
+   "hook": "BLEIBEN ODER WECHSELN?",
+   "title": "Wechseln oder bleiben? Fast alle irren"
+  },
+  {
+   "seg": "p3",
+   "hook": "EIN KREUZCHEN ENTSCHEIDET",
+   "title": "Zwölf gegen fast hundert Prozent"
+  },
+  {
+   "seg": "p2",
+   "hook": "WEN SOLL DAS AUTO RETTEN?",
+   "title": "Wen soll das Auto retten?"
+  }
+ ]
+}

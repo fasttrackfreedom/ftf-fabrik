@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "DIE SOWJETS VERGRUBEN HIER MILZBRAND",
+   "title": "Biowaffen auf der verschwundenen Insel"
+  },
+  {
+   "seg": "p2",
+   "hook": "ACHTUNDVIERZIG JAHRE GESPERRT",
+   "title": "Tödliche Insel vor Schottland"
+  },
+  {
+   "seg": "p5",
+   "hook": "DIE SPUKINSEL HAT EINEN HAKEN",
+   "title": "Spukinsel Poveglia, die Wahrheit"
+  },
+  {
+   "seg": "p9",
+   "hook": "EIN LEERES BOOT AM ENDE DER WELT",
+   "title": "Rätselhaftes Boot auf einsamster Insel"
+  },
+  {
+   "seg": "p6",
+   "hook": "HIER WURDE JEDES WILDE TIER GETÖTET",
+   "title": "Verbotene Insel mit Seuchenlabor"
+  },
+  {
+   "seg": "p3",
+   "hook": "BIS HEUTE DARF HIER NIEMAND WOHNEN",
+   "title": "Atombomben auf dem Bikini Atoll"
+  }
+ ]
+}

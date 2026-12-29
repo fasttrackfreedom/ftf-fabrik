@@ -1,0 +1,26 @@
+{
+ "per_video": 4,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "GESUNDEN KINDERN STOTTERN EINGEREDET",
+   "title": "Monsterstudie an zweiundzwanzig Waisen"
+  },
+  {
+   "seg": "p2",
+   "hook": "FAST ALLE SCHWESTERN GEHORCHTEN",
+   "title": "Falscher Arzt, fast alle gehorchten"
+  },
+  {
+   "seg": "p3",
+   "hook": "SIE SOLLTEN DEN WELPEN BESTRAFEN",
+   "title": "Stromstöße für einen echten Welpen"
+  },
+  {
+   "seg": "p7",
+   "hook": "FACEBOOK TESTETE DEINE GEFÜHLE",
+   "title": "Facebook steuerte heimlich Gefühle"
+  }
+ ]
+}
