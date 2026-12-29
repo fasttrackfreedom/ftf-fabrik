@@ -13,14 +13,14 @@
 9. 10 falsche Erinnerungen, die sich komplett ECHT anfühlten (v09)
 10. 10 Angst Experimente, die selbst Forscher ÜBERRASCHTEN (v10)
 
-## Offene Themen (Viral Chef, Stand 29.12.2026, siehe lernbuch.md)
+## Offene Themen (Viral Chef, Stand 29.12.2026 abends, siehe lernbuch.md)
 Alle Themen haben die Hook Prüfung bestanden. Der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine Zahl (alle Shorts verlieren bei Sekunde 3 bis 9 am meisten).
 Erklärthemen ohne Gefühl (Träume, Aufschieben, Gehirn heimlich) werden nicht wiederholt.
 
 Gewinner Muster (konkretes Experiment, Test oder Geschichte mit Zahl):
 1. 10 Experimente, die heute verboten wären
 2. 10 Studien, in denen ganz normale Menschen Unerwartetes taten
-3. 10 Lügen, die dein Gehirn dir jeden Tag erzählt
+3. 10 Selbsttests, bei denen dein Gehirn dich sofort belügt (Vorbild blinder Fleck 186: der Zuschauer macht mit)
 4. 10 Tests, die zeigen, wie leicht du zu beeinflussen bist
 5. 10 echte Fälle, in denen eine ganze Gruppe völlig falsch lag
 6. 10 Experimente mit Belohnung, die zeigen, warum wir schwach werden

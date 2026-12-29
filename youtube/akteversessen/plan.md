@@ -13,14 +13,14 @@
 10. 15 Inseln, die es NIE gab, aber auf alten Karten standen (v10)
 11. 15 Geisterstädte, die über Nacht verlassen wurden (v11)
 
-## Offene Themen (Viral Chef, Stand 29.12.2026, siehe lernbuch.md)
-Alle Themen haben die Hook Prüfung bestanden. Jeder Short trägt einen bekannten Namen im Titel (Ort, Schiff, Person, Schatz), keine Wie oder Warum Frage ohne Namen. Der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine Zahl. Keine echten Kriminalfälle mit lebenden Opfern, keine Gewaltdetails.
+## Offene Themen (Viral Chef, Stand 29.12.2026 abends, siehe lernbuch.md)
+Alle Themen haben die Hook Prüfung bestanden. Jeder Short trägt einen bekannten Namen im Titel (Ort, Schiff, Person, Schatz), keine Wie oder Warum Frage ohne Namen. Der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine Zahl. Keine echten Kriminalfälle mit lebenden Opfern, keine Gewaltdetails. Keine Tierthemen (Baumhummer 0, Katze 31). Auflösung vor Sekunde 40.
 
 Gewinner Muster (bekannter Name aus Sage, Legende oder Schatzsuche):
 1. 10 Sagen aus Europa, hinter denen ein echter Ort steckt
 2. 10 legendäre Bauwerke, die spurlos verschwunden sind
 3. 10 berühmte Geisterschiffe und was man an Bord fand
-4. 10 verlorene Bibliotheken und Bücher, die die Welt sucht
+4. 10 Fundstücke, die niemand erklären kann: Botschaften, Karten und Bücher (Vorbild STENDEC 218, Armband 253)
 5. 10 berühmte Verschwundene der Geschichte und ihre letzte Spur
 6. 10 verschollene Kunstwerke und Kronjuwelen
 7. 10 berühmte Höhlen und Tunnel mit ungelösten Rätseln

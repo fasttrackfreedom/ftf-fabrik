@@ -54,3 +54,38 @@ Lange Videos: alle 3 bei 0 Aufrufen.
 
 ### Vorhersage
 Shorts mit Person und Wendung (Fälscher v05, Fehler v06) holen über 140. Wortherkunft und ferne Geschichte bleiben unter 70.
+
+## 29.12.2026 abends
+
+**Status: ROT.** Median der 17 gewerteten Shorts (26. und 27.12.): 62 Aufrufe, Morgenlauf 71 (minus 13 Prozent, kein Alarm).
+Kanal 01. bis 28.12.: 1.145 Aufrufe, 3,9 Stunden, 0 Abonnenten. Angesehen statt weggewischt 37,9 Prozent. Lange Videos alle 0 Aufrufe.
+Am 28.12. ging kein Video online.
+
+### Gewinner (ab 124)
+- Warum verschenkte er sein Vermögen?: 163 (2,6 mal)
+- Woraus sind Geldscheine gemacht?: 151 (2,4 mal)
+
+### Verlierer (unter 31)
+- Warum wollte man den See leeren? 0, Wie kauft man einen Kaiser? 12, Warum löschte er erst später? 13
+
+### Warum
+- Vermögen verschenkt: Person mit Wendung, Rätsel, 46 s
+- Geldscheine, Münzen Rillen 116, Pennys 80: Ding in deiner Hand, Neugier, 48 bis 53 s
+- Kaiser, löschte später, See leeren: ferne Geschichte, Titel ohne Bild im Kopf, 51 bis 53 s
+
+### Muster (mindestens 3 Beiträge)
+1. Dinge in der Hand des Zuschauers liegen alle über Median: Geldscheine 151, Münzen 116, Pennys 80. Bestätigt.
+2. Person mit Wendung ist gemischt: Vermögen verschenkt 163, Strafe reicher 64, Kaiser 12, löschte später 13. Kein Muster.
+3. Haltekurve: alle gemessenen Shorts verlieren bei Sekunde 3 bis 9 am meisten (Münzen minus 37, Stadt ärmer minus 25).
+
+### Haltekurven
+- Münzen Rillen: Sekunde 4 bis 7 minus 37, 39 bis 42 minus 13
+- Gold macht Stadt ärmer: 6 bis 9 minus 25, 53 bis 56 minus 19
+- Vermögen verschenkt, Geldscheine, Kaiser, löschte später: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Plan: Alltag Thema nach vorne (Küche, Preise, Portemonnaie). Person nur mit Zahl oder bekanntem Namen im Titel.
+- Lange Videos holen alle 0, Ursache noch unklar. Takt nicht erhöhen, solange das nicht geklärt ist.
+
+### Vorhersage
+Tulpe und Blasen Shorts vom 29.12. bleiben bei 15 bis 60 (ferne Geschichte). Alltag Themen holen über 120.

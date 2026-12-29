@@ -104,3 +104,49 @@ Lange Videos holen jetzt Aufrufe: Pflanzen 127, Tiefsee 98, Weihnachten 82, Lebe
 
 ### Vorhersage
 Shorts mit Tiefe, Extrem oder Verbot schaffen über 120 Aufrufe (2 mal Median). Lebensmittel und Pflanzen ohne Gefahr bleiben unter 70. Doppelte Shorts holen beide unter 20.
+
+## 29.12.2026 abends
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (bis 27.12.): 46 Aufrufe, Morgenlauf 59 (minus 22 Prozent, kein Alarm).
+Kanal 01. bis 28.12.: 29.161 Aufrufe, 114,9 Stunden, 27 Abonnenten. Angesehen statt weggewischt 38,0 Prozent, Ziel 60.
+Im Fenster stehen 4 doppelte Shorts mit 0 Aufrufen (Laura Buxton, Anthony Hopkins je zweimal). Ohne die Kopien läge der Median bei 57.
+
+### Gewinner (2 mal Median oder mehr)
+- Am Grund des Marianengrabens: 429 (9,3 mal), 57,9 Prozent Wiedergabe
+- So lebt man im kältesten Dorf der Welt: 223 (4,8 mal)
+- Die unglaublichen Jim Zwillinge: 142 (3,1 mal)
+- Das nasseste Dorf der Welt: 128 (2,8 mal)
+- Die Frau, die nicht untergehen konnte: 126 (2,7 mal)
+- Noch unter 48 Stunden: Das Geheimnis des Hammerkopfs 205 nach wenigen Stunden
+
+### Verlierer (unter 0,5 mal Median)
+- Doppelte Shorts Laura Buxton und Anthony Hopkins: alle 4 Kopien 0
+- Wie Mais Wespen zu Hilfe ruft 0, Titanwurz 2, Der Roman vierzehn Jahre vor der Titanic 15, Wie Verspätung fünfzehn Menschen rettete 19
+
+### Warum
+- Marianengraben: Tiefe, Angst, Aussage, 55 s
+- Kältestes Dorf, nassestes Dorf: Extrem mit Alltag (so lebt man dort), Neugier, 55 bis 56 s
+- Jim Zwillinge, Frau unsinkbar: Person mit unglaublichem Zufall, Rätsel, 63 bis 65 s
+- Roman Titanic, Verspätung: Zufall ohne Person im Titel, 65 bis 66 s
+- Dallol 24, heißester Boden 38: Hitze Extrem ohne Bezug zum Alltag, unter Median
+
+### Muster (jeweils bei mindestens 3 Beiträgen)
+1. Tiefe schlägt Hitze: Marianengraben 429, tiefster Punkt 191, Dumbo 144 gegen Dallol 24, heißester Boden 38, Point Nemo 57.
+2. Extremer Ort mit Alltag ("so lebt man") gewinnt: kältestes Dorf 223, nassestes Dorf 128, Döner 158.
+3. Haltekurve: alle 4 gemessenen Shorts verlieren bei Sekunde 4 bis 7 am meisten (minus 27, 31, 27) oder bei 9 bis 12 (minus 23). Viertes Mal bestätigt.
+4. Doppelte Uploads holen beide 0, viertes Mal (27.12. zwei Paare, 28.12. sechs Paare).
+
+### Haltekurven (Abfälle in Prozentpunkten)
+- Marianengraben: Sekunde 4 bis 7 minus 27, 1 bis 4 minus 20, 7 bis 10 minus 18
+- Kältestes Dorf: 4 bis 7 minus 31, 1 bis 4 minus 20, 8 bis 11 minus 16
+- Jim Zwillinge: 4 bis 7 minus 27, 9 bis 12 minus 22, Ende bei 2 Prozent
+- Heißester Boden: 9 bis 12 minus 23, 27 bis 30 minus 15
+- Roman Titanic, Verspätung, Titanwurz: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Plan: Thema 6 von Hitze auf Tiefe umgebaut. Extrem Orte nur noch mit Alltag ("so lebt man dort").
+- Upload bleibt Hauptbremse: jeder Titel nur einmal, höchstens 10 Shorts pro Tag.
+- Test 30 bis 40 Sekunden steht weiter aus, Shorts sind seit 27.12. 63 bis 67 s lang.
+
+### Vorhersage
+Hai Shorts vom 29.12. und Orte in Deutschland (v19, v20) holen über 92 (2 mal Median). Doppelte Kopien bleiben bei 0.

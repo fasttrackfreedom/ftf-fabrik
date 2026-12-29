@@ -70,3 +70,42 @@ Lange Videos: Schiffe 189, Expeditionen 40, Inseln 31, Flugzeuge 4, Orte 2.
 
 ### Vorhersage
 Schätze (v07) und Sagenorte in Deutschland (v08) holen über 350 pro Short. Himmelsphänomene ohne Namen (v06) bleiben unter 150.
+
+## 29.12.2026 abends
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (bis 27.12.): 89 Aufrufe, Morgenlauf 222,5 (minus 60 Prozent). Erster Fall über der Hälfte. Fällt der Median beim nächsten Lauf wieder um mehr als die Hälfte: Alarm.
+Ursache: die 12 Shorts vom 27.12. (Expeditionen, Inseln) kommen ins Fenster, die starken Sagen Shorts vom 24. und 25.12. fallen heraus.
+Kanal 01. bis 28.12.: 5.758 Aufrufe, 26,9 Stunden, 3 Abonnenten.
+
+### Gewinner (ab 178)
+- Die Stadt, die das Meer verschluckte: 478 (5,4 mal)
+- Wohin verschwanden 115 Siedler?: 279 (3,1 mal)
+- Wie kam sein Armband ins Fischernetz?: 253 (2,8 mal)
+- Was bedeutet das Wort STENDEC?: 218 (2,5 mal)
+
+### Verlierer (unter 45)
+- Wie überlebte der Baumhummer? 0, Wie liefen die Statuen der Osterinsel? 1, Hat eine Katze eine Vogelart ausgerottet? 31, Warum war dieser Tee noch trinkbar? 34
+
+### Warum
+- Stadt im Meer: versunkene Stadt, Rätsel, Aussage, 54 s
+- 115 Siedler, Armband, STENDEC: konkretes Rätsel mit Zahl oder Fundstück, Frage, 49 bis 51 s
+- Baumhummer, Katze, Tee: Tier oder Alltag ohne Geheimnis, Warum oder Wie Frage, 53 bis 55 s
+- Osterinsel (1 Aufruf) trotz bekanntem Namen: vermutlich spätester Short des Tages, Uhrzeit im Studio nicht gelesen
+
+### Muster (mindestens 3 Beiträge)
+1. Tierthemen passen nicht zur Nische: Baumhummer 0, Katze 31, Tee 34 (Lebensmittel).
+2. Konkretes Fundstück oder Zahl im Titel gewinnt auch ohne Sagenname: 115 Siedler 279, Armband 253, STENDEC 218.
+3. Haltekurve: 6 von 6 gemessenen Shorts verlieren bei Sekunde 2 bis 9 am meisten (minus 23 bis 36), Ausnahme Armband (größter Abfall bei 43 bis 46).
+
+### Haltekurven
+- Stadt im Meer: Sekunde 4 bis 7 minus 36, 7 bis 10 minus 16
+- 115 Siedler: 4 bis 7 minus 28, 41 bis 44 minus 23 (Auflösung kommt zu spät)
+- Armband: 43 bis 46 minus 19, 13 bis 16 minus 17
+- Tee: 3 bis 6 minus 23, 8 bis 11 minus 23. Bomber: 6 bis 9 minus 33. Katze: nicht genügend Daten
+
+### Was sich ändert
+- Plan: keine Tierthemen mehr. Thema 4 (Bibliotheken) bekommt ein konkretes Fundstück im Titel.
+- Rätsel Shorts: Auflösung vor Sekunde 40, bei 115 Siedler gehen bei 41 bis 44 noch 23 Punkte.
+
+### Vorhersage
+Schätze (v07) und Sagenorte Deutschland (v08) holen über 180 pro Short. Der Median steigt beim nächsten Lauf wieder über 120, wenn 28.12. ins Fenster kommt (Wrack 236, Kisten 163, Kokosinsel 138).

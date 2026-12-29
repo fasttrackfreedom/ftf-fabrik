@@ -6,9 +6,14 @@
  "felder": {
   "aufrufe_gesamt": "Aufrufe laut Inhalte Liste am 29.12.",
   "aufrufe_28t_bis_27_12": "Studio Statistik bis 27.12.",
-  "angesehen_statt_weggewischt_prozent": "Studio Spalte angesehen statt weggewischt",
+  "angesehen_statt_weggewischt_prozent": "Studio Spalte Bis zum Ende angesehen statt weggewischt (Shorts Feed), abends aktualisiert wo gezeigt",
   "veroeffentlicht": "Datum, bei den untersuchten Videos mit Uhrzeit (deutsche Zeit)",
-  "retention": "Haltekurve seit Veröffentlichung, Abfälle als Sekundenfenster mit Verlust in Prozentpunkten"
+  "retention": "Haltekurve seit Veröffentlichung, Abfälle als Sekundenfenster mit Verlust in Prozentpunkten",
+  "aufrufe_gesamt_abend": "Aufrufe laut Inhalte Liste am 29.12. abends",
+  "aufrufe_28t_bis_28_12": "Studio Statistik 01. bis 28.12.",
+  "retention_abend": "Haltekurve seit Veröffentlichung, Abendlauf, null heißt Studio zeigt nicht genügend Daten",
+  "gewertet": "Abendlauf: Teil der letzten 20 Shorts ab 48 Stunden",
+  "faktor_median": "Abendlauf: aufrufe_gesamt_abend geteilt durch median_abend"
  },
  "kanal_zahlen_28t": {
   "aufrufe": 4581.0,
@@ -39,13 +44,13 @@
  },
  "videos": [
   {
-   "id": "Lx7Wl6X7rMU",
+   "id": "OZzt4S9lL8w",
    "typ": "short",
-   "titel": "Wie verschwindet ein ganzes Zimmer",
-   "veroeffentlicht": "28.12.2026",
-   "laenge_s": 52,
-   "aufrufe_gesamt": 1,
-   "aufrufe_28t_bis_27_12": null,
+   "titel": "Die weiße Stadt im Dschungel",
+   "laenge_s": 54,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
    "wiedergabe_h": null,
    "abos": null,
    "avg_dauer_s": null,
@@ -53,6 +58,200 @@
    "angesehen_statt_weggewischt_prozent": null,
    "gewertet": false,
    "faktor_median": null
+  },
+  {
+   "id": "8q66PRc9A58",
+   "typ": "short",
+   "titel": "Eine Stadt fiel in die Erde",
+   "laenge_s": 54,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "vnYKP-gWUR8",
+   "typ": "short",
+   "titel": "Warum diese Urne Löcher hat",
+   "laenge_s": 52,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "qbXtZ2Xn5SA",
+   "typ": "short",
+   "titel": "Der Turm von Babel stand",
+   "laenge_s": 53,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "zWlve9mspao",
+   "typ": "short",
+   "titel": "Die Stadt unter dem Nil",
+   "laenge_s": 53,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "A5xA8BmhatI",
+   "typ": "short",
+   "titel": "Das Labyrinth gab es wirklich",
+   "laenge_s": 54,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "VI1xF188bxM",
+   "typ": "short",
+   "titel": "Das Gespenst vom Brocken",
+   "laenge_s": 48,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 30,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "kohTSfKOxRg",
+   "typ": "short",
+   "titel": "Die echte Burg Frankenstein",
+   "laenge_s": 48,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 7,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "-ZTeIZ5cPPQ",
+   "typ": "short",
+   "titel": "Die Frau auf dem Felsen",
+   "laenge_s": 55,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 8,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "o652T8iysqY",
+   "typ": "short",
+   "titel": "Warum ist diese Quelle so blau?",
+   "laenge_s": 49,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 14,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "mGFjehV2UJc",
+   "typ": "short",
+   "titel": "Bischof von Mäusen gefressen?",
+   "laenge_s": 51,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 22,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "cUM8RpL8HFA",
+   "typ": "short",
+   "titel": "Wohin verschwanden Hamelns Kinder?",
+   "laenge_s": 52,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 32,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "Lx7Wl6X7rMU",
+   "typ": "short",
+   "titel": "Wie verschwindet ein ganzes Zimmer",
+   "veroeffentlicht": "28.12.2026",
+   "laenge_s": 52,
+   "aufrufe_gesamt": 1,
+   "aufrufe_28t_bis_27_12": null,
+   "wiedergabe_h": 0.0,
+   "abos": 0.0,
+   "avg_dauer_s": 5,
+   "avg_prozent": 9.8,
+   "angesehen_statt_weggewischt_prozent": 100.0,
+   "gewertet": false,
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 1,
+   "aufrufe_28t_bis_28_12": 1.0
   },
   {
    "id": "GJEfYTE2g6M",
@@ -62,13 +261,15 @@
    "laenge_s": 49,
    "aufrufe_gesamt": 2,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.0,
+   "abos": 0.0,
+   "avg_dauer_s": 43,
+   "avg_prozent": 88.3,
+   "angesehen_statt_weggewischt_prozent": 100.0,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 5,
+   "aufrufe_28t_bis_28_12": 2.0
   },
   {
    "id": "-ZYdOcRPuEg",
@@ -78,13 +279,15 @@
    "laenge_s": 57,
    "aufrufe_gesamt": 125,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.4,
+   "abos": 0.0,
+   "avg_dauer_s": 17,
+   "avg_prozent": 31.2,
+   "angesehen_statt_weggewischt_prozent": 46.0,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 138,
+   "aufrufe_28t_bis_28_12": 125.0
   },
   {
    "id": "0BN77lp1ndA",
@@ -94,13 +297,15 @@
    "laenge_s": 53,
    "aufrufe_gesamt": 51,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.1,
+   "abos": 0.0,
+   "avg_dauer_s": 12,
+   "avg_prozent": 22.7,
+   "angesehen_statt_weggewischt_prozent": 59.3,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 50,
+   "aufrufe_28t_bis_28_12": 51.0
   },
   {
    "id": "kfPe2aCfwzI",
@@ -110,13 +315,15 @@
    "laenge_s": 53,
    "aufrufe_gesamt": 237,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.8,
+   "abos": 0.0,
+   "avg_dauer_s": 30,
+   "avg_prozent": 56.7,
+   "angesehen_statt_weggewischt_prozent": 36.0,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 236,
+   "aufrufe_28t_bis_28_12": 237.0
   },
   {
    "id": "wJAK5dFXhMc",
@@ -126,13 +333,15 @@
    "laenge_s": 51,
    "aufrufe_gesamt": 148,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.6,
+   "abos": 0.0,
+   "avg_dauer_s": 26,
+   "avg_prozent": 52.8,
+   "angesehen_statt_weggewischt_prozent": 43.3,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 163,
+   "aufrufe_28t_bis_28_12": 151.0
   },
   {
    "id": "l_7y2AtWK6g",
@@ -142,13 +351,15 @@
    "laenge_s": 47,
    "aufrufe_gesamt": 119,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.3,
+   "abos": 0.0,
+   "avg_dauer_s": 23,
+   "avg_prozent": 50.8,
+   "angesehen_statt_weggewischt_prozent": 31.4,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 121,
+   "aufrufe_28t_bis_28_12": 118.0
   },
   {
    "id": "NtBklRXHIO8",
@@ -158,13 +369,15 @@
    "laenge_s": 48,
    "aufrufe_gesamt": 74,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.2,
+   "abos": 0.0,
+   "avg_dauer_s": 23,
+   "avg_prozent": 48.1,
+   "angesehen_statt_weggewischt_prozent": 35.2,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 75,
+   "aufrufe_28t_bis_28_12": 74.0
   },
   {
    "id": "L_ci4ysTjA4",
@@ -174,13 +387,15 @@
    "laenge_s": 53,
    "aufrufe_gesamt": 37,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.1,
+   "abos": 0.0,
+   "avg_dauer_s": 22,
+   "avg_prozent": 42.0,
+   "angesehen_statt_weggewischt_prozent": 21.4,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 38,
+   "aufrufe_28t_bis_28_12": 38.0
   },
   {
    "id": "R24Yvwu8Rgs",
@@ -190,13 +405,15 @@
    "laenge_s": 50,
    "aufrufe_gesamt": 99,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.2,
+   "abos": 0.0,
+   "avg_dauer_s": 13,
+   "avg_prozent": 27.3,
+   "angesehen_statt_weggewischt_prozent": 35.0,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 99,
+   "aufrufe_28t_bis_28_12": 99.0
   },
   {
    "id": "PPp_2CzjRHE",
@@ -206,13 +423,15 @@
    "laenge_s": 50,
    "aufrufe_gesamt": 37,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.1,
+   "abos": 0.0,
+   "avg_dauer_s": 15,
+   "avg_prozent": 30.3,
+   "angesehen_statt_weggewischt_prozent": 26.7,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 37,
+   "aufrufe_28t_bis_28_12": 37.0
   },
   {
    "id": "B3mYrOkOe1M",
@@ -222,13 +441,15 @@
    "laenge_s": 51,
    "aufrufe_gesamt": 69,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.3,
+   "abos": 0.0,
+   "avg_dauer_s": 27,
+   "avg_prozent": 54.8,
+   "angesehen_statt_weggewischt_prozent": 50.7,
    "gewertet": false,
-   "faktor_median": null
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 68,
+   "aufrufe_28t_bis_28_12": 69.0
   },
   {
    "id": "05A5Tai3gMs",
@@ -243,8 +464,10 @@
    "avg_dauer_s": null,
    "avg_prozent": null,
    "angesehen_statt_weggewischt_prozent": null,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 0.0,
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null
   },
   {
    "id": "spL5dyZWbG4",
@@ -255,12 +478,14 @@
    "aufrufe_gesamt": 1,
    "aufrufe_28t_bis_27_12": 1,
    "wiedergabe_h": 0.0,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": null,
    "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": 0,
-   "gewertet": false,
-   "faktor_median": null
+   "angesehen_statt_weggewischt_prozent": 0.0,
+   "gewertet": true,
+   "faktor_median": 0.01,
+   "aufrufe_gesamt_abend": 1,
+   "aufrufe_28t_bis_28_12": 1.0
   },
   {
    "id": "02FGV6DKqe8",
@@ -271,12 +496,14 @@
    "aufrufe_gesamt": 54,
    "aufrufe_28t_bis_27_12": 53,
    "wiedergabe_h": 0.2,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 33,
    "avg_prozent": 60.2,
-   "angesehen_statt_weggewischt_prozent": 35.5,
-   "gewertet": false,
-   "faktor_median": null
+   "angesehen_statt_weggewischt_prozent": 34.4,
+   "gewertet": true,
+   "faktor_median": 0.61,
+   "aufrufe_gesamt_abend": 54,
+   "aufrufe_28t_bis_28_12": 54.0
   },
   {
    "id": "q17NA7tPIs0",
@@ -287,12 +514,16 @@
    "aufrufe_gesamt": 31,
    "aufrufe_28t_bis_27_12": 30,
    "wiedergabe_h": 0.1,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 27,
    "avg_prozent": 50.4,
-   "angesehen_statt_weggewischt_prozent": 21.1,
-   "gewertet": false,
-   "faktor_median": null
+   "angesehen_statt_weggewischt_prozent": 19.5,
+   "gewertet": true,
+   "faktor_median": 0.35,
+   "aufrufe_gesamt_abend": 31,
+   "aufrufe_28t_bis_28_12": 33.0,
+   "retention": null,
+   "retention_abend": null
   },
   {
    "id": "LfxhLNJn558",
@@ -302,13 +533,15 @@
    "laenge_s": 54,
    "aufrufe_gesamt": 90,
    "aufrufe_28t_bis_27_12": 68,
-   "wiedergabe_h": 0.2,
-   "abos": 0,
-   "avg_dauer_s": 30,
-   "avg_prozent": 55.8,
-   "angesehen_statt_weggewischt_prozent": 29.9,
-   "gewertet": false,
-   "faktor_median": null
+   "wiedergabe_h": 0.3,
+   "abos": 0.0,
+   "avg_dauer_s": 29,
+   "avg_prozent": 55.0,
+   "angesehen_statt_weggewischt_prozent": 34.3,
+   "gewertet": true,
+   "faktor_median": 1.01,
+   "aufrufe_gesamt_abend": 90,
+   "aufrufe_28t_bis_28_12": 93.0
   },
   {
    "id": "whNps-YPzbE",
@@ -319,12 +552,14 @@
    "aufrufe_gesamt": 126,
    "aufrufe_28t_bis_27_12": 113,
    "wiedergabe_h": 0.5,
-   "abos": 0,
-   "avg_dauer_s": 37,
-   "avg_prozent": 65.8,
-   "angesehen_statt_weggewischt_prozent": 35.0,
-   "gewertet": false,
-   "faktor_median": null
+   "abos": 0.0,
+   "avg_dauer_s": 36,
+   "avg_prozent": 64.0,
+   "angesehen_statt_weggewischt_prozent": 33.1,
+   "gewertet": true,
+   "faktor_median": 1.43,
+   "aufrufe_gesamt_abend": 127,
+   "aufrufe_28t_bis_28_12": 126.0
   },
   {
    "id": "Dep5UpugP64",
@@ -335,12 +570,14 @@
    "aufrufe_gesamt": 77,
    "aufrufe_28t_bis_27_12": 71,
    "wiedergabe_h": 0.2,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 16,
-   "avg_prozent": 32.3,
-   "angesehen_statt_weggewischt_prozent": 52.7,
-   "gewertet": false,
-   "faktor_median": null
+   "avg_prozent": 31.7,
+   "angesehen_statt_weggewischt_prozent": 53.0,
+   "gewertet": true,
+   "faktor_median": 0.87,
+   "aufrufe_gesamt_abend": 77,
+   "aufrufe_28t_bis_28_12": 78.0
   },
   {
    "id": "hQ2lyqxoT5c",
@@ -350,13 +587,24 @@
    "laenge_s": 49,
    "aufrufe_gesamt": 279,
    "aufrufe_28t_bis_27_12": 245,
-   "wiedergabe_h": 0.9,
-   "abos": 0,
+   "wiedergabe_h": 1.1,
+   "abos": 0.0,
    "avg_dauer_s": 26,
-   "avg_prozent": 54.5,
-   "angesehen_statt_weggewischt_prozent": 46.4,
-   "gewertet": false,
-   "faktor_median": null
+   "avg_prozent": 54.7,
+   "angesehen_statt_weggewischt_prozent": 46.6,
+   "gewertet": true,
+   "faktor_median": 3.13,
+   "aufrufe_gesamt_abend": 279,
+   "aufrufe_28t_bis_28_12": 280.0,
+   "retention_abend": {
+    "start_prozent": 106,
+    "ende_prozent": 7,
+    "abfaelle": [
+     "4-7s:-28",
+     "41-44s:-23",
+     "7-10s:-13"
+    ]
+   }
   },
   {
    "id": "jrIcNDc7yjQ",
@@ -367,12 +615,14 @@
    "aufrufe_gesamt": 145,
    "aufrufe_28t_bis_27_12": 140,
    "wiedergabe_h": 0.5,
-   "abos": 0,
-   "avg_dauer_s": 30,
-   "avg_prozent": 56.2,
-   "angesehen_statt_weggewischt_prozent": 37.2,
-   "gewertet": false,
-   "faktor_median": null
+   "abos": 0.0,
+   "avg_dauer_s": 29,
+   "avg_prozent": 55.1,
+   "angesehen_statt_weggewischt_prozent": 36.8,
+   "gewertet": true,
+   "faktor_median": 1.63,
+   "aufrufe_gesamt_abend": 145,
+   "aufrufe_28t_bis_28_12": 146.0
   },
   {
    "id": "xElWA1jyw8s",
@@ -383,12 +633,14 @@
    "aufrufe_gesamt": 70,
    "aufrufe_28t_bis_27_12": 69,
    "wiedergabe_h": 0.2,
-   "abos": 1,
+   "abos": 1.0,
    "avg_dauer_s": 30,
    "avg_prozent": 56.6,
-   "angesehen_statt_weggewischt_prozent": 30.3,
-   "gewertet": false,
-   "faktor_median": null
+   "angesehen_statt_weggewischt_prozent": 29.9,
+   "gewertet": true,
+   "faktor_median": 0.79,
+   "aufrufe_gesamt_abend": 70,
+   "aufrufe_28t_bis_28_12": 70.0
   },
   {
    "id": "1uoFdbOoP0M",
@@ -399,12 +651,14 @@
    "aufrufe_gesamt": 88,
    "aufrufe_28t_bis_27_12": 88,
    "wiedergabe_h": 0.2,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 22,
    "avg_prozent": 48.5,
    "angesehen_statt_weggewischt_prozent": 23.1,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 0.99,
+   "aufrufe_gesamt_abend": 88,
+   "aufrufe_28t_bis_28_12": 88.0
   },
   {
    "id": "blFk1oVCMAQ",
@@ -415,12 +669,14 @@
    "aufrufe_gesamt": 102,
    "aufrufe_28t_bis_27_12": 93,
    "wiedergabe_h": 0.3,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 19,
-   "avg_prozent": 35.8,
-   "angesehen_statt_weggewischt_prozent": 45.5,
-   "gewertet": false,
-   "faktor_median": null
+   "avg_prozent": 35.3,
+   "angesehen_statt_weggewischt_prozent": 45.9,
+   "gewertet": true,
+   "faktor_median": 1.15,
+   "aufrufe_gesamt_abend": 102,
+   "aufrufe_28t_bis_28_12": 101.0
   },
   {
    "id": "lnuAFtcaT8c",
@@ -430,13 +686,24 @@
    "laenge_s": 51,
    "aufrufe_gesamt": 253,
    "aufrufe_28t_bis_27_12": 238,
-   "wiedergabe_h": 1.1,
-   "abos": 0,
-   "avg_dauer_s": 28,
-   "avg_prozent": 55.2,
-   "angesehen_statt_weggewischt_prozent": 56.3,
+   "wiedergabe_h": 1.2,
+   "abos": 0.0,
+   "avg_dauer_s": 27,
+   "avg_prozent": 54.5,
+   "angesehen_statt_weggewischt_prozent": 57.9,
    "gewertet": true,
-   "faktor_median": 1.14
+   "faktor_median": 2.84,
+   "aufrufe_gesamt_abend": 253,
+   "aufrufe_28t_bis_28_12": 254.0,
+   "retention_abend": {
+    "start_prozent": 109,
+    "ende_prozent": 8,
+    "abfaelle": [
+     "43-46s:-19",
+     "13-16s:-17",
+     "5-8s:-14"
+    ]
+   }
   },
   {
    "id": "TM5TXENGV8Y",
@@ -447,10 +714,10 @@
    "aufrufe_gesamt": 34,
    "aufrufe_28t_bis_27_12": 33,
    "wiedergabe_h": 0.1,
-   "abos": 0,
-   "avg_dauer_s": 19,
-   "avg_prozent": 36.6,
-   "angesehen_statt_weggewischt_prozent": 28.9,
+   "abos": 0.0,
+   "avg_dauer_s": 18,
+   "avg_prozent": 34.6,
+   "angesehen_statt_weggewischt_prozent": 30.4,
    "retention": {
     "start_prozent": 100,
     "ende_prozent": 0,
@@ -461,7 +728,18 @@
     ]
    },
    "gewertet": true,
-   "faktor_median": 0.15
+   "faktor_median": 0.38,
+   "aufrufe_gesamt_abend": 34,
+   "aufrufe_28t_bis_28_12": 34.0,
+   "retention_abend": {
+    "start_prozent": 100,
+    "ende_prozent": 0,
+    "abfaelle": [
+     "3-6s:-23",
+     "8-11s:-23",
+     "43-46s:-15"
+    ]
+   }
   },
   {
    "id": "dDCyNY2fDuU",
@@ -472,12 +750,14 @@
    "aufrufe_gesamt": 175,
    "aufrufe_28t_bis_27_12": 173,
    "wiedergabe_h": 0.6,
-   "abos": 1,
-   "avg_dauer_s": 30,
-   "avg_prozent": 55.3,
-   "angesehen_statt_weggewischt_prozent": 33.5,
+   "abos": 1.0,
+   "avg_dauer_s": 31,
+   "avg_prozent": 55.5,
+   "angesehen_statt_weggewischt_prozent": 33.8,
    "gewertet": true,
-   "faktor_median": 0.79
+   "faktor_median": 1.97,
+   "aufrufe_gesamt_abend": 175,
+   "aufrufe_28t_bis_28_12": 176.0
   },
   {
    "id": "PbOipSqZ0OM",
@@ -488,12 +768,14 @@
    "aufrufe_gesamt": 218,
    "aufrufe_28t_bis_27_12": 220,
    "wiedergabe_h": 0.7,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 21,
-   "avg_prozent": 44.7,
-   "angesehen_statt_weggewischt_prozent": 39.8,
+   "avg_prozent": 44.5,
+   "angesehen_statt_weggewischt_prozent": 40.3,
    "gewertet": true,
-   "faktor_median": 0.98
+   "faktor_median": 2.45,
+   "aufrufe_gesamt_abend": 218,
+   "aufrufe_28t_bis_28_12": 223.0
   },
   {
    "id": "agKha7inEzY",
@@ -504,7 +786,7 @@
    "aufrufe_gesamt": 50,
    "aufrufe_28t_bis_27_12": 50,
    "wiedergabe_h": 0.1,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 30,
    "avg_prozent": 55.3,
    "angesehen_statt_weggewischt_prozent": 31.3,
@@ -518,7 +800,18 @@
     ]
    },
    "gewertet": true,
-   "faktor_median": 0.22
+   "faktor_median": 0.56,
+   "aufrufe_gesamt_abend": 50,
+   "aufrufe_28t_bis_28_12": 50.0,
+   "retention_abend": {
+    "start_prozent": 126,
+    "ende_prozent": 26,
+    "abfaelle": [
+     "6-9s:-33",
+     "2-5s:-20",
+     "39-42s:-13"
+    ]
+   }
   },
   {
    "id": "nCvvhXwjlb4",
@@ -529,7 +822,7 @@
    "aufrufe_gesamt": 85,
    "aufrufe_28t_bis_27_12": 85,
    "wiedergabe_h": 0.2,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 23,
    "avg_prozent": 45.2,
    "angesehen_statt_weggewischt_prozent": 35.1,
@@ -543,7 +836,9 @@
     ]
    },
    "gewertet": true,
-   "faktor_median": 0.38
+   "faktor_median": 0.96,
+   "aufrufe_gesamt_abend": 85,
+   "aufrufe_28t_bis_28_12": 85.0
   },
   {
    "id": "ajmdMbHnQI0",
@@ -554,12 +849,14 @@
    "aufrufe_gesamt": 127,
    "aufrufe_28t_bis_27_12": 125,
    "wiedergabe_h": 0.4,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 35,
-   "avg_prozent": 62.2,
-   "angesehen_statt_weggewischt_prozent": 33.9,
+   "avg_prozent": 63.1,
+   "angesehen_statt_weggewischt_prozent": 34.5,
    "gewertet": true,
-   "faktor_median": 0.57
+   "faktor_median": 1.43,
+   "aufrufe_gesamt_abend": 127,
+   "aufrufe_28t_bis_28_12": 127.0
   },
   {
    "id": "q-lOFHxMSj8",
@@ -570,10 +867,10 @@
    "aufrufe_gesamt": 477,
    "aufrufe_28t_bis_27_12": 475,
    "wiedergabe_h": 1.7,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 30,
-   "avg_prozent": 56.9,
-   "angesehen_statt_weggewischt_prozent": 40.5,
+   "avg_prozent": 56.6,
+   "angesehen_statt_weggewischt_prozent": 40.7,
    "retention": {
     "start_prozent": 134,
     "ende_prozent": 36,
@@ -584,7 +881,18 @@
     ]
    },
    "gewertet": true,
-   "faktor_median": 2.14
+   "faktor_median": 5.37,
+   "aufrufe_gesamt_abend": 478,
+   "aufrufe_28t_bis_28_12": 478.0,
+   "retention_abend": {
+    "start_prozent": 134,
+    "ende_prozent": 36,
+    "abfaelle": [
+     "4-7s:-36",
+     "7-10s:-16",
+     "0-3s:-16"
+    ]
+   }
   },
   {
    "id": "D-SzEAuJWb4",
@@ -595,9 +903,9 @@
    "aufrufe_gesamt": 556,
    "aufrufe_28t_bis_27_12": 557,
    "wiedergabe_h": 3.6,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 43,
-   "avg_prozent": 75.8,
+   "avg_prozent": 75.9,
    "angesehen_statt_weggewischt_prozent": 58.5,
    "retention": {
     "start_prozent": 151,
@@ -608,8 +916,10 @@
      "15-18s:-4"
     ]
    },
-   "gewertet": true,
-   "faktor_median": 2.5
+   "gewertet": false,
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 556,
+   "aufrufe_28t_bis_28_12": 559.0
   },
   {
    "id": "Yyw0nOFvr00",
@@ -619,11 +929,11 @@
    "laenge_s": 58,
    "aufrufe_gesamt": 494,
    "aufrufe_28t_bis_27_12": 496,
-   "wiedergabe_h": 1.9,
-   "abos": 0,
+   "wiedergabe_h": 2.0,
+   "abos": 0.0,
    "avg_dauer_s": 25,
-   "avg_prozent": 43.9,
-   "angesehen_statt_weggewischt_prozent": 55.7,
+   "avg_prozent": 44.1,
+   "angesehen_statt_weggewischt_prozent": 55.8,
    "retention": {
     "start_prozent": 124,
     "ende_prozent": 26,
@@ -633,8 +943,10 @@
      "24-27s:-5"
     ]
    },
-   "gewertet": true,
-   "faktor_median": 2.22
+   "gewertet": false,
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 494,
+   "aufrufe_28t_bis_28_12": 499.0
   },
   {
    "id": "v1v9sfnWV5Y",
@@ -645,12 +957,14 @@
    "aufrufe_gesamt": 227,
    "aufrufe_28t_bis_27_12": 227,
    "wiedergabe_h": 1.1,
-   "abos": 1,
+   "abos": 1.0,
    "avg_dauer_s": 33,
    "avg_prozent": 58.4,
    "angesehen_statt_weggewischt_prozent": 51.9,
-   "gewertet": true,
-   "faktor_median": 1.02
+   "gewertet": false,
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 227,
+   "aufrufe_28t_bis_28_12": 227.0
   },
   {
    "id": "S8vhnAhoOWA",
@@ -661,12 +975,14 @@
    "aufrufe_gesamt": 253,
    "aufrufe_28t_bis_27_12": 252,
    "wiedergabe_h": 1.0,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 31,
    "avg_prozent": 57.1,
    "angesehen_statt_weggewischt_prozent": 48.7,
-   "gewertet": true,
-   "faktor_median": 1.14
+   "gewertet": false,
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 253,
+   "aufrufe_28t_bis_28_12": 252.0
   },
   {
    "id": "jm27cBMPa90",
@@ -677,12 +993,14 @@
    "aufrufe_gesamt": 270,
    "aufrufe_28t_bis_27_12": 267,
    "wiedergabe_h": 0.5,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 21,
    "avg_prozent": 39.0,
    "angesehen_statt_weggewischt_prozent": 24.5,
-   "gewertet": true,
-   "faktor_median": 1.21
+   "gewertet": false,
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 270,
+   "aufrufe_28t_bis_28_12": 267.0
   },
   {
    "id": "YI5BsNP_nhY",
@@ -693,12 +1011,46 @@
    "aufrufe_gesamt": 197,
    "aufrufe_28t_bis_27_12": 195,
    "wiedergabe_h": 1.7,
-   "abos": 1,
+   "abos": 1.0,
    "avg_dauer_s": 68,
    "avg_prozent": 124.1,
    "angesehen_statt_weggewischt_prozent": 47.5,
-   "gewertet": true,
-   "faktor_median": 0.89
+   "gewertet": false,
+   "faktor_median": null,
+   "aufrufe_gesamt_abend": 197,
+   "aufrufe_28t_bis_28_12": 195.0
+  },
+  {
+   "id": "L-vgvLMJvMk",
+   "typ": "lang",
+   "titel": "15 Städte aus Legenden, die man WIRKLICH gefunden hat",
+   "laenge_s": 724,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "mdFS_oNOf0c",
+   "typ": "lang",
+   "titel": "16 Sagenorte in Deutschland und was WIRKLICH dahintersteckt",
+   "laenge_s": 696,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "zZaAXMvN-pk",
@@ -708,11 +1060,15 @@
    "laenge_s": 830,
    "aufrufe_gesamt": 1,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
+   "wiedergabe_h": 0.0,
+   "abos": 0.0,
    "avg_dauer_s": null,
    "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null
+   "angesehen_statt_weggewischt_prozent": null,
+   "aufrufe_gesamt_abend": 1,
+   "aufrufe_28t_bis_28_12": 1.0,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "xI9qn-0lgSw",
@@ -722,11 +1078,15 @@
    "laenge_s": 677,
    "aufrufe_gesamt": 0,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
+   "wiedergabe_h": 0.0,
+   "abos": 0.0,
    "avg_dauer_s": null,
    "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null
+   "angesehen_statt_weggewischt_prozent": null,
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": 0.0,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "XznZuKKp5DA",
@@ -736,11 +1096,15 @@
    "laenge_s": 706,
    "aufrufe_gesamt": 31,
    "aufrufe_28t_bis_27_12": 7,
-   "wiedergabe_h": 0.5,
-   "abos": 0,
-   "avg_dauer_s": 239,
-   "avg_prozent": 33.9,
-   "angesehen_statt_weggewischt_prozent": null
+   "wiedergabe_h": 1.0,
+   "abos": 0.0,
+   "avg_dauer_s": 196,
+   "avg_prozent": 27.8,
+   "angesehen_statt_weggewischt_prozent": null,
+   "aufrufe_gesamt_abend": 38,
+   "aufrufe_28t_bis_28_12": 31.0,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "Fupur5LNWLc",
@@ -750,11 +1114,15 @@
    "laenge_s": 662,
    "aufrufe_gesamt": 40,
    "aufrufe_28t_bis_27_12": 17,
-   "wiedergabe_h": 0.7,
-   "abos": 0,
-   "avg_dauer_s": 210,
-   "avg_prozent": 31.8,
-   "angesehen_statt_weggewischt_prozent": null
+   "wiedergabe_h": 1.0,
+   "abos": 0.0,
+   "avg_dauer_s": 227,
+   "avg_prozent": 34.4,
+   "angesehen_statt_weggewischt_prozent": null,
+   "aufrufe_gesamt_abend": 70,
+   "aufrufe_28t_bis_28_12": 42.0,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "FaW-tNma-w0",
@@ -765,10 +1133,14 @@
    "aufrufe_gesamt": 4,
    "aufrufe_28t_bis_27_12": 3,
    "wiedergabe_h": 0.3,
-   "abos": 0,
-   "avg_dauer_s": 326,
-   "avg_prozent": 49.0,
-   "angesehen_statt_weggewischt_prozent": null
+   "abos": 0.0,
+   "avg_dauer_s": 254,
+   "avg_prozent": 38.3,
+   "angesehen_statt_weggewischt_prozent": null,
+   "aufrufe_gesamt_abend": 4,
+   "aufrufe_28t_bis_28_12": 4.0,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "QggCmT4eN-M",
@@ -778,11 +1150,15 @@
    "laenge_s": 690,
    "aufrufe_gesamt": 2,
    "aufrufe_28t_bis_27_12": 1,
-   "wiedergabe_h": 0.0,
-   "abos": 0,
-   "avg_dauer_s": 5,
-   "avg_prozent": 0.7,
-   "angesehen_statt_weggewischt_prozent": null
+   "wiedergabe_h": 0.1,
+   "abos": 0.0,
+   "avg_dauer_s": 167,
+   "avg_prozent": 24.2,
+   "angesehen_statt_weggewischt_prozent": null,
+   "aufrufe_gesamt_abend": 2,
+   "aufrufe_28t_bis_28_12": 2.0,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "SWG0iw83O_g",
@@ -792,11 +1168,39 @@
    "laenge_s": 725,
    "aufrufe_gesamt": 189,
    "aufrufe_28t_bis_27_12": 189,
-   "wiedergabe_h": 2.9,
-   "abos": 0,
-   "avg_dauer_s": 178,
-   "avg_prozent": 24.6,
-   "angesehen_statt_weggewischt_prozent": null
+   "wiedergabe_h": 3.0,
+   "abos": 0.0,
+   "avg_dauer_s": 175,
+   "avg_prozent": 24.2,
+   "angesehen_statt_weggewischt_prozent": null,
+   "aufrufe_gesamt_abend": 189,
+   "aufrufe_28t_bis_28_12": 190.0,
+   "gewertet": false,
+   "faktor_median": null
   }
- ]
+ ],
+ "laeufe": [
+  "morgens 29.12. etwa 09 Uhr deutsche Zeit (Studio bis 27.12.)",
+  "abends 29.12. etwa 20:40 Uhr deutsche Zeit (Studio 01. bis 28.12.)"
+ ],
+ "kanal_zahlen_28t_bis_28_12": {
+  "aufrufe": 5758.0,
+  "wiedergabe_h": 26.9,
+  "abos": 3.0,
+  "avg_dauer_s": 36,
+  "avg_prozent": 42.9,
+  "angesehen_statt_weggewischt_prozent": null
+ },
+ "median_abend": {
+  "short": {
+   "median_letzte_20_gewertet": 89.0,
+   "anzahl_gewertet": 20,
+   "morgenlauf": 222.5,
+   "regel": "nur Shorts ab 48 Stunden, also bis einschließlich 27.12."
+  },
+  "lang": {
+   "median_gewertet": 38,
+   "anzahl_gewertet": 5
+  }
+ }
 }

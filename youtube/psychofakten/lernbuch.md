@@ -67,3 +67,38 @@ Noch keine 10 gewerteten Beiträge in einem neuen Stil: Stil bleibt.
 
 ### Vorhersage
 Casino (v07) und Wahrnehmungstests (v08) schaffen über 240 pro Short. Aufschieben (v06) bleibt unter 120.
+
+## 29.12.2026 abends
+
+**Status: GELB.** Median der letzten 20 gewerteten Shorts (bis 27.12.): 119 Aufrufe, Morgenlauf 119 (stabil).
+Kanal 01. bis 28.12.: 2.846 Aufrufe, 9,2 Stunden, 2 Abonnenten. Angesehen statt weggewischt 27,7 Prozent, Ziel 60. Lange Videos Median 5.
+
+### Gewinner
+- Das erschreckendste Experiment der Psychologie: 376 (3,2 mal)
+- 26 Mal Schwarz beim Roulette: 322 (2,7 mal)
+- Knapp darunter: Der Köder Trick bei Abos 225 (1,9 mal), Der blinde Fleck in jedem Auge 186 (1,6 mal)
+
+### Verlierer
+- Warum du im Traum nicht wegläufst 0, Warum du das Jetzt nie erlebst 50, Warum Oma schwarz weiß träumt 53
+
+### Warum
+- Experiment und Roulette: echte Geschichte mit Zahl, Angst oder Rätsel, 56 s
+- Blinder Fleck: Test, den der Zuschauer sofort selbst machen kann, 62 s
+- Jetzt, Kitzeln, Traum: Erklärung ohne Gefühl, Warum Frage, 56 bis 65 s
+
+### Muster (mindestens 3 Beiträge)
+1. Erklärthemen verlieren weiter: Jetzt 50, Kitzeln 60, Oma Traum 53, Traum weglaufen 0.
+2. Experiment, Test oder Zahl gewinnt: Experiment 376, Roulette 322, blinder Fleck 186, Gorilla 178.
+3. Haltekurve: 6 von 6 gemessenen Shorts verlieren bei Sekunde 3 bis 10 am meisten (minus 22 bis 57). Am stärksten bei den Erklärthemen (Jetzt minus 57, Kitzeln minus 47).
+
+### Haltekurven
+- Experiment: Sekunde 7 bis 10 minus 25, 3 bis 6 minus 22
+- Roulette: 4 bis 7 minus 32, 1 bis 4 minus 13
+- Köder Trick: 4 bis 7 minus 44, 7 bis 10 minus 19
+- Jetzt: 4 bis 7 minus 57. Kitzeln: 4 bis 7 minus 47. Oma Traum: 0 bis 3 minus 22, 12 bis 15 minus 22
+
+### Was sich ändert
+- Plan bleibt in der Richtung. Thema 3 ("Lügen deines Gehirns") wird ein Selbsttest Thema, weil Selbsttests (blinder Fleck) besser halten als Erklärungen.
+
+### Vorhersage
+Casino Shorts (v07, 29.12.) und Wahrnehmungstests (v08) holen über 240. Aufschieben (v06) bleibt unter 120, Stand jetzt 10 bis 49.

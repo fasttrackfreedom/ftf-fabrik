@@ -6,9 +6,14 @@
  "felder": {
   "aufrufe_gesamt": "Aufrufe laut Inhalte Liste am 29.12.",
   "aufrufe_28t_bis_27_12": "Studio Statistik bis 27.12.",
-  "angesehen_statt_weggewischt_prozent": "Studio Spalte angesehen statt weggewischt",
+  "angesehen_statt_weggewischt_prozent": "Studio Spalte Bis zum Ende angesehen statt weggewischt (Shorts Feed), abends aktualisiert wo gezeigt",
   "veroeffentlicht": "Datum, bei den untersuchten Videos mit Uhrzeit (deutsche Zeit)",
-  "retention": "Haltekurve seit Veröffentlichung, Abfälle als Sekundenfenster mit Verlust in Prozentpunkten"
+  "retention": "Haltekurve seit Veröffentlichung, Abfälle als Sekundenfenster mit Verlust in Prozentpunkten",
+  "aufrufe_gesamt_abend": "Aufrufe laut Inhalte Liste am 29.12. abends",
+  "aufrufe_28t_bis_28_12": "Studio Statistik 01. bis 28.12.",
+  "retention_abend": "Haltekurve seit Veröffentlichung, Abendlauf, null heißt Studio zeigt nicht genügend Daten",
+  "gewertet": "Abendlauf: Teil der letzten 20 Shorts ab 48 Stunden",
+  "faktor_median": "Abendlauf: aufrufe_gesamt_abend geteilt durch median_abend"
  },
  "kanal_zahlen_28t": {
   "aufrufe": 289.0,
@@ -39,6 +44,118 @@
  },
  "videos": [
   {
+   "id": "3txWJj6PAiQ",
+   "typ": "short",
+   "titel": "Warum war Gold in Amerika verboten?",
+   "laenge_s": 49,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 1,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "2RKPg7Sxj7I",
+   "typ": "short",
+   "titel": "Wer wollte das ganze Silber kaufen?",
+   "laenge_s": 43,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 37,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "qTPt59063Hc",
+   "typ": "short",
+   "titel": "Wer verkaufte ein erfundenes Land?",
+   "laenge_s": 47,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 27,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "-MomooXyKxs",
+   "typ": "short",
+   "titel": "Woher kommt das Wort Millionär?",
+   "laenge_s": 41,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 13,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "GXaRb9Y0Wyk",
+   "typ": "short",
+   "titel": "Wie verlor Newton sein Geld?",
+   "laenge_s": 42,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 17,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "lTMKc5pMxJk",
+   "typ": "short",
+   "titel": "Was war die Südseeblase?",
+   "laenge_s": 43,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 19,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "KaZ8FjYu8lM",
+   "typ": "short",
+   "titel": "Warum kostete eine Tulpe ein Haus?",
+   "laenge_s": 46,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 40,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
    "id": "ljq1V02akU4",
    "typ": "short",
    "titel": "Warum wollte man den See leeren?",
@@ -51,8 +168,10 @@
    "avg_dauer_s": null,
    "avg_prozent": null,
    "angesehen_statt_weggewischt_prozent": null,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 0.0,
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null
   },
   {
    "id": "jvJC63bRYxM",
@@ -62,13 +181,15 @@
    "laenge_s": 48,
    "aufrufe_gesamt": 91,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
-   "gewertet": false,
-   "faktor_median": null
+   "wiedergabe_h": 0.4,
+   "abos": 0.0,
+   "avg_dauer_s": 31,
+   "avg_prozent": 65.4,
+   "angesehen_statt_weggewischt_prozent": 39.3,
+   "gewertet": true,
+   "faktor_median": 1.69,
+   "aufrufe_gesamt_abend": 105,
+   "aufrufe_28t_bis_28_12": 94.0
   },
   {
    "id": "2Jh2XhWk5a0",
@@ -78,13 +199,15 @@
    "laenge_s": 44,
    "aufrufe_gesamt": 49,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
-   "gewertet": false,
-   "faktor_median": null
+   "wiedergabe_h": 0.1,
+   "abos": 0.0,
+   "avg_dauer_s": 19,
+   "avg_prozent": 44.5,
+   "angesehen_statt_weggewischt_prozent": 24.2,
+   "gewertet": true,
+   "faktor_median": 0.85,
+   "aufrufe_gesamt_abend": 53,
+   "aufrufe_28t_bis_28_12": 49.0
   },
   {
    "id": "aV9Fn9k5RZA",
@@ -94,13 +217,15 @@
    "laenge_s": 49,
    "aufrufe_gesamt": 86,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
-   "gewertet": false,
-   "faktor_median": null
+   "wiedergabe_h": 0.3,
+   "abos": 0.0,
+   "avg_dauer_s": 25,
+   "avg_prozent": 51.7,
+   "angesehen_statt_weggewischt_prozent": 41.5,
+   "gewertet": true,
+   "faktor_median": 1.45,
+   "aufrufe_gesamt_abend": 90,
+   "aufrufe_28t_bis_28_12": 86.0
   },
   {
    "id": "_BYHGgsxOx0",
@@ -110,13 +235,15 @@
    "laenge_s": 50,
    "aufrufe_gesamt": 44,
    "aufrufe_28t_bis_27_12": 0,
-   "wiedergabe_h": 0.0,
-   "abos": 0,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": 0,
-   "gewertet": false,
-   "faktor_median": null
+   "wiedergabe_h": 0.1,
+   "abos": 0.0,
+   "avg_dauer_s": 22,
+   "avg_prozent": 45.6,
+   "angesehen_statt_weggewischt_prozent": 23.4,
+   "gewertet": true,
+   "faktor_median": 0.77,
+   "aufrufe_gesamt_abend": 48,
+   "aufrufe_28t_bis_28_12": 46.0
   },
   {
    "id": "q6ACtSs10bA",
@@ -126,13 +253,15 @@
    "laenge_s": 52,
    "aufrufe_gesamt": 67,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
-   "gewertet": false,
-   "faktor_median": null
+   "wiedergabe_h": 0.3,
+   "abos": 0.0,
+   "avg_dauer_s": 27,
+   "avg_prozent": 52.0,
+   "angesehen_statt_weggewischt_prozent": 43.4,
+   "gewertet": true,
+   "faktor_median": 1.13,
+   "aufrufe_gesamt_abend": 70,
+   "aufrufe_28t_bis_28_12": 67.0
   },
   {
    "id": "xsFrTBfHDnY",
@@ -142,13 +271,17 @@
    "laenge_s": 46,
    "aufrufe_gesamt": 158,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
-   "gewertet": false,
-   "faktor_median": null
+   "wiedergabe_h": 0.6,
+   "abos": 0.0,
+   "avg_dauer_s": 23,
+   "avg_prozent": 50.5,
+   "angesehen_statt_weggewischt_prozent": 48.3,
+   "gewertet": true,
+   "faktor_median": 2.63,
+   "aufrufe_gesamt_abend": 163,
+   "aufrufe_28t_bis_28_12": 159.0,
+   "retention": null,
+   "retention_abend": null
   },
   {
    "id": "EOA3eO5M8hA",
@@ -158,13 +291,15 @@
    "laenge_s": 47,
    "aufrufe_gesamt": 63,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
-   "gewertet": false,
-   "faktor_median": null
+   "wiedergabe_h": 0.3,
+   "abos": 0.0,
+   "avg_dauer_s": 22,
+   "avg_prozent": 48.7,
+   "angesehen_statt_weggewischt_prozent": 55.6,
+   "gewertet": true,
+   "faktor_median": 1.03,
+   "aufrufe_gesamt_abend": 64,
+   "aufrufe_28t_bis_28_12": 63.0
   },
   {
    "id": "AGlE3m1bMNc",
@@ -174,13 +309,17 @@
    "laenge_s": 53,
    "aufrufe_gesamt": 12,
    "aufrufe_28t_bis_27_12": 11,
-   "wiedergabe_h": 0.0,
-   "abos": 0,
-   "avg_dauer_s": 30,
-   "avg_prozent": 57.2,
-   "angesehen_statt_weggewischt_prozent": 45.5,
-   "gewertet": false,
-   "faktor_median": null
+   "wiedergabe_h": 0.1,
+   "abos": 0.0,
+   "avg_dauer_s": 33,
+   "avg_prozent": 63.6,
+   "angesehen_statt_weggewischt_prozent": 50.0,
+   "gewertet": true,
+   "faktor_median": 0.19,
+   "aufrufe_gesamt_abend": 12,
+   "aufrufe_28t_bis_28_12": 12.0,
+   "retention": null,
+   "retention_abend": null
   },
   {
    "id": "WHSyE72gv2M",
@@ -191,12 +330,16 @@
    "aufrufe_gesamt": 13,
    "aufrufe_28t_bis_27_12": 11,
    "wiedergabe_h": 0.1,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 28,
    "avg_prozent": 54.3,
-   "angesehen_statt_weggewischt_prozent": 50.0,
-   "gewertet": false,
-   "faktor_median": null
+   "angesehen_statt_weggewischt_prozent": 43.8,
+   "gewertet": true,
+   "faktor_median": 0.21,
+   "aufrufe_gesamt_abend": 13,
+   "aufrufe_28t_bis_28_12": 13.0,
+   "retention": null,
+   "retention_abend": null
   },
   {
    "id": "4RTYTJ920TY",
@@ -207,12 +350,23 @@
    "aufrufe_gesamt": 39,
    "aufrufe_28t_bis_27_12": 39,
    "wiedergabe_h": 0.2,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 39,
    "avg_prozent": 68.8,
    "angesehen_statt_weggewischt_prozent": 42.1,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 0.63,
+   "aufrufe_gesamt_abend": 39,
+   "aufrufe_28t_bis_28_12": 39.0,
+   "retention_abend": {
+    "start_prozent": 124,
+    "ende_prozent": 24,
+    "abfaelle": [
+     "6-9s:-25",
+     "53-56s:-19",
+     "9-12s:-19"
+    ]
+   }
   },
   {
    "id": "MvcpCZHfNZU",
@@ -222,14 +376,16 @@
    "laenge_s": 48,
    "aufrufe_gesamt": 80,
    "aufrufe_28t_bis_27_12": null,
-   "wiedergabe_h": null,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.3,
+   "abos": 0.0,
+   "avg_dauer_s": 25,
+   "avg_prozent": 52.5,
+   "angesehen_statt_weggewischt_prozent": 34.4,
    "retention": null,
    "gewertet": true,
-   "faktor_median": 1.13
+   "faktor_median": 1.29,
+   "aufrufe_gesamt_abend": 80,
+   "aufrufe_28t_bis_28_12": 80.0
   },
   {
    "id": "RPNDt2bQ7Ik",
@@ -239,14 +395,16 @@
    "laenge_s": 50,
    "aufrufe_gesamt": 62,
    "aufrufe_28t_bis_27_12": 1,
-   "wiedergabe_h": 0.0,
-   "abos": 0,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "wiedergabe_h": 0.3,
+   "abos": 0.0,
+   "avg_dauer_s": 27,
+   "avg_prozent": 54.1,
+   "angesehen_statt_weggewischt_prozent": 50.0,
    "retention": null,
    "gewertet": true,
-   "faktor_median": 0.87
+   "faktor_median": 1.0,
+   "aufrufe_gesamt_abend": 62,
+   "aufrufe_28t_bis_28_12": 62.0
   },
   {
    "id": "9UjJPr3ktFI",
@@ -256,14 +414,17 @@
    "laenge_s": 53,
    "aufrufe_gesamt": 151,
    "aufrufe_28t_bis_27_12": 5,
-   "wiedergabe_h": 0.0,
-   "abos": 0,
-   "avg_dauer_s": 8,
-   "avg_prozent": 15.9,
-   "angesehen_statt_weggewischt_prozent": 100,
+   "wiedergabe_h": 0.5,
+   "abos": 0.0,
+   "avg_dauer_s": 29,
+   "avg_prozent": 55.9,
+   "angesehen_statt_weggewischt_prozent": 32.3,
    "retention": null,
    "gewertet": true,
-   "faktor_median": 2.13
+   "faktor_median": 2.44,
+   "aufrufe_gesamt_abend": 151,
+   "aufrufe_28t_bis_28_12": 151.0,
+   "retention_abend": null
   },
   {
    "id": "R84P-nxTeTw",
@@ -274,10 +435,10 @@
    "aufrufe_gesamt": 46,
    "aufrufe_28t_bis_27_12": 45,
    "wiedergabe_h": 0.2,
-   "abos": 0,
-   "avg_dauer_s": 27,
-   "avg_prozent": 54.9,
-   "angesehen_statt_weggewischt_prozent": 32.7,
+   "abos": 0.0,
+   "avg_dauer_s": 29,
+   "avg_prozent": 57.2,
+   "angesehen_statt_weggewischt_prozent": 33.3,
    "retention": {
     "start_prozent": 105,
     "ende_prozent": 5,
@@ -288,7 +449,9 @@
     ]
    },
    "gewertet": true,
-   "faktor_median": 0.65
+   "faktor_median": 0.74,
+   "aufrufe_gesamt_abend": 46,
+   "aufrufe_28t_bis_28_12": 47.0
   },
   {
    "id": "bzJswrSW80Y",
@@ -299,7 +462,7 @@
    "aufrufe_gesamt": 116,
    "aufrufe_28t_bis_27_12": 119,
    "wiedergabe_h": 0.3,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 24,
    "avg_prozent": 50.5,
    "angesehen_statt_weggewischt_prozent": 25.2,
@@ -313,7 +476,18 @@
     ]
    },
    "gewertet": true,
-   "faktor_median": 1.63
+   "faktor_median": 1.87,
+   "aufrufe_gesamt_abend": 116,
+   "aufrufe_28t_bis_28_12": 119.0,
+   "retention_abend": {
+    "start_prozent": 110,
+    "ende_prozent": 10,
+    "abfaelle": [
+     "4-7s:-37",
+     "39-42s:-13",
+     "20-23s:-11"
+    ]
+   }
   },
   {
    "id": "x-6YRfff8oQ",
@@ -324,10 +498,10 @@
    "aufrufe_gesamt": 57,
    "aufrufe_28t_bis_27_12": 58,
    "wiedergabe_h": 0.2,
-   "abos": 0,
+   "abos": 0.0,
    "avg_dauer_s": 22,
    "avg_prozent": 47.7,
-   "angesehen_statt_weggewischt_prozent": 39.1,
+   "angesehen_statt_weggewischt_prozent": 38.5,
    "retention": {
     "start_prozent": 120,
     "ende_prozent": 20,
@@ -338,7 +512,25 @@
     ]
    },
    "gewertet": true,
-   "faktor_median": 0.8
+   "faktor_median": 0.92,
+   "aufrufe_gesamt_abend": 57,
+   "aufrufe_28t_bis_28_12": 58.0
+  },
+  {
+   "id": "t0wCgr5S-1U",
+   "typ": "lang",
+   "titel": "Warum zahlte man ein Haus für eine Tulpe?",
+   "laenge_s": 674,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "sbLLq3uFJ2I",
@@ -352,7 +544,11 @@
    "abos": null,
    "avg_dauer_s": null,
    "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null
+   "angesehen_statt_weggewischt_prozent": null,
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "aBJ4nd9e9Ps",
@@ -366,7 +562,11 @@
    "abos": null,
    "avg_dauer_s": null,
    "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null
+   "angesehen_statt_weggewischt_prozent": null,
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "gTfq5vtTG3Y",
@@ -380,7 +580,35 @@
    "abos": null,
    "avg_dauer_s": null,
    "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null
+   "angesehen_statt_weggewischt_prozent": null,
+   "aufrufe_gesamt_abend": 0,
+   "aufrufe_28t_bis_28_12": null,
+   "gewertet": false,
+   "faktor_median": null
   }
- ]
+ ],
+ "laeufe": [
+  "morgens 29.12. etwa 09 Uhr deutsche Zeit (Studio bis 27.12.)",
+  "abends 29.12. etwa 20:40 Uhr deutsche Zeit (Studio 01. bis 28.12.)"
+ ],
+ "kanal_zahlen_28t_bis_28_12": {
+  "aufrufe": 1145.0,
+  "wiedergabe_h": 3.9,
+  "abos": 0.0,
+  "avg_dauer_s": 26,
+  "avg_prozent": 53.5,
+  "angesehen_statt_weggewischt_prozent": 37.9
+ },
+ "median_abend": {
+  "short": {
+   "median_letzte_20_gewertet": 62,
+   "anzahl_gewertet": 17,
+   "morgenlauf": 71.0,
+   "regel": "nur Shorts ab 48 Stunden, also bis einschließlich 27.12."
+  },
+  "lang": {
+   "median_gewertet": 0,
+   "anzahl_gewertet": 3
+  }
+ }
 }
