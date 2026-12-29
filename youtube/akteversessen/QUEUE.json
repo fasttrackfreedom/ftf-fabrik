@@ -221,5 +221,22 @@
   "done_long": false,
   "done_shorts": 0,
   "done_thumb": false
+ },
+ {
+  "v": "akteversessen/v13",
+  "kanal": "akteversessen",
+  "date": "2026-12-31",
+  "long": "18:00",
+  "shorts": [
+   "18:20",
+   "18:40",
+   "19:00",
+   "19:20",
+   "19:40",
+   "20:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
