@@ -3188,5 +3188,55 @@
   "tries": 0,
   "media_id": "18122532143124033",
   "published_at": "2026-12-29T08:06:26.855220+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/claudeweg/car2/s01.jpg": {
+  "tries": 1,
+  "media_id": "18041913347850874",
+  "published_at": "2026-12-29T12:05:32.215698+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/mindsetfabrik/car2/s01.jpg": {
+  "tries": 1,
+  "media_id": "17882504337636562",
+  "published_at": "2026-12-29T12:05:32.215698+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/dasgeldkraftwerk/car2/s01.jpg": {
+  "tries": 1,
+  "media_id": "18051106544838607",
+  "published_at": "2026-12-29T12:05:32.215698+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/geldwissenkompakt/car2/s01.jpg": {
+  "tries": 1,
+  "media_id": "17877135588645656",
+  "published_at": "2026-12-29T12:05:32.215698+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2026-12-29/psychofakten/car2/s01.jpg": {
+  "tries": 1,
+  "media_id": "17888979582526829",
+  "published_at": "2026-12-29T12:05:32.215698+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/fluchen.mp4": {
+  "tries": 0,
+  "media_id": "18135493168619926",
+  "published_at": "2026-12-29T12:05:32.215698+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/popcorn.mp4": {
+  "tries": 0,
+  "media_id": "18119822972617714",
+  "published_at": "2026-12-29T12:05:32.215698+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/goldwuerfel.mp4": {
+  "tries": 0,
+  "media_id": "17984420118159062",
+  "published_at": "2026-12-29T12:05:32.215698+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/stimme.mp4": {
+  "tries": 0,
+  "media_id": "18134368645645704",
+  "published_at": "2026-12-29T12:05:32.215698+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/sektkorken.mp4": {
+  "tries": 0,
+  "media_id": "18028330652941920",
+  "published_at": "2026-12-29T12:05:32.215698+00:00"
  }
 }
