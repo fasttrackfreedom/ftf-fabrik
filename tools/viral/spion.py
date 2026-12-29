@@ -71,6 +71,9 @@ def patterns(R):
 def sh(*a): return subprocess.run(a, capture_output=True, text=True, timeout=240)
 
 
+PEERS = ("fakten_max", "haiwayakte", "zackdfilms")  # gleiches 3D Format wie wir, werden immer zerlegt
+
+
 def deep(r, W):
     """Ein Reel messen: Länge, Schnitte, erster Satz, Sprechtempo, Ton in den ersten Sekunden, Text im ersten Bild."""
     import numpy as np, librosa
@@ -91,9 +94,9 @@ def deep(r, W):
             o["stimme"] = words > 12
             if words > 12:
                 txt = " ".join(s.text.strip() for s in seg); S = re.split(r"(?<=[.!?])\s+", txt)
-                o.update(sprich_start=round(seg[0].start, 1), woerter_pro_min=round(words / max(sp, 1) * 60), sprechanteil=round(sp / dur, 2), erster_satz=" ".join(S[0].split()[:14]), letzter_satz=" ".join(S[-1].split()[:14]), fragen=txt.count("?"), anzahl_saetze=len(S))
+                o.update(sprich_start=round(seg[0].start, 1), woerter_pro_min=round(words / max(sp, 1) * 60), sprechanteil=round(sp / dur, 2), erster_satz=" ".join(S[0].split()[:14]), worte_erster_satz=len(S[0].split()), du_im_ersten_satz=bool(re.search(r"\b(du|dein\w*|dir|dich|you|your)\b", S[0], re.I)), erste_frage_sek=next((round(s.start, 1) for s in seg if "?" in s.text), None), letzter_satz=" ".join(S[-1].split()[:14]), fragen=txt.count("?"), anzahl_saetze=len(S))
             on = librosa.onset.onset_detect(y=y, sr=sr, units="time"); rms = librosa.feature.rms(y=y)[0]
-            o["ton_akzente_erste_3s"] = int((on < 3).sum()); o["ton_akzente_pro_10s"] = round(len(on) / dur * 10, 1); o["musik_unter_stimme"] = bool(np.percentile(rms, 10) > 0.012)
+            o["ton_akzente_erste_3s"] = int((on < 3).sum()); o["ton_akzente_pro_10s"] = round(len(on) / dur * 10, 1); o["leise_stellen_db_unter_stimme"] = round(float(20 * np.log10((np.percentile(rms, 5) + 1e-6) / (np.percentile(rms, 80) + 1e-6))), 1); o["laut_start"] = round(float(20 * np.log10((rms[:30].mean() + 1e-6) / (rms.mean() + 1e-6))), 1)
         return {k: r[k] for k in ("konto", "nische", "views", "faktor", "datum", "link", "anfang", "cta")} | o
 
 
@@ -112,10 +115,10 @@ def sounds(W):
             u = a.get("download_url")
             if u and typ == "music":
                 try:
-                    with tempfile.NamedTemporaryFile(suffix=".m4a") as t:
-                        urllib.request.urlretrieve(u, t.name); y, sr = librosa.load(t.name, sr=16000, duration=45)
+                    with tempfile.TemporaryDirectory() as t:
+                        urllib.request.urlretrieve(u, t + "/a"); sh("ffmpeg", "-v", "error", "-y", "-i", t + "/a", "-t", "45", "-ac", "1", "-ar", "16000", t + "/a.wav"); y, sr = librosa.load(t + "/a.wav", sr=16000)
                     w = " ".join(s.text for s in W.transcribe(y, beam_size=1, vad_filter=True)[0]).split(); e["gesang"] = len(w) > 6
-                    e["bpm"] = round(float(librosa.feature.tempo(y=y, sr=sr)[0]))
+                    e["start_leise"] = bool(abs(y[:sr]).max() < 0.05); e["bpm"] = round(float(librosa.feature.tempo(y=y, sr=sr)[0]))
                 except Exception as x: e["fehler"] = type(x).__name__  # noqa: BLE001
             res[typ].append(e)
     return res
@@ -131,6 +134,8 @@ def main():
         if r["_url"] and r["datum"] >= cut and per[r["konto"]] < 2 and per["n:" + r["nische"]] < 8:
             x = deep(r, W)
             if x: D.append(x); per[r["konto"]] += 1; per["n:" + r["nische"]] += 1; print("TIEF", x["konto"], x["faktor"], x["laenge"], x.get("erster_satz"))
+    P = [x for x in (deep(r, W) for r in [r for r in R if r["konto"] in PEERS and r["_url"]][:36]) if x]
+    for x in P: print("PEER", x["konto"], x["views"], x["faktor"], x["laenge"])
     # Gegenprobe: gleiche Messung bei schwachen Reels derselben Konten
     G = []
     for r in reversed(R):
@@ -141,7 +146,7 @@ def main():
     top = [{k: v for k, v in r.items() if k != "_url"} for r in R if r["faktor"] >= 2 and r["datum"] >= cut][:80]
     J = lambda n, o: json.dump(o, open(f"{OUT}/{n}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     J("konten", {"stand": NOW.isoformat(), "konten": K, "nicht_abrufbar": bad}); J("ausreisser", top); J("muster", {"stand": NOW.isoformat(), "reels": len(R), **patterns(R)})
-    J("zerlegt", {"stark": D, "schwach": G}); J("sounds", {"stand": NOW.isoformat(), **sounds(W)})
+    J("zerlegt", {"stark": D, "schwach": G, "vorbilder_3d": P, "vorbilder_3d_alle": [{k: v for k, v in r.items() if k != "_url"} for r in R if r["konto"] in PEERS]}); J("eigene_bios", {a: {k: x.get(k) for k in ("username", "biography", "website", "followers_count")} for a, x in ((a, get(c["ig_user_id"], fields="username,biography,website,followers_count")) for a, c in acc.items())}); J("sounds", {"stand": NOW.isoformat(), **sounds(W)})
     print(len(K), "Konten", len(R), "Reels", len(top), "Ausreißer", len(D), "zerlegt")
 
 

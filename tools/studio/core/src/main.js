@@ -121,7 +121,7 @@ window.DURATION = DURATION;
 window.renderAt = (t) => {
   let idx = SHOTS.findIndex(s => t >= s.start && t < s.end);
   if (idx < 0) idx = SHOTS.length - 1;
-  const def = SHOTS[idx];
+  const def = SHOTS[idx]; globalThis.__shotStart = def.start; globalThis.__cuts = SHOTS.map(s => s.start);
   const shot = getShot(idx);
   const lt = t - def.start;
   const r = shot.update(lt, t) || {};

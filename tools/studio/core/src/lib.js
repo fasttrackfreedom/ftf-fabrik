@@ -7,7 +7,10 @@ import { kf, lerp, smooth, easeOut, easeIn, easeInOut, range, clamp, V, cam, pla
 export { THREE, glowSprite, sparks, streak, kf, lerp, smooth, easeOut, easeIn, easeInOut, range, clamp, V, cam, place, shake, ikArm };
 
 export const back = t => { t = clamp(t); const c = 1.70158; return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2; };
-export const pop = (t, a, d = 0.35) => Math.max(0.0001, back(range(t, a, a + d)));
+// pop und sfx merken sich ihre Zeitpunkte, core/render.mjs schreibt sie fuer sfx.py heraus
+const SFX = (globalThis.__sfx ||= new Map());
+export const sfx = (t, a, art = 'pop', d = 0.2) => { if (t >= a && t < a + d) { const g = (globalThis.__shotStart || 0) + a; SFX.set(art + Math.round(g * 10), [art, +g.toFixed(3)]); } };
+export const pop = (t, a, d = 0.35) => { if (a > 0.12) sfx(t, a, 'pop'); return Math.max(0.0001, back(range(t, a, a + d))); };
 
 // ---------- Timing ----------
 // def: { lang, script: [Satz, ...] } ; Szenen: eine Funktion je Satz, der Abspann kommt automatisch dazu

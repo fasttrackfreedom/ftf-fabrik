@@ -61,6 +61,7 @@ if (mode === 'stills') {
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
     if (n % 30 === 0) console.log(`frame ${n}/${n1} ${((Date.now() - T0) / (n - n0 + 1)).toFixed(0)} ms/frame`);
   }
+  fs.writeFileSync(a + '.sfx.json', await page.evaluate(() => JSON.stringify({ cuts: window.__cuts, sfx: [...(window.__sfx || new Map()).values()] })));
   ff.stdin.end();
   await new Promise(r => ff.on('close', r));
 }
