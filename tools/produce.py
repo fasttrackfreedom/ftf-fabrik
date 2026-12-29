@@ -136,7 +136,8 @@ def produce(date, offline=False, only=None, keep=None):
             cdir = os.path.join(outdir, f"car{i+1}")
             os.makedirs(cdir, exist_ok=True)
             files = design.carousel(item, mo, handle, cdir, lang, seed=rng.randint(1, 10**6), offline=offline)
-            tags = " ".join(rng.sample(tagpool, 7))
+            # Viral Regelbuch (2026-12-29): 3 bis 5 Hashtags, eigene aus dem Plan bevorzugt
+            tags = " ".join((item.get("tags") or [])[:5]) or " ".join(rng.sample(tagpool, min(5, len(tagpool))))
             cap = item.get("caption") or CAP[lang]["car"].format(t=plain(item["title"]), s=plain(item.get("sub", "")), h=handle)
             schedule.append({"acct": acct, "kind": "carousel", "url": f"{base_url}/m/{date}/{acct}/car{i+1}/{files[0]}",
                              "urls": [f"{base_url}/m/{date}/{acct}/car{i+1}/{fn}" for fn in files],

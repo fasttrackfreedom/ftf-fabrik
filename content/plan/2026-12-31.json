@@ -1,0 +1,296 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Mitternacht, und dein Handy ist *voller Neujahrsgrüße*.",
+    "sub": "So antwortest du *persönlich in Minuten*:",
+    "img": "fireworks phone night",
+    "slides": [
+     [
+      "1. Erst sortieren",
+      "Schreib der KI nur die Namen und eine Zeile pro Person, zum Beispiel: \"Lisa, Kollegin, hat mir im Frühjahr beim Umzug geholfen.\" Mehr braucht sie nicht."
+     ],
+     [
+      "2. Der Grundprompt",
+      "\"Schreib zu jeder Person einen kurzen Neujahrsgruß, höchstens 2 Sätze, locker, per Du. Nimm das Detail aus meiner Zeile auf.\""
+     ],
+     [
+      "3. Deinen Ton treffen",
+      "Füg 2 Nachrichten ein, die du selbst geschrieben hast: \"Schreib in diesem Ton. Keine Floskeln wie 'Guten Rutsch und alles Gute'.\""
+     ],
+     [
+      "4. Für die Familie",
+      "\"Mach eine wärmere Version für meine Familie, mit einer Erinnerung an dieses Jahr, die ich dir nenne.\""
+     ],
+     [
+      "5. Für Kunden",
+      "\"Schreib einen kurzen Gruß an Kunden. Danke für die Zusammenarbeit, kein Verkauf, kein Rabatt.\""
+     ],
+     [
+      "6. Gegen Kopie Gefühl",
+      "\"Lies alle Grüße. Wo klingen zwei zu ähnlich? Schreib sie so um, dass jeder anders anfängt.\""
+     ],
+     [
+      "7. Datenschutz",
+      "Gib keine Telefonnummern, Adressen oder privaten Details ein, die die Person nicht teilen würde. Vorname und ein Stichwort reichen."
+     ],
+     [
+      "Merke",
+      "Die KI liefert den Entwurf, du schickst ihn ab. Lies jeden Gruß einmal, bevor er rausgeht. Ein echtes Detail schlägt jeden schönen Satz."
+     ]
+    ],
+    "caption": "Mitternacht, und dein Handy ist voller Neujahrsgrüße 🎆\n\nSpeicher dir die Prompts für heute Nacht. Schick das dem, der jedes Jahr erst im Januar antwortet.\n\nDiese Seite läuft KI automatisiert. Alle Infos über den Link in meiner Bio.",
+    "tags": [
+     "#silvester",
+     "#neujahr",
+     "#ki",
+     "#chatgpt",
+     "#prompts"
+    ]
+   },
+   {
+    "title": "Du hast 2026 *Ideen gesammelt* und *keine umgesetzt*?",
+    "sub": "Mit diesen *7 Prompts* wählst du *eine* aus:",
+    "img": "notebook ideas desk",
+    "slides": [
+     [
+      "1. Alles rausschreiben",
+      "\"Hier sind alle Ideen, die ich dieses Jahr notiert habe: [Liste]. Fass doppelte zusammen und nummeriere sie.\""
+     ],
+     [
+      "2. Ehrlich bewerten",
+      "\"Bewerte jede Idee nach 3 Fragen: Brauche ich Geld dafür? Kann ich in 4 Wochen etwas Sichtbares zeigen? Macht sie mir Spaß? Antworte als Tabelle.\""
+     ],
+     [
+      "3. Die Schwachstelle finden",
+      "\"Nimm die 3 besten. Was ist bei jeder der Punkt, an dem Leute meistens aufgeben?\""
+     ],
+     [
+      "4. Eine wählen",
+      "\"Wenn ich nur eine davon im Januar starten darf, welche und warum? Begründe in 3 Sätzen.\" Die Entscheidung triffst du, die KI ordnet nur."
+     ],
+     [
+      "5. Kleinste Version",
+      "\"Was ist die kleinste Version dieser Idee, die ein Fremder nutzen oder kaufen könnte?\""
+     ],
+     [
+      "6. Erste Woche",
+      "\"Gib mir 5 Aufgaben für die erste Januarwoche, jede in unter einer Stunde machbar.\""
+     ],
+     [
+      "7. Der Rest",
+      "\"Leg die übrigen Ideen in eine Liste 'Später'. Erinnere mich, dass ich sie erst nach dem ersten Test anschaue.\""
+     ],
+     [
+      "Merke",
+      "Eine umgesetzte Idee zeigt dir mehr als zehn notierte. Wähl heute, fang am 2. Januar klein an."
+     ]
+    ],
+    "caption": "Du hast 2026 Ideen gesammelt und keine umgesetzt? 📒\n\nSpeicher dir die Prompts für den Januar. Schick das dem, der jede Woche eine neue Geschäftsidee hat.\n\nDiese Seite läuft KI automatisiert. Alle Infos über den Link in meiner Bio.",
+    "tags": [
+     "#neujahr",
+     "#onlinebusiness",
+     "#ki",
+     "#vorsätze",
+     "#selbstständig"
+    ]
+   },
+   {
+    "title": "Hier entscheidet *kein Mensch*, was *morgen* erscheint.",
+    "sub": "So wird jeder Tag *geplant*:",
+    "img": "control room screens",
+    "slides": [
+     [
+      "1. Zahlen lesen",
+      "Jeden Abend werden die Zahlen der letzten 7 Tage abgeholt: wie viele Leute ein Beitrag erreicht hat, wie oft er gespeichert oder geteilt wurde."
+     ],
+     [
+      "2. Muster suchen",
+      "Ein Agent vergleicht die Beiträge: Welches Thema, welcher Einstieg, welche Uhrzeit lief besser als der Rest?"
+     ],
+     [
+      "3. Plan für übermorgen",
+      "Daraus entsteht der Plan, immer zwei Tage im Voraus. So bleibt Zeit, falls etwas hakt."
+     ],
+     [
+      "4. Vorrat prüfen",
+      "Wird der Vorrat an fertigen Texten knapp, wird nachgefüllt, bevor er leer ist."
+     ],
+     [
+      "5. Produktion am Vortag",
+      "Am Abend davor werden Bilder, Folien und Beschreibungen gebaut und mit Uhrzeit in einen Fahrplan geschrieben."
+     ],
+     [
+      "6. Veröffentlichen nach Takt",
+      "Zu festen Zeiten prüft das System den Fahrplan und veröffentlicht nur, was fällig ist. Klappt etwas nicht, versucht es es erneut."
+     ],
+     [
+      "7. Bericht",
+      "Am Ende jedes Tages steht ein Bericht: was lief, was nicht, was geändert wurde und warum."
+     ],
+     [
+      "Merke",
+      "Ein Mensch hat die Regeln geschrieben: keine erfundenen Zahlen, keine fremden Inhalte, höchstens 3 Änderungen am Tag. Die tägliche Planung läuft von allein."
+     ]
+    ],
+    "caption": "Hier entscheidet kein Mensch, was morgen erscheint ⚙️\n\nSo läuft die Planung jeden Tag. Schick das dem, der seine Beiträge jeden Abend von Hand plant.\n\nDiese Seite läuft KI automatisiert. Alle Infos über den Link in meiner Bio.",
+    "tags": [
+     "#automatisierung",
+     "#ki",
+     "#themenseite",
+     "#contentplanung",
+     "#onlinebusiness"
+    ]
+   }
+  ],
+  "hooks": [],
+  "tip": "Schreib heute einen Satz: Was soll 2027 auf deiner Seite anders laufen als 2026? Häng ihn dir sichtbar hin."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Midnight, and your phone is *full of New Year texts*.",
+    "sub": "How to reply *personally in minutes*:",
+    "img": "fireworks phone night",
+    "slides": [
+     [
+      "1. Sort first",
+      "Give the AI just the names and one line per person, for example: \"Sam, coworker, helped me move in the spring.\" That's all it needs."
+     ],
+     [
+      "2. The base prompt",
+      "\"Write a short New Year message for each person, 2 sentences max, casual. Use the detail from my line.\""
+     ],
+     [
+      "3. Match your voice",
+      "Paste 2 messages you wrote yourself: \"Write in this tone. No clichés like 'Wishing you all the best'.\""
+     ],
+     [
+      "4. For family",
+      "\"Make a warmer version for my family, with a memory from this year that I'll give you.\""
+     ],
+     [
+      "5. For clients",
+      "\"Write a short note to clients. Thank them for working together, no sales pitch, no discount.\""
+     ],
+     [
+      "6. Avoid copy paste vibes",
+      "\"Read all messages. Where do two sound too similar? Rewrite them so each starts differently.\""
+     ],
+     [
+      "7. Privacy",
+      "Don't paste phone numbers, addresses or private details the person wouldn't share. A first name and a keyword are enough."
+     ],
+     [
+      "Remember",
+      "The AI writes the draft, you hit send. Read every message once before it goes out. One real detail beats any pretty sentence."
+     ]
+    ],
+    "caption": "Midnight, and your phone is full of New Year texts 🎆\n\nSave these prompts for tonight. Send this to the friend who always replies in January.\n\nThis page runs on AI autopilot. Everything is behind the link in my bio.",
+    "tags": [
+     "#newyear",
+     "#newyearseve",
+     "#ai",
+     "#chatgpt",
+     "#prompts"
+    ]
+   },
+   {
+    "title": "You collected *ideas in 2026* and *launched none*?",
+    "sub": "Use these *7 prompts* to pick *one*:",
+    "img": "notebook ideas desk",
+    "slides": [
+     [
+      "1. Dump everything",
+      "\"Here are all the ideas I wrote down this year: [list]. Merge duplicates and number them.\""
+     ],
+     [
+      "2. Rate honestly",
+      "\"Rate each idea on 3 questions: Do I need money for it? Can I show something visible in 4 weeks? Do I enjoy it? Answer as a table.\""
+     ],
+     [
+      "3. Find the weak spot",
+      "\"Take the top 3. For each one, where do people usually give up?\""
+     ],
+     [
+      "4. Pick one",
+      "\"If I could start only one of these in January, which one and why? Explain in 3 sentences.\" You make the call, the AI just sorts."
+     ],
+     [
+      "5. Smallest version",
+      "\"What is the smallest version of this idea a stranger could use or buy?\""
+     ],
+     [
+      "6. First week",
+      "\"Give me 5 tasks for the first week of January, each doable in under an hour.\""
+     ],
+     [
+      "7. The rest",
+      "\"Put the other ideas on a 'Later' list. Remind me to look at them only after the first test.\""
+     ],
+     [
+      "Remember",
+      "One idea you ship teaches you more than ten you write down. Pick today, start small on January 2."
+     ]
+    ],
+    "caption": "You collected ideas in 2026 and launched none? 📒\n\nSave these prompts for January. Send this to the friend with a new business idea every week.\n\nThis page runs on AI autopilot. Everything is behind the link in my bio.",
+    "tags": [
+     "#newyear",
+     "#onlinebusiness",
+     "#ai",
+     "#newyearsresolution",
+     "#sidehustle"
+    ]
+   },
+   {
+    "title": "*No human* decides what gets posted here *tomorrow*.",
+    "sub": "How every day gets *planned*:",
+    "img": "control room screens",
+    "slides": [
+     [
+      "1. Read the numbers",
+      "Every evening the numbers from the last 7 days are pulled: how many people a post reached, how often it was saved or shared."
+     ],
+     [
+      "2. Look for patterns",
+      "An agent compares the posts: which topic, which opening, which time did better than the rest?"
+     ],
+     [
+      "3. Plan two days ahead",
+      "That becomes the plan, always two days in advance. That leaves time if something breaks."
+     ],
+     [
+      "4. Check the stock",
+      "When the stock of finished texts runs low, it gets refilled before it's empty."
+     ],
+     [
+      "5. Build the day before",
+      "The evening before, images, slides and captions are built and written into a timetable with times."
+     ],
+     [
+      "6. Post on the beat",
+      "At fixed times the system checks the timetable and posts only what's due. If something fails, it tries again."
+     ],
+     [
+      "7. Report",
+      "Every day ends with a report: what worked, what didn't, what changed and why."
+     ],
+     [
+      "Remember",
+      "A human wrote the rules: no made up numbers, no stolen content, at most 3 changes a day. The daily planning runs on its own."
+     ]
+    ],
+    "caption": "No human decides what gets posted here tomorrow ⚙️\n\nThis is how the planning runs every day. Send this to the friend who plans every post by hand.\n\nThis page runs on AI autopilot. Everything is behind the link in my bio.",
+    "tags": [
+     "#automation",
+     "#ai",
+     "#themepage",
+     "#contentstrategy",
+     "#onlinebusiness"
+    ]
+   }
+  ],
+  "hooks": [],
+  "tip": "Write one sentence today: what should run differently on your page in 2027 than in 2026? Keep it where you see it."
+ }
+}
