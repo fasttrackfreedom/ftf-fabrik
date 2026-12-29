@@ -140,8 +140,10 @@
   ],
   "done_long": true,
   "done_shorts": 6,
-  "done_thumb": false,
-  "id": "mdFS_oNOf0c"
+  "done_thumb": true,
+  "id": "mdFS_oNOf0c",
+  "done_link": false,
+  "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
  },
  {
   "v": "akteversessen/v09",
@@ -158,8 +160,10 @@
   ],
   "done_long": true,
   "done_shorts": 6,
-  "done_thumb": false,
-  "id": "L-vgvLMJvMk"
+  "done_thumb": true,
+  "id": "L-vgvLMJvMk",
+  "done_link": false,
+  "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
  },
  {
   "v": "akteversessen/v10",
@@ -176,8 +180,10 @@
   ],
   "done_long": true,
   "done_shorts": 6,
-  "done_thumb": false,
-  "id": "D1N_8OnksIc"
+  "done_thumb": true,
+  "id": "D1N_8OnksIc",
+  "done_link": false,
+  "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
  },
  {
   "v": "akteversessen/v11",
@@ -194,7 +200,9 @@
   ],
   "done_long": true,
   "done_shorts": 6,
-  "done_thumb": false,
-  "id": "0aYt7QKfKMs"
+  "done_thumb": true,
+  "id": "0aYt7QKfKMs",
+  "done_link": false,
+  "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
  }
 ]

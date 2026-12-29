@@ -55,17 +55,17 @@
    "19:30"
   ],
   "done_long": true,
-  "done_shorts": 5,
+  "done_shorts": 6,
   "done_thumb": false,
   "id": "sbLLq3uFJ2I",
-  "note": "Upload Limit erreicht nach short5, short6 fehlt",
+  "note": "short6 am 2026-12-29 19:30 nachgeholt",
   "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
   "link_note": "Verknuepfen klappt nicht (kein Video waehlbar), vermutlich Bestaetigung noetig"
  },
  {
   "v": "geldkraftwerk/v04",
   "kanal": "geldkraftwerk",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "long": "11:00",
   "shorts": [
    "11:15",
@@ -75,8 +75,11 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": false,
+  "id": "t0wCgr5S-1U",
+  "done_link": false,
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal"
  }
 ]
