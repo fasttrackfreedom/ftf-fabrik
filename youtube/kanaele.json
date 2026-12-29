@@ -110,8 +110,8 @@
   "shorts_per_video": 6,
   "hashtags": "#engineering #3danimation #howitsmade #megaprojects",
   "start": "2026-12-29",
-  "aktiv": true,
-  "stil": "html",
+  "aktiv": false,
+  "stil": "html_pause",
   "skill": "explainer-video",
   "palette": {
    "bg": "#0e1a24",

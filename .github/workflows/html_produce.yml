@@ -25,7 +25,7 @@ jobs:
       - id: f
         run: |
           if [ -n "${{ github.event.inputs.v }}" ]; then L="${{ github.event.inputs.v }}"; else
-            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); [ -f $d/script.json ] && [ -f $d/index.html ] && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -1); fi
+            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); [ ! -f youtube/$k/PAUSE ] && [ -f $d/script.json ] && [ -f $d/index.html ] && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -1); fi
           echo "v=$L" >> $GITHUB_OUTPUT; echo "Offen: $L"
   tts:
     needs: find
