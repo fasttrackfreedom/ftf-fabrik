@@ -12,6 +12,10 @@
 9. 15 Städte aus Legenden, die man WIRKLICH gefunden hat (v09)
 10. 15 Inseln, die es NIE gab, aber auf alten Karten standen (v10)
 11. 15 Geisterstädte, die über Nacht verlassen wurden (v11)
+12. 15 legendäre Bauwerke, die spurlos verschwunden sind (v12)
+13. 15 Geisterschiffe und was man an Bord fand (v13)
+14. 15 Fundstücke, die bis heute NIEMAND erklären kann (v14)
+15. 15 Höhlen und Tunnel, die niemand erklären kann (v15)
 
 ## Offene Themen (Viral Chef, Stand 29.12.2026 abends, siehe lernbuch.md)
 Alle Themen haben die Hook Prüfung bestanden. Jeder Short trägt einen bekannten Namen im Titel (Ort, Schiff, Person, Schatz), keine Wie oder Warum Frage ohne Namen. Der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine Zahl. Keine echten Kriminalfälle mit lebenden Opfern, keine Gewaltdetails. Keine Tierthemen (Baumhummer 0, Katze 31). Auflösung vor Sekunde 40.
