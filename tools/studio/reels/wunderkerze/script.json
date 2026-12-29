@@ -1,0 +1,41 @@
+{
+ "id": "wunderkerze",
+ "acct": "claudeweg",
+ "lang": "de",
+ "title": "1000 Grad in deiner Hand",
+ "caption": "1000 Grad in deiner Hand 🎇\n\nDie Funken sind nicht das Problem. Schick das dem, der Kindern Wunderkerzen in die Hand drückt.",
+ "tags": [
+  "#silvester",
+  "#wunderkerze",
+  "#physik",
+  "#wissen",
+  "#wusstestdu"
+ ],
+ "sources": [
+  "Spektrum der Wissenschaft, Schlichting: Ein Antrieb aus Wunderkerzen",
+  "TÜV-Verband (über Utopia)",
+  "British Society for Surgery of the Hand"
+ ],
+ "sentences": [
+  "Du hältst gerade rund tausend Grad in der Hand.",
+  "Eine Wunderkerze. Viel heißer als dein Backofen.",
+  "Trotzdem spürst du die Funken auf der Haut kaum.",
+  "Denn jeder Funke ist nur ein winziges Stück Metall. Zu klein, um viel Wärme zu tragen.",
+  "Aber der Draht ist groß. Und er bleibt noch lange heiß, auch wenn nichts mehr leuchtet.",
+  "Also nicht anfassen. Und nicht auf den Boden werfen, wo jemand drauftritt.",
+  "Stell einen Eimer Wasser hin. Das heiße Ende kommt sofort rein.",
+  "Schick das dem, der Kindern Wunderkerzen in die Hand drückt.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "0": "Du hältst gerade rund 1000 Grad in der Hand."
+ },
+ "datum": "2026-12-30-00",
+ "viral": {
+  "muster": "eigene Gefahr plus Silvester, falscher Glaube kippt",
+  "vorbild": "eigenes Reel aufzug, 580 Aufrufe",
+  "schlagzeile": "1000 Grad",
+  "stimmung": "spannend"
+ }
+}

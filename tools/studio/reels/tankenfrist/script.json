@@ -1,0 +1,45 @@
+{
+ "id": "tankenfrist",
+ "acct": "dasgeldkraftwerk",
+ "lang": "de",
+ "title": "Einmal zu spät getankt: 10 Euro weg",
+ "caption": "Erst an Neujahr tanken? 10 Euro weg ⛽\n\nRechnerisch, bei 60 Litern und rund 17 Cent. Stand 29.12.2026. Schick das dem, der immer auf Reserve fährt.",
+ "tags": [
+  "#tanken",
+  "#spritpreise",
+  "#silvester",
+  "#geldsparen",
+  "#geld"
+ ],
+ "sources": [
+  "ADAC Südbayern: Tanken, das ändert sich 2027",
+  "echo24 vom 17.12.2026 mit ADAC Zahlen",
+  "eigene Rechnung: 60 Liter mal 17 Cent"
+ ],
+ "sentences": [
+  "Du tankst erst an Neujahr, und zehn Euro sind weg.",
+  "Rechnerisch, bei einem Tank mit sechzig Litern.",
+  "Denn am einunddreißigsten Dezember endet der Tankrabatt. Das sind rund siebzehn Cent pro Liter.",
+  "Also einfach an Silvester tanken? Lieber nicht.",
+  "Dann drohen lange Schlangen. Und die Preise können schon vorher steigen.",
+  "Dazu kommt: Teurer werden darf Sprit bis Jahresende nur einmal am Tag. Um zwölf Uhr.",
+  "Fahr also vor Silvester hin, und zwar kurz vor zwölf.",
+  "Schick das dem, der immer auf Reserve fährt.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "0": "Du tankst erst an Neujahr, und 10 Euro sind weg.",
+  "1": "Rechnerisch, bei einem Tank mit 60 Litern.",
+  "2": "Denn am 31. Dezember endet der Tankrabatt. Das sind rund 17 Cent pro Liter.",
+  "5": "Dazu kommt: Teurer werden darf Sprit bis Jahresende nur einmal am Tag. Um 12 Uhr.",
+  "6": "Fahr also vor Silvester hin, und zwar kurz vor 12."
+ },
+ "datum": "2026-12-30-03",
+ "viral": {
+  "muster": "Verlust mit echter Frist, Neujahr",
+  "vorbild": "eigenes Reel gratis, 125 Aufrufe, Wegwischquote 32",
+  "schlagzeile": "10 € weg",
+  "stimmung": "spannend"
+ }
+}

@@ -217,6 +217,17 @@ export const room = (s, z = -1.2, wall = 0xbfd9f7, floor = 0xb98a5e) => { s.add(
 // Sprechblase, Spitze unten (tip -1 links, 1 rechts). Schaut nach +z
 export function bubble(text, w = 0.9, h = 0.42, color = '#1b2130', tip = -1, bg = 0xffffff) { const g = new THREE.Group(), m = mat(bg, { roughness: 0.5, clearcoat: 0.4 }); g.add(box(w, h, 0.08, m, [0, 0, 0], null, 0.038)); const c = new THREE.Mesh(new THREE.ConeGeometry(0.08, 0.24, 4), m); c.position.set(tip * w * 0.28, -h / 2 - 0.07, 0); c.rotation.z = Math.PI + tip * 0.35; g.add(c); const p = panel(w * 0.9, h * 0.86, text, { color }); p.position.z = 0.045; g.add(p); return shadow(g); }
 
+// Hand an einen Punkt fuehren (nach act aufrufen), k = Groesse der Figur. Ergebnis: Weltposition der Faust
+export function reach(h, side, p, k = 1, hint = V(0, 0, 1)) { ikArm(h, side, V(...p), V(p[0] + (side === 'l' ? 0.7 : -0.7), 0.3, p[2] - 0.6), hint, 0.3 * k, 0.335 * k); return h.j[side + 'Wr'].localToWorld(V(0, -0.06, 0.01)); }
+// Papierflieger fuer den Weiterleiten Satz, Nase nach +x. plane.fly(t, start, ende, [von], [nach])
+export function plane(k = 0.42, color = 0xffffff) {
+  const g = new THREE.Group(), tri = (v, c) => { const b = new THREE.BufferGeometry(); b.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); b.computeVertexNormals(); const m = new THREE.Mesh(b, mat(c, { side: THREE.DoubleSide, roughness: 0.7 })); m.castShadow = true; g.add(m); };
+  tri([0.6, 0, 0, -0.5, 0.1, 0.42, -0.4, 0, 0.05], color); tri([0.6, 0, 0, -0.5, 0.1, -0.42, -0.4, 0, -0.05], color); tri([0.6, 0, 0, -0.4, 0, 0.05, -0.45, -0.22, 0], 0xb9d4f5); tri([0.6, 0, 0, -0.4, 0, -0.05, -0.45, -0.22, 0], 0xb9d4f5);
+  g.scale.setScalar(k);
+  g.fly = (t, a, b, A, B, high = 0.35) => { const f = u => V(lerp(A[0], B[0], u), lerp(A[1], B[1], u) + Math.sin(u * Math.PI) * high, lerp(A[2], B[2], u)), u = easeInOut(range(t, a, b)), p = f(u), d = f(Math.min(1, u + 0.02)).sub(f(Math.max(0, u - 0.02))); g.visible = t >= a; g.position.copy(p); g.position.y += u >= 1 ? Math.sin((t - b) * 5) * 0.02 : 0; g.rotation.set(0.5 + Math.sin(t * 6) * 0.12, 0, Math.atan2(d.y, d.x), 'ZYX'); if (d.x < 0) g.rotation.x += Math.PI; };
+  return g;
+}
+
 // ---------- Abspann: Kanal laeuft KI automatisiert, Bio ----------
 function outro({ makeStage, meta, lang, dur }) {
   const de = lang !== 'en', scene = makeStage({ shadowSize: 3 });

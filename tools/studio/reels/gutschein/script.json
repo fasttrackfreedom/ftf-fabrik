@@ -1,0 +1,41 @@
+{
+ "id": "gutschein",
+ "acct": "geldwissenkompakt",
+ "lang": "de",
+ "title": "Der Gutschein, der um Mitternacht stirbt",
+ "caption": "Dieser Gutschein stirbt an Silvester 🎁\n\nGilt in der Regel für Gutscheine von 2023 ohne Datum. Keine Rechtsberatung. Schick das dem, bei dem noch welche in der Schublade liegen.",
+ "tags": [
+  "#silvester",
+  "#gutschein",
+  "#verbraucher",
+  "#geldwissen",
+  "#geld"
+ ],
+ "sources": [
+  "Verbraucherzentrale: Gutscheine als Geschenk, so lange sind sie gültig",
+  "Verbraucherzentrale Hamburg, Paragrafen 195 und 199 BGB"
+ ],
+ "sentences": [
+  "Dieser Gutschein ist an Silvester um Mitternacht nichts mehr wert.",
+  "Dabei steht gar kein Datum drauf.",
+  "Kein Datum, also gilt er ewig? Falsch.",
+  "Nach drei Jahren ist in der Regel Schluss. Aber die zählen anders, als du denkst.",
+  "Die Uhr startet erst am Ende des Jahres, in dem er gekauft wurde.",
+  "Gekauft irgendwann in zweitausenddreiundzwanzig? Dann ist jetzt an Silvester Schluss.",
+  "Und Bargeld muss dir der Laden dafür nicht geben. Also Schublade auf und einlösen.",
+  "Schick das dem, bei dem noch Gutscheine in der Schublade liegen.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "3": "Nach 3 Jahren ist in der Regel Schluss. Aber die zählen anders, als du denkst.",
+  "5": "Gekauft irgendwann in 2023? Dann ist jetzt an Silvester Schluss."
+ },
+ "datum": "2026-12-30-04",
+ "viral": {
+  "muster": "Verlust mit echter Frist, Silvester",
+  "vorbild": "eigenes Reel goldwuerfel, 124 Aufrufe, Wegwischquote 29",
+  "schlagzeile": "Von 2023?",
+  "stimmung": "spannend"
+ }
+}

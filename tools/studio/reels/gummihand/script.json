@@ -1,0 +1,40 @@
+{
+ "id": "gummihand",
+ "acct": "psychofakten",
+ "lang": "de",
+ "title": "Die Hand, die nicht deine ist",
+ "caption": "Du zuckst. Aber es ist nicht deine Hand 🖐️\n\nSo leicht lässt sich dein Kopf austricksen. Schick das dem, der sagt, ihn kann nichts täuschen.",
+ "tags": [
+  "#gehirn",
+  "#illusion",
+  "#psychologie",
+  "#experiment",
+  "#wissen"
+ ],
+ "sources": [
+  "Botvinick und Cohen 1998, Nature",
+  "Ramachandran, Scientific American 2008: The Phantom Hand"
+ ],
+ "sentences": [
+  "Du zuckst zusammen. Dabei ist die Hand aus Gummi.",
+  "Deine echte Hand liegt versteckt hinter einer Wand.",
+  "Jemand streicht über beide Hände, genau gleichzeitig.",
+  "Nach etwa einer halben Minute spürst du den Pinsel plötzlich auf der Gummihand.",
+  "Im ersten Versuch beschrieben acht von zehn Leuten sie wie ihre eigene Hand.",
+  "Und zielt dann jemand auf die Gummihand, fangen manche sogar an zu schwitzen.",
+  "Das Verrückteste: Es klappt sogar mit einer leeren Tischplatte.",
+  "Schick das dem, der sagt, ihn kann nichts täuschen.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "4": "Im ersten Versuch beschrieben 8 von 10 Leuten sie wie ihre eigene Hand."
+ },
+ "datum": "2026-12-30-05",
+ "viral": {
+  "muster": "Körper, der Kopf macht dir etwas vor",
+  "vorbild": "eigenes Reel fleck, 118 Aufrufe, Wegwischquote 34",
+  "schlagzeile": "Nicht deine Hand",
+  "stimmung": "spannend"
+ }
+}

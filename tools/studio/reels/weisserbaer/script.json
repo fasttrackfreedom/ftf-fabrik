@@ -1,0 +1,40 @@
+{
+ "id": "weisserbaer",
+ "acct": "mindsetfabrik",
+ "lang": "de",
+ "title": "Denk nicht an den weißen Bären",
+ "caption": "Denk jetzt nicht an einen weißen Bären 🐻‍❄️\n\nGenau deshalb scheitern Verbote im Kopf. Schick das dem, der gerade etwas vergessen will.",
+ "tags": [
+  "#vorsätze",
+  "#gedanken",
+  "#psychologie",
+  "#experiment",
+  "#mindset"
+ ],
+ "sources": [
+  "Wegner, Schneider, Carter, White 1987: Paradoxical effects of thought suppression",
+  "American Psychological Association, Monitor, Oktober 2011"
+ ],
+ "sentences": [
+  "Denk jetzt bitte nicht an einen weißen Bären.",
+  "Zu spät. Er ist schon da.",
+  "Forscher haben genau das getestet. Fünf Minuten lang, mit einer Glocke.",
+  "Bei jedem Bären im Kopf mussten die Leute klingeln. Im Schnitt öfter als einmal pro Minute.",
+  "Danach durften sie an ihn denken. Und jetzt kam er sogar öfter als bei Leuten ohne Verbot.",
+  "Die Erklärung: Dein Kopf prüft ständig, ob der Bär weg ist. Und holt ihn so zurück.",
+  "Was half? Ein fester Ersatz. Im Versuch war das ein rotes Auto.",
+  "Schick das dem, der gerade etwas vergessen will.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "2": "Forscher haben genau das getestet. 5 Minuten lang, mit einer Glocke."
+ },
+ "datum": "2026-12-30-02",
+ "viral": {
+  "muster": "Mitmach Experiment, das sofort im Kopf passiert",
+  "vorbild": "eigenes Reel marshmallow, 131 Aufrufe, Wegwischquote 33",
+  "schlagzeile": "Nicht dran denken!",
+  "stimmung": "witzig"
+ }
+}

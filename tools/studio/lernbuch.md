@@ -35,3 +35,14 @@ Kurze Erkenntnisse mit Datum. Nur zusammengefasste eigene Zahlen, nichts geschä
 - Gespeichert und geteilt wurde bei den 3D Reels noch nichts. Wiedergabedauer liefert die Auswertung nicht.
 - Markt: Die Suche brachte nur Seiten von Anbietern ohne belegte Zahlen zu 3D Erklärvideos. Eigene Zahlen gehen vor.
 - Technik: Neue Helfer in lib.js: sc, cross, room, bubble. Durchsichtige Hüllen über Farbflächen höchstens Deckkraft 0,13, sonst wird alles blass. Kopf im Profil als extrudierte Form, eine Kugel wirkt wie ein Helm.
+
+## 2026-12-29
+- Zahlen von 17:42 UTC. Median der letzten 10 Reels (vier Konten erst 9): claudeweg 50,5, theaifreeway 3, mindsetfabrik 42, dasgeldkraftwerk 119, geldwissenkompakt 111, psychofakten 118.
+- aufzug (claudeweg) steht seit gestern bei 580, Faktor 11,5 (der Median ist gestiegen). treibsand 119 (2,4), flugzeugtuer 113 (2,2): gute Werte, aber kein zweiter Ausbruch mit demselben Muster.
+- theaifreeway: schachroboter 128 (43), moth 124 (41), kaffeekamera 100 (33). Faktor nur wegen des Medians nahe 0 hoch. holzmaus nach 18 Stunden bei 0 Aufrufen, morgen prüfen, ob das Reel ausgespielt wird.
+- mindsetfabrik: marshmallow 131 (3,1), fluchen 42 nach 6 Stunden (1,0), stempel 29 (0,7), gehen 25 (0,6). Experimente laufen besser als Tipps, deshalb weisserbaer.
+- dasgeldkraftwerk: gratis 125, hunger 124, popcorn 114, alle rund 1,0. geldwissenkompakt: regel72 143 (1,3), goldwuerfel 124 nach 6 Stunden (1,1), hundeschein 15 nach 9 Stunden (0,14, erstes Mal unter 0,5). psychofakten: alle 3D Reels zwischen 110 und 123 (rund 1,0).
+- Wegwischquote: goldwuerfel 29, gehen 30, moth 31, gratis 32. Schwach: diskette 63, karte 60, stimme 58.
+- Neu gebaut nach dem Viral Regelbuch: wunderkerze, latefee, weisserbaer, tankenfrist, gutschein, gummihand. Kein erster Satz mit Warum, Schlagzeile ab dem ersten Bild, Weiterleiten Satz am Ende. tankenfrist und gutschein sind nur bis 31.12. sinnvoll.
+- Markt: Eine automatische Trendliste nennt ein 3D Reel mit einer Figur als sichtbarer Metapher (Rolltreppe) mit 2,9 Mio. Aufrufen auf YouTube. Belastbare Zahlen zu ganzen 3D Formaten wurden nicht gefunden.
+- Technik: Neue Helfer in lib.js: reach (Hand an einen Punkt), plane (Papierflieger für den Weiterleiten Satz). Liegt Wichtiges am Boden, Blickpunkt auf y 0,7 bis 0,95. Labels in Versalien brauchen mehr Breite, ab 12 Zeichen höchstens Höhe 0,15.
