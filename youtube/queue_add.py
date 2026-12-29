@@ -15,7 +15,7 @@ while True:
     cand = (dt.datetime.combine(cand.date(), dt.time.fromisoformat(nxt[0])) if nxt
             else dt.datetime.combine(cand.date() + dt.timedelta(days=1), dt.time.fromisoformat(slots[0])))
     if cand > now + dt.timedelta(hours=20): break
-sh = [(cand + dt.timedelta(minutes=15 * (i + 1))).strftime("%H:%M") for i in range(len(M.get("shorts", [])))]
+sh = [(cand + dt.timedelta(minutes=20 * (i + 1))).strftime("%H:%M") for i in range(len(M.get("shorts", [])))]
 Q.append({"v": key, "kanal": slug, "date": cand.strftime("%Y-%m-%d"), "long": cand.strftime("%H:%M"), "shorts": sh,
           "done_long": False, "done_shorts": 0, "done_thumb": False})
 json.dump(Q, open(QF, "w"), indent=1); print("eingeplant", key, cand)

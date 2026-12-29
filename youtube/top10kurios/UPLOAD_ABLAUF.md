@@ -10,7 +10,9 @@ Konto: Hat ein Kanal in youtube/kanaele.json das Feld "konto", überall statt au
 5. Jeder Eintrag in JOB.log muss "ok" sein. Bei "DISABLED" oder "bad" stoppt der Lauf. Dann Screenshot ansehen. "Tägliches Upload Limit erreicht" heißt: ohne Identitätsbestätigung ca. 10 Uploads pro 24 Stunden.
 6. Danach in der Shorts und Videos Liste prüfen, dass alles "Geplant" ist, und site/yt/<vNN> im Repo wieder löschen.
 
-Zeiten: lange Videos 11:00 und 18:00 (Europe/Madrid), Shorts im 15 Minuten Takt danach (Studio nimmt nur Viertelstunden zuverlässig an).
+Zeiten: lange Videos 11:00 und 18:00 (Europe/Madrid), Shorts im 20 Minuten Takt danach (seit 30.12.2026, Wunsch Alexander, alle Kanäle).
+Uhrzeit eintippen (Pflicht bei Zeiten, die keine Viertelstunde sind): Das Auswahlmenü bietet nur Viertelstunden, und Text per Script setzen nimmt Studio nicht an. So geht es pro Video: Upload und Datum per Script erledigen (bis das Zeitfeld fokussiert und markiert ist: inp.click(); inp.focus(); inp.select()), dann mit dem computer Werkzeug die Zeit tippen (type "20:25"), danach key Return, dann per Script prüfen, dass das Feld die Zeit zeigt und #done-button nicht disabled ist, und finishSched() ausführen. runSet geht nur noch, wenn alle Zeiten Viertelstunden sind.
+Lange Videos mit mehr als 3 Teilen: Teile nach meta.parts holen (long.part00 bis long.partNN), nicht fest drei.
 
 ## Warteschlange (QUEUE.json)
 Jeder Eintrag ist ein Video mit Datum, Uhrzeit des langen Videos und 6 Shorts Zeiten. done_long und done_shorts zeigen, was schon eingeplant ist.
