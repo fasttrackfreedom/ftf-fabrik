@@ -1,5 +1,7 @@
 # Viral Radar 29.12.2026
 
+Stand: Sonderlauf 15:47, Megabuilt 3D (englisch) vertieft.
+
 Zeitraum: Uploads der letzten 4 Wochen (1.12. bis 29.12.2026), YouTube Suche nach Aufrufen, deutsch und international. Daten: öffentliche Aufrufzahlen über die öffentliche YouTube Suche und Kanalseiten, abgerufen am 29.12.2026. Kein Login, keine Interaktion.
 
 Messregel: Vielfaches = Aufrufe des Videos geteilt durch den Durchschnitt der letzten 20 Shorts desselben Kanals (bei 12 oder 17 Shorts entsprechend weniger). null = nicht sichtbar oder nicht gemessen. Ton wurde nicht abgehört; Aussagen zum Sound stammen aus den Musikmarken der Transkripte und sind als Ableitung gekennzeichnet.
@@ -117,22 +119,46 @@ Langvideos (Kanalschnitt nicht gemessen, daher Vielfaches null):
    - Lang: "Diese Familie war reicher als jeder König, und heute kennt sie keiner" (historisch, z. B. Fugger).
    - "Warum Geldscheine kleine Ringe haben, die Kopierer stoppen." Technikfakt zum Geld.
 
-## megabuilt3d (Megaprojekte, 3D)
+## megabuilt3d (Megaprojekte, 3D, englisch)
 
-1. **Hook.** Shorts: Bau Kette in Du Form oder "Du machst es falsch" mit Alltagstechnik. Erstes Bild: das Bauwerk im 3D Schnitt, Kamera schon in Bewegung. Lang: Preisschild plus Absurdität im ersten Satz ("Eine Stadt für 58 Milliarden, und keiner zieht ein").
-2. **Struktur und Trigger.** Größe und Gefahr, Scheitern trotz Geld. Problem, Lösung, neues Problem als Rhythmus. Payoff am Ende: das fertige Ding komplett zeigen.
-3. **Länge und Tempo.** Shorts 60 bis 133 Sekunden, jeder Schritt ein Bauteil. 3D Schnittbilder, Größenvergleich mit Mensch oder Bus. Loop: letzter Schritt endet beim ersten Bild.
-4. **Titel und Thumbnail.** "Wie ein ___ zum ___ wird" oder "Warum baut ___ ___ mitten im ___". Lang mit Preisschild. Thumbnail: ein Bauwerk, ein Mensch winzig daneben.
-5. **Kanalbeschreibung.** 3D Eye und Itera: ein Satz Methode ("ein Alltagsobjekt, simpelste Version, scheitern, verbessern"). Banner, Rhythmus, Link: null.
-6. **Hashtags.** #engineering #3danimation #howitsmade #megaprojects #shorts
-7. **CTA.** "Welches Bauwerk soll ich als nächstes zerlegen?" plus Endscreen auf das Langvideo.
-8. **Sound (Ableitung).** Mechanische Geräusche als Rhythmus, Riser bei jeder neuen Schwäche, Schlag beim fertigen Teil.
-9. **Fünf Formatideen (Hook geprüft).**
-   - "Du willst einen Turm bauen, der 800 Meter hoch steht. Der erste fällt um." Bau Kette bis zum Wolkenkratzer.
-   - "Ein Tunnel unter dem Meer. Erst flutet er, dann ..." Bau Kette.
-   - "Diese Stadt kostete Milliarden. Keiner wohnt dort." Lang.
-   - "Warum Brücken absichtlich schwanken." A: starr ist sicher, B: Bewegung rettet sie.
-   - "So groß ist ein Containerschiff wirklich, neben deinem Haus." Größenvergleich.
+Sonderlauf 29.12.2026 auf Wunsch von Alexander: englischer Markt vertieft. Kanal steht laut youtube/megabuilt3d/PAUSE auf Pause bis zur Marktanalyse; dieser Abschnitt ist die Marktanalyse aus Sicht des Radars. Die Pause ändert der Radar nicht.
+
+**Messwerte englischer Markt (öffentliche Zahlen, 29.12.2026)**
+
+| Video | Kanal | Aufrufe | Kanal Schnitt | Vielfaches | Format |
+|---|---|---|---|---|---|
+| [Outback Straße, die nicht offen bleibt](https://www.youtube.com/watch?v=Qo3teec30NY) | Mega Projects Explained (685 Abos, Faceless) | 95K | 7,4K (letzte 20) | 12,9x | Bauwerk, das am eigenen Ort scheitert |
+| [Halb aufgegebene 45 Mrd. Bahn](https://www.youtube.com/watch?v=8b-x9GwoJww) | Mega Projects Explained | 28K | 7,4K | 3,8x | Preisschild plus halb gescheitert |
+| [Wird der höchste Turm je fertig?](https://www.youtube.com/watch?v=-sWX2sIHFgg) | The B1M (4,11M Abos) | 3,5 Mio. | 1,32 Mio. (letzte 20) | 2,7x | Zweifel als Titel |
+| [Abriss in Fukushima](https://www.youtube.com/watch?v=aBKNGIvw4XM) | The B1M | 3,3 Mio. | 1,32 Mio. | 2,5x | Wettlauf gegen eine Gefahr |
+| [Was steckt im Gateway Arch](https://www.youtube.com/watch?v=cBG2S8FW5KM) | Jared Owen (4,46M Abos, 3D) | 5,2 Mio. | 3,64 Mio. (letzte 20) | 1,4x | What's inside (Bauwerk mit Ort in Klammern) |
+| [Wie baute man die ISS](https://www.youtube.com/watch?v=FhKOuxhGlmI) | Jared Owen | 8,6 Mio. | 3,64 Mio. | 2,4x | How did they build X |
+| [Evolution of New York](https://www.youtube.com/watch?v=rprxY2eKqn4) | Cornerstone Timelapse | 2.554.501 | 1,02 Mio. (nur 4 Videos gesehen) | 2,5x | Stadt wächst im 3D Zeitraffer, Jahreszahlen im Titel |
+| [Maschinen, die sich nie mehr bewegen](https://www.youtube.com/watch?v=jR4PZP5STpY) | List 25 | 656.702 | null | null | Liste plus Paradox |
+| [Ein LKW zerstört Straßen wie 9.600 Autos](https://www.youtube.com/watch?v=zB1FATHAe3U) | Design Limits | 310.078 | null | null | Absurder Zahlenvergleich, 3D |
+| [Asteroid wirkt winzig](https://www.youtube.com/shorts/T8MTsjRQjnQ) | Size Comparison Short | 4,9 Mio. | null | null | Etwas Gewaltiges wirkt neben etwas Größerem klein |
+| [Schiefer Wolkenkratzer](https://www.youtube.com/shorts/-ZdjEWkap4c) | Skyscraper Short | 1,8 Mio. | null | null | Bauwerk mit Fehler, "They built it crooked" |
+| [Formel 1 Halo Bau Kette](https://www.youtube.com/shorts/fO3sXJ4E5Vo) | Itera Explains | 5,7 Mio. | 862K | 6,6x | Bau Kette in Du Form |
+| [Hubschrauber](https://www.youtube.com/shorts/gPow_xzG8ZA) | 3D Eye | 18.452.605 | 3,09 Mio. | 6,0x | Absurdeste Version zuerst |
+
+Befund: Die großen Kanäle (B1M, Jared Owen) haben keine 3x Ausreißer, sie sind stabil. Echte Ausreißer gibt es bei kleinen Kanälen mit **Scheitern oder Zweifel im Titel** und bei Shorts mit **Bau Kette** oder **Maßstab Schock**. Reine Größenlisten ohne Spannung ("Top 50 Tallest Buildings") liegen im englischen Markt meist unter 1 Mio. und kommen von vielen kleinen Kanälen: dort ist es voll.
+
+1. **Hook.** Shorts: a) Bau Kette in Du Form ("You want a tower 800 m tall. The first one falls over."). b) Maßstab Schock: etwas Gewaltiges, das neben etwas noch Größerem winzig wirkt, erstes Bild zeigt das bekannte Objekt groß, dann fährt die Kamera zurück. Lang: Erster Satz mit Preisschild und Bruch ("A $58 billion city, and almost nobody lives there") oder mit Zweifel ("They have been building it for 10 years. Will it ever be finished?"). Erstes Bild: das Bauwerk mit winzigem Menschen davor.
+2. **Struktur und Trigger.** Größe als Ehrfurcht, Scheitern als Schadenfreude, Gefahr als Spannung. Problem, Lösung, neues Problem als Takt. Lang: Kapitel als Bauphasen, die schwerste Phase in der Mitte als offene Schleife ("and this is where it almost failed"). Payoff am Ende: Gesamtansicht in Echtgröße.
+3. **Länge und Tempo.** Shorts 45 bis 80 Sekunden, jeder Schritt ein Bauteil. Lang: 3D Erklärer 10 bis 20 Minuten (Jared Owen 10 bis 20, B1M 13 bis 30), Zeitraffer Städte 5 bis 12 Minuten. Eine Zahl pro Satz im Bild, Maßstab Mensch oder Bus in jeder Szene, Kamera Orbit statt Schnitt. Loop: Short endet im Ausgangsbild.
+4. **Titel und Thumbnail.** Englisch, 5 bis 9 Wörter. Formeln: "What's inside X? (Ort)", "How did they build X?", "Evolution of X (Jahr bis Jahr)", "Will they ever finish X?", "X built a $N city and nobody came", "Why X is building a N km wall in the sea". Thumbnail: ein Bauwerk im Schnitt oder Zeitraffer, ein winziger Mensch, ein großes Zahlenwort, orange Akzent gegen dunklen Grund passt zu unserem Look.
+5. **Kanalbeschreibung.** Jared Owen: ein Satz Methode ("Ich zeige mit 3D, wie Dinge funktionieren") plus Aufforderung, Ideen in den neuesten Kommentaren zu nennen. B1M: Superlativ plus Mission plus fester Upload Tag ("jeden Mittwoch"). Itera: Methode in drei Sätzen. Banner und Links: null.
+6. **Hashtags.** #engineering #3danimation #megaprojects #howitsmade #shorts
+7. **CTA.** Wie Jared Owen: "Which structure should I take apart next? Tell me in the comments" und das wirklich umsetzen (Zuschauer sehen ihre Idee). Short endet mit "full build in the long video", Endscreen auf ein Video derselben Reihe.
+8. **Sound (Ableitung, nicht gehört).** Mechanische Eigengeräusche als Takt (Kran, Bohrer, Stahl), tiefer Riser vor jeder neuen Schwäche, ein Schlag wenn ein Teil sitzt, kurze Stille vor der Gesamtansicht. Ruhige, sachliche englische Erzählstimme.
+9. **Fünf Formatideen (Hook geprüft, ohne echte Personen, ohne Logos).**
+   - Short: "You want a bridge across 2 km of sea. The first one sinks." Bau Kette bis zur Schrägseilbrücke. A: einfach Pfeiler hinstellen, B: der Meeresboden trägt nicht.
+   - Short: "The biggest ship on Earth. Now look what's next to it." Maßstab Schock, Kamera fährt zurück. A: Schiff riesig, B: wirkt winzig.
+   - Lang: "Inside a Nuclear Aircraft Carrier, Deck by Deck" (steht schon im Plan) mit Hook "5,000 people live on it, and it never refuels for 20 years." Zahlen nur, wenn im Skript belegt.
+   - Lang: "Evolution of the Skyscraper, 1885 to 2028" (im Plan) als Zeitraffer mit Jahreszahl im Bild, Short daraus: ein Jahrzehnt pro Sekunde.
+   - Lang neu: "They Spent Billions on These Megaprojects. Nobody Uses Them." Liste gescheiterter Bauwerke, jedes in 3D neben einem Menschen.
+
+**Empfehlung zum Themenplan (youtube/megabuilt3d/plan.md):** Reine Vergleichslisten (v01, v02, 12 Biggest Ships, 15 Longest Bridges) brauchen eine Spannung im Titel oder Hook, sonst landen sie im vollen Mittelfeld. Beispielmuster: Liste plus Bruch ("15 Tallest Structures, and the One That Almost Fell") oder Liste plus Paradox ("15 Machines Too Big to Move"). Die Formate "Evolution of", "What's inside" und "How did they build" sind im englischen Markt am stabilsten.
 
 ---
 
@@ -142,7 +168,7 @@ Langvideos (Kanalschnitt nicht gemessen, daher Vielfaches null):
 - **psychofakten:** Shorts Reihe "Was passiert in deinem Gehirn, wenn du ___" einführen, 10 bis 30 Sekunden.
 - **akteversessen:** Shorts Titel als Frage formulieren statt Aussage, die offene Frage spätestens im dritten Satz.
 - **geldkraftwerk:** Paradox Hook mit Zahl in den ersten Satz ("Kein ___, trotzdem reich").
-- **megabuilt3d:** Bau Kette in Du Form als Standard für Shorts.
+- **megabuilt3d:** Shorts als Bau Kette oder Maßstab Schock, lange Titel mit Spannung (Zweifel, Scheitern, Paradox) statt reiner Vergleichsliste.
 
 ## Quellen
 
