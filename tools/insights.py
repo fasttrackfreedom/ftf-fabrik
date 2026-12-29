@@ -12,14 +12,14 @@ REEL = ["ig_reels_avg_watch_time", "reels_skip_rate"]  # Haltedauer in ms, Antei
 
 
 def media_insights(mid, reel=False):
-    out = {}
-    for m in METRICS + (REEL if reel else []):
+    """Alle Kennzahlen in einem Abruf (Instagram begrenzt Abrufe je Stunde, das Posten braucht Reserve)."""
+    for ms in ([METRICS + REEL, METRICS] if reel else [METRICS, ["reach", "saved", "shares"]]):
         try:
-            r = call("GET", f"{mid}/insights", {"metric": m})
-            out[m] = r["data"][0]["values"][0]["value"]
-        except Exception:  # noqa: BLE001  Metrik für diesen Medientyp nicht verfügbar
-            pass
-    return out
+            return {x["name"]: x["values"][0]["value"] for x in call("GET", f"{mid}/insights", {"metric": ",".join(ms)})["data"]}
+        except Exception as e:  # noqa: BLE001
+            if "request limit" in str(e):
+                raise
+    return {}
 
 
 def main():
@@ -33,6 +33,9 @@ def main():
         media = call("GET", f"{ig}/media", {"fields": "id,media_type,media_product_type,caption,timestamp,like_count,comments_count,permalink", "limit": 40}).get("data", [])
         for m in media:
             m["caption"] = (m.get("caption") or "")[:120]
+            if m["timestamp"][:10] < (datetime.date.today() - datetime.timedelta(days=12)).isoformat():
+                m["insights"] = {}
+                continue
             m["insights"] = media_insights(m["id"], m.get("media_product_type") == "REELS")
         res["accounts"][name] = {"info": info, "media": media}
         print(name, info.get("followers_count"), "Follower,", len(media), "Medien")

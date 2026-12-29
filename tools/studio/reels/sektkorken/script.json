@@ -30,5 +30,11 @@
   "2": "Der Korken schießt mit rund 70 km/h raus.",
   "4": "Mit über 1.400 km/h. Schneller als der Schall."
  },
- "datum": "2026-12-00"
+ "datum": "2026-12-00",
+ "viral": {
+  "muster": "eigene Gefahr plus Kalender (Silvester)",
+  "vorbild": "eigenes Reel aufzug, 580 Aufrufe",
+  "schlagzeile": "70 km/h",
+  "stimmung": "spannend"
+ }
 }
