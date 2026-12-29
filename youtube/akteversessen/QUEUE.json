@@ -138,9 +138,10 @@
    "12:15",
    "12:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": false,
+  "id": "mdFS_oNOf0c"
  },
  {
   "v": "akteversessen/v09",
@@ -155,9 +156,10 @@
    "19:15",
    "19:30"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": false,
+  "id": "L-vgvLMJvMk"
  },
  {
   "v": "akteversessen/v10",
