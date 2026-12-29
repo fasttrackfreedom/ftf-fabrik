@@ -1,6 +1,6 @@
 # Viral Radar 29.12.2026
 
-Stand: Sonderlauf 15:47, Megabuilt 3D (englisch) vertieft.
+Stand: Abendlauf 18:49 (unsolved3d neu, Stichproben deutsch). Davor Sonderlauf 15:47, Megabuilt 3D (englisch) vertieft.
 
 Zeitraum: Uploads der letzten 4 Wochen (1.12. bis 29.12.2026), YouTube Suche nach Aufrufen, deutsch und international. Daten: öffentliche Aufrufzahlen über die öffentliche YouTube Suche und Kanalseiten, abgerufen am 29.12.2026. Kein Login, keine Interaktion.
 
@@ -160,6 +160,68 @@ Befund: Die großen Kanäle (B1M, Jared Owen) haben keine 3x Ausreißer, sie sin
 
 **Empfehlung zum Themenplan (youtube/megabuilt3d/plan.md):** Reine Vergleichslisten (v01, v02, 12 Biggest Ships, 15 Longest Bridges) brauchen eine Spannung im Titel oder Hook, sonst landen sie im vollen Mittelfeld. Beispielmuster: Liste plus Bruch ("15 Tallest Structures, and the One That Almost Fell") oder Liste plus Paradox ("15 Machines Too Big to Move"). Die Formate "Evolution of", "What's inside" und "How did they build" sind im englischen Markt am stabilsten.
 
+## Abendlauf 29.12.2026, 18:49 (Ergänzung, ersetzt nichts von oben)
+
+Neu gemessen: englischer Mystery Markt für unsolved3d (bisher kein Abschnitt), dazu Stichproben in den deutschen Nischen Psychologie und Mysterien. Messregel wie oben. Bei Postal Silence ist der Kanalschnitt der Mittelwert der 14 langen Videos mit sichtbarer Zahl auf der Kanalseite (Mitgliedervideos ohne Zahl ausgelassen).
+
+| Video | Kanal | Aufrufe | Kanal Schnitt | Vielfaches | Format |
+|---|---|---|---|---|---|
+| [Suche nach MH370 am Wrack vorbei?](https://www.youtube.com/watch?v=Hfm7d_5fN5s) | Postal Silence (6,1K Abos, Faceless) | 1.652.533 | 172K | 9,6x | Bekannter Fall plus Zweifel an der Suche als Frage, aktueller Anlass (neue Suchsaison), 45 min |
+| [MH370 flog noch weiter](https://www.youtube.com/watch?v=mjDuNF8H1aY) | Postal Silence | 317K | 172K | 1,8x | Fakt, der dem Bekannten widerspricht, plus "Warum merkte es keiner?" |
+| [Zwei Voynich Seiten passen zusammen](https://www.youtube.com/watch?v=o-pUEbfSvUo) | Postal Silence | 181K | 172K | 1,1x | Neuer Befund plus Warum Frage |
+| Fälle mit Personen als Opfer (9 Videos) | Postal Silence | 853 bis 120K, meist um 3K | 172K | unter 0,1x bis 0,7x | Kriminalfall mit Namen im Titel, für uns ohnehin tabu |
+| [Unheimlichste Rätsel des Jahres](https://www.youtube.com/watch?v=hsqyerkaSq8) | Scary Mysteries | 201.882 | null | null | Jahresrückblick 12 Fälle, 60 min |
+| [Verschwundener Flug, 3D](https://www.youtube.com/watch?v=oPk-NMMG3tQ) | Professor Of How (3D, Hindi) | 4.733.183 | null (Kanal liegt stabil bei 1 bis 6 Mio.) | null | 3D Nachbau eines Flugs, 24 min, älter als 30 Tage, nur als Stilreferenz |
+| [Geisterschiff Short](https://www.youtube.com/shorts/F2mK8FbbmIE) | History Story | 834 | null | null | Derselbe Fall wie fünf andere Shorts dieser Woche |
+| [Geisterschiff Short](https://www.youtube.com/shorts/mcgIEJZq07Y) | Atreus | 90 | null | null | Derselbe Fall |
+| [Geisterschiff Short](https://www.youtube.com/shorts/XTTQAQdPwTQ) | Rexo Clips | 185 | null | null | Derselbe Fall |
+| [Leuchtturmwärter Short](https://www.youtube.com/shorts/PQse-97bKuE) | Talkies Stories | 5 | null | null | Fall mit Datum im ersten Satz, aber ohne Frage am Anfang |
+| Kanal mit Akte pro Fall, je 3 Shorts | No Final Page (animiert, Faceless) | einstellig bis 29 je langem Video laut Kanalseite | null | null | Beweisbrett Stil, sachliche Titel ohne Spannung |
+| [Djatlow Pass, ist es gelöst?](https://www.youtube.com/shorts/nKiT-Uo0IrQ) | Rätselhafte Welt, deutsch | 393 | null | null | Frage im ersten Satz und im Titel |
+| [Bernsteinzimmer Ausschnitt](https://www.youtube.com/shorts/n12YmCnscuI) | Rätselhafte Welt, deutsch | 7 | null | null | Gleicher Tag, gleicher Kanal: Short startet mitten in der Geschichte ("Dann kommt ...") |
+| [Tanzwut 1518](https://www.youtube.com/shorts/w-_AeUlyBfA) | Akte Geschichte, deutsch | 226 (1 Tag) | null | null | Absurde Lage im ersten Satz, falsche Lösung als Wendung |
+| [Unlesbares Buch](https://www.youtube.com/shorts/3Wycpq00Z9o) | Geheimnis Archiv, deutsch | 125 | null | null | Superlativ plus Zeitspanne |
+| [Gehirn und Zauberei](https://www.youtube.com/shorts/WebuC_-ztc0) | Grübelgnom, deutsch | 1.066 (1 Tag) | null | null | Warum Frage plus Popkultur plus kleiner Witz mit einem Gegenstand |
+| [Peinliche Momente](https://www.youtube.com/shorts/yf6-Nq1SaQ8) | Krasse Fakten, deutsch | 6 | null | null | Gleiche Warum Formel, ohne Bild oder Witz |
+| [Zeit im Schreck](https://www.youtube.com/shorts/lI-18XPR55g) | Kopfmüsli, deutsch | 17 | null | null | Gleiche Warum Formel, Studie sauber belegt, aber Folgen Verweis am Anfang |
+
+Befunde des Abends:
+1. **Gegenstand schlägt Person.** Bei Postal Silence holen Fälle mit Technik als Zeuge (Satellit, Sonar, Wrack, Seiten eines Buchs) 150K bis 1,6 Mio., Fälle um Personen meist um 3K. Für uns passt genau die starke Hälfte.
+2. **Die meistbesprochenen Fälle sind voll.** Das Geisterschiff von 1872 lief diese Woche bei mindestens sechs kleinen Kanälen als Short, alle unter 1.000. Ein bekannter Fall braucht einen neuen Winkel (neuer Fund, neue Suche, neue Technik), sonst einen weniger bekannten Fall.
+3. **Ein Short muss allein stehen.** Gleicher deutscher Kanal, gleicher Tag: der Short mit Frage im ersten Satz 393, der Ausschnitt aus der Mitte der Langfassung 7. Kein Short darf mit "Dann", "Doch" oder einem Rückverweis beginnen.
+4. **Die Warum Formel allein reicht in Deutschland nicht mehr.** Viele kleine deutsche Psychologie Kanäle nutzen sie jetzt, die meisten bleiben unter 20 Aufrufen. Am ersten Tag vorn liegt die Version mit Popkultur Bezug und einem kleinen sichtbaren Witz.
+
+## unsolved3d (Ungelöste Rätsel als 3D Doku, englisch)
+
+Kanal steht laut kanaele.json auf Pause (aktiv false). Dieser Abschnitt ist die Vorarbeit, die Pause ändert der Radar nicht.
+
+1. **Hook.** Shorts: Erster Satz nennt einen harten Fakt, der dem widerspricht, was jeder glaubt ("vanished" gegen "still sending signals"), der zweite Satz stellt die Frage. Erstes Bild: das Objekt selbst im 3D Raum (Flugzeug über dunklem Meer, Schiff im Eis), kein Titelbild, keine Karte zuerst. Lang: Die ersten 30 Sekunden zählen die Lage auf wie eine Akte (wie lange gesucht, wie groß die Fläche, was bisher gefunden wurde, was als Preis winkt) und enden mit einem einzigen Satz, warum es heute noch zählt. Erst dann der Zeitsprung zum ersten Tag.
+2. **Struktur und Trigger.** Neugierlücke durch Widerspruch, Ehrfurcht durch Größe (Fläche, Tiefe, Kälte), Open Loop durch "and they still haven't found it". Lang: Kapitel als Suchphasen, jede Phase endet mit einem Fund, der nicht passt. Payoff erst am Ende: was übrig bleibt und wo man jetzt sucht. Aktueller Anlass (neue Suche, neuer Fund, Jahrestag) als Grund, warum das Video jetzt kommt.
+3. **Länge und Tempo.** Shorts 40 bis 60 Sekunden, ein Fakt pro Satz, jede Zahl als Text im Bild. Lang: der Ausreißer läuft 45 Minuten mit Kapiteln, der 3D Stil bei Professor Of How 20 bis 25 Minuten. 3D Trick: Kamera fährt vom Objekt weg bis auf den ganzen Ozean, dann zurück an die Fundstelle (Maßstab zeigt die Aussichtslosigkeit). Suchgebiete als wachsende Flächen auf dem Globus. Loop: Short endet wieder beim Objekt im Dunkeln.
+4. **Titel und Thumbnail.** Englisch, 6 bis 10 Wörter, Muster: Fakt plus Widerspruch plus Frage ("[Objekt] was still [Tätigkeit]. Why did no one notice?") oder Zweifel an der Suche ("Did the search for [Fall] go right past it?"). Kein Name einer Person im Titel. Thumbnail: ein Objekt, dunkler Grund, ein heller Suchkegel oder Sonarstreifen, höchstens drei Wörter, Türkis Akzent passt zur Palette.
+5. **Kanalbeschreibung.** Postal Silence: Ich Satz mit Format ("long form documentaries about unsolved mysteries"), dann die Methode ("built from the record itself": Berichte, Akten, Archiv). Vanished History: Bildsprache im ersten Satz, fester Rhythmus ("new mystery every week"), Abo Aufforderung als "open the next case with us". Banner und Links: null.
+6. **Hashtags.** #unsolvedmysteries #mystery #3danimation #history #shorts
+7. **CTA.** "What do you think happened? Tell us in the comments" ist überall Standard und bringt kleinen Kanälen wenig. Stärker: am Ende eine Entscheidungsfrage mit zwei Lagern (A oder B), angeheftet als Kommentar. Short verweist auf die Langfassung mit dem Satz, was dort zusätzlich zu sehen ist ("the full search, rebuilt in 3D"). Quellen in der Beschreibung wie bei Postal Silence erhöhen Vertrauen.
+8. **Sound (Ableitung, nicht gehört).** Tiefer Teppich mit Wasser oder Wind als Eigengeräusch, Sonar Ping als wiederkehrender Takt, Stille vor der Frage am Ende, ruhige sachliche englische Stimme wie ein Ermittler, kein Horror Effekt.
+9. **Fünf Formatideen (Hook geprüft, keine Kriminalfälle mit lebenden Opfern, keine Personen als Figuren).**
+   - Short: "This plane vanished from radar. For six more hours, it kept talking to a satellite." A: verschwunden heißt still. B: es meldete sich weiter. Erstes Bild: Flugzeug über schwarzem Meer, Funkringe. Zahl im Skript belegen.
+   - Short: "They searched {{Fläche}} of seabed. The plane wasn't there." A: Suche findet, B: riesige Fläche, nichts. Erstes Bild: Kamera fährt vom Sonar Schiff weg bis auf den Ozean.
+   - Short: "Two ships froze into the Arctic ice. They were found {{Jahre}} later, on the seabed." A: verschollen für immer, B: gefunden, Rätsel bleibt (wo die Männer blieben). Erstes Bild: Schiff im Eis.
+   - Short: "A 2,000 year old shipwreck held a machine nobody could build again for centuries." A: antike Technik ist einfach, B: Zahnräder wie in einer Uhr. Erstes Bild: korrodierter Klumpen, dann 3D Zahnräder.
+   - Lang: "Every Search for [Fall], Rebuilt in 3D" mit Akten Hook (Jahre, Fläche, Funde, offener Rest) und Suchphasen als Kapitel. Nur Fälle mit Objekt als Hauptfigur (Flugzeug, Schiff, Expedition).
+
+   Hook Check zu allen fünf: Thema im ersten Satz (bestanden), eine Lesart (bestanden), Bezug über Angst und Staunen (bestanden), A gegen B benannt (bestanden). Erstes Bild als Drehanweisung oben.
+
+**Empfehlung vor dem Start:** Keine Shorts zum Geisterschiff von 1872 ohne neuen Winkel, und kein Beweisbrett Stil mit drei Shorts pro Fall ohne Frage im Titel (No Final Page zeigt, dass das kaum Aufrufe bringt).
+
+## Ergänzungen der anderen Kanäle (Abendlauf)
+
+- **top10kurios:** Keine neuen Messwerte heute Abend, der Stand von 15:59 gilt.
+- **psychofakten:** Die Warum Formel ist in Deutschland jetzt verbreitet. Zusätzlich einen Alltags oder Popkultur Gegenstand ins erste Bild und einen kleinen sichtbaren Witz in die Mitte (Grübelgnom 1.066 am ersten Tag gegen 6 und 17 bei gleicher Formel ohne das). Kein Folgen Verweis vor dem Thema.
+- **akteversessen:** Jeder Short beginnt mit dem Rätsel, nie mit einem Satz aus der Mitte der Langfassung (393 gegen 7 bei Rätselhafte Welt). Meistbesprochene Fälle nur mit neuem Winkel.
+- **geldkraftwerk:** In der Suche nach "reichste Familie" stehen viele erfundene Drama Geschichten mit Erbschaften. Titel daher mit Jahr oder Zahl und Sachwort ("Bank", "Firma", "Münze"), damit sie nicht wie Drama wirken. Messwerte: keine neuen.
+- **megabuilt3d:** Keine neuen Messwerte, der Sonderlauf von 16:00 gilt.
+
 ---
 
 ## Eine Änderung pro Kanal
@@ -169,7 +231,10 @@ Befund: Die großen Kanäle (B1M, Jared Owen) haben keine 3x Ausreißer, sie sin
 - **akteversessen:** Shorts Titel als Frage formulieren statt Aussage, die offene Frage spätestens im dritten Satz.
 - **geldkraftwerk:** Paradox Hook mit Zahl in den ersten Satz ("Kein ___, trotzdem reich").
 - **megabuilt3d:** Shorts als Bau Kette oder Maßstab Schock, lange Titel mit Spannung (Zweifel, Scheitern, Paradox) statt reiner Vergleichsliste.
+- **unsolved3d:** Nur Fälle mit einem Objekt als Hauptfigur (Flugzeug, Schiff, Expedition), Titel als Fakt plus Widerspruch plus Frage, kein Personenname im Titel.
+- **Abendlauf Zusatz akteversessen:** Kein Short startet mitten in der Geschichte.
+- **Abendlauf Zusatz psychofakten:** Warum Frage plus Gegenstand aus Alltag oder Popkultur im ersten Bild.
 
 ## Quellen
 
-Alle Links oben in den Tabellen, öffentliche Seiten, abgerufen am 29.12.2026.
+Alle Links oben in den Tabellen, öffentliche Seiten, abgerufen am 29.12.2026 (Abendlauf zusätzlich: https://www.youtube.com/@PostalSilence/videos, https://www.youtube.com/@VanishedHistoryCases/videos, https://www.youtube.com/channel/UC86Qwm8EhkSn7tW8L6pf6_A/videos, https://www.youtube.com/@ProfessorOfHow/videos).
