@@ -2,6 +2,7 @@
 <script src="../../html/lib/kit.js"></script><script>
 // Akte Vergessen v13: 15 Geisterschiffe und was man an Bord fand.
 // Eigener Look: Parallax Meer bei Nacht, eigene Schiffstypen pro Fall, Laderäume und Kajüten im Schnitt, Fundlisten, Logbücher, Eis, Nebel, Globus, Aktenkarten.
+{const P=CanvasRenderingContext2D.prototype,A=P.arc,E=P.ellipse;P.arc=function(x,y,r,a,b,cc){return A.call(this,x,y,Math.max(0,r),a,b,cc)};P.ellipse=function(x,y,rx,ry,ro,a,b,cc){return E.call(this,x,y,Math.max(0,rx),Math.max(0,ry),ro,a,b,cc)}}
 const c=document.getElementById('c'),g=c.getContext('2d');
 const AC='#ffd23f',BG='#121d33',INK='#3b2a17',RED='#c4453a',PAPER='#e9dcb6',FOG='215,225,245',WOOD='#5a3a20',WOOD2='#3e2814';
 let W=1920,H=1080,POR=false,S=1,CY=0,CACHE={},SKYC=['#000','#000'];
