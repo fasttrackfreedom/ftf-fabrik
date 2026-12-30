@@ -1,0 +1,296 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Dein Vorsatz *startet heute*. Im Februar *ist er weg*?",
+    "sub": "Mit diesen *7 Prompts* bleibt er:",
+    "img": "calendar january desk",
+    "slides": [
+     [
+      "1. Ehrlich aufschreiben",
+      "\"Mein Vorsatz für 2027 ist: [Satz]. Frag mich 5 Fragen, bis klar ist, was ich damit wirklich erreichen will.\""
+     ],
+     [
+      "2. Messbar machen",
+      "\"Mach daraus ein Ziel, bei dem ich am 31. März klar sagen kann: geschafft oder nicht. Ein Satz.\""
+     ],
+     [
+      "3. Kleiner anfangen",
+      "\"Was ist die kleinste Version davon, die ich jeden Tag in unter 10 Minuten schaffe, auch an schlechten Tagen?\""
+     ],
+     [
+      "4. Wenn dann Plan",
+      "\"Schreib mir 3 Sätze nach dem Muster: Wenn [Situation], dann [Handlung].\" So hängst du den Vorsatz an etwas, das du sowieso tust."
+     ],
+     [
+      "5. Hindernisse vorher",
+      "\"Was wird mich in den ersten 3 Wochen am ehesten aufhalten? Gib mir zu jedem Punkt einen Plan B.\""
+     ],
+     [
+      "6. Wochencheck",
+      "\"Stell mir jeden Sonntag diese 3 Fragen: Was lief? Was nicht? Was ändere ich?\" Speicher den Prompt und nutz ihn jede Woche."
+     ],
+     [
+      "7. Neustart erlauben",
+      "\"Ich habe 3 Tage ausgelassen. Wie steige ich heute wieder ein, ohne von vorn zu beginnen?\""
+     ],
+     [
+      "Merke",
+      "Die KI plant, du machst. Ein kleiner Schritt jeden Tag schlägt einen großen Plan, der im Februar in der Schublade liegt."
+     ]
+    ],
+    "caption": "Dein Vorsatz startet heute. Im Februar ist er weg? 🗓️\n\nSpeicher dir die Prompts für die erste Woche. Schick das dem, der jedes Jahr denselben Vorsatz hat.\n\nDiese Seite läuft KI automatisiert. Alle Infos über den Link in meiner Bio.",
+    "tags": [
+     "#neujahr",
+     "#vorsätze",
+     "#ki",
+     "#chatgpt",
+     "#produktivität"
+    ]
+   },
+   {
+    "title": "Du willst 2027 *online verkaufen*, aber *weißt nicht was*?",
+    "sub": "Diese *7 Prompts* finden dein *erstes Produkt*:",
+    "img": "laptop coffee morning",
+    "slides": [
+     [
+      "1. Dein Wissen sammeln",
+      "\"Frag mich 10 Fragen zu meinem Job, meinen Hobbys und den Problemen, die ich für Freunde schon gelöst habe. Dann liste, was ich gut kann.\""
+     ],
+     [
+      "2. Fragen von anderen",
+      "\"Welche Fragen stellen mir Leute immer wieder? Mach aus meinen Antworten eine Liste möglicher Themen.\""
+     ],
+     [
+      "3. Kleines Produkt",
+      "\"Mach aus jedem Thema eine Idee für ein kleines digitales Produkt: Checkliste, Vorlage, kurzer Leitfaden. Je eine Zeile.\""
+     ],
+     [
+      "4. Für wen genau",
+      "\"Beschreib für die 3 besten Ideen die Person, die das kauft, in 2 Sätzen. Was hat sie gerade für ein Problem?\""
+     ],
+     [
+      "5. Erst testen",
+      "\"Schreib mir einen kurzen Beitrag, der das Problem beschreibt und fragt, wer eine Lösung haben will.\" Erst die Reaktion, dann das Produkt."
+     ],
+     [
+      "6. Erste Fassung",
+      "\"Gliedere die Idee mit den meisten Reaktionen in 5 Abschnitte. Was gehört in jeden?\""
+     ],
+     [
+      "7. Ehrlicher Check",
+      "\"Was fehlt meinem Entwurf, damit ein Fremder ihn wirklich nutzen kann? Sei streng.\""
+     ],
+     [
+      "Merke",
+      "Du musst kein großes Produkt bauen. Fang mit einem kleinen an, das ein echtes Problem löst, und lern aus jeder Reaktion."
+     ]
+    ],
+    "caption": "Du willst 2027 online verkaufen, aber weißt nicht was? 💡\n\nSpeicher dir die Prompts für dein erstes Produkt. Schick das dem, der seit Jahren sagt: Irgendwann mache ich mich selbstständig.\n\nDiese Seite läuft KI automatisiert. Alle Infos über den Link in meiner Bio.",
+    "tags": [
+     "#neujahr",
+     "#onlinebusiness",
+     "#digitaleprodukte",
+     "#ki",
+     "#selbstständig"
+    ]
+   },
+   {
+    "title": "Feiertag, und hier erscheint *trotzdem jeder Beitrag*.",
+    "sub": "So läuft die Seite an *Neujahr*:",
+    "img": "empty office night",
+    "slides": [
+     [
+      "1. Am Vortag gebaut",
+      "Alles für heute wurde gestern Abend fertig gebaut: Bilder, Folien, Beschreibungen. Dazu ein Fahrplan mit festen Uhrzeiten."
+     ],
+     [
+      "2. Der Takt",
+      "Zu jeder Postzeit gibt ein Taktgeber das Signal. Das System schaut in den Fahrplan und veröffentlicht nur, was fällig ist."
+     ],
+     [
+      "3. Fehler abfangen",
+      "Klappt ein Beitrag nicht, versucht das System es beim nächsten Takt noch einmal. Nach mehreren Fehlschlägen landet er im Bericht."
+     ],
+     [
+      "4. Zahlen am Abend",
+      "Am Abend holt es die Zahlen der letzten 7 Tage ab: Reichweite, Speicherungen, geteilte Beiträge."
+     ],
+     [
+      "5. Plan für übermorgen",
+      "Ein Agent liest die Zahlen und plant die Inhalte für übermorgen. So bleibt ein Tag Puffer."
+     ],
+     [
+      "6. Vorrat prüfen",
+      "Werden die fertigen Texte knapp, füllt er nach, bevor etwas fehlt."
+     ],
+     [
+      "7. Der Bericht",
+      "Jeder Tag endet mit einem Bericht: was lief, was nicht, was geändert wurde und warum."
+     ],
+     [
+      "Merke",
+      "Die Regeln hat ein Mensch geschrieben: keine erfundenen Zahlen, keine fremden Inhalte, höchstens 3 Änderungen am Tag. Den Feiertag braucht nur er."
+     ]
+    ],
+    "caption": "Feiertag, und hier erscheint trotzdem jeder Beitrag ⚙️\n\nSo läuft diese Seite, während alle schlafen. Schick das dem, der an Neujahr noch Beiträge von Hand plant.\n\nDiese Seite läuft KI automatisiert. Alle Infos über den Link in meiner Bio.",
+    "tags": [
+     "#neujahr",
+     "#automatisierung",
+     "#themenseite",
+     "#ki",
+     "#contentstrategie"
+    ]
+   }
+  ],
+  "hooks": [],
+  "tip": "Schreib heute auf, welche eine Sache deine Seite 2027 jeden Tag automatisch erledigen soll. Fang mit genau dieser an."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Your resolution *starts today*. Gone *by February*?",
+    "sub": "These *7 prompts* make it stick:",
+    "img": "calendar january desk",
+    "slides": [
+     [
+      "1. Write it honestly",
+      "\"My resolution for 2027 is: [sentence]. Ask me 5 questions until it's clear what I really want from it.\""
+     ],
+     [
+      "2. Make it measurable",
+      "\"Turn it into a goal where on March 31 I can clearly say: done or not. One sentence.\""
+     ],
+     [
+      "3. Start smaller",
+      "\"What's the smallest version I can do every day in under 10 minutes, even on bad days?\""
+     ],
+     [
+      "4. If then plan",
+      "\"Write 3 sentences in this pattern: If [situation], then [action].\" That ties the habit to something you already do."
+     ],
+     [
+      "5. Obstacles first",
+      "\"What will most likely stop me in the first 3 weeks? Give me a plan B for each one.\""
+     ],
+     [
+      "6. Weekly check",
+      "\"Ask me these 3 questions every Sunday: What worked? What didn't? What do I change?\" Save the prompt and reuse it."
+     ],
+     [
+      "7. Allow a restart",
+      "\"I skipped 3 days. How do I get back in today without starting over?\""
+     ],
+     [
+      "Remember",
+      "AI plans, you do. A small step every day beats a big plan that's in a drawer by February."
+     ]
+    ],
+    "caption": "Your resolution starts today. Gone by February? 🗓️\n\nSave these prompts for your first week. Send this to the friend who makes the same resolution every year.\n\nThis page runs on AI autopilot. Everything is behind the link in my bio.",
+    "tags": [
+     "#newyear",
+     "#resolutions",
+     "#ai",
+     "#chatgpt",
+     "#productivity"
+    ]
+   },
+   {
+    "title": "Want to *sell online in 2027* but *don't know what*?",
+    "sub": "These *7 prompts* find your *first product*:",
+    "img": "laptop coffee morning",
+    "slides": [
+     [
+      "1. Collect what you know",
+      "\"Ask me 10 questions about my job, my hobbies and the problems I've already solved for friends. Then list what I'm good at.\""
+     ],
+     [
+      "2. Questions you get",
+      "\"What do people keep asking me? Turn my answers into a list of possible topics.\""
+     ],
+     [
+      "3. Small product",
+      "\"Turn each topic into an idea for a small digital product: checklist, template, short guide. One line each.\""
+     ],
+     [
+      "4. For whom exactly",
+      "\"For the top 3 ideas, describe the person who buys it in 2 sentences. What problem do they have right now?\""
+     ],
+     [
+      "5. Test first",
+      "\"Write a short post that describes the problem and asks who wants a solution.\" Reactions first, product second."
+     ],
+     [
+      "6. First draft",
+      "\"Outline the idea with the most reactions in 5 sections. What goes into each?\""
+     ],
+     [
+      "7. Honest check",
+      "\"What's missing from my draft so a stranger could actually use it? Be strict.\""
+     ],
+     [
+      "Remember",
+      "You don't need a big product. Start with a small one that solves a real problem, and learn from every reaction."
+     ]
+    ],
+    "caption": "Want to sell online in 2027 but don't know what? 💡\n\nSave these prompts for your first product. Send this to the friend who keeps saying: someday I'll start my own thing.\n\nThis page runs on AI autopilot. Everything is behind the link in my bio.",
+    "tags": [
+     "#newyear",
+     "#onlinebusiness",
+     "#digitalproducts",
+     "#ai",
+     "#sidehustle"
+    ]
+   },
+   {
+    "title": "It's a holiday, and *every post still goes live*.",
+    "sub": "How this page runs on *New Year's Day*:",
+    "img": "empty office night",
+    "slides": [
+     [
+      "1. Built the day before",
+      "Everything for today was built last night: images, slides, captions. Plus a timetable with fixed times."
+     ],
+     [
+      "2. The beat",
+      "At every posting time a timer sends a signal. The system checks the timetable and posts only what's due."
+     ],
+     [
+      "3. Catching errors",
+      "If a post fails, the system tries again on the next beat. After several failures it shows up in the report."
+     ],
+     [
+      "4. Numbers at night",
+      "In the evening it pulls the numbers from the last 7 days: reach, saves, shares."
+     ],
+     [
+      "5. Plan two days ahead",
+      "An agent reads the numbers and plans the content for the day after tomorrow. That leaves a day of buffer."
+     ],
+     [
+      "6. Check the stock",
+      "When finished texts run low, it refills them before anything is missing."
+     ],
+     [
+      "7. The report",
+      "Every day ends with a report: what worked, what didn't, what changed and why."
+     ],
+     [
+      "Remember",
+      "A human wrote the rules: no made up numbers, no stolen content, at most 3 changes a day. He's the only one who needs the holiday."
+     ]
+    ],
+    "caption": "It's a holiday, and every post still goes live ⚙️\n\nThis is how the page runs while everyone sleeps. Send this to the friend who still plans posts by hand on New Year's Day.\n\nThis page runs on AI autopilot. Everything is behind the link in my bio.",
+    "tags": [
+     "#newyear",
+     "#automation",
+     "#themepage",
+     "#ai",
+     "#contentstrategy"
+    ]
+   }
+  ],
+  "hooks": [],
+  "tip": "Write down the one thing your page should do automatically every day in 2027. Start with exactly that one."
+ }
+}
