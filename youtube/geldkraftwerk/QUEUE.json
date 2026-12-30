@@ -103,5 +103,22 @@
   "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich",
   "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
   "note": "von 2026-12-30 auf 2026-12-31 verschoben, Termin lag in der Vergangenheit"
+ },
+ {
+  "v": "geldkraftwerk/v06",
+  "kanal": "geldkraftwerk",
+  "date": "2026-12-31",
+  "long": "18:00",
+  "shorts": [
+   "18:20",
+   "18:40",
+   "19:00",
+   "19:20",
+   "19:40",
+   "20:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
