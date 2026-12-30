@@ -85,7 +85,7 @@
  {
   "v": "geldkraftwerk/v05",
   "kanal": "geldkraftwerk",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "long": "11:00",
   "shorts": [
    "11:20",
@@ -95,8 +95,13 @@
    "12:40",
    "13:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": false,
+  "id": "nxL_63tDSxw",
+  "done_link": false,
+  "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich",
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
+  "note": "von 2026-12-30 auf 2026-12-31 verschoben, Termin lag in der Vergangenheit"
  }
 ]
