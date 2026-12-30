@@ -1,0 +1,42 @@
+{
+ "id": "gorilla",
+ "acct": "psychofakten",
+ "lang": "de",
+ "title": "Den Gorilla hat die Hälfte übersehen",
+ "caption": "Ein Gorilla läuft durchs Bild. Siehst du ihn? 🦍\n\nDein Kopf zeigt dir vor allem das, wonach du suchst. Schick das dem, der sagt, ihm entgeht nichts.",
+ "tags": [
+  "#aufmerksamkeit",
+  "#gehirn",
+  "#experiment",
+  "#psychologie",
+  "#wissen"
+ ],
+ "sources": [
+  "Simons und Chabris 1999, Perception: Gorillas in our midst",
+  "University of Illinois News Bureau: etwa die Hälfte sah den Gorilla nicht",
+  "Drew, Võ und Wolfe 2013, Psychological Science (20 von 24 Radiologen, 12 davon schauten hin)"
+ ],
+ "sentences": [
+  "Ein Gorilla läuft durchs Bild. Die Hälfte übersieht ihn.",
+  "Dabei war die Aufgabe leicht: Zähl die Pässe vom weißen Team.",
+  "Mittendrin trommelt sich ein Gorilla auf die Brust. Und danach fragt jeder Zweite: Welcher Gorilla?",
+  "Passiert das nur Laien? Forscher testeten Radiologen, also echte Profis im Hinsehen.",
+  "Sie versteckten einen kleinen Gorilla in Bildern der Lunge. Zwanzig von vierundzwanzig übersahen ihn.",
+  "Und jetzt das Verrückte: Zwölf davon hatten direkt auf ihn geschaut.",
+  "Die Augen waren also da. Aber dein Kopf zeigt dir vor allem das, wonach du suchst.",
+  "Schick das dem, der sagt, ihm entgeht nichts.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "4": "Sie versteckten einen kleinen Gorilla in Bildern der Lunge. 20 von 24 übersahen ihn.",
+  "5": "Und jetzt das Verrückte: 12 davon hatten direkt auf ihn geschaut."
+ },
+ "datum": "2026-12-31-05",
+ "viral": {
+  "muster": "Dein Kopf macht dir etwas vor, sofort sichtbar",
+  "vorbild": "eigenes Reel fleck, 118 Aufrufe, Wegwischquote 34",
+  "schlagzeile": "Siehst du ihn?",
+  "stimmung": "witzig"
+ }
+}

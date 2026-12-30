@@ -1,0 +1,45 @@
+{
+ "id": "fitness",
+ "acct": "dasgeldkraftwerk",
+ "lang": "de",
+ "title": "17 Dollar für jeden Besuch im Studio",
+ "caption": "17 Dollar pro Besuch im Fitnessstudio 🏋️\n\nDer Vertrag ist nicht das Problem, der Plan im Kopf schon. Schick das dem, der im Januar wieder ins Studio will.",
+ "tags": [
+  "#fitnessstudio",
+  "#vorsätze",
+  "#geldsparen",
+  "#psychologie",
+  "#geld"
+ ],
+ "sources": [
+  "DellaVigna und Malmendier 2006, Paying Not to Go to the Gym, American Economic Review (USA, 7.752 Mitglieder)",
+  "70 geteilt durch 4 ist unsere eigene Beispielrechnung"
+ ],
+ "sentences": [
+  "Er zahlt fürs Fitnessstudio. Jeder Besuch kostet ihn siebzehn Dollar.",
+  "Dabei gibt es dort auch Zehnerkarten. Für zehn Dollar pro Besuch.",
+  "Und trotzdem nimmt er den Vertrag für siebzig Dollar im Monat. Denn er ist sicher: Ich gehe ständig.",
+  "Neun bis zehn Mal im Monat, schätzten die Mitglieder in einer Studie aus den USA. Es wurden vier.",
+  "Acht von zehn mit Monatsvertrag hätten mit der Zehnerkarte gespart.",
+  "Und wer aufhört, zahlt weiter. Vom letzten Training bis zur Kündigung vergingen im Schnitt über zwei Monate.",
+  "Rechne also vorher: Beitrag geteilt durch echte Besuche.",
+  "Schick das dem, der im Januar wieder ins Studio will.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "0": "Er zahlt fürs Fitnessstudio. Jeder Besuch kostet ihn 17 Dollar.",
+  "1": "Dabei gibt es dort auch Zehnerkarten. Für 10 Dollar pro Besuch.",
+  "2": "Und trotzdem nimmt er den Vertrag für 70 Dollar im Monat. Denn er ist sicher: Ich gehe ständig.",
+  "3": "9 bis 10 Mal im Monat, schätzten die Mitglieder in einer Studie aus den USA. Es wurden 4.",
+  "4": "8 von 10 mit Monatsvertrag hätten mit der Zehnerkarte gespart.",
+  "5": "Und wer aufhört, zahlt weiter. Vom letzten Training bis zur Kündigung vergingen im Schnitt über 2 Monate."
+ },
+ "datum": "2026-12-31-03",
+ "viral": {
+  "muster": "konkrete Person verliert Geld, Vorsätze, Zahl im ersten Satz",
+  "vorbild": "https://www.instagram.com/reel/Dd9MVAtu4M0/ (Faktor 49,2)",
+  "schlagzeile": "17 $ pro Besuch",
+  "stimmung": "witzig"
+ }
+}

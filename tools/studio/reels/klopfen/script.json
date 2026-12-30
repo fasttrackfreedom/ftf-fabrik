@@ -1,0 +1,40 @@
+{
+ "id": "klopfen",
+ "acct": "mindsetfabrik",
+ "lang": "de",
+ "title": "Welches Lied klopft sie?",
+ "caption": "Sie klopft ein Lied. Keiner erkennt es 🎵\n\nFür dich ist alles klar, für andere ist es nur Klopfen. Schick das dem, der immer sagt: Ist doch klar.",
+ "tags": [
+  "#kommunikation",
+  "#experiment",
+  "#psychologie",
+  "#mindset",
+  "#wissen"
+ ],
+ "sources": [
+  "Elizabeth Newton, Dissertation, Stanford University 1990 (3 von 120 erkannt, 50 Prozent erwartet)",
+  "Temple University Law School: Tappers and the Curse of Knowledge"
+ ],
+ "sentences": [
+  "Sie klopft ein Lied, und keiner erkennt es.",
+  "Dabei ist es ein Lied, das wirklich jeder kennt.",
+  "Genau das testete eine Forscherin in Stanford. Einer klopft, der andere muss raten.",
+  "Die Klopfer waren sicher: Die Hälfte der Lieder wird erkannt.",
+  "Und in echt? Von hundertzwanzig Liedern erkannten die anderen genau drei.",
+  "Wieso so wenige? Im Kopf der Klopfer spielte die ganze Musik mit.",
+  "Der andere hörte nur Klopfen. Und genau das passiert oft, wenn du etwas erklärst.",
+  "Schick das dem, der immer sagt: Ist doch klar.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "4": "Und in echt? Von 120 Liedern erkannten die anderen genau 3."
+ },
+ "datum": "2026-12-31-02",
+ "viral": {
+  "muster": "Experiment mit Wendung",
+  "vorbild": "eigenes Reel marshmallow, 131 Aufrufe, Wegwischquote 33",
+  "schlagzeile": "Welches Lied?",
+  "stimmung": "witzig"
+ }
+}

@@ -46,3 +46,14 @@ Kurze Erkenntnisse mit Datum. Nur zusammengefasste eigene Zahlen, nichts geschä
 - Neu gebaut nach dem Viral Regelbuch: wunderkerze, latefee, weisserbaer, tankenfrist, gutschein, gummihand. Kein erster Satz mit Warum, Schlagzeile ab dem ersten Bild, Weiterleiten Satz am Ende. tankenfrist und gutschein sind nur bis 31.12. sinnvoll.
 - Markt: Eine automatische Trendliste nennt ein 3D Reel mit einer Figur als sichtbarer Metapher (Rolltreppe) mit 2,9 Mio. Aufrufen auf YouTube. Belastbare Zahlen zu ganzen 3D Formaten wurden nicht gefunden.
 - Technik: Neue Helfer in lib.js: reach (Hand an einen Punkt), plane (Papierflieger für den Weiterleiten Satz). Liegt Wichtiges am Boden, Blickpunkt auf y 0,7 bis 0,95. Labels in Versalien brauchen mehr Breite, ab 12 Zeichen höchstens Höhe 0,15.
+
+## 2026-12-30
+- Zahlen von 17:40 UTC, 3D Reels 9 bis 90 Stunden alt. Median der letzten 10 Reels: claudeweg 109,5, theaifreeway 3, mindsetfabrik 96,5, dasgeldkraftwerk 119,5, geldwissenkompakt 114,5, psychofakten 119,5.
+- aufzug (claudeweg) bleibt mit 580 Aufrufen der einzige Ausreißer mit belastbarem Median (5,3). Vier weitere Gefahr Reels liegen bei 113 bis 125 (rund 1,0). Eigene Gefahr deshalb ausgesetzt, neu: ring (Missgeschick einer konkreten Person).
+- theaifreeway: latefee 117 nach 18 Stunden, Wegwischquote 31, gleiches Niveau wie moth, schachroboter und kaffeekamera (100 bis 129). Faktoren über 30 nur wegen des Medians nahe 0. Muster Technik geht schief plus Zahl wiederholt mit oldcode. holzmaus steht nach 42 Stunden weiter bei 0, nicht als Themenurteil werten.
+- mindsetfabrik: stempel 110 (1,1), fluchen 109 (1,1, einmal geteilt), weisserbaer 61 nach 9 Stunden (0,6), gehen 25 (0,3, einmal unter 0,5). Neu: klopfen, Experiment mit Wendung.
+- dasgeldkraftwerk: tankenfrist 134 (1,1), karte 25 (0,2, einmal unter 0,5). geldwissenkompakt: hundeschein von 15 auf 118 gestiegen, goldwuerfel 125 mit der besten Wegwischquote (30) und langer Haltedauer (15,8 Sekunden), Muster wiederholt mit geldkoffer. psychofakten: gummihand 134 (1,1).
+- Kein Konto liegt zweimal hintereinander unter 0,5, es fällt heute kein Muster weg. Frühe Werte unter 12 Stunden sagen wenig (hundeschein).
+- Thema "39 schlägt 34" aus dem Briefing verworfen, liegt als "Warum alles 9,99 kostet" schon in der Bank. Stattdessen fitness (17 Dollar pro Besuch), passend zu Vorsätzen.
+- Markt: Eine kleine öffentliche Auswertung (39 Erklär Shorts, YouTube) nennt 3D Reels über Dinge, die jeder benutzt, als stärkste Gruppe. Sonst nur Anbieter Seiten ohne belegte Zahlen.
+- Technik: Hände einer Figur erreichen vom Schulterpunkt höchstens 0,63. Zum Klopfen Tisch auf 0,95 und Ziel höchstens 0,35 vor die Figur. Große Einzelfinger immer mit Nachbarfingern zeigen, sonst unklar. Posen mit gehobenen Armen brauchen rund 0,5 Platz zu jeder Seite.

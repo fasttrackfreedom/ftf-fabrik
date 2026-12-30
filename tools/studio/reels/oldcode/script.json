@@ -1,0 +1,45 @@
+{
+ "id": "oldcode",
+ "acct": "theaifreeway",
+ "lang": "en",
+ "title": "$460 million gone in 45 minutes",
+ "caption": "$460 million gone in 45 minutes 💸\n\nAugust 1, 2012. One server missed one update. Send this to someone who pushes code on Fridays.",
+ "tags": [
+  "#software",
+  "#coding",
+  "#techfail",
+  "#techhistory",
+  "#tech"
+ ],
+ "sources": [
+  "SEC press release 2013-222: more than $460 million, 45 minutes, 212 customer orders, more than 4 million orders, 97 emails",
+  "SEC order against Knight Capital Americas LLC, Oct 2013: eight servers, code unused since 2003, rollback made it worse"
+ ],
+ "sentences": [
+  "One company lost four hundred sixty million dollars in forty five minutes.",
+  "No hack. No robbery. One technician just missed one server.",
+  "Seven servers got the new trading software. But in number eight, old code from two thousand three was still sleeping.",
+  "Nine thirty. The market opens. And the old code wakes up.",
+  "It fires off orders like crazy. Two hundred twelve small orders turn into millions.",
+  "So they panic and pull the new software off the other seven. Now all eight go crazy.",
+  "And the warning? Ninety seven emails came in before the market opened. Nobody acted.",
+  "Send this to someone who pushes code on Fridays.",
+  "This channel runs on AI autopilot.",
+  "Want to make money with it? Check the link in my bio."
+ ],
+ "display": {
+  "0": "One company lost $460 million in 45 minutes.",
+  "2": "Seven servers got the new trading software. But in number 8, old code from 2003 was still sleeping.",
+  "3": "9:30. The market opens. And the old code wakes up.",
+  "4": "It fires off orders like crazy. 212 small orders turn into millions.",
+  "5": "So they panic and pull the new software off the other 7. Now all 8 go crazy.",
+  "6": "And the warning? 97 emails came in before the market opened. Nobody acted."
+ },
+ "datum": "2026-12-31-01",
+ "viral": {
+  "muster": "Technik geht schief, handelnde Person, große Zahl, kurze Zeit",
+  "vorbild": "eigenes Reel latefee, 117 Aufrufe, Wegwischquote 31",
+  "schlagzeile": "$460,000,000",
+  "stimmung": "spannend"
+ }
+}

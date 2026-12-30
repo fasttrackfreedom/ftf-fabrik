@@ -1,0 +1,45 @@
+{
+ "id": "geldkoffer",
+ "acct": "geldwissenkompakt",
+ "lang": "de",
+ "title": "So schwer ist eine Million Euro",
+ "caption": "Eine Million Euro in Fünfzigern 💼\n\nDer Koffer aus dem Film ist in echt ein Kraftakt. Schick das dem, der jedem Film den Geldkoffer glaubt.",
+ "tags": [
+  "#million",
+  "#bargeld",
+  "#wusstestdu",
+  "#geldwissen",
+  "#geld"
+ ],
+ "sources": [
+  "Sparkasse.de: 1 Million Euro (20.000 Scheine, Turm 2,4 Meter)",
+  "EZB, Pressemitteilung vom 04.05.2016 zum 500 Euro Schein",
+  "Bundesbank: Die Euro Banknoten (140 mal 77 Millimeter)",
+  "Gewicht und Liter: eigene Rechnung mit 0,92 Gramm je 50er und 1,12 Gramm je 500er"
+ ],
+ "sentences": [
+  "Eine Million Euro in Fünfzigern. Wie schwer wird der Koffer?",
+  "Im Film trägt der Held ihn ganz lässig mit einer Hand.",
+  "In echt sind das zwanzigtausend Scheine. Gestapelt ein Turm, höher als deine Zimmertür.",
+  "Und der wiegt rund achtzehn Kilo. So viel wie zwölf große Wasserflaschen.",
+  "Passt das überhaupt in einen Koffer? Ja. Alle Scheine zusammen brauchen nur rund sechsundzwanzig Liter.",
+  "Und in Fünfhundertern? Da wiegt die Million nur noch gut zwei Kilo.",
+  "Doch den Schein gibt die Zentralbank nicht mehr aus. Die Sorge: Er hilft Kriminellen.",
+  "Schick das dem, der jedem Film den Geldkoffer glaubt.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "2": "In echt sind das 20.000 Scheine. Gestapelt ein Turm, höher als deine Zimmertür.",
+  "3": "Und der wiegt rund 18 Kilo. So viel wie 12 große Wasserflaschen.",
+  "4": "Passt das überhaupt in einen Koffer? Ja. Alle Scheine zusammen brauchen nur rund 26 Liter.",
+  "5": "Und in 500ern? Da wiegt die Million nur noch gut 2 Kilo."
+ },
+ "datum": "2026-12-31-04",
+ "viral": {
+  "muster": "bekanntes Ding mit offener Größe",
+  "vorbild": "eigenes Reel goldwuerfel, 125 Aufrufe, Wegwischquote 30",
+  "schlagzeile": "1 Million Euro",
+  "stimmung": "neugierig"
+ }
+}
