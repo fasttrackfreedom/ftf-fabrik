@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T16:19:04.928842+00:00",
+ "stand": "2026-12-30T16:21:51.672353+00:00",
  "music": [
   {
    "id": "9759056157508092",
@@ -46,10 +46,10 @@
    "bpm": 125
   },
   {
-   "id": "1145187390558826",
-   "titel": "Ogaga (Make The People Happy) (feat. Peoples Darling)",
-   "von": "Afro Sound Machine",
-   "sek": 174,
+   "id": "28740766638859492",
+   "titel": "Gentle Resolve",
+   "von": "Fellow Travelers",
+   "sek": 65,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -57,21 +57,54 @@
    "bpm": 117
   },
   {
-   "id": "680586636886429",
-   "titel": "Somethin' For Nuthin'",
-   "von": "Elad Marish",
-   "sek": 197,
+   "id": "1780146962914232",
+   "titel": "Do You Want Me 2 (Instrumental)",
+   "von": "Global Genius",
+   "sek": 258,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
-   "start_leise": true,
+   "start_leise": false,
+   "bpm": 125
+  },
+  {
+   "id": "5536876156434988",
+   "titel": "Running Again",
+   "von": "Global Genius",
+   "sek": 207,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 156
+  },
+  {
+   "id": "1633593611476265",
+   "titel": "Slow Burn",
+   "von": "Luke Lasso",
+   "sek": 190,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
    "bpm": 99
   },
   {
-   "id": "1321574745845757",
-   "titel": "Euphoria",
-   "von": "Symphonic Planet",
-   "sek": 215,
+   "id": "1177556876939651",
+   "titel": "Down At The Used Car Lot",
+   "von": "Brent Bourgeois",
+   "sek": 123,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 99
+  },
+  {
+   "id": "1058308195363402",
+   "titel": "Don't Let Me Stop (Reels Sound - Listicle)",
+   "von": "MDSM",
+   "sek": 15,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -79,43 +112,21 @@
    "bpm": 110
   },
   {
-   "id": "3946152348955759",
-   "titel": "Blessing On Me (Instrumental)",
+   "id": "816682573666276",
+   "titel": "Mhinduro (Please Answer Our Prayers) (feat. Takakunda Mukundu)",
    "von": "Afro Sound Machine",
-   "sek": 171,
+   "sek": 267,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
-   "start_leise": false,
-   "bpm": 117
+   "start_leise": true,
+   "bpm": 156
   },
   {
-   "id": "660370140487666",
-   "titel": "A Helper",
-   "von": "Ruby Amanfu",
-   "sek": 182,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": true,
-   "start_leise": false,
-   "bpm": 170
-  },
-  {
-   "id": "2206809489794688",
-   "titel": "Relapse",
-   "von": "Ross Lara",
-   "sek": 143,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 117
-  },
-  {
-   "id": "3984335248536720",
-   "titel": "Funk In The Trunk",
-   "von": "Bloom",
-   "sek": 63,
+   "id": "1130189768264977",
+   "titel": "Summer Night Cruising",
+   "von": "bbox",
+   "sek": 200,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -123,120 +134,10 @@
    "bpm": 134
   },
   {
-   "id": "1404359148248178",
-   "titel": "It'll Get Better",
-   "von": "Lightbox Music",
-   "sek": 66,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 117
-  },
-  {
-   "id": "894814365344163",
-   "titel": "Take Me Back",
-   "von": "Giulio Cercato",
-   "sek": 127,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 125
-  },
-  {
-   "id": "907615518213880",
-   "titel": "Just Keep Being You (Reels Sound - Reaction)",
-   "von": "Neko Fuzz",
-   "sek": 25,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 99
-  },
-  {
-   "id": "714045883679982",
-   "titel": "Pickleball (feat. Sharkie J)",
-   "von": "Neko Fuzz",
-   "sek": 207,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 125
-  },
-  {
-   "id": "144656271808142",
-   "titel": "Love On Me",
-   "von": "Mike Floss",
-   "sek": 137,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": true,
-   "start_leise": false,
-   "bpm": 99
-  },
-  {
-   "id": "1232530197323594",
-   "titel": "Reflect And Rise",
-   "von": "Abby Posner",
-   "sek": 142,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 99
-  },
-  {
-   "id": "1745886579400877",
-   "titel": "Count On Me (Instrumental)",
-   "von": "Company Money",
-   "sek": 220,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 117
-  },
-  {
-   "id": "681666943785900",
-   "titel": "Plant Dad Meditations",
-   "von": "Janapriyan Levine",
-   "sek": 173,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 134
-  },
-  {
-   "id": "299217862512347",
-   "titel": "Goodnight",
-   "von": "Mike Floss",
-   "sek": 137,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": true,
-   "start_leise": false,
-   "bpm": 144
-  },
-  {
-   "id": "967605852135634",
-   "titel": "Anvil Of Anxiety (feat. Pancho Tomaselli)",
-   "von": "Ecklectic Music",
-   "sek": 206,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 144
-  },
-  {
-   "id": "1928790777790582",
-   "titel": "Drive",
-   "von": "Bryan Todd",
-   "sek": 64,
+   "id": "1359618238585743",
+   "titel": "Slow Mornings (Reels Sound - Photo Dump)",
+   "von": "POTG",
+   "sek": 15,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -244,21 +145,43 @@
    "bpm": 104
   },
   {
-   "id": "681196120006478",
-   "titel": "Lightyear (feat. Jacquire King, Spencer Thomson)",
-   "von": "The K Club",
-   "sek": 170,
+   "id": "898426548207030",
+   "titel": "Little David Play On",
+   "von": "Peter Collins",
+   "sek": 184,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 144
+   "bpm": 117
   },
   {
-   "id": "1679225476367739",
-   "titel": "It's Discount Time (Reels Sound - Photo Dump)",
-   "von": "SI TIAN",
-   "sek": 22,
+   "id": "851164654425860",
+   "titel": "Space Walker",
+   "von": "anonymous audio",
+   "sek": 104,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 117
+  },
+  {
+   "id": "931018335471514",
+   "titel": "Love Czar",
+   "von": "Global Genius",
+   "sek": 177,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
+   "bpm": 99
+  },
+  {
+   "id": "620691180285404",
+   "titel": "Goat To The Sheep",
+   "von": "Oluf Dimitri Røe",
+   "sek": 175,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -266,15 +189,92 @@
    "bpm": 110
   },
   {
-   "id": "9063106063745165",
-   "titel": "Birthday Wish (Instrumental)",
-   "von": "Shuba",
-   "sek": 154,
+   "id": "1014179848279125",
+   "titel": "Solving The Crime",
+   "von": "cloud cover",
+   "sek": 77,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": true,
+   "bpm": 89
+  },
+  {
+   "id": "1477177119376437",
+   "titel": "Bittersweet",
+   "von": "The.Wav",
+   "sek": 166,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 144
+  },
+  {
+   "id": "5257964154315074",
+   "titel": "Forever",
+   "von": "Black Box",
+   "sek": 194,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
    "bpm": 125
+  },
+  {
+   "id": "139421689171943",
+   "titel": "Enigma (feat. My City Glory)",
+   "von": "Ross Lara",
+   "sek": 153,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 110
+  },
+  {
+   "id": "850550476878670",
+   "titel": "Honey Baby (feat. Ben Sollee)",
+   "von": "Jayme Stone",
+   "sek": 167,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
+   "bpm": 104
+  },
+  {
+   "id": "2249471585814626",
+   "titel": "CoffeeNHouse",
+   "von": "cloud cover",
+   "sek": 67,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 117
+  },
+  {
+   "id": "492541762741731",
+   "titel": "Secret Agent Symphony",
+   "von": "Global Genius",
+   "sek": 147,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 125
+  },
+  {
+   "id": "1281585769779051",
+   "titel": "Treat Me Right (Portuguese) (Reels Sound - Photo Dump)",
+   "von": "Kiri T",
+   "sek": 20,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 117
   },
   {
    "id": "976299230340697",
@@ -288,15 +288,26 @@
    "bpm": 117
   },
   {
-   "id": "1383912545569665",
-   "titel": "You Can Do It",
-   "von": "Global Genius",
-   "sek": 157,
+   "id": "5996085227156818",
+   "titel": "In A Pickle (Instrumental)",
+   "von": "Neko Fuzz",
+   "sek": 193,
    "suche": "suspense instrumental",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 117
+   "bpm": 134
+  },
+  {
+   "id": "10088004384635996",
+   "titel": "Simple Feels",
+   "von": "Giulio Cercato",
+   "sek": 129,
+   "suche": "suspense instrumental",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 125
   },
   {
    "id": "344621657711735",
@@ -310,6 +321,17 @@
    "bpm": 125
   },
   {
+   "id": "566621786193500",
+   "titel": "Holding Hands",
+   "von": "Global Genius",
+   "sek": 179,
+   "suche": "suspense instrumental",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 110
+  },
+  {
    "id": "1781469822347347",
    "titel": "Bliss",
    "von": "Adam Griffith",
@@ -321,32 +343,21 @@
    "bpm": 117
   },
   {
-   "id": "1700926814543903",
-   "titel": "Breaking News",
-   "von": "Afterlight",
-   "sek": 63,
-   "suche": "suspense instrumental",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 144
-  },
-  {
-   "id": "585527483942549",
-   "titel": "Brilliant",
-   "von": "Giulio Cercato",
-   "sek": 114,
-   "suche": "suspense instrumental",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 99
-  },
-  {
    "id": "5996085227156818",
    "titel": "In A Pickle (Instrumental)",
    "von": "Neko Fuzz",
    "sek": 193,
+   "suche": "curious instrumental",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 134
+  },
+  {
+   "id": "1671445394803952",
+   "titel": "Dream With Me",
+   "von": "Bryan Todd",
+   "sek": 75,
    "suche": "curious instrumental",
    "werbung_ok": null,
    "gesang": false,
@@ -376,37 +387,26 @@
    "bpm": 99
   },
   {
-   "id": "1671445394803952",
-   "titel": "Dream With Me",
-   "von": "Bryan Todd",
-   "sek": 75,
+   "id": "780685057622055",
+   "titel": "Constantly (Instrumental)",
+   "von": "Kolektivo",
+   "sek": 187,
    "suche": "curious instrumental",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 134
+   "bpm": 170
   },
   {
-   "id": "1193260955869259",
-   "titel": "Bring The Lights (Instrumental)",
-   "von": "Jazmine",
-   "sek": 165,
+   "id": "266336596003976",
+   "titel": "Speak Your Mind",
+   "von": "Adam Griffith",
+   "sek": 141,
    "suche": "curious instrumental",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 94
-  },
-  {
-   "id": "857678519405213",
-   "titel": "Shut It Down (Instrumental)",
-   "von": "d.higgs",
-   "sek": 103,
-   "suche": "curious instrumental",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 104
+   "bpm": 156
   },
   {
    "id": "738161674542031",
@@ -418,28 +418,6 @@
    "gesang": false,
    "start_leise": true,
    "bpm": 117
-  },
-  {
-   "id": "1754413439232431",
-   "titel": "Black Eyes",
-   "von": "cloud cover",
-   "sek": 59,
-   "suche": "mystery beat",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 170
-  },
-  {
-   "id": "496626981118822",
-   "titel": "Orion",
-   "von": "Austin Woodward & Adam Griffith",
-   "sek": 227,
-   "suche": "mystery beat",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 104
   },
   {
    "id": "1168712615262957",
@@ -475,6 +453,28 @@
    "bpm": 99
   },
   {
+   "id": "588677230591459",
+   "titel": "Kick Up The Dust",
+   "von": "Bryan Todd",
+   "sek": 123,
+   "suche": "mystery beat",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
+   "bpm": 89
+  },
+  {
+   "id": "362013889799983",
+   "titel": "Tiny Wizard War",
+   "von": "Paul Fowler",
+   "sek": 191,
+   "suche": "mystery beat",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 125
+  },
+  {
    "id": "275476500527361",
    "titel": "Evidence",
    "von": "Dhruv Goel",
@@ -486,15 +486,15 @@
    "bpm": 110
   },
   {
-   "id": "1725637291393780",
-   "titel": "The Alchemist",
-   "von": "Daria Novo",
-   "sek": 142,
+   "id": "1583113933485433",
+   "titel": "Everything",
+   "von": "Giulio Cercato",
+   "sek": 58,
    "suche": "documentary background",
    "werbung_ok": null,
    "gesang": false,
-   "start_leise": true,
-   "bpm": 134
+   "start_leise": false,
+   "bpm": 75
   },
   {
    "id": "1108285910189784",
@@ -574,15 +574,15 @@
    "bpm": 75
   },
   {
-   "id": "911393795355607",
-   "titel": "Havana Pizzicato",
-   "von": "Afterlight",
-   "sek": 64,
+   "id": "2036400923671195",
+   "titel": "Lovin Life",
+   "von": "Jim Hustwit",
+   "sek": 61,
    "suche": "playful pizzicato",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 104
+   "bpm": 110
   }
  ],
  "original_sound": [
@@ -731,10 +731,10 @@
    "werbung_ok": null
   },
   {
-   "id": "29390098587284565",
-   "titel": "Original-Audio",
-   "von": "limelite.club",
-   "sek": 28,
+   "id": "693239499323519",
+   "titel": "Bruninho’s Theme Song",
+   "von": "brunomars",
+   "sek": 59,
    "suche": "trend",
    "werbung_ok": null
   },
@@ -747,10 +747,10 @@
    "werbung_ok": null
   },
   {
-   "id": "693239499323519",
-   "titel": "Bruninho’s Theme Song",
-   "von": "brunomars",
-   "sek": 59,
+   "id": "29390098587284565",
+   "titel": "Original-Audio",
+   "von": "limelite.club",
+   "sek": 28,
    "suche": "trend",
    "werbung_ok": null
   },
@@ -771,18 +771,18 @@
    "werbung_ok": null
   },
   {
-   "id": "4824273211035600",
+   "id": "1016142193420494",
    "titel": "Original-Audio",
-   "von": "zedsly",
-   "sek": 9,
+   "von": "f1rstmotors",
+   "sek": 29,
    "suche": "trend",
    "werbung_ok": null
   },
   {
-   "id": "285192784590236",
-   "titel": "Gifts to your future self",
-   "von": "adam.dodson",
-   "sek": 39,
+   "id": "8026510554048989",
+   "titel": "billie eilish - chihiro (gravagerz remix)",
+   "von": "gravagerz",
+   "sek": 20,
    "suche": "trend",
    "werbung_ok": null
   }
