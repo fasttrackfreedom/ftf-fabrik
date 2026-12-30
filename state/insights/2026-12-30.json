@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:40:07.126398+00:00",
+ "generated": "2026-12-30T22:16:04.714506+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -733,10 +733,27 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 91,
+    "media_count": 92,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18015556766776453",
+     "caption": "Visitors decide fast whether to stay. With AI you write a bio that's instantly clear.\n\nHere's how, in 7 steps:\n\nSave thi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhlQ3yigGwi/",
+     "timestamp": "2026-12-30T18:10:05+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "17950199943396935",
      "caption": "Your goal for 2027 is too big? AI breaks it into small weekly steps.\n\nHere are the 7 prompts:\n\nSave this post so you can",
@@ -1435,23 +1452,6 @@
       "ig_reels_avg_watch_time": 3509,
       "reels_skip_rate": 60
      }
-    },
-    {
-     "id": "18020924519985933",
-     "caption": "A long PDF and no time? Here's how AI reads it with you so you get the key points in minutes.\n\nThe 7 prompts:\n\nSave this",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DhSzaVajTrB/",
-     "timestamp": "2026-12-23T14:06:30+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
-     }
     }
    ]
   },
@@ -1507,13 +1507,13 @@
      "permalink": "https://www.instagram.com/reel/DhkNO2XCelT/",
      "timestamp": "2026-12-30T08:19:29+0000",
      "insights": {
-      "reach": 58,
+      "reach": 64,
       "saved": 0,
       "shares": 0,
-      "views": 61,
+      "views": 68,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 8188,
-      "reels_skip_rate": 43.1
+      "ig_reels_avg_watch_time": 7800,
+      "reels_skip_rate": 43.8
      }
     },
     {
@@ -2530,13 +2530,13 @@
      "permalink": "https://www.instagram.com/reel/DhfCyMYpwUl/",
      "timestamp": "2026-12-28T08:12:11+0000",
      "insights": {
-      "reach": 101,
+      "reach": 102,
       "saved": 0,
       "shares": 0,
-      "views": 113,
+      "views": 114,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 12073,
-      "reels_skip_rate": 54.5
+      "ig_reels_avg_watch_time": 11971,
+      "reels_skip_rate": 55
      }
     },
     {
