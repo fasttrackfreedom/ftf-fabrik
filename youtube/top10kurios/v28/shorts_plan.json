@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p2",
+   "hook": "ZWÖLF KILOMETER INS NICHTS",
+   "title": "Das tiefste Loch der Welt"
+  },
+  {
+   "seg": "p9",
+   "hook": "HIER HÄLTST DU ZEHN MINUTEN",
+   "title": "Diese Höhle tötet in Minuten"
+  },
+  {
+   "seg": "p1",
+   "hook": "NEUN KILOMETER UNTER BAYERN",
+   "title": "Das tiefste Loch Deutschlands"
+  },
+  {
+   "seg": "p8",
+   "hook": "HUNDERTTAUSEND JAHRE ZU",
+   "title": "Dieses Grab bleibt ewig zu"
+  },
+  {
+   "seg": "p3",
+   "hook": "ZWEI MILLIARDEN JAHRE ALT",
+   "title": "Das älteste Wasser der Erde"
+  },
+  {
+   "seg": "p10",
+   "hook": "EINE STADT HINTER DEM KELLER",
+   "title": "Er fand eine Stadt im Keller"
+  }
+ ]
+}

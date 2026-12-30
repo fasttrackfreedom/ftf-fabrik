@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "NUR FÜNF MENSCHEN PRO WOCHE",
+   "title": "Nur fünf dürfen pro Woche hinein"
+  },
+  {
+   "seg": "p8",
+   "hook": "VIERHUNDERTTAUSEND GOLDBARREN",
+   "title": "Gold unter Londons Straßen"
+  },
+  {
+   "seg": "p4",
+   "hook": "VERBOTEN UNTER PARIS",
+   "title": "Das verbotene Labyrinth von Paris"
+  },
+  {
+   "seg": "p3",
+   "hook": "FÜNFZIG JAHRE HINTER DEM ZAUN",
+   "title": "Die Stadt hinter dem Zaun"
+  },
+  {
+   "seg": "p2",
+   "hook": "GRANATEN IM WALDBODEN",
+   "title": "Dieser Wald ist bis heute verboten"
+  },
+  {
+   "seg": "p7",
+   "hook": "EINE STADT FÜR DEN ATOMKRIEG",
+   "title": "Die geheime Stadt unter England"
+  }
+ ]
+}

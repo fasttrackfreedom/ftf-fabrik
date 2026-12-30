@@ -5,8 +5,8 @@ Jedes Thema hat die Hook Prüfung bestanden: betrifft den Zuschauer oder löst A
 Für alle: der zweite Satz bringt spätestens bei Sekunde 3 ein neues Bild oder eine neue Zahl (alle gemessenen Shorts verlieren bei Sekunde 4 bis 8 am meisten, zuletzt kosmischer Zufall minus 34). Jeder Short Titel nur einmal hochladen (7 Kopien am 28.12., alle 0). Extrem Orte nur mit Alltag ("so lebt man dort").
 
 ## Gewinner Muster (Tiefe, Gefahr, Verbot, Extrem mit Alltag, Bezug zum Zuschauer), neues Thema
-1. 10 Orte tief unter der Erde, an die fast kein Mensch kommt (Marianengraben 438, tiefster Punkt 191, tausend Meter unter der Erde 125)
-2. 10 verbotene Orte in Europa, an die fast niemand darf
+1. 10 Orte tief unter der Erde, an die fast kein Mensch kommt (Marianengraben 438, tiefster Punkt 191, tausend Meter unter der Erde 125) (v28 geschrieben 30.12.)
+2. 10 verbotene Orte in Europa, an die fast niemand darf (v29 geschrieben 30.12.)
 3. 10 Dinge aus dem Mittelalter, die heute verboten wären
 4. 10 Tiere in Deutschland, die gefährlicher sind, als du denkst
 5. 10 Dinge in deinem Körper, die dich jeden Tag heimlich retten

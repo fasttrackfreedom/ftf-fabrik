@@ -1,0 +1,26 @@
+{
+ "per_video": 4,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "WIE VIEL KOSTET DER BALL?",
+   "title": "Fast alle rechnen hier falsch"
+  },
+  {
+   "seg": "p10",
+   "hook": "SPÜRST DU ZWEI NASEN?",
+   "title": "Kreuz die Finger und fühl"
+  },
+  {
+   "seg": "p2",
+   "hook": "WIE VIELE TIERE NAHM MOSES?",
+   "title": "Diese Frage hat einen Fehler"
+  },
+  {
+   "seg": "p3",
+   "hook": "WIE VIELE MENSCHEN BRAUCHT ES?",
+   "title": "Gleicher Geburtstag, fast garantiert"
+  }
+ ]
+}

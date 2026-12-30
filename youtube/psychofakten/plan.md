@@ -14,7 +14,7 @@
 10. 10 Angst Experimente, die selbst Forscher ÜBERRASCHTEN (v10)
 
 ## Offene Themen (Viral Chef, Stand 30.12.2026, siehe lernbuch.md)
-Produziert seit 29.12.: v11 Experimente, die heute VERBOTEN wären, v12 Was würdest DU tun? 10 Entscheidungen.
+Produziert seit 29.12.: v11 Experimente, die heute VERBOTEN wären, v12 Was würdest DU tun? 10 Entscheidungen. Geschrieben 30.12.: v13 Selbsttests (Thema 1), v14 Studien mit normalen Menschen (Thema 2).
 Alle Themen haben die Hook Prüfung bestanden. Jeder Short startet mit einem Experiment oder einer Aufgabe zum Mitmachen, nie mit einem Fachbegriff. Der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine Zahl (3 von 3 Gewinnern verlieren bei Sekunde 4 bis 8 am meisten, Köder Trick minus 44).
 Erklärthemen ohne Gefühl (Träume, Aufschieben, Gehirn heimlich, Planungsfehlschluss) werden nicht wiederholt. Keine Diagnosen, keine Ratschläge zu psychischen Erkrankungen.
 

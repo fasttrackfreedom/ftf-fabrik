@@ -1,0 +1,26 @@
+{
+ "per_video": 4,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "LIEBER STROM ALS DENKEN?",
+   "title": "Lieber Stromschlag als allein denken"
+  },
+  {
+   "seg": "p5",
+   "hook": "NIEMAND BLIEB STEHEN",
+   "title": "Weltstar spielt, keiner hört zu"
+  },
+  {
+   "seg": "p9",
+   "hook": "DIESES WORT ÖFFNET JEDE TÜR",
+   "title": "Dieses Wort wirkt fast immer"
+  },
+  {
+   "seg": "p2",
+   "hook": "SIE GINGEN EINFACH VORBEI",
+   "title": "Pfarrer ignorieren Mann in Not"
+  }
+ ]
+}
