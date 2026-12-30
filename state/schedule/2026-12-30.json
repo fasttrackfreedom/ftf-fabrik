@@ -502,6 +502,19 @@
  },
  {
   "acct": "theaifreeway",
+  "kind": "reel",
+  "studio": "oldcode",
+  "url": "https://claudeweg.vercel.app/m/studio/oldcode.mp4",
+  "caption": "$460 million gone in 45 minutes 💸\n\nAugust 1, 2012. One server missed one update. Send this to someone who pushes code on Fridays.\n\nThis channel runs on AI autopilot. Want to make money with it? Check the link in my bio.\n\nFollow @the.ai.freeway for more.\n\nSource: SEC press release 2013-222: more than $460 million, 45 minutes, 212 customer orders, more than 4 million orders, 97 emails; SEC order against Knight Capital Americas LLC, Oct 2013: eight servers, code unused since 2003, rollback made it worse\n\n#software #coding #techfail #techhistory #tech",
+  "at": "2026-12-30T23:30:00+00:00",
+  "sound": {
+   "id": "1594628785608732",
+   "titel": "The Eleventh Hour",
+   "laut": 9
+  }
+ },
+ {
+  "acct": "theaifreeway",
   "kind": "story",
   "url": "https://claudeweg.vercel.app/m/2026-12-30/theaifreeway/story3.jpg",
   "caption": "",
