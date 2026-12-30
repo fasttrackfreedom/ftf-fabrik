@@ -6,7 +6,7 @@ Kleine Fallzahl: 31 eigene 3D Reels, 8 bis 88 Stunden alt.
 1. **Keine neuen Silvester Reels mehr.** Alle fünf eigenen zu Silvester und Neujahr blieben bei 113 bis 134 Aufrufen. Das Vorbild gewann mit Reels vom 20. bis 24.12., seine Silvester Reels ab dem 25.12. lagen meist bei 0,3 bis 0,7. Anlässe künftig 7 bis 11 Tage vorher.
 2. **Person oder Ding in seltsamer Lage statt "du bist in Gefahr".** Vier eigene Gefahr Reels nach dem Aufzug: 38 bis 49 Prozent weggewischt, keines brach aus. Late Fee, Motte und Goldwürfel: 30 bis 31.
 3. **Eine Zahl oder offene Größe in den ersten Satz**, wenn das Thema eine hergibt.
-4. **Kein erster Satz mit "Warum"** (Median 51 statt 40 Prozent weggewischt).
+4. **Kein erster Satz mit "Warum"** (Median 51 statt 39 Prozent weggewischt).
 5. **Weiterleiten Satz bleibt**, sein Nutzen ist bei uns aber noch offen: sieben Reels damit, null Teilungen.
 
 ## Ausreißer der letzten 7 Tage und warum man bleibt
