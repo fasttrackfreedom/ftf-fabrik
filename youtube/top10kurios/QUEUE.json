@@ -458,9 +458,12 @@
    "19:40",
    "20:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "IduyC3OqfwM",
+  "done_link": false,
+  "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist"
  },
  {
   "v": "v27",
@@ -475,8 +478,11 @@
    "12:40",
    "13:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "RUq3UTmWieY",
+  "done_link": false,
+  "link_note": "Verknuepfen erst moeglich wenn das lange Video oeffentlich ist"
  }
 ]
