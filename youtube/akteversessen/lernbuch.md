@@ -109,3 +109,44 @@ Kanal 01. bis 28.12.: 5.758 Aufrufe, 26,9 Stunden, 3 Abonnenten.
 
 ### Vorhersage
 Schätze (v07) und Sagenorte Deutschland (v08) holen über 180 pro Short. Der Median steigt beim nächsten Lauf wieder über 120, wenn 28.12. ins Fenster kommt (Wrack 236, Kisten 163, Kokosinsel 138).
+
+## 30.12.2026
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (bis 28.12., Daten bis 29.12.): 72 Aufrufe, Vorlauf 89 (minus 19 Prozent, kein Alarm, die Grenze wäre minus 50 zweimal hintereinander).
+Kanal 02. bis 29.12.: 6.063 Aufrufe, 28,1 Stunden, 3 Abonnenten. Angesehen statt weggewischt 42,1 Prozent.
+Geld Schwelle: 3 von 1.000 Abonnenten, 6,8 von 4.000 Stunden lange Videos, 5.793 von 10 Mio. Shorts Aufrufen.
+
+### Gewinner (ab 144)
+- Wohin verschwanden 115 Siedler?: 280 (3,9 mal)
+- Das reichste Wrack der Welt: 237 (3,3 mal)
+- Kisten am Grund des Sees: 171 (2,4 mal)
+- Knapp darunter: Der Schatz auf der Kokosinsel 139 (1,9 mal)
+
+### Verlierer (unter 36)
+- Wie überlebte der Baumhummer? 0, Wie liefen die Statuen der Osterinsel? 1, Wie verschwindet ein ganzes Zimmer 1, Die Grube von Oak Island 6, Hat eine Katze eine Vogelart ausgerottet? 33
+
+### Warum
+- Wrack, Kisten, Kokosinsel: Schatz oder Fund an einem Ort, Neugier und Gier, Aussage im Titel, 51 bis 57 s
+- 115 Siedler: Zahl plus Verschwinden, Frage, 49 s
+- Osterinsel, Zimmer, Oak Island: alle um 19:15 oder 19:30 online, als letzter Short des Tages
+- Himmelslichter vom 28.12. (Meteor 121, Blitze 99, Nächte 75, Hessdalen 69, Steve 38, Mekong 37): normal, kein Gewinner
+
+### Muster (mindestens 3 Beiträge)
+1. Schatz oder Fund mit Ort gewinnt: Wrack 237, Kisten 171, Kokosinsel 139.
+2. Späte Shorts ab 19:15 fallen seit 27.12. durch: Osterinsel 1, Zimmer 1, Oak Island 6.
+3. Haltekurve: 3 von 3 Gewinnern verlieren kurz vor Schluss 19 bis 24 Punkte (Sekunde 40 bis 50, das ist der Abspann), dazu wie immer bei Sekunde 4 bis 8.
+4. Sagenorte Deutschland (29.12., noch unter 48 Stunden) stehen bei 7 bis 35. Die Vorhersage über 180 trifft bisher nicht zu.
+
+### Haltekurven
+- 115 Siedler: Sekunde 5 bis 8 minus 26, 40 bis 43 minus 19, 2 bis 5 minus 12
+- Wrack: 4 bis 7 minus 24, 47 bis 50 minus 22, 7 bis 10 minus 9
+- Kisten: 45 bis 48 minus 24, 4 bis 7 minus 20, 7 bis 10 minus 13
+- Zimmer, Oak Island, Katze: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Plan: Schatz und Fund nach vorne, versunkene Goldschiffe vom Test ins Gewinner Muster.
+- Eine Änderung als Test bei 2 Themen: Auflösung im letzten Satz, danach höchstens 2 Sekunden Abspann.
+- Upload: letzter Short spätestens 19:00.
+
+### Vorhersage
+Geisterschiffe (v13) und Fundstücke (v14) holen über 144 pro Short. Shorts nach 19:00 bleiben unter 10. Der Median bleibt beim nächsten Lauf unter 80, weil Sagenorte und Legendenstädte vom 29.12. ins Fenster kommen.

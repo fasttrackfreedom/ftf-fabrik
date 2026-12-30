@@ -89,3 +89,46 @@ Am 28.12. ging kein Video online.
 
 ### Vorhersage
 Tulpe und Blasen Shorts vom 29.12. bleiben bei 15 bis 60 (ferne Geschichte). Alltag Themen holen über 120.
+
+## 30.12.2026
+
+**Status: GELB.** Median der 17 gewerteten Shorts (26. und 27.12., am 28.12. ging nichts online): 62 Aufrufe, Vorlauf 62 (stabil).
+Kanal 02. bis 29.12.: 1.456 Aufrufe, 4,9 Stunden, 0 Abonnenten. Angesehen statt weggewischt 37,7 Prozent.
+Lange Videos: 4 von 4 mit 0 Aufrufen (Papier, reichster Mensch, Gold, Tulpe). Status im Studio: öffentlich, verarbeitet, keine Einschränkung. Sie werden schlicht nicht ausgespielt.
+Geld Schwelle: 0 von 1.000 Abonnenten, 0 von 4.000 Stunden lange Videos, 1.480 von 10 Mio. Shorts Aufrufen.
+
+### Gewinner (ab 124)
+- Warum verschenkte er sein Vermögen?: 163 (2,6 mal)
+- Woraus sind Geldscheine gemacht?: 152 (2,5 mal)
+- Knapp darunter: Warum haben Münzen Rillen? 119 (1,9 mal)
+
+### Verlierer (unter 31)
+- Warum wollte man den See leeren? 0, Wie kauft man einen Kaiser? 12, Warum löschte er erst später? 13
+
+### Warum
+- Vermögen verschenkt: Person mit Wendung, 46 s
+- Geldscheine, Münzen: Ding in deiner Hand, Neugier, 49 bis 53 s
+- See, Kaiser, löschte: ferne Geschichte ohne Bild im Kopf, 51 bis 53 s
+- Shorts vom 29.12. (noch unter 48 Stunden): Gold verboten 60, Silber 49, Tulpe 49, Land 41, Newton 37, Südsee 31, Millionär 18. Vorhersage 15 bis 60 bestätigt.
+
+### Muster (mindestens 3 Beiträge)
+1. Ding in deiner Hand liegt über Median: Geldscheine 152, Münzen 119, Pennys 80.
+2. Ferne Geschichte ohne Bild verliert: See 0, Kaiser 12, löschte 13. Zweites Mal bestätigt.
+3. Haltekurve: 4 von 4 gemessenen Shorts verlieren 13 bis 21 Punkte in den letzten 8 Sekunden (Abspann), Münzen und Stadt ärmer zusätzlich bei Sekunde 4 bis 7 (minus 35 und 25).
+4. Lange Videos: 4 von 4 bei 0.
+
+### Haltekurven
+- Vermögen verschenkt: Sekunde 5 bis 8 minus 20, 38 bis 41 minus 19, 23 bis 26 minus 10
+- Geldscheine: 46 bis 49 minus 19, 3 bis 6 minus 14, 12 bis 15 minus 11
+- Münzen: 4 bis 7 minus 35, 39 bis 42 minus 13
+- Gold macht Stadt ärmer: 4 bis 7 minus 25, 52 bis 55 minus 21, 9 bis 12 minus 19
+- Kaiser, löschte später: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Plan: Dinge in der Hand und Personen mit Wendung bleiben vorne. Ferne Geschichte nur noch über einen Gegenstand erzählen ("Wozu war ___?").
+- Eine Änderung als Test bei 2 Themen: Auflösung im letzten Satz, danach höchstens 2 Sekunden Abspann.
+- Neues Format aus dem Radar: Familien hinter Dingen aus deinem Alltag (Vorbild Format 4,4 mal Kanalschnitt).
+- Lange Videos: Takt nicht erhöhen, solange alle bei 0 stehen.
+
+### Vorhersage
+Fälscher (v05) und Firmenfehler (v06) Shorts holen 60 bis 120. Ein Short mit Gegenstand in der Hand schafft über 124. Lange Videos bleiben bei 0.

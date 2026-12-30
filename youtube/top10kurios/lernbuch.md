@@ -150,3 +150,44 @@ Im Fenster stehen 4 doppelte Shorts mit 0 Aufrufen (Laura Buxton, Anthony Hopkin
 
 ### Vorhersage
 Hai Shorts vom 29.12. und Orte in Deutschland (v19, v20) holen über 92 (2 mal Median). Doppelte Kopien bleiben bei 0.
+
+## 30.12.2026
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (bis 28.12., Daten bis 29.12.): 0,5 Aufrufe, Vorlauf 46 (minus 99 Prozent). Ohne doppelte Titel 10,5. Erster Fall über der Hälfte. Fällt der Median beim nächsten Lauf wieder um mehr als die Hälfte: Alarm.
+Ursache: Das Fenster besteht fast nur aus dem 28.12. Dort gingen 18 Shorts online, 7 davon als doppelte Kopie (dunkle Nächte, Tage länger, kosmischer Zufall, Mond Jahreszeiten, Schneegestöber, Basel, dazu Laura Buxton vom 27.12.). Alle 62 bis 67 Sekunden lang. Themen Antike Technik und Himmel Physik.
+Kanal 02. bis 29.12.: 30.242 Aufrufe, 122,7 Stunden, 28 Abonnenten. Angesehen statt weggewischt 38,1 Prozent, Ziel 60.
+Geld Schwelle: 28 von 1.000 Abonnenten, 22,3 von 4.000 Stunden lange Videos, 29.904 von 10 Mio. Shorts Aufrufen.
+
+### Gewinner (im Fenster, gemessen am Median ohne Kopien 10,5)
+- Der kosmische Zufall am Himmel: 44, angesehen statt weggewischt 51 Prozent
+- Das Schneegestöber unter Wasser 18, Warum unsere Tage immer länger werden 17
+- Noch unter 48 Stunden, aber klar stark: Das Geheimnis des Hammerkopfs 402 (50 Prozent nicht weggewischt), Gefangen tausend Meter unter der Erde 125, Das Atommüll Bergwerk in Niedersachsen 87
+
+### Verlierer
+- Alle 7 doppelten Kopien: 0
+- Antike Technik: Kühlschrank der Perser 0, Pantheon 0, Computer aus dem Schiffswrack 0, Dampfkraft 1, Weihwasser 1, Nanotechnologie 5
+
+### Warum
+- Hammerkopf, tausend Meter unter der Erde, Atommüll: Tiefe, Gefahr oder Deutschland Bezug, Aussage oder Rätsel, 59 bis 63 s
+- Antike Technik: Staunen ohne Gefahr und ohne Bezug zum Zuschauer, 63 bis 66 s, am späten Vormittag und Abend 28.12.
+- Himmel Physik (Tage länger, Mond, dunkle Nächte): Erklärung ohne Gefühl, Warum Frage
+
+### Muster (mindestens 3 Beiträge)
+1. Antike Technik verliert: 6 von 6 Shorts bei 0 bis 5 Aufrufen.
+2. Physik Erklärung ohne Gefahr verliert: Tage länger 17, Mond 13, dunkle Nächte 0, kosmischer Zufall 44.
+3. Tiefe und unter der Erde gewinnt weiter: Marianengraben 438, tiefster Punkt 191, tausend Meter unter der Erde 125.
+4. Doppelte Uploads holen 0, fünftes Mal bestätigt (27.12. zwei Paare, 28.12. sechs Paare).
+5. Haltekurve: auch der beste Short im Fenster verliert bei Sekunde 5 bis 8 am meisten (minus 34). Sechstes Mal bestätigt.
+
+### Haltekurven (Abfälle in Prozentpunkten)
+- Der kosmische Zufall am Himmel: Sekunde 5 bis 8 minus 34, 0 bis 3 minus 15, 56 bis 59 minus 12
+- Schneegestöber, Tage länger, Weihwasser, Nanotechnologie, Basel: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Plan: Antike Technik und Himmel Physik gestrichen. Tiefe, Gefahr und Mitmach am eigenen Körper nach vorne.
+- Neues Format aus dem Radar: "Was steckt wirklich in ___", 3D Schnitt durch etwas Kleines am Körper (Vorbild Format 18,9 mal Kanalschnitt).
+- Upload bleibt die größte Bremse: jeder Titel nur einmal, höchstens 10 Shorts am Tag. Am 29. und 30.12. keine Kopien mehr gesehen.
+- Test 30 bis 40 Sekunden läuft ab 01.01. (Inseln, Meeresgrund, Wetter Shorts sind 40 bis 45 s).
+
+### Vorhersage
+Der Median steigt beim nächsten Lauf wieder über 40, wenn der 29.12. ins Fenster kommt (Hammerkopf 402, tausend Meter 125). Haushalt Gift (30.12.) und Inseln (01.01.) holen über 2 mal Median. Pyramiden bleiben unter Median.

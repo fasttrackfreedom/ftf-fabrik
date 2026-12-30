@@ -102,3 +102,44 @@ Kanal 01. bis 28.12.: 2.846 Aufrufe, 9,2 Stunden, 2 Abonnenten. Angesehen statt 
 
 ### Vorhersage
 Casino Shorts (v07, 29.12.) und Wahrnehmungstests (v08) holen über 240. Aufschieben (v06) bleibt unter 120, Stand jetzt 10 bis 49.
+
+## 30.12.2026
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (bis 28.12., Daten bis 29.12.): 82 Aufrufe, Vorlauf 119 (minus 31 Prozent, kein Alarm).
+Kanal 02. bis 29.12.: 3.010 Aufrufe, 9,6 Stunden, 3 Abonnenten. Angesehen statt weggewischt 27,4 Prozent, Ziel 60. Lange Videos Median 4,5.
+Geld Schwelle: 3 von 1.000 Abonnenten, 2,6 von 4.000 Stunden lange Videos, 3.040 von 10 Mio. Shorts Aufrufen.
+
+### Gewinner (ab 164)
+- Das erschreckendste Experiment der Psychologie: 376 (4,6 mal)
+- Der Köder Trick bei Abos: 226 (2,8 mal)
+- Der blinde Fleck in jedem Auge: 189 (2,3 mal)
+- Die Hälfte hat den Gorilla nicht gesehen: 178 (2,2 mal)
+- Der Trick hinter kostenlos testen: 168 (2,0 mal)
+
+### Verlierer (unter 41)
+- Aufschieben (v06): Arbeit auf morgen 18, Studie aus Bochum 18, Planungsfehlschluss 10
+- Warum du im Traum nicht wegläufst 0
+
+### Warum
+- Experiment, Gorilla, blinder Fleck: echtes Experiment oder Test, den man selbst erlebt, Rätsel, 56 bis 62 s
+- Köder Trick, kostenlos testen: Trick, der dir selbst passiert, Selbstbezug, 53 bis 57 s
+- Aufschieben: Erklärung ohne Gefühl, Fachbegriff im Titel, 62 bis 64 s
+
+### Muster (mindestens 3 Beiträge)
+1. Experiment oder Selbsttest gewinnt: Experiment 376, blinder Fleck 189, Gorilla 178.
+2. Erklärthemen verlieren weiter: Aufschieben 18, 18, 10, dazu Jetzt 51, Kitzeln 61. Vorhersage vom 29.12. bestätigt.
+3. Haltekurve: 3 von 3 gemessenen Gewinnern verlieren bei Sekunde 4 bis 8 am meisten (minus 23, 44, 34).
+4. Casino Shorts (29.12., noch unter 48 Stunden) stehen bei 17 bis 69, die Vorhersage über 240 trifft bisher nicht zu.
+
+### Haltekurven
+- Experiment: Sekunde 5 bis 8 minus 23, 8 bis 11 minus 20, 2 bis 5 minus 17
+- Köder Trick: 4 bis 7 minus 44, 7 bis 10 minus 18
+- Blinder Fleck: 4 bis 7 minus 34, 8 bis 11 minus 16
+- Planungsfehlschluss, Arbeit auf morgen, Bochum: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Plan: Fachbegriff Titel und Erklärthemen raus. Jeder Short startet mit einem Experiment oder einer Aufgabe zum Mitmachen.
+- Neues Format aus dem Radar: Mitmach Test als erster Satz, Kommentar als Zahl von 1 bis 5 (Vorbild Format 5,4 mal Kanalschnitt).
+
+### Vorhersage
+Verbotene Experimente (v11) holen über 164 pro Short. Casino bleibt unter Median. Der Median steigt beim nächsten Lauf nicht über 100, weil Aufschieben und Casino im Fenster liegen.

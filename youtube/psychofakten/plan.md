@@ -13,24 +13,25 @@
 9. 10 falsche Erinnerungen, die sich komplett ECHT anfühlten (v09)
 10. 10 Angst Experimente, die selbst Forscher ÜBERRASCHTEN (v10)
 
-## Offene Themen (Viral Chef, Stand 29.12.2026 abends, siehe lernbuch.md)
-Alle Themen haben die Hook Prüfung bestanden. Der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine Zahl (alle Shorts verlieren bei Sekunde 3 bis 9 am meisten).
-Erklärthemen ohne Gefühl (Träume, Aufschieben, Gehirn heimlich) werden nicht wiederholt.
+## Offene Themen (Viral Chef, Stand 30.12.2026, siehe lernbuch.md)
+Produziert seit 29.12.: v11 Experimente, die heute VERBOTEN wären, v12 Was würdest DU tun? 10 Entscheidungen.
+Alle Themen haben die Hook Prüfung bestanden. Jeder Short startet mit einem Experiment oder einer Aufgabe zum Mitmachen, nie mit einem Fachbegriff. Der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine Zahl (3 von 3 Gewinnern verlieren bei Sekunde 4 bis 8 am meisten, Köder Trick minus 44).
+Erklärthemen ohne Gefühl (Träume, Aufschieben, Gehirn heimlich, Planungsfehlschluss) werden nicht wiederholt. Keine Diagnosen, keine Ratschläge zu psychischen Erkrankungen.
 
-Gewinner Muster (konkretes Experiment, Test oder Geschichte mit Zahl):
-1. 10 Experimente, die heute verboten wären (v11 geschrieben 29.12.)
-2. 10 Studien, in denen ganz normale Menschen Unerwartetes taten
-3. 10 Selbsttests, bei denen dein Gehirn dich sofort belügt (Vorbild blinder Fleck 186: der Zuschauer macht mit)
-4. 10 Tests, die zeigen, wie leicht du zu beeinflussen bist
+Gewinner Muster (echtes Experiment, Selbsttest oder Trick, der dir passiert):
+1. 10 Selbsttests, bei denen dein Gehirn dich sofort belügt (blinder Fleck 189, Gorilla 178)
+2. 10 Studien, in denen ganz normale Menschen Unerwartetes taten (Experiment 376)
+3. 10 Tests, die zeigen, wie leicht du zu beeinflussen bist
+4. 10 Tricks, mit denen Abos und Gratis Angebote dich festhalten (Köder Trick 226, kostenlos testen 168)
 5. 10 echte Fälle, in denen eine ganze Gruppe völlig falsch lag
 6. 10 Experimente mit Belohnung, die zeigen, warum wir schwach werden
-7. 10 Zahlentricks, mit denen Läden dich täuschen
+7. 10 Experimente, in denen nur der Name oder das Aussehen anders war (Ungerechtigkeit, gleiche Arbeit, andere Note)
 
 Gewinner mit genau einer Änderung (Shorts 30 bis 40 Sekunden):
 8. 10 Experimente mit Kindern, die unser Denken verändert haben
 9. 10 Momente, in denen Menschen einer Gruppe blind gefolgt sind
 
-Neues Format aus der Marktprüfung (Dilemma Frage an den Zuschauer, Auflösung mit echter Studie, Vorbild Format psychologie fakten kalle "... Ziehst du es an?", 68.238 bei 6.656 Schnitt der letzten 18 Shorts, 10,3 mal):
-10. Was würdest du tun? 10 Entscheidungen, die zeigen, wie du tickst (v12 geschrieben 29.12., neues Format vorgezogen)
+Neues Format aus der Marktprüfung (Mitmach Test als erster Satz, Bild bleibt eine Sekunde für die Aufgabe stehen, Ergebnis als Zahl von 1 bis 5 in die Kommentare, Vorbild Format HirnWirbel "Menschen ohne Kopfkino", 370.189 bei 68,6K Schnitt der letzten 20 Shorts, 5,4 mal, siehe radar/2026-12-30.md):
+10. Mach mit: 10 Tests, die zeigen, wie dein Kopf Bilder macht
 
-Später: 10 Sätze, die du nie sagen solltest, laut Psychologie; Farben und Stimmung, Musik und Gehirn, Glück, Sprache, Geld irrational ausgeben (nur als Experiment erzählen).
+Später: 10 Sätze, die du nie sagen solltest, laut Psychologie; Farben und Stimmung, Musik und Gehirn, Glück, Sprache, Geld irrational ausgeben (nur als Experiment erzählen). Casino erst wieder, wenn v07 nach 48 Stunden über Median liegt (Stand 17 bis 69).
