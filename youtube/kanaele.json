@@ -110,8 +110,8 @@
   "shorts_per_video": 6,
   "hashtags": "#engineering #3danimation #howitsmade #megaprojects",
   "start": "2026-12-29",
-  "aktiv": false,
-  "stil": "html_pause",
+  "aktiv": true,
+  "stil": "html",
   "skill": "explainer-video",
   "palette": {
    "bg": "#0e1a24",
@@ -142,8 +142,8 @@
   "shorts_per_video": 6,
   "hashtags": "#unsolvedmysteries #mystery #3danimation #history",
   "start": "2026-12-29",
-  "aktiv": false,
-  "stil": "html_pause",
+  "aktiv": true,
+  "stil": "html",
   "skill": "explainer-video",
   "palette": {
    "bg": "#0b1118",
