@@ -27,5 +27,5 @@ ein kleiner Mensch (1,7 m) als Maßstab in jeder Szene, eine große Zahl pro Sat
 | 19 | How a Container Port Moves 100,000 Boxes a Week | Maschinen und Abläufe |
 | 20 | 10 Tallest Statues in the World, Next to a Human | Größenvergleich |
 
-Erledigt: v01 und v02 (youtube/megabuilt3d/v01, v02). Die Seiten v01/v02 teilen dieselbe Engine, damit der Kanal einheitlich aussieht;
+Erledigt: v01, v02, v03 und v04 (youtube/megabuilt3d/v01, v02, v03 = 15 Deepest Holes and Mines, v04 = 15 Longest Bridges). Die Seiten v01/v02 teilen dieselbe Engine, damit der Kanal einheitlich aussieht;
 für neue Videos den Engine Teil aus v02/index.html bis "WORLD" übernehmen und nur Modelle, Beats und Effekte neu schreiben.
