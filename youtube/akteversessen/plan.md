@@ -16,6 +16,8 @@
 13. 15 Geisterschiffe und was man an Bord fand (v13)
 14. 15 Fundstücke, die bis heute NIEMAND erklären kann (v14)
 15. 15 Höhlen und Tunnel, die niemand erklären kann (v15)
+16. 15 Schiffe voller Gold, die bis heute niemand hob (v16)
+17. 15 Schätze, die Taucher in Seen und Flüssen fanden (v17)
 
 ## Offene Themen (Viral Chef, Stand 30.12.2026, siehe lernbuch.md)
 Produziert seit 29.12.: v12 Bauwerke, v13 Geisterschiffe, v14 Fundstücke, v15 Höhlen und Tunnel.
