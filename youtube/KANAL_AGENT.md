@@ -3,7 +3,7 @@
 Ziel: insgesamt 15 Kanäle unter support@fasttrackfreedom.de, ein neuer Kanal pro Tag. Stufe 1: höchstens 5 aktive Kanäle bis 2026-12-27, danach weiter bis 15. Ab 2026-12-28 die 9 Kanäle mit "stil": "html" in Plan Reihenfolge, einer pro Tag.
 Reihenfolge: youtube/kanal_plan.json von oben nach unten, nur Einträge, die noch nicht in youtube/kanaele.json stehen.
 
-PAUSE bis 2027-01-09 (Wunsch Alexander, Regel viral-chef): keine neuen Kanäle, bis die Ergebnisse stehen. Danach entscheidet Alexander.
+TAKT seit 30.12.2026 (Wunsch Alexander): genau ein neuer Kanal pro Woche, Lauf montags, letzter Lauf am 22.02.2027. Ab dem 01.03.2027 keine neuen Kanäle mehr, bis Alexander neu entscheidet. Die Regel ein Kanal pro Tag gilt nicht mehr, maßgeblich ist ein Kanal pro Kalenderwoche. Reihenfolge nach kanal_plan.json.
 
 Ablauf pro Lauf (eingebauter Browser auf Alexanders Mac):
 ## Konzept Schritt (Pflicht vor Schritt 2, für jeden neuen Kanal außer "stil": "sim")
