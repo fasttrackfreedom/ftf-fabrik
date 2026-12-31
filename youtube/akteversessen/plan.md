@@ -18,6 +18,10 @@
 15. 15 Höhlen und Tunnel, die niemand erklären kann (v15)
 16. 15 Schiffe voller Gold, die bis heute niemand hob (v16)
 17. 15 Schätze, die Taucher in Seen und Flüssen fanden (v17)
+18. 15 Schatzinseln und was dort WIRKLICH im Boden lag (v18)
+19. 15 Funde aus Eis und Moor: uralt und wie NEU (v19)
+20. 15 Steinkreise, deren Zweck bis heute NIEMAND kennt (v20, offenes Thema 7)
+21. 15 Kronjuwelen und Meisterwerke, die plötzlich VERSCHWANDEN (v21, offenes Thema 6)
 
 ## Offene Themen (Viral Chef, Stand 30.12.2026, siehe lernbuch.md)
 Produziert seit 29.12.: v12 Bauwerke, v13 Geisterschiffe, v14 Fundstücke, v15 Höhlen und Tunnel.
