@@ -12,6 +12,7 @@ Jedes Thema wird ein langes Video aus 15 bis 18 Kettenfragen. Keine Anlageberatu
 6. 15 Fehler, die Firmen ein Vermögen kosteten (v06)
 7. 15 Steuern, die es WIRKLICH gab: Fenster, Bärte und Urin (v07)
 8. 15 Staaten, die PLEITE gingen: von Spanien bis Argentinien (v08)
+9. Wozu war das? 15 alte Dinge, mit denen man bezahlte oder sparte (v09, aus Gewinner Muster 7)
 Hinweis: v04 (Tulpe) ist für 28.12. geplant gewesen, steht aber nicht im Studio. v05 bis v08 fehlen in QUEUE.json.
 
 ## Offene Themen (Viral Chef, Stand 30.12.2026, siehe lernbuch.md)
