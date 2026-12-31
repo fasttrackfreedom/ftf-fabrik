@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "SIE SPÜRTE FAST KEINEN SCHMERZ",
+   "title": "Die Frau ohne Schmerz"
+  },
+  {
+   "seg": "p10",
+   "hook": "DAS IST KEIN DRECK",
+   "title": "Ohrenschmalz ist dein Schutzschild"
+  },
+  {
+   "seg": "p9",
+   "hook": "DEINE TRÄNEN TÖTEN BAKTERIEN",
+   "title": "Deine Tränen sind eine Waffe"
+  },
+  {
+   "seg": "p2",
+   "hook": "ZELLEN DIE BAKTERIEN FRESSEN",
+   "title": "In dir leben Fresszellen"
+  },
+  {
+   "seg": "p6",
+   "hook": "HUNDERTE MAL AM TAG GERETTET",
+   "title": "Diese Klappe rettet dich täglich"
+  },
+  {
+   "seg": "p3",
+   "hook": "ECHSEN MACHEN SICH FIEBER",
+   "title": "Warum Fieber dich rettet"
+  }
+ ]
+}

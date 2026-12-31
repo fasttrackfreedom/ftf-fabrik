@@ -1,0 +1,26 @@
+{
+ "per_video": 4,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "DER WELTUNTERGANG FIEL AUS",
+   "title": "Die Welt ging nicht unter"
+  },
+  {
+   "seg": "p8",
+   "hook": "SIE KONNTEN NICHT AUFHÖREN",
+   "title": "Das Lachen, das nie aufhörte"
+  },
+  {
+   "seg": "p6",
+   "hook": "DIESES PFERD KANN RECHNEN?",
+   "title": "Das Pferd, das rechnen konnte"
+  },
+  {
+   "seg": "p4",
+   "hook": "DIE PANIK GAB ES NIE",
+   "title": "Die berühmteste Panik war erfunden"
+  }
+ ]
+}

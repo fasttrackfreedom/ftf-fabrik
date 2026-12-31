@@ -1,0 +1,26 @@
+{
+ "per_video": 4,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p4",
+   "hook": "GLEICHER WEIN, ANDERER PREIS",
+   "title": "Teurer Wein schmeckt dir besser"
+  },
+  {
+   "seg": "p3",
+   "hook": "DIESE PILLE IST LEER",
+   "title": "Die teure Pille ohne Wirkstoff"
+  },
+  {
+   "seg": "p10",
+   "hook": "SCHAU NICHT NACH OBEN",
+   "title": "Warum alle nach oben schauen"
+  },
+  {
+   "seg": "p5",
+   "hook": "ER REDETE NUR UNSINN",
+   "title": "Experten feiern einen Schauspieler"
+  }
+ ]
+}

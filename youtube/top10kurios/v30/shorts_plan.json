@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "KLEINER ALS EIN STECKNADELKOPF",
+   "title": "Das tödlichste Tier in Deutschland"
+  },
+  {
+   "seg": "p5",
+   "hook": "EINE HALBE MILLION GIFTHAARE",
+   "title": "Diese Raupe musst du nicht anfassen"
+  },
+  {
+   "seg": "p9",
+   "hook": "ER WARTET UNTER DEINEM FUSS",
+   "title": "Giftfisch am deutschen Badestrand"
+  },
+  {
+   "seg": "p2",
+   "hook": "ÜBER SIEBENHUNDERT UNFÄLLE AM TAG",
+   "title": "Gefährlichstes Tier für Autofahrer"
+  },
+  {
+   "seg": "p10",
+   "hook": "TOT UND BRENNT TROTZDEM",
+   "title": "Diese tote Qualle brennt noch"
+  },
+  {
+   "seg": "p3",
+   "hook": "SIEBEN STICHE TÖTEN EIN PFERD?",
+   "title": "Der Hornissen Mythos ist falsch"
+  }
+ ]
+}

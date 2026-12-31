@@ -1,0 +1,50 @@
+{
+ "intro": [
+  "Ixodes ricinus",
+  "Tick"
+ ],
+ "p10": [
+  "Lion's mane jellyfish",
+  "Cnidocyte"
+ ],
+ "p9": [
+  "Greater weever",
+  "Weever"
+ ],
+ "p8": [
+  "Cheiracanthium punctorium",
+  "Cheiracanthium"
+ ],
+ "p7": [
+  "Vipera berus"
+ ],
+ "p6": [
+  "Aedes albopictus",
+  "Mosquito"
+ ],
+ "p5": [
+  "Oak processionary",
+  "Thaumetopoea"
+ ],
+ "p4": [
+  "Wild boar",
+  "Grunewald (forest)"
+ ],
+ "p3": [
+  "Vespula germanica",
+  "European hornet",
+  "Wasp"
+ ],
+ "p2": [
+  "Roe deer",
+  "Roadkill"
+ ],
+ "p1": [
+  "Ixodes ricinus",
+  "Tick-borne encephalitis",
+  "Lyme disease"
+ ],
+ "outro": [
+  "Black Forest"
+ ]
+}

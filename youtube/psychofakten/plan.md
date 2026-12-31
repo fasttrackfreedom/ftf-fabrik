@@ -21,9 +21,9 @@ Erklärthemen ohne Gefühl (Träume, Aufschieben, Gehirn heimlich, Planungsfehls
 Gewinner Muster (echtes Experiment, Selbsttest oder Trick, der dir passiert):
 1. 10 Selbsttests, bei denen dein Gehirn dich sofort belügt (blinder Fleck 189, Gorilla 178)
 2. 10 Studien, in denen ganz normale Menschen Unerwartetes taten (Experiment 376)
-3. 10 Tests, die zeigen, wie leicht du zu beeinflussen bist
-4. 10 Tricks, mit denen Abos und Gratis Angebote dich festhalten (Köder Trick 226, kostenlos testen 168)
-5. 10 echte Fälle, in denen eine ganze Gruppe völlig falsch lag
+3. 10 Tests, die zeigen, wie leicht du zu beeinflussen bist (v15 geschrieben 31.12.)
+4. 10 Tricks, mit denen Abos und Gratis Angebote dich festhalten (Köder Trick 226, kostenlos testen 168) (zurückgestellt 31.12.: überschneidet sich stark mit v03, Radar warnt vor Trick Anleitungen)
+5. 10 echte Fälle, in denen eine ganze Gruppe völlig falsch lag (v16 geschrieben 31.12.)
 6. 10 Experimente mit Belohnung, die zeigen, warum wir schwach werden
 7. 10 Experimente, in denen nur der Name oder das Aussehen anders war (Ungerechtigkeit, gleiche Arbeit, andere Note)
 

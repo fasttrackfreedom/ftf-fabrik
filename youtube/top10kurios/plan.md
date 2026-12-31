@@ -7,9 +7,9 @@ Für alle: der zweite Satz bringt spätestens bei Sekunde 3 ein neues Bild oder 
 ## Gewinner Muster (Tiefe, Gefahr, Verbot, Extrem mit Alltag, Bezug zum Zuschauer), neues Thema
 1. 10 Orte tief unter der Erde, an die fast kein Mensch kommt (Marianengraben 438, tiefster Punkt 191, tausend Meter unter der Erde 125) (v28 geschrieben 30.12.)
 2. 10 verbotene Orte in Europa, an die fast niemand darf (v29 geschrieben 30.12.)
-3. 10 Dinge aus dem Mittelalter, die heute verboten wären
-4. 10 Tiere in Deutschland, die gefährlicher sind, als du denkst
-5. 10 Dinge in deinem Körper, die dich jeden Tag heimlich retten
+3. 10 Dinge aus dem Mittelalter, die heute verboten wären (offen, nächster Lauf)
+4. 10 Tiere in Deutschland, die gefährlicher sind, als du denkst (v30 geschrieben 31.12.)
+5. 10 Dinge in deinem Körper, die dich jeden Tag heimlich retten (v31 geschrieben 31.12.)
 6. 10 Dörfer am Rand der Welt und wie man dort wirklich lebt (kältestes Dorf 223, nassestes Dorf 128)
 7. 10 Tiere, die dich in Sekunden außer Gefecht setzen können (Gefahr, Hammerkopf 402)
 
