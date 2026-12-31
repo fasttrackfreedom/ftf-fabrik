@@ -13,6 +13,7 @@ Jedes Thema wird ein langes Video aus 15 bis 18 Kettenfragen. Keine Anlageberatu
 7. 15 Steuern, die es WIRKLICH gab: Fenster, Bärte und Urin (v07)
 8. 15 Staaten, die PLEITE gingen: von Spanien bis Argentinien (v08)
 9. Wozu war das? 15 alte Dinge, mit denen man bezahlte oder sparte (v09, aus Gewinner Muster 7)
+10. 15 Dinge in deiner Küche, die früher ein VERMÖGEN kosteten (v10, aus Gewinner Muster 4)
 Hinweis: v04 (Tulpe) ist für 28.12. geplant gewesen, steht aber nicht im Studio. v05 bis v08 fehlen in QUEUE.json.
 
 ## Offene Themen (Viral Chef, Stand 30.12.2026, siehe lernbuch.md)
@@ -22,7 +23,7 @@ Gewinner Muster (Ding in deiner Hand, Person mit Wendung):
 1. Was steckt in deinem Portemonnaie? 10 Geheimnisse von Scheinen und Münzen
 2. 10 Menschen, die ein Vermögen verschenkten oder verloren (Vermögen verschenkt 163)
 3. Sie erfanden es, reich wurden andere: 10 Erfinder, die leer ausgingen
-4. 10 Dinge in deiner Küche, die früher ein Vermögen kosteten (Salz, Pfeffer, Zucker, Ananas)
+4. 10 Dinge in deiner Küche, die früher ein Vermögen kosteten (Salz, Pfeffer, Zucker, Ananas) erledigt in v10
 5. 10 Marken, die du jeden Tag siehst, und die Menschen dahinter
 6. Die reichsten Familien der Geschichte, die alles verloren haben
 7. Wozu war das? 10 alte Gegenstände, mit denen früher bezahlt oder gespart wurde
