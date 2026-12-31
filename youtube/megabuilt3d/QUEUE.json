@@ -15,12 +15,15 @@
   "done_long": true,
   "done_shorts": 6,
   "done_thumb": false,
-  "id": "zDmo8NOPGpw"
+  "id": "zDmo8NOPGpw",
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
+  "done_link": false,
+  "link_note": "Verknuepfen klappt nicht (kein Video waehlbar), vermutlich Bestaetigung noetig"
  },
  {
   "v": "megabuilt3d/v02",
   "kanal": "megabuilt3d",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "long": "00:45",
   "shorts": [
    "01:05",
@@ -30,8 +33,12 @@
    "02:25",
    "02:45"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": false,
+  "id": "hIoYUbqwGow",
+  "done_link": false,
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
+  "note": "von 2026-12-31 auf 2027-01-01 verschoben, Termin lag in der Vergangenheit"
  }
 ]
