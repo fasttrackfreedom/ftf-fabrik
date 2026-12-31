@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:46:01.219898+00:00",
+ "generated": "2026-12-31T22:03:14.497090+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -731,10 +731,27 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 94,
+    "media_count": 95,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18046704731778236",
+     "caption": "You collected ideas in 2026 and launched none? 📒\n\nSave these prompts for January. Send this to the friend with a new bus",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhn2zjPHpHg/",
+     "timestamp": "2026-12-31T18:20:02+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18088203458751490",
      "caption": "Midnight, and your phone is full of New Year texts 🎆\n\nSave these prompts for tonight. Send this to the friend who always",
@@ -762,13 +779,13 @@
      "permalink": "https://www.instagram.com/reel/Dhl25UuBE_x/",
      "timestamp": "2026-12-30T23:43:08+0000",
      "insights": {
-      "reach": 122,
+      "reach": 123,
       "saved": 0,
       "shares": 0,
-      "views": 136,
+      "views": 137,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 15536,
-      "reels_skip_rate": 29.3
+      "ig_reels_avg_watch_time": 15427,
+      "reels_skip_rate": 29.8
      }
     },
     {
@@ -1429,25 +1446,6 @@
       "views": 0,
       "total_interactions": 0
      }
-    },
-    {
-     "id": "18512270590102141",
-     "caption": "Still explaining your offer in every DM?\n\nAnswer three questions and get your landing page within 24 hours. Built with A",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "REELS",
-     "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/reel/DhTVrlmMd6a/",
-     "timestamp": "2026-12-23T19:06:15+0000",
-     "insights": {
-      "reach": 8,
-      "saved": 0,
-      "shares": 0,
-      "views": 8,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 802,
-      "reels_skip_rate": 100
-     }
     }
    ]
   },
@@ -1503,13 +1501,13 @@
      "permalink": "https://www.instagram.com/reel/DhmykjohcGi/",
      "timestamp": "2026-12-31T08:24:17+0000",
      "insights": {
-      "reach": 52,
+      "reach": 53,
       "saved": 0,
       "shares": 0,
-      "views": 55,
+      "views": 56,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 9963,
-      "reels_skip_rate": 44.2
+      "ig_reels_avg_watch_time": 9821,
+      "reels_skip_rate": 45.3
      }
     },
     {
@@ -1573,13 +1571,13 @@
      "permalink": "https://www.instagram.com/reel/DhkNO2XCelT/",
      "timestamp": "2026-12-30T08:19:29+0000",
      "insights": {
-      "reach": 70,
+      "reach": 71,
       "saved": 0,
       "shares": 0,
-      "views": 74,
+      "views": 75,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 7329,
-      "reels_skip_rate": 47.1
+      "ig_reels_avg_watch_time": 7274,
+      "reels_skip_rate": 46.5
      }
     },
     {
@@ -2022,13 +2020,13 @@
      "permalink": "https://www.instagram.com/reel/DhmyeIVtg74/",
      "timestamp": "2026-12-31T08:23:35+0000",
      "insights": {
-      "reach": 123,
+      "reach": 126,
       "saved": 0,
       "shares": 0,
-      "views": 137,
+      "views": 138,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 16720,
-      "reels_skip_rate": 29.8
+      "ig_reels_avg_watch_time": 16413,
+      "reels_skip_rate": 30.4
      }
     },
     {
