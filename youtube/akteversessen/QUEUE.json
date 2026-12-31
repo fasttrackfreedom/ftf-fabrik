@@ -324,5 +324,22 @@
   "id": "MwsWGpYok-E",
   "done_link": false,
   "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
+ },
+ {
+  "v": "akteversessen/v18",
+  "kanal": "akteversessen",
+  "date": "2027-01-03",
+  "long": "11:00",
+  "shorts": [
+   "11:20",
+   "11:40",
+   "12:00",
+   "12:20",
+   "12:40",
+   "13:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
