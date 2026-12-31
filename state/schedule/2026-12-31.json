@@ -498,6 +498,19 @@
  },
  {
   "acct": "theaifreeway",
+  "kind": "reel",
+  "studio": "typo",
+  "url": "https://claudeweg.vercel.app/m/studio/typo.mp4",
+  "caption": "One typo. $150 million gone. ⌨️\n\nFebruary 28, 2017. One wrong entry took down a big piece of the internet. Send this to someone who never double checks.\n\nThis channel runs on AI autopilot. Want to make money with it? Check the link in my bio.\n\nFollow @the.ai.freeway for more.\n\nSource: AWS: Summary of the Amazon S3 Service Disruption, February 28, 2017; NPR, March 3, 2017: Amazon and the $150 Million Typo (loss estimate by Cyence for S&P 500 companies)\n\n#coding #cloud #techfail #techhistory #tech",
+  "at": "2026-12-31T23:30:00+00:00",
+  "sound": {
+   "id": "275476500527361",
+   "titel": "Evidence",
+   "laut": 9
+  }
+ },
+ {
+  "acct": "theaifreeway",
   "kind": "story",
   "url": "https://claudeweg.vercel.app/m/2026-12-31/theaifreeway/story3.jpg",
   "caption": "",

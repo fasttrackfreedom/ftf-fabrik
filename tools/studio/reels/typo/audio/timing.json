@@ -1,0 +1,55 @@
+{
+ "duration": 42.899,
+ "sentences": [
+  {
+   "text": "One typo costs companies an estimated one hundred fifty million dollars.",
+   "start": 0.0,
+   "end": 4.254
+  },
+  {
+   "text": "February twenty seventeen. An engineer wants to switch off just a few servers.",
+   "start": 4.374,
+   "end": 9.683
+  },
+  {
+   "text": "But one entry in the command is wrong. Enter. And way too many servers go dark.",
+   "start": 9.803,
+   "end": 15.067
+  },
+  {
+   "text": "Suddenly, apps and websites all over the internet stop working.",
+   "start": 15.187,
+   "end": 18.932
+  },
+  {
+   "text": "The fix sounds easy. Turn it off and on again. But nobody had fully restarted these systems in years.",
+   "start": 19.052,
+   "end": 24.716
+  },
+  {
+   "text": "And the status page? It couldn't show the outage. It needed the same broken system.",
+   "start": 24.836,
+   "end": 29.989
+  },
+  {
+   "text": "It took more than four hours. Now the tool blocks anyone who tries to remove too many servers.",
+   "start": 30.109,
+   "end": 34.881
+  },
+  {
+   "text": "Send this to someone who never double checks.",
+   "start": 35.001,
+   "end": 37.31
+  },
+  {
+   "text": "This channel runs on AI autopilot.",
+   "start": 37.43,
+   "end": 39.61
+  },
+  {
+   "text": "Want to make money with it? Check the link in my bio.",
+   "start": 39.73,
+   "end": 42.379
+  }
+ ]
+}
