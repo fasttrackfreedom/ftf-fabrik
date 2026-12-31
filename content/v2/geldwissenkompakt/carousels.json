@@ -381,5 +381,90 @@
     "Richtung, Fakten und echte Fragen bleiben bei einem Menschen. Wer wissen will, wie das System aufgebaut ist: Link in der Bio."
    ]
   ]
+ },
+ {
+  "title": "Was ist eine *Anleihe*? *In 6 Folien* erklärt.",
+  "sub": "Das Wichtigste *kompakt*:",
+  "img": "paper documents desk",
+  "slides": [
+   [
+    "1. Die Idee",
+    "Eine Anleihe ist ein Kredit, den du gibst. Du leihst einem Staat oder einer Firma Geld."
+   ],
+   [
+    "2. Der Zins",
+    "Dafür bekommst du in der Regel regelmäßig Zinsen, den sogenannten Kupon."
+   ],
+   [
+    "3. Die Laufzeit",
+    "Am Ende der Laufzeit bekommst du den Nennwert zurück, wenn der Schuldner zahlen kann."
+   ],
+   [
+    "4. Das Risiko",
+    "Kann der Schuldner nicht zahlen, kann Geld verloren gehen. Deshalb gibt es Ratings für die Bonität."
+   ],
+   [
+    "5. Kurs und Zins",
+    "Steigen die Marktzinsen, fallen meist die Kurse älterer Anleihen. Fallen sie, steigen die Kurse meist."
+   ],
+   [
+    "6. Merke",
+    "Anleihe heißt: Du bist der Geldgeber. Nur Wissen, keine Anlageempfehlung."
+   ]
+  ]
+ },
+ {
+  "title": "Der *Leitzins* ändert sich. Und *dein Konto* merkt es.",
+  "sub": "*5 Fakten* einfach erklärt:",
+  "img": "bank building city",
+  "slides": [
+   [
+    "1. Was ist das?",
+    "Der Leitzins ist der Zins, zu dem sich Banken Geld bei der Zentralbank leihen oder dort anlegen. Im Euroraum entscheidet das die EZB."
+   ],
+   [
+    "2. Warum ändern?",
+    "Die Zentralbank nutzt ihn vor allem, um die Inflation in Richtung ihres Ziels zu lenken."
+   ],
+   [
+    "3. Sparkonto",
+    "Steigt der Leitzins, steigen oft auch die Zinsen für Tagesgeld. Sinkt er, sinken sie meist."
+   ],
+   [
+    "4. Kredite",
+    "Auch Kredite und Baufinanzierungen werden meist teurer, wenn der Leitzins steigt."
+   ],
+   [
+    "5. Merke",
+    "Der Leitzins wirkt nicht sofort und nicht bei jeder Bank gleich. Nur Wissen, keine Beratung."
+   ]
+  ]
+ },
+ {
+  "title": "*Tilgung* einfach erklärt. Warum die Rate *gleich* bleibt.",
+  "sub": "*5 Folien* zum Kredit:",
+  "img": "house keys calculator",
+  "slides": [
+   [
+    "1. Was ist Tilgung?",
+    "Tilgung ist der Teil der Rate, mit dem du den Kredit wirklich zurückzahlst. Der Rest sind Zinsen."
+   ],
+   [
+    "2. Annuität",
+    "Bei vielen Krediten bleibt die Monatsrate gleich. Diese feste Rate heißt Annuität."
+   ],
+   [
+    "3. Die Verschiebung",
+    "Am Anfang sind die Zinsen hoch, weil noch viel Schuld offen ist. Mit jeder Rate wird der Zinsanteil kleiner und der Tilgungsanteil größer."
+   ],
+   [
+    "4. Sondertilgung",
+    "Manche Verträge erlauben Extrazahlungen. Sie verkürzen die Laufzeit, wenn der Vertrag es zulässt."
+   ],
+   [
+    "5. Merke",
+    "Schau in den Tilgungsplan: Er zeigt Rate für Rate, wie viel Zins und wie viel Tilgung drin ist. Nur Wissen, keine Beratung."
+   ]
+  ]
  }
 ]
