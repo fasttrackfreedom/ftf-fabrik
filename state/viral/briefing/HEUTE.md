@@ -1,202 +1,205 @@
 # Viral Briefing
-Stand: 2026-12-30, Zahlen von 16:21 UTC. Gilt für Reels am 31.12. und 1.1. (Reste bis 3.1.). Regeln: tools/viral/REGELBUCH.md
-Kleine Fallzahl: 31 eigene 3D Reels, 8 bis 88 Stunden alt.
+Stand: 2026-12-31, Zahlen von 16:22 UTC. Gilt für Reels am 1.1. und 2.1. (Reste bis 4.1.). Regeln: tools/viral/REGELBUCH.md
+Kleine Fallzahl: 37 eigene 3D Reels mit Zahlen, 7 bis 112 Stunden alt.
 
 ## Was heute anders gemacht wird
-1. **Keine neuen Silvester Reels mehr.** Alle fünf eigenen zu Silvester und Neujahr blieben bei 113 bis 134 Aufrufen. Das Vorbild gewann mit Reels vom 20. bis 24.12., seine Silvester Reels ab dem 25.12. lagen meist bei 0,3 bis 0,7. Anlässe künftig 7 bis 11 Tage vorher.
-2. **Person oder Ding in seltsamer Lage statt "du bist in Gefahr".** Vier eigene Gefahr Reels nach dem Aufzug: 38 bis 49 Prozent weggewischt, keines brach aus. Late Fee, Motte und Goldwürfel: 30 bis 31.
-3. **Eine Zahl oder offene Größe in den ersten Satz**, wenn das Thema eine hergibt.
-4. **Kein erster Satz mit "Warum"** (Median 51 statt 39 Prozent weggewischt).
-5. **Weiterleiten Satz bleibt**, sein Nutzen ist bei uns aber noch offen: sieben Reels damit, null Teilungen.
+1. **Eine dritte Person oder Firma verliert eine genaue Summe, und die Summe steht im ersten Satz.** Drei von drei eigenen Reels bei 30 bis 31 Prozent Wegwischquote, der Median aller eigenen liegt bei 40.
+2. **Kein "du" im ersten Satz.** Mit Ansprache 45 Prozent (20 Reels), ohne "du" und ohne "Warum" 37 (15 Reels).
+3. **Keine Frage im ersten Satz.** Mit Frage 45 Prozent (14 Reels), ohne 39 (23 Reels).
+4. **Keine Körper Missgeschicke mehr.** Ring 57, Wunderkerze 50, Fluchen 48, Gummihand 41, Sektkorken 39.
+5. **Schlagzeile im ersten Bild ist die Zahl selbst**, wenn es eine gibt.
 
 ## Ausreißer der letzten 7 Tage und warum man bleibt
-- Böller im Gully (724.423 Aufrufe, 802 Follower, Faktor 134): Der Zuschauer tut es im ersten Satz selbst, 11 erkannte Wörter im ersten Bild, endet mit einer ehrlichen Frage an den Zuschauer, 5 Hashtags. Schwach beim selben Konto: Weihnachtsbaum (0,2), Pilot (0,3), Like gleich Böller (0,3 bis 1,5), Tiefsee mit "Du springst" (0,8). "Du" allein trägt also auch dort nicht.
-- Nasenring im Stuhl (13,0 Mio., 6,3), Plazenta rettet Augenlicht (8,6 Mio., 4,2), Ehering verloren (5,3 Mio., 2,6): eine Person, ein kleines Ding, eine Folge. Schwach beim selben Konto: Sport Helden (0,35 bis 0,4), Wall Street Name (0,7), "Was wäre, wenn alle Toten" (0,5).
-- haiwayakte Akte 5 (112.292, 334 Follower, 27,9): absurder Fall. Akten 13 bis 17 nur 500 bis 950. Serie ohne starken Einzelfall fällt.
-- Nicht als Muster gewertet: digitalsamaritan (1.126, Anzeige), garyvee, madamemoneypenny, vvanedwards, aliabdaal, lewishowes (Median passt nicht zur Größe oder Personenbekanntheit).
-- Enden und Aufforderung: Teilen in der Beschreibung 19 Prozent Ausreißer statt 14. Link in Bio 9 statt 15. Über 10 Hashtags 5 statt 15 (60 Reels).
-- Ton: starke 17,5 und schwache 19 Akzente in den ersten 3 Sekunden, kein Unterschied. Welche Musik in fremden Reels läuft, liefert die Schnittstelle nicht. Musik weiter nach Stimmung aus config/sound_pool.json.
+- Böller im Gully (766.092 Aufrufe, 837 Follower, Faktor 178, der Faktor ist wegen des kleinen Medians kaum aussagekräftig, die Aufrufe schon): bekannte Handlung, sofort sichtbare Folge, 11 erkannte Wörter im ersten Bild, endet mit einer Frage an den Zuschauer, 5 Hashtags. Schwach beim selben Konto: Geldautomat mit vier Figuren (0,5), Pilot (0,4), Weihnachtsbaum (0,3).
+- Nasenring im Stuhl (13,4 Mio., 6,4), Plazenta rettet Augenlicht (8,8 Mio., 4,2), Ehering verloren (5,4 Mio., 2,6). Schwach beim selben Konto: Olympia Held (0,4), Wüstenkäfer (0,5), Fabrikarbeiter mit 40 Verbrechen (0,5). Das Muster ist dort echt, bei uns fiel es mit dem Ring durch.
+- Schneeketten auf Knopfdruck (6,4 Mio., Faktor 29, https://www.instagram.com/reel/DhlCNb0khvC/): ein Ding löst vor deinen Augen ein Winterproblem. Keine Hashtags, keine Aufforderung. Ein Tag alt, großes Konto, deshalb nur ein Hinweis.
+- Kleines deutsches Konto (352 Follower): Dieselbe Geschichte brachte als Akte 16 nur 866 Aufrufe, zwei Tage später neu verpackt mit 14 Zeichen Beschreibung 20.123. Einzelfall.
+- Nicht als Muster gewertet: digitalsamaritan (Anzeige), garyvee, madamemoneypenny, vvanedwards, aliabdaal, lewishowes (Median passt nicht zur Größe oder Personenbekanntheit).
+- Stark gegen schwach (30 zu 15 Reels): erster Satz 9 statt 15 Wörter, 2 statt 0 Fragen im Video, 5 statt 4 erkannte Wörter im ersten Bild, 1,3 statt 1,6 Schnitte je 10 Sekunden.
+- Enden und Aufforderung: Teilen in der Beschreibung 19 Prozent Ausreißer statt 14. Link in Bio 10 statt 14. Über 10 Hashtags 5 statt 14 (61 Reels).
+- Ton: 17 zu 19 Akzente in den ersten 3 Sekunden, kein Unterschied. Welche Musik in fremden Reels läuft, liefert die Schnittstelle nicht. Musik weiter nach Stimmung aus config/sound_pool.json.
 - Bio: Kleine Vorbilder versprechen Takt oder Serie und fordern zum Folgen auf. Unseren sechs Bios fehlt beides, vieren fehlt der Link.
 
 ## Eigene Reels, letzte 3 Tage
-- Bestätigt: Zahl plus konkrete Person (Late Fee: 31 Prozent weggewischt, 12,9 Sekunden Haltedauer). Ding mit offener Größe (Goldwürfel: 30 Prozent, 15,8 Sekunden). "Warum" bleibt schwach (45 bis 58).
-- Widerlegt: Eigene Gefahr als Standard Muster, Anlass am Vortag (jeweils mindestens 3 Reels). Beide Regeln geändert.
-- Reichweite: 25 von 31 Reels enden bei 85 bis 130 erreichten Leuten, also nach der ersten Testgruppe.
-- Technik: holzmaus (theaifreeway) steht nach 41 Stunden bei 0 Aufrufen und wurde nicht ausgespielt. Ursache unbekannt. Thema nicht als widerlegt werten.
+- Bestätigt: genaue Summe plus dritte Person (oldcode 29,5 Prozent, 15,6 Sekunden. fitness 30,0 Prozent, 16,7 Sekunden, zusammen mit kaffeekamera die längste Haltedauer). Szene, in der jemand etwas übersieht (gorilla 34).
+- Widerlegt: Missgeschick am Körper als Muster für claudeweg (5 Reels, Median 48). Regel geändert. Ding mit offener Größe ist kein Selbstläufer (geldkoffer 49 nach goldwuerfel 30).
+- Offen: Weiterleiten Satz, 13 Reels, 1.414 erreichte Leute, null Teilungen.
+- Reichweite: 30 von 38 Reels enden bei 85 bis 130 erreichten Leuten. Auch gute Wegwischquoten haben das bisher nicht durchbrochen. holzmaus steht weiter bei 0.
+- Karussells: 105 Stück seit dem 23.12., zusammen 7 erreichte Leute.
 
-## Anlässe bis 13.1.
-1.1. Neujahr, neues Porto, Deutschlandticket 66,80 Euro, Mindestlohn 14,60 Euro. 6.1. Heilige Drei Könige. Ab 6.1., 12 Uhr, soll der erste Höchstpreis für Sprit gelten, der Tankrabatt endet schon am 31.12. 6. bis 9.1. CES in Las Vegas. Bis 10.1. Vorsätze und Fitness. Wetter: eine Prognose vom 27.12. nennt für den 2.1. im Norden mögliche Glätte.
+## Anlässe bis 14.1.
+Deutschland: 1.1. neues Porto (Standardbrief 1,15 statt 0,95 Euro), Zuzahlung für Medikamente 7,50 statt 5 Euro mindestens, Deutschlandticket 66,80 Euro, Mindestlohn 14,60 Euro. 3. bis 6.1. laut einer Prognose vom 26.12. vielerorts nur minus 4 bis plus 2 Grad, danach milder. 6.1. Heilige Drei Könige und erster Höchstpreis für Sprit. USA: 2.1. Science Fiction Day, 6. bis 9.1. CES in Las Vegas. Beide: Vorsätze, Abos und Fitness bis etwa 10.1.
 
 ## Themen
-Fakten aus Studien, Medizin, Recht und Technikgeschichte stammen aus Vorwissen des Spions und müssen vor dem Skript mit einer Quelle belegt werden. Lässt sich ein Fakt nicht belegen, Thema streichen.
+Fakten aus Studien, Technik und Recht stammen aus Vorwissen des Spions und müssen vor dem Skript mit einer Quelle belegt werden. Lässt sich ein Fakt nicht belegen, Thema streichen. Keine echten Namen, Gesichter oder Logos. "Faktor rund 1" heißt: Vorbild wegen der Wegwischquote, nicht wegen der Reichweite.
 
 ### claudeweg
-1. **Der Ring geht nicht mehr ab**
-   - Muster: Missgeschick am Körper, konkrete Person, Lösung
-   - Vorbild: Nasenring im Stuhl, https://www.instagram.com/reel/DhdoT9fBHM6/, Faktor 6,3, 13,0 Mio. Aufrufe
-   - Erster Satz: "Ihr Ring steckt fest, und der Finger wird blau."
-   - Schlagzeile: Steckt fest!
-   - Weiterleiten: "Schick das dem, der seinen Ring nie abnimmt."
+1. **Die Festplatte im Müll**
+   - Muster: dritte Person verliert genaue Summe
+   - Vorbild: eigenes Reel oldcode, https://www.instagram.com/reel/Dhl25UuBE_x/, Wegwischquote 29,5 Prozent, Faktor nicht aussagekräftig
+   - Erster Satz: "Er wirft eine Festplatte weg. Darauf liegen 8.000 Bitcoin."
+   - Schlagzeile: 8.000 Bitcoin
+   - Weiterleiten: "Schick das dem, der nie ein Backup macht."
    - Stimmung: spannend
-   - Hashtags: #ring #ersthilfe #alltag #wissen #wusstestdu
-   - Hinweis: Falscher Reflex: ziehen. Wendung: Hand hoch, kühlen, Zahnseide eng um den Finger wickeln und den Ring darüber abdrehen. Bei taubem oder blauem Finger sofort in die Notaufnahme, das muss im Skript stehen. Medizinische Quelle nötig.
-2. **Der Sturz auf Glatteis**
-   - Muster: falscher Reflex, konkrete Person, Winter
-   - Vorbild: Nasenring im Stuhl, https://www.instagram.com/reel/DhdoT9fBHM6/, Faktor 6,3, 13,0 Mio. Aufrufe
-   - Erster Satz: "Er rutscht aus und streckt sofort die Hand aus."
-   - Schlagzeile: Falscher Reflex
-   - Weiterleiten: "Schick das dem, der im Winter mit Sneakern rausgeht."
-   - Stimmung: spannend
-   - Hashtags: #glatteis #winter #physik #wissen #wusstestdu
-   - Hinweis: Wendung: Oft bricht dabei das Handgelenk. Lösung: laufen wie ein Pinguin, Gewicht über dem vorderen Fuß. Quelle: Unfallchirurgen oder Unfallkasse. Eine Prognose vom 27.12. hält am 2.1. regional Glätte im Norden für möglich.
-3. **Zunge klebt an der Laterne**
-   - Muster: Missgeschick am Körper, Winter
-   - Vorbild: Nasenring im Stuhl, https://www.instagram.com/reel/DhdoT9fBHM6/, Faktor 6,3, 13,0 Mio. Aufrufe
-   - Erster Satz: "Seine Zunge klebt an der eiskalten Laterne fest."
-   - Schlagzeile: Nicht ziehen!
-   - Weiterleiten: "Schick das dem, der das wirklich ausprobieren würde."
-   - Stimmung: witzig
-   - Hashtags: #winter #kälte #physik #wissen #wusstestdu
-   - Hinweis: Übernommen vom 29.12., noch nicht gebaut. Wendung: Metall zieht die Wärme schneller weg, als der Körper nachliefert. Lauwarmes Wasser statt reißen.
+   - Hashtags: #bitcoin #festplatte #technik #wissen #wusstestdu
+   - Hinweis: Wales, 2013. Anzahl und Gerichtsverfahren prüfen, Wert nur mit Datum nennen.
+2. **Der Chatbot, der gelogen hat**
+   - Muster: KI macht einen Fehler, Firma zahlt
+   - Vorbild: eigenes Reel oldcode, https://www.instagram.com/reel/Dhl25UuBE_x/, Wegwischquote 29,5 Prozent, Faktor nicht aussagekräftig
+   - Erster Satz: "Ein Chatbot lügt ihn an. Die Airline muss zahlen."
+   - Schlagzeile: Der Bot lügt
+   - Weiterleiten: "Schick das dem, der jedem Chatbot alles glaubt."
+   - Stimmung: neugierig
+   - Hashtags: #ki #chatbot #technik #wissen #wusstestdu
+   - Hinweis: Kanada, Entscheidung vom Februar 2024, rund 800 kanadische Dollar. Betrag prüfen, die Airline nicht zeigen.
+3. **Schneeketten ohne Anhalten**
+   - Muster: Ding löst Winterproblem vor deinen Augen
+   - Vorbild: automatische Schneeketten, https://www.instagram.com/reel/DhlCNb0khvC/, Faktor 29,1, 6,4 Mio. Aufrufe
+   - Erster Satz: "Dieser Laster legt Schneeketten an, ohne anzuhalten."
+   - Schlagzeile: Ohne anzuhalten
+   - Weiterleiten: "Schick das dem, der Schneeketten im Dunkeln anlegen musste."
+   - Stimmung: neugierig
+   - Hashtags: #winter #schneeketten #technik #wissen #wusstestdu
+   - Hinweis: Nur das Prinzip selbst erklären: Ein Rad am Reifen schleudert Kettenstücke unter die Lauffläche. Eigene Szene, nicht den Clip nachstellen. Bis 6.1. ausspielen.
 
 ### theaifreeway
-1. **440 million dollars in 45 minutes**
-   - Muster: Technik geht schief, große Zahl, kurze Zeit
-   - Vorbild: eigenes Reel latefee, https://www.instagram.com/reel/DhjSAR2h0ZY/, Wegwischquote 31 Prozent (Median Konto zu klein für einen Faktor)
-   - Erster Satz: "This company lost 440 million dollars in 45 minutes."
-   - Schlagzeile: $440,000,000
-   - Weiterleiten: "Send this to someone who pushes code on Fridays."
+1. **Two pizzas, 10,000 bitcoin**
+   - Muster: dritte Person verliert genaue Summe
+   - Vorbild: eigenes Reel latefee, https://www.instagram.com/reel/DhjSAR2h0ZY/, Wegwischquote 30,6 Prozent, Faktor nicht aussagekräftig
+   - Erster Satz: "He just paid ten thousand bitcoin for two pizzas."
+   - Schlagzeile: 10,000 BTC
+   - Weiterleiten: "Send this to someone who sold way too early."
+   - Stimmung: witzig
+   - Hashtags: #bitcoin #pizza #techhistory #crypto #tech
+   - Hinweis: 22. Mai 2010, damals rund 41 Dollar. Heutigen Wert nur mit Datum nennen. Keine Kaufempfehlung.
+2. **One typo**
+   - Muster: Technik geht schief, handelnde Person, kurze Zeit
+   - Vorbild: eigenes Reel oldcode, https://www.instagram.com/reel/Dhl25UuBE_x/, Wegwischquote 29,5 Prozent, Faktor nicht aussagekräftig
+   - Erster Satz: "One typo just knocked thousands of websites offline."
+   - Schlagzeile: 1 typo
+   - Weiterleiten: "Send this to someone who never double checks."
    - Stimmung: spannend
-   - Hashtags: #software #coding #techfail #techhistory #tech
-   - Hinweis: Knight Capital, 1. August 2012, ein fehlerhaftes Update. Eine handelnde Person ins Bild setzen, aber keinen echten Namen erfinden. Mit Bericht der SEC belegen.
-2. **The night the players froze**
-   - Muster: Technik geht schief, Datum
-   - Vorbild: eigenes Reel latefee, https://www.instagram.com/reel/DhjSAR2h0ZY/, Wegwischquote 31 Prozent (Median Konto zu klein für einen Faktor)
-   - Erster Satz: "Every one of these players died on New Year's Eve."
-   - Schlagzeile: All dead
-   - Weiterleiten: "Send this to the friend who had one of these."
-   - Stimmung: neugierig
-   - Hashtags: #mp3player #techhistory #techfail #coding #tech
-   - Hinweis: Zune mit 30 GB, 31.12.2008, Schaltjahr Fehler. Nur am 31.12. sinnvoll, sonst weglassen. Kein Firmenlogo nachbauen.
+   - Hashtags: #coding #cloud #techfail #techhistory #tech
+   - Hinweis: 28. Februar 2017, großer Cloud Anbieter, falsch eingegebener Befehl laut eigenem Bericht. Anzahl der Seiten belegen oder weglassen.
 3. **The robot in the fountain**
    - Muster: Technik blamiert sich, sofort im Bild
-   - Vorbild: eigenes Reel moth, https://www.instagram.com/reel/DhbjV6zCmHd/, Wegwischquote 31 Prozent
+   - Vorbild: eigenes Reel moth, https://www.instagram.com/reel/DhbjV6zCmHd/, Wegwischquote 30,5 Prozent, Faktor nicht aussagekräftig
    - Erster Satz: "This security robot rolls straight into a fountain."
    - Schlagzeile: Robot down
    - Weiterleiten: "Send this to someone scared of robots taking over."
    - Stimmung: witzig
    - Hashtags: #robot #robotics #techfail #ces #tech
-   - Hinweis: Washington, Juli 2017. Vorlauf zur CES (6. bis 9.1.). Mit Pressequelle belegen.
+   - Hinweis: Übernommen vom 30.12. Washington, Juli 2017. Vorlauf zur CES (6. bis 9.1.).
 
 ### mindsetfabrik
-1. **Drei von 120**
+1. **Die Wette gegen sich selbst**
+   - Muster: Experiment mit Einsatz, dritte Person, Vorsätze
+   - Vorbild: eigenes Reel fitness, https://www.instagram.com/reel/DhmyeIVtg74/, Wegwischquote 30 Prozent, Faktor rund 1
+   - Erster Satz: "Raucht er noch eine, ist sein ganzes Geld weg."
+   - Schlagzeile: Alles oder nichts
+   - Weiterleiten: "Schick das dem, der dieses Jahr wirklich aufhören will."
+   - Stimmung: spannend
+   - Hashtags: #vorsätze #gewohnheiten #experiment #psychologie #mindset
+   - Hinweis: Giné, Karlan und Zinman 2010, Philippinen: eigenes Geld eingezahlt, nach sechs Monaten Test. Der Effekt war klein, ehrlich nennen. Einsatz im ersten Satz an die Studie anpassen.
+2. **Acht Männer am Seil**
    - Muster: Experiment mit Wendung
-   - Vorbild: eigenes Reel marshmallow, https://www.instagram.com/reel/DhceDS3B298/, Wegwischquote 33 Prozent, Faktor rund 1
-   - Erster Satz: "Sie klopft ein Lied, und keiner erkennt es."
-   - Schlagzeile: 3 von 120
-   - Weiterleiten: "Schick das dem, der immer sagt: Ist doch klar."
-   - Stimmung: witzig
-   - Hashtags: #kommunikation #experiment #psychologie #mindset #wissen
-   - Hinweis: Studie Newton, Stanford 1990: Klopfer rechneten mit etwa der Hälfte Treffer, erkannt wurden 3 von 120. Geräusch: klopfen ab Sekunde 0.
-2. **Dein Ich mit siebzig**
-   - Muster: Experiment, konkrete Person, Neujahr
-   - Vorbild: eigenes Reel marshmallow, https://www.instagram.com/reel/DhceDS3B298/, Wegwischquote 33 Prozent, Faktor rund 1
-   - Erster Satz: "Sie schaut in den Spiegel und ist plötzlich siebzig."
-   - Schlagzeile: Plötzlich 70
-   - Weiterleiten: "Schick das dem, der alles auf später verschiebt."
-   - Stimmung: neugierig
-   - Hashtags: #vorsätze #zukunft #experiment #psychologie #mindset
-   - Hinweis: Übernommen vom 29.12. Hershfield 2011: Wer sein gealtertes Ich sah, legte im Versuch mehr Geld für später zurück.
-3. **Acht Männer am Seil**
-   - Muster: Experiment, soziale Zuordnung
-   - Vorbild: eigenes Reel marshmallow, https://www.instagram.com/reel/DhceDS3B298/, Wegwischquote 33 Prozent, Faktor rund 1
+   - Vorbild: eigenes Reel marshmallow, https://www.instagram.com/reel/DhceDS3B298/, Wegwischquote 32,5 Prozent, Faktor rund 1
    - Erster Satz: "Acht Männer ziehen am Seil, und jeder schummelt."
    - Schlagzeile: Nur die Hälfte
    - Weiterleiten: "Schick das dem, der im Team nie mitzieht."
    - Stimmung: witzig
    - Hashtags: #teamwork #arbeit #experiment #psychologie #mindset
-   - Hinweis: Übernommen vom 29.12. Ringelmann 1913. "Schummelt" im Skript sofort auflösen: Sie merken es selbst nicht. Zahl prüfen.
+   - Hinweis: Übernommen vom 29.12. Ringelmann 1913. "Schummelt" sofort auflösen: Sie merken es selbst nicht. Zahl prüfen.
+3. **Plötzlich siebzig**
+   - Muster: Experiment, konkrete Person, Neujahr
+   - Vorbild: eigenes Reel marshmallow, https://www.instagram.com/reel/DhceDS3B298/, Wegwischquote 32,5 Prozent, Faktor rund 1
+   - Erster Satz: "Sie schaut in den Spiegel und ist plötzlich siebzig."
+   - Schlagzeile: Plötzlich 70
+   - Weiterleiten: "Schick das dem, der alles auf später verschiebt."
+   - Stimmung: neugierig
+   - Hashtags: #vorsätze #zukunft #experiment #psychologie #mindset
+   - Hinweis: Übernommen vom 29.12. Hershfield 2011.
 
 ### dasgeldkraftwerk
-1. **Das teurere Kleid**
-   - Muster: Trick im Laden, falscher Glaube kippt
-   - Vorbild: eigenes Reel gratis, https://www.instagram.com/reel/DhfCtnBB8Q5/, Wegwischquote 32 Prozent, Faktor rund 1
-   - Erster Satz: "Dieses Kleid wird teurer und verkauft sich plötzlich besser."
-   - Schlagzeile: 39 schlägt 34
-   - Weiterleiten: "Schick das dem, der bei Preisen mit 9 zugreift."
-   - Stimmung: neugierig
-   - Hashtags: #preise #verkaufstrick #shopping #geldsparen #geld
-   - Hinweis: Anderson und Simester 2003, Versandkatalog in den USA, Preise 34, 39 und 44 Dollar. Ergebnis nur für diesen Versuch behaupten.
-2. **Siebzehn Dollar pro Besuch**
-   - Muster: konkrete Person verliert Geld, Vorsätze
-   - Vorbild: Bank verweigert Auszahlung, https://www.instagram.com/reel/Dd9MVAtu4M0/, Faktor 49,2, 28,0 Mio. Aufrufe
-   - Erster Satz: "Er zahlt fürs Fitnessstudio. Jeder Besuch kostet ihn siebzehn Dollar."
-   - Schlagzeile: 17 $ pro Besuch
-   - Weiterleiten: "Schick das dem, der im Januar wieder ins Studio will."
+1. **Die vergessenen Abos**
+   - Muster: Person zahlt zu viel und merkt es nicht, Summe im ersten Satz
+   - Vorbild: eigenes Reel fitness, https://www.instagram.com/reel/DhmyeIVtg74/, Wegwischquote 30 Prozent, Faktor rund 1
+   - Erster Satz: "Sie schätzt ihre Abos auf 86 Dollar. Es sind 219."
+   - Schlagzeile: 86 $? 219 $!
+   - Weiterleiten: "Schick das dem, der sein Probeabo nie kündigt."
    - Stimmung: witzig
-   - Hashtags: #fitnessstudio #vorsätze #geldsparen #psychologie #geld
-   - Hinweis: Übernommen vom 29.12., neuer erster Satz. DellaVigna und Malmendier 2006, die Zehnerkarte kostete 10 Dollar je Besuch.
+   - Hashtags: #abos #vorsätze #geldsparen #spartipps #geld
+   - Hinweis: Wichtigster Vorschlag für dieses Konto. Umfrage von C+R Research 2022, USA, Durchschnitt pro Monat, nicht auf Deutschland übertragen.
+2. **Die Musik im Weinregal**
+   - Muster: Trick im Laden, falscher Glaube kippt
+   - Vorbild: eigenes Reel gratis, https://www.instagram.com/reel/DhfCtnBB8Q5/, Wegwischquote 31,6 Prozent, Faktor rund 1
+   - Erster Satz: "Ein Lied im Supermarkt entscheidet, welchen Wein er kauft."
+   - Schlagzeile: Ein Lied kauft ein
+   - Weiterleiten: "Schick das dem, der im Laden immer mitsummt."
+   - Stimmung: neugierig
+   - Hashtags: #supermarkt #verkaufstrick #psychologie #geldsparen #geld
+   - Hinweis: North und andere 1997, ein englischer Supermarkt, französische gegen deutsche Musik. Kleiner Versuch, nicht verallgemeinern. Keine echte Musik nachspielen.
 3. **Die Speisekarte ohne Währung**
    - Muster: Trick im Restaurant
-   - Vorbild: eigenes Reel gratis, https://www.instagram.com/reel/DhfCtnBB8Q5/, Wegwischquote 32 Prozent, Faktor rund 1
+   - Vorbild: eigenes Reel gratis, https://www.instagram.com/reel/DhfCtnBB8Q5/, Wegwischquote 31,6 Prozent, Faktor rund 1
    - Erster Satz: "Auf dieser Speisekarte fehlt etwas, und alle bestellen mehr."
    - Schlagzeile: Was fehlt hier?
    - Weiterleiten: "Schick das dem, der im Restaurant nie auf Preise schaut."
    - Stimmung: neugierig
    - Hashtags: #restaurant #verkaufstrick #psychologie #spartipps #geld
-   - Hinweis: Übernommen vom 29.12. Studie der Cornell University 2009, ein einziges Restaurant, nicht verallgemeinern.
+   - Hinweis: Übernommen vom 29.12. Studie der Cornell University 2009, ein einziges Restaurant.
 
 ### geldwissenkompakt
-1. **Eine Million in Fünfzigern**
-   - Muster: bekanntes Ding mit offener Größe
-   - Vorbild: eigenes Reel goldwuerfel, https://www.instagram.com/reel/DhiDBnnxg7O/, Wegwischquote 30 Prozent, Faktor rund 1
-   - Erster Satz: "Eine Million Euro in Fünfzigern. Wie schwer wird der Koffer?"
-   - Schlagzeile: 1 Million Euro
-   - Weiterleiten: "Schick das dem, der jedem Film den Geldkoffer glaubt."
+1. **900 Millionen aus Versehen**
+   - Muster: Bank verliert genaue Summe durch kleinen Fehler
+   - Vorbild: eigenes Reel oldcode, https://www.instagram.com/reel/Dhl25UuBE_x/, Wegwischquote 29,5 Prozent, Faktor nicht aussagekräftig
+   - Erster Satz: "Eine Bank überweist 900 Millionen Dollar. Aus Versehen."
+   - Schlagzeile: 900.000.000 $
+   - Weiterleiten: "Schick das dem, der jede Überweisung dreimal prüft."
+   - Stimmung: spannend
+   - Hashtags: #bank #überweisung #wusstestdu #geldwissen #geld
+   - Hinweis: Wichtigster Vorschlag für dieses Konto. USA, August 2020, verwirrende Eingabemaske. Ein Teil kam erst nach langem Streit vor Gericht zurück, Urteil von 2022 prüfen. Bank nicht als Logo zeigen.
+2. **Hundert Euro auf der Straße**
+   - Muster: Person findet genaue Summe, falscher Glaube kippt
+   - Vorbild: eigenes Reel fitness, https://www.instagram.com/reel/DhmyeIVtg74/, Wegwischquote 30 Prozent, Faktor rund 1
+   - Erster Satz: "Sie findet hundert Euro und steckt sie ein. Fehler."
+   - Schlagzeile: 100 € gefunden
+   - Weiterleiten: "Schick das dem, der immer Geld auf der Straße findet."
    - Stimmung: neugierig
-   - Hashtags: #million #bargeld #wusstestdu #geldwissen #geld
-   - Hinweis: Wichtigster Vorschlag für dieses Konto, gleiches Muster wie die eigene Bestmarke. 20.000 Scheine zu rund 0,92 Gramm, also etwa 18 Kilo. Gewicht bei der Bundesbank prüfen.
-2. **Zwanzig Cent fehlen**
+   - Hashtags: #finderlohn #recht #wusstestdu #geldwissen #geld
+   - Hinweis: Übernommen vom 29.12., neuer erster Satz ohne Frage. Paragrafen 965 bis 973 BGB. Keine Rechtsberatung.
+3. **Zwanzig Cent fehlen**
    - Muster: kleines Missgeschick mit alltäglichem Ding, neue Preise
-   - Vorbild: McDonald's Preise früher und heute, https://www.instagram.com/reel/Deru4c2ujg-/, Faktor 35,1, 20,0 Mio. Aufrufe
+   - Vorbild: McDonald's Preise früher und heute, https://www.instagram.com/reel/Deru4c2ujg-/, Faktor 35,2, 20,1 Mio. Aufrufe
    - Erster Satz: "Auf diesem Brief fehlen seit Neujahr zwanzig Cent."
    - Schlagzeile: 20 Cent fehlen
    - Weiterleiten: "Schick das dem, der noch alte Briefmarken hat."
    - Stimmung: neugierig
    - Hashtags: #porto #briefmarke #2027 #geldwissen #geld
-   - Hinweis: Ab 1.1. ausspielen. Standardbrief 1,15 statt 0,95 Euro. Bei der Deutschen Post gegenprüfen, was mit zu wenig Porto passiert.
-3. **Hundert Euro auf der Straße**
-   - Muster: Fund, falscher Glaube kippt
-   - Vorbild: Bank verweigert Auszahlung, https://www.instagram.com/reel/Dd9MVAtu4M0/, Faktor 49,2, 28,0 Mio. Aufrufe
-   - Erster Satz: "Sie hebt hundert Euro auf. Gehören die jetzt ihr?"
-   - Schlagzeile: Behalten?
-   - Weiterleiten: "Schick das dem, der immer Geld auf der Straße findet."
-   - Stimmung: neugierig
-   - Hashtags: #finderlohn #recht #wusstestdu #geldwissen #geld
-   - Hinweis: Übernommen vom 29.12. Paragrafen 965 bis 973 BGB: über 10 Euro melden, Finderlohn 5 Prozent, nach sechs Monaten kann es dem Finder gehören. Keine Rechtsberatung.
+   - Hinweis: Übernommen vom 30.12., ab 1.1. ausspielen. Bei der Deutschen Post prüfen, was mit zu wenig Porto passiert.
 
 ### psychofakten
-1. **Der Gorilla im Bild**
-   - Muster: Kopf macht dir etwas vor, sofort sichtbar
-   - Vorbild: Nasenring im Stuhl (seltsame Lage sofort sichtbar), https://www.instagram.com/reel/DhdoT9fBHM6/, Faktor 6,3
-   - Erster Satz: "Ein Gorilla läuft durchs Bild. Die Hälfte übersieht ihn."
-   - Schlagzeile: Hast du ihn gesehen?
-   - Weiterleiten: "Schick das dem, der sagt, ihm entgeht nichts."
+1. **Der vertauschte Mann**
+   - Muster: jemand übersieht etwas Offensichtliches
+   - Vorbild: eigenes Reel gorilla, https://www.instagram.com/reel/DhmyQ7zyQJv/, Wegwischquote 34,4 Prozent, Faktor rund 1
+   - Erster Satz: "Er hilft einem Fremden. Plötzlich steht da ein anderer Mann."
+   - Schlagzeile: Vertauscht!
+   - Weiterleiten: "Schick das dem, der neue Frisuren nie bemerkt."
    - Stimmung: witzig
    - Hashtags: #aufmerksamkeit #gehirn #experiment #psychologie #wissen
-   - Hinweis: Simons und Chabris 1999, etwa die Hälfte sah ihn nicht. Eigene Szene bauen, nicht das Originalvideo nachstellen.
+   - Hinweis: Wichtigster Vorschlag für dieses Konto. Simons und Levin 1998: Zwei Leute tragen eine Tür durchs Gespräch, dahinter wird getauscht. Rund die Hälfte merkte nichts, Zahl prüfen.
 2. **Nach der Party**
    - Muster: was andere über dich denken
-   - Vorbild: eigenes Reel fleck, https://www.instagram.com/reel/Dhhn09shboa/, Wegwischquote 34 Prozent, einmal geteilt, Faktor rund 1
+   - Vorbild: eigenes Reel fleck, https://www.instagram.com/reel/Dhhn09shboa/, Wegwischquote 34,2 Prozent, einmal geteilt, Faktor rund 1
    - Erster Satz: "Sie geht von der Party und denkt: Wie peinlich."
    - Schlagzeile: Die mochten dich
    - Weiterleiten: "Schick das dem, der nach jeder Party grübelt."
    - Stimmung: warm
    - Hashtags: #party #gedanken #psychologie #menschenkenntnis #wissen
-   - Hinweis: Übernommen vom 29.12. Liking Gap, Boothby und andere 2018. Passt für den 1.1., im Text kein Silvester nötig.
+   - Hinweis: Übernommen vom 29.12. Liking Gap, Boothby und andere 2018. Passt am 1.1.
 3. **Das Handy, das nie vibriert hat**
-   - Muster: Körper täuscht sich, Alltag
-   - Vorbild: eigenes Reel fleck, https://www.instagram.com/reel/Dhhn09shboa/, Wegwischquote 34 Prozent, einmal geteilt, Faktor rund 1
+   - Muster: Kopf täuscht sich, Alltag
+   - Vorbild: eigenes Reel fleck, https://www.instagram.com/reel/Dhhn09shboa/, Wegwischquote 34,2 Prozent, einmal geteilt, Faktor rund 1
    - Erster Satz: "Sein Handy vibriert. Aber da ist gar kein Handy."
    - Schlagzeile: Kein Anruf
    - Weiterleiten: "Schick das dem, der alle zwei Minuten aufs Handy schaut."
@@ -206,7 +209,8 @@ Fakten aus Studien, Medizin, Recht und Technikgeschichte stammen aus Vorwissen d
 
 ## Quellen
 - https://keywordseverywhere.com/news/instagram-algorithm-updates/
-- https://web.de/magazine/ratgeber/finanzen-verbraucher/mindestlohn-stromsteuer-hoeherekosten-januar-2027-43042990
-- https://benzin.jetzt/spritpreisdeckel
-- https://news.ssbcrack.com/ces-2027-schedule/
-- https://www.wetterprognose-wettervorhersage.de/wetter/januar/wetter-januar-2027/14044-sturm-und-schnee-was-der-wetterwechsel-zu-silvester-und-neujahr-fuer-deutschland-bedeutet.html
+- https://www.biallo.de/verbraucherschutz/news/das-aendert-sich-ab-januar-2027-alle-geld-neuerungen-im-ueberblick/
+- https://web.de/magazine/ratgeber/finanzen-verbraucher/aenderungen-treten-januar-kraft-43042990
+- https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio
+- https://nationaldaycalendar.com/january/days?year=2027
+- https://www.wetterprognose-wettervorhersage.de/wetter-jahreszeiten/winter/wetter-winter-2026-2027/14043-sturm-regen-und-schnee-turbulente-wetterentwicklung-mit-winterlichen-optionen-im-januar.html
