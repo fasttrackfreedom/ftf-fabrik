@@ -1,0 +1,287 @@
+{
+ "title": "15 Biggest Rockets Ever Launched, Compared in 3D",
+ "hook": "A rocket that runs on batteries, a Moon rocket that failed four times and a booster caught by a tower. Fifteen of the biggest rockets ever launched, side by side in 3D.",
+ "thumb": {
+  "lines": [
+   "BIGGEST",
+   "ROCKETS"
+  ],
+  "badge": "124 M",
+  "time": 10.0
+ },
+ "sources": [
+  "V-2 rocket: https://en.wikipedia.org/wiki/V-2_rocket",
+  "Rocket Lab Electron: https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
+  "Rutherford engine: https://en.wikipedia.org/wiki/Rutherford_(rocket_engine)",
+  "R-7 Semyorka: https://en.wikipedia.org/wiki/R-7_Semyorka",
+  "Sputnik 1: https://en.wikipedia.org/wiki/Sputnik_1",
+  "R-7 rocket family: https://en.wikipedia.org/wiki/R-7_(rocket_family)",
+  "Soyuz-2: https://en.wikipedia.org/wiki/Soyuz-2",
+  "Ariane 5: https://en.wikipedia.org/wiki/Ariane_5",
+  "Ariane flight V88: https://en.wikipedia.org/wiki/Ariane_flight_V88",
+  "NASA, Webb launch precision extends mission life: https://science.nasa.gov/missions/webb/",
+  "Space Shuttle: https://en.wikipedia.org/wiki/Space_Shuttle",
+  "Space Shuttle external tank: https://en.wikipedia.org/wiki/Space_Shuttle_external_tank",
+  "Long March 5: https://en.wikipedia.org/wiki/Long_March_5",
+  "Energia: https://en.wikipedia.org/wiki/Energia_(rocket)",
+  "RD-170: https://en.wikipedia.org/wiki/RD-170",
+  "Buran: https://en.wikipedia.org/wiki/Buran_(spacecraft)",
+  "Falcon Heavy: https://en.wikipedia.org/wiki/Falcon_Heavy",
+  "Falcon Heavy test flight: https://en.wikipedia.org/wiki/Falcon_Heavy_test_flight",
+  "Delta IV Heavy: https://en.wikipedia.org/wiki/Delta_IV_Heavy",
+  "Final Delta IV Heavy launch, Space.com: https://www.space.com/final-delta-4-heavy-rocket-launch-nrol-70",
+  "Space Launch System: https://en.wikipedia.org/wiki/Space_Launch_System",
+  "Artemis I: https://en.wikipedia.org/wiki/Artemis_I",
+  "New Glenn: https://en.wikipedia.org/wiki/New_Glenn",
+  "New Glenn lands booster after ESCAPADE launch, Space.com: https://www.space.com/space-exploration/launches-spacecraft/blue-origin-lands-huge-new-glenn-rocket-booster-for-1st-time-after-acing-mars-escapade-launch-for-nasa",
+  "N1 rocket: https://en.wikipedia.org/wiki/N1_(rocket)",
+  "Saturn V: https://en.wikipedia.org/wiki/Saturn_V",
+  "Rocketdyne F-1: https://en.wikipedia.org/wiki/Rocketdyne_F-1",
+  "SpaceX Starship: https://en.wikipedia.org/wiki/SpaceX_Starship",
+  "Starship V3 compared, Space.com: https://www.space.com/space-exploration/launches-spacecraft/the-worlds-biggest-rocket-how-spacexs-new-starship-v3-differs-from-its-predecessors",
+  "Starship Flight 5 booster catch: https://en.wikipedia.org/wiki/Starship_flight_test_5"
+ ],
+ "hashtags": "#engineering #3danimation #rockets #space",
+ "parts": [
+  {
+   "title": "V Two",
+   "lines": [
+    "The tallest rocket ever launched stands about one hundred twenty four meters, taller than a forty story building.",
+    "Today we line up fifteen record rockets, side by side in three D, from smallest to biggest.",
+    "Our tiny person, one point seven meters tall, stands at the base of every one.",
+    "We begin with the rocket that started it all, the V two, built in wartime Germany.",
+    "It stood just fourteen meters tall and weighed about twelve and a half tonnes when fueled.",
+    "Its engine burned alcohol and liquid oxygen for about one minute.",
+    "In June nineteen forty four, a test flight climbed to about one hundred seventy six kilometers.",
+    "That made it the first human made object to cross into space.",
+    "So how did a wartime machine end up launching the space age?",
+    "After the war, its engineers and captured parts shaped the rocket programs of both America and the Soviet Union."
+   ]
+  },
+  {
+   "title": "Electron",
+   "lines": [
+    "This rocket throws away a battery in the middle of its flight.",
+    "It is called Electron, and at eighteen meters it is the smallest rocket in our lineup.",
+    "It is only one point two meters wide, about the width of a kitchen table.",
+    "Nine small Rutherford engines push it off the pad in New Zealand.",
+    "Most rockets spin their fuel pumps with hot gas from a small turbine.",
+    "Electron does it with electric motors fed by lithium batteries.",
+    "So why drop a battery halfway to space?",
+    "Once a battery pack is empty, the second stage throws it overboard, so it never carries dead weight to orbit."
+   ],
+   "short": true,
+   "short_title": "This Rocket Runs on Batteries"
+  },
+  {
+   "title": "R Seven",
+   "lines": [
+    "One rocket in this lineup started a race that ended on the Moon.",
+    "It is the Soviet R seven, and in its Sputnik version it stood about twenty nine meters tall.",
+    "Four tapered boosters hug a central core, like petals around a stem.",
+    "Together they fired twenty main nozzles at liftoff, plus small steering engines.",
+    "On the fourth of October nineteen fifty seven, it lifted off from the steppe of Kazakhstan.",
+    "On top sat Sputnik, a polished metal ball of about eighty three kilograms.",
+    "It circled the Earth every ninety six minutes and sent out a simple beeping signal.",
+    "Radio listeners all over the world could hear it pass overhead.",
+    "So what happened to the four boosters when they ran dry?",
+    "They fell away at the same moment, spreading out in a shape that looks like a cross from the ground."
+   ]
+  },
+  {
+   "title": "Soyuz",
+   "lines": [
+    "The most launched rocket in history is almost the same design as the one that carried Sputnik.",
+    "Meet Soyuz, about forty six meters tall in its modern form.",
+    "It keeps the same four boosters around a central core.",
+    "Above them sit a third stage and a long nose fairing that protects the payload.",
+    "The rocket family that began with the R seven has flown more than one thousand nine hundred times.",
+    "Soyuz rockets have carried crews to orbit for more than fifty years.",
+    "Before launch, it does not stand in a tall building.",
+    "It is assembled lying down, then rolled to the pad on a train.",
+    "So how does a rocket lying on its side end up pointing at the sky?",
+    "At the pad, a giant hydraulic arm lifts it upright, and four support arms close around its waist."
+   ]
+  },
+  {
+   "title": "Ariane Five",
+   "lines": [
+    "One of the most expensive software bugs in history blew up a brand new rocket after thirty seven seconds.",
+    "That rocket was the first Ariane five, launched from French Guiana in June nineteen ninety six.",
+    "Ariane five stands up to about fifty two meters tall.",
+    "Its main stage burns liquid hydrogen, helped by two huge solid boosters on its sides.",
+    "On that first flight, old code from an earlier rocket could not handle the new, faster numbers.",
+    "A value overflowed, the guidance computer failed, and the rocket veered off and broke apart.",
+    "Engineers fixed the bug, and Ariane five went on to fly one hundred seventeen times.",
+    "On Christmas Day twenty twenty one, it launched a giant space telescope with a gold mirror.",
+    "So did the rocket that once failed so badly finally get its revenge?",
+    "Its aim was so precise that the telescope saved fuel, enough for well over ten years of science."
+   ]
+  },
+  {
+   "title": "Space Shuttle",
+   "lines": [
+    "The giant orange tank of the space shuttle was not supposed to be orange.",
+    "Here is the full shuttle stack, about fifty six meters tall and over two thousand tonnes at liftoff.",
+    "It had three parts, an orbiter with wings, two white solid boosters and one huge fuel tank.",
+    "The tank fed liquid hydrogen and oxygen to the three main engines on the orbiter.",
+    "The shuttle flew one hundred thirty five missions between nineteen eighty one and twenty eleven.",
+    "The boosters fell into the ocean under parachutes and were fished out for reuse.",
+    "Only the big tank was thrown away on every single flight.",
+    "On the first two missions, that tank was painted white.",
+    "So why did it turn orange?",
+    "Engineers stopped painting it, saving about two hundred seventy kilograms, and the bare insulation foam was orange."
+   ]
+  },
+  {
+   "title": "Long March Five",
+   "lines": [
+    "This rocket failed on its second flight, vanished for two years, then came back to fly to Mars.",
+    "It is the Long March five, one of the biggest rockets China has flown, about fifty seven meters tall.",
+    "Its core is five meters wide, with four boosters strapped around it.",
+    "It burns kerosene, liquid hydrogen and liquid oxygen, with no toxic fuels.",
+    "It first flew in November twenty sixteen from an island launch site on Hainan.",
+    "In July twenty seventeen, an engine problem on its second flight ended in failure.",
+    "It returned at the end of twenty nineteen with a successful launch.",
+    "In July twenty twenty, it sent a Chinese orbiter, lander and rover toward Mars.",
+    "So what did it do just a few months later?",
+    "It launched a mission that landed on the Moon, scooped up rock and flew it back to Earth."
+   ]
+  },
+  {
+   "title": "Energia",
+   "lines": [
+    "One of the most powerful rockets ever built flew only twice, and never again.",
+    "It is Energia, a Soviet giant about fifty nine meters tall.",
+    "Each booster engine has four combustion chambers, and it is still the most powerful liquid rocket engine ever flown.",
+    "Its payload rode on the side, not on top.",
+    "In November nineteen eighty eight, that payload was Buran, a winged space plane.",
+    "Buran flew with nobody on board, circled the Earth twice and landed by itself on a runway.",
+    "So why did Energia never fly again?",
+    "The Soviet Union collapsed, the money ran out, and the program was cancelled in nineteen ninety three."
+   ],
+   "short": true,
+   "short_title": "Giant Rocket That Flew Twice"
+  },
+  {
+   "title": "Falcon Heavy",
+   "lines": [
+    "On its first flight, this rocket sent a car toward Mars and landed two boosters at once.",
+    "This is Falcon Heavy, seventy meters tall and about one thousand four hundred twenty tonnes.",
+    "It is three rocket cores bolted side by side.",
+    "On the sixth of February twenty eighteen, it lifted off from the same pad used for the Moon missions.",
+    "Its test payload was an electric sports car with a dummy in a spacesuit in the driver seat.",
+    "Then the two side boosters separated and turned back toward the coast.",
+    "So could two rockets really land at the same moment?",
+    "They touched down side by side, just seconds apart, and both had already flown once before."
+   ],
+   "short": true,
+   "short_title": "Two Boosters Landing at Once"
+  },
+  {
+   "title": "Delta Four Heavy",
+   "lines": [
+    "This rocket looked like it was on fire every time it launched, and that was normal.",
+    "It is the Delta four Heavy, about seventy two meters tall.",
+    "Like Falcon Heavy, it used three cores side by side.",
+    "But these cores burned liquid hydrogen, and they were wrapped in orange foam insulation.",
+    "Just before liftoff, the engines released extra hydrogen that floated up the sides.",
+    "When it caught fire, flames climbed the cores and scorched the orange foam black.",
+    "In twenty eighteen it launched a solar probe that became the fastest object people ever built.",
+    "It flew sixteen times, the last one in April twenty twenty four.",
+    "So was all that fire a danger to the rocket?",
+    "No, the foam protected the tanks, and the fireball was simply the price of a hydrogen engine start."
+   ]
+  },
+  {
+   "title": "Space Launch System",
+   "lines": [
+    "When this rocket launched for the first time, it blew the doors off its own launch tower.",
+    "This is the Space Launch System, ninety eight meters tall and about two thousand six hundred tonnes.",
+    "Its orange core stage carries four main engines that once flew on space shuttles.",
+    "Two solid boosters, longer versions of the shuttle boosters, add most of the push at liftoff.",
+    "On top rides Orion, a capsule built to carry four astronauts around the Moon.",
+    "Its engines are not recovered, so every flight uses up four of them.",
+    "In November twenty twenty two, it launched the first Artemis mission around the Moon, with no crew on board.",
+    "At liftoff it made nearly nine million pounds of thrust.",
+    "So how did a rocket damage its own tower?",
+    "The blast was so strong that it tore off elevator doors and damaged the tower more than planned."
+   ]
+  },
+  {
+   "title": "New Glenn",
+   "lines": [
+    "This rocket is as tall as the one before it, and it is designed to land and fly again.",
+    "It is New Glenn, about ninety eight meters tall and seven meters wide.",
+    "Seven methane burning engines push it off the pad in Florida.",
+    "Its nose fairing is also seven meters wide, one of the biggest payload spaces ever flown.",
+    "Its first flight in January twenty twenty five reached orbit on the first try.",
+    "But the booster was lost on its way back down.",
+    "In November twenty twenty five, it launched two small probes headed for Mars.",
+    "This time, the booster flew back to a ship waiting in the Atlantic.",
+    "So did the giant booster stick the landing?",
+    "It touched down on the deck, upright and in one piece, a first for a booster this big."
+   ]
+  },
+  {
+   "title": "N One",
+   "lines": [
+    "The Soviet Moon rocket failed every time it flew, all four times.",
+    "It is the N one, one hundred five meters tall and shaped like a giant cone.",
+    "Its first stage had thirty engines, more than any other rocket of its time.",
+    "In July nineteen sixty nine, just weeks before the first Moon landing, the second N one launched.",
+    "Seconds after liftoff, an engine failed and the control computer shut almost all of them down.",
+    "The rocket fell back onto its own launch pad.",
+    "So how big was the blast?",
+    "It was one of the largest non nuclear explosions in history, and it wrecked the launch complex."
+   ],
+   "short": true,
+   "short_title": "Moon Rocket That Never Worked"
+  },
+  {
+   "title": "Saturn Five",
+   "lines": [
+    "This rocket flew thirteen times and never once lost its payload.",
+    "It is the Saturn five, one hundred ten meters tall and almost three thousand tonnes at liftoff.",
+    "Its first stage carried five huge F one engines, the most powerful single chamber engines ever flown.",
+    "Together they made about seven and a half million pounds of thrust.",
+    "Then the second stage, with five more engines, took over at the edge of space.",
+    "Between nineteen sixty seven and nineteen seventy three, it sent crews to the Moon and launched a space station.",
+    "So how many people did it carry toward the Moon?",
+    "Twenty four astronauts rode it to the Moon, and twelve of them walked on the surface."
+   ],
+   "short": true,
+   "short_title": "Rocket That Never Lost Payload"
+  },
+  {
+   "title": "Starship",
+   "lines": [
+    "The biggest rocket ever launched does not land on legs, it is caught by a tower.",
+    "This is Starship, about one hundred twenty four meters tall in its newest version.",
+    "Its booster alone carries thirty three Raptor engines.",
+    "Together they make more than eighteen million pounds of thrust, more than twice the Saturn five.",
+    "Both the booster and the ship on top are made to fly again.",
+    "In October twenty twenty four, the booster flew back to the very tower it launched from.",
+    "So how do you catch a seventy meter rocket in midair?",
+    "Two giant steel arms closed around it as it hovered, and held it there like chopsticks."
+   ],
+   "short": true,
+   "short_title": "Rocket Caught by a Tower"
+  },
+  {
+   "title": "All Fifteen Rockets",
+   "lines": [
+    "Here they are, all fifteen rockets, side by side.",
+    "From the fourteen meter V two to the one hundred twenty four meter Starship.",
+    "The tallest is almost nine times taller than the first rocket to reach space.",
+    "Nine of them get extra push from boosters or cores strapped to their sides.",
+    "Two of them, Energia and the N one, flew only a handful of times before they were cancelled.",
+    "And the newest giants are built to come back and fly again.",
+    "So which one is the real champion?",
+    "By height and thrust, Starship is the biggest rocket ever launched.",
+    "But the little R seven family still holds the record for the most flights.",
+    "Next to them all, our one point seven meter person is still just a dot."
+   ]
+  }
+ ]
+}
