@@ -1,150 +1,183 @@
-# Viral Radar 30.12.2026
+# Viral Radar 31.12.2026
 
-Stand: Abendlauf 18:49. Neu gemessen für alle aktiven Kanäle, dazu kurze Notizen für die pausierten Kanäle. Der Stand vom 29.12. liegt unverändert in youtube/radar/2026-12-29.md und gilt weiter, wo hier nichts Neues steht.
+Stand: Abendlauf 18:49. Neu gemessen für alle sechs Kanäle in kanaele.json (megabuilt3d und unsolved3d sind dort wieder aktiv und bekommen heute volle Abschnitte). Die Stände vom 29.12. und 30.12. liegen unverändert in youtube/radar/ und gelten weiter, wo hier nichts Neues steht.
 
-Zeitraum: Uploads der letzten 4 Wochen (ca. 1.12. bis 30.12.2026), YouTube Suche nach Aufrufen mit Filter "dieser Monat", deutsch (Region DE) und international. Daten: öffentliche Aufrufzahlen aus der öffentlichen YouTube Suche, den öffentlichen Shorts Reitern der Kanäle und den öffentlichen Videoseiten, abgerufen am 30.12.2026. Kein Login, keine Interaktion.
+Zeitraum: Uploads der letzten 4 Wochen (ca. 1.12. bis 31.12.2026), YouTube Suche mit Filter "dieser Monat", sortiert nach Aufrufen, Typ Shorts und Langvideo, deutsch (Region DE) und international. Daten: öffentliche Aufrufzahlen aus der öffentlichen YouTube Suche, den öffentlichen Shorts Reitern der Kanäle und den öffentlichen Videoseiten (Länge, Datum, Beschreibung), abgerufen am 31.12.2026 über Firecrawl. Kein Login, keine Interaktion, kein Browser auf Alexanders Rechner.
 
-Messregel: Vielfaches = Aufrufe des Videos geteilt durch den Durchschnitt der letzten 20 Shorts desselben Kanals (bei weniger sichtbaren Shorts entsprechend weniger, n steht dabei). Die Kanalreiter zeigen gerundete Zahlen (z. B. 221K), der Schnitt ist daher gerundet. Liegt das Video selbst unter den letzten 20, ist es im Schnitt enthalten; das Vielfache ist dann eher zu niedrig als zu hoch. null = nicht sichtbar oder nicht gemessen. Ton wurde nicht abgehört; alle Aussagen zum Sound sind Ableitungen aus Bildstil, Länge und Beschreibung und als solche gekennzeichnet.
+Messregel: Vielfaches = Aufrufe des Videos geteilt durch den Durchschnitt der letzten 20 Shorts desselben Kanals (n steht dabei, wenn weniger sichtbar sind). Kanalreiter zeigen gerundete Zahlen (z. B. 58K), der Schnitt ist daher gerundet. Liegt das Video selbst unter den letzten 20, ist es im Schnitt enthalten; das Vielfache ist dann eher zu niedrig. null = nicht sichtbar oder nicht gemessen. Ton wurde nicht abgehört; Aussagen zum Sound sind Ableitungen aus Bildstil, Länge und Beschreibung und als solche gekennzeichnet, außer wo die Beschreibung den Ton selbst nennt.
 
 Wichtig für alle Agenten: Nur das Muster übernehmen. Keine Titel, Skripte, Figuren, Bilder oder Musik der Quellen kopieren. Titel unten sind sinngemäß in eigenen Worten wiedergegeben.
 
 ## Die 3 stärksten Muster über alle Nischen
 
-1. **Mitmach Test in der ersten Sekunde.** Der Zuschauer tut sofort etwas mit dem eigenen Körper oder Kopf: Augen zu und einen Apfel vorstellen, Hände aneinander halten, in den Spiegel schauen. Danach kommt die Erklärung, am Ende fragt der Kommentar nach dem eigenen Ergebnis ("Schreib deine Zahl von 1 bis 5"). Gesehen bei HirnWirbel (deutsch, 5,4x), Infotomy (Spiegel und Augenlid, 9,2x) und einem deutschen Wahrnehmungs Short mit 4,8 Mio. (Vielfaches null). Selbstbezug ist hier nicht behauptet, sondern erlebt.
-2. **"Was steckt wirklich in ___" mit 3D Schnitt durch etwas Kleines, das jeder kennt.** Blutblase, Augenlid, Fingergelenk. Erster Satz ist die Frage oder eine kurze Behauptung über deinen Körper, das erste Bild ist schon die Großaufnahme, dann schneidet die Kamera hinein. Leichter Ekel plus Erleichterung am Ende (harmlos oder nicht). Explainer Dood 7,26 Mio. (18,9x), Lernen mit Ali (deutsch, Fingerknacken als Mythos Check, 17,5x), Infotomy 9,2x. Länge 38 bis 59 Sekunden.
-3. **Unglaube als Titel, Beweis im Bild.** Eine Aussage, die man nicht glaubt ("niemand glaubt, dass das gemalt ist", "kein teures Werkzeug, trotzdem ..."), und das Bild löst sie langsam ein. F@ktenFunke (deutsch, 5,4K Abos) 853.640 Aufrufe bei 37,5K Schnitt (22,7x), zweites Video gleicher Formel 4,0x. Länge 24 Sekunden. Funktioniert für Fakten, Geld (Gegenstand mit unglaublichem Wert) und Bauwerke.
+1. **Problem Kette in Du Form ("Du baust ___, aber dann ___").** Der Zuschauer bekommt eine Aufgabe, jede Lösung erzeugt sofort das nächste Problem, bis das fertige Ding dasteht. Jede Stufe ist ein neuer kleiner Open Loop, deshalb bleibt man bis zum Ende. Heute in drei Nischen gemessen: ein Tier als Bauaufgabe (Who Built It?, 24,9 Mio., 10,0x), ein Bügelbrett, das Stufe für Stufe zum Fluchtauto wird (How Its Built 3D, 3,98 Mio., 5,3x), Geldverdienen im 17. Jahrhundert (ECON, 4,04 Mio., 10,4x). Gestern schon bei Itera (Geldscheine). Länge 74 bis 77 Sekunden, eine durchgehende Kamerafahrt statt harter Schnitte.
+2. **Ich Test ohne Aufwand: eine Eigenschaft, die jeder hat, verrät etwas über dich.** Lieblingsfarbe, Augenfarbe, "warum dein Kind nur bei dir ...". Der Zuschauer findet sich in einer Gruppe wieder und teilt das Video an jemanden aus einer anderen Gruppe. DriftingFlicker 1,04 Mio. bei 17,3K Schnitt (57,7x, 21 Sekunden), Astrovera 3,3 Mio. (24,1x), Erfolgs Handbuch deutsch 939.017 (31,0x, 87 Sekunden), Klara deutsch Augenfarbe 360.152 (3,7x). Die stärkste Beschreibung fordert ausdrücklich zum Weiterschicken auf ("schick das jemandem und frag nach der Farbe").
+3. **Echter Ort plus eine konkrete Frage, die man nicht loslässt.** Statt "rätselhaft …" eine sachliche Beschreibung mit Maß und Zahl und am Ende eine Frage mit einem Wort ("gegen wen?"). Welt der Mysterien (deutsch, 1,84K Abos) 99.492 bei 10,6K Schnitt (9,4x); das bricht die niedrige Decke deutscher Mystery Shorts vom 30.12. Dieselbe Logik als Gedankenexperiment mit echten Messdaten: "Könntest du zur Titanic laufen, wenn das Meer weg wäre?" (ThenAgain, 266.205 bei 6,3K Schnitt, 42,5x, mit "achte auf Tag 19" als Open Loop in der Beschreibung).
 
-Dazu für Langvideos im Geldbereich: **Alltagsgegenstand als Tür zum Reichtum.** In einem dichten Feld deutscher Kanäle mit der Formel "Wem gehört [Stadt] wirklich" gewinnt die Folge, deren Titel die reiche Familie mit einem Produkt aus deinem Alltag verbindet (Namen der Macht, Köln, 4,4x zum Kanalschnitt aus 5 sichtbaren Videos). Gleiches Prinzip bei Shorts: Sparkasten in der Kneipe (Jonas weiß wie, 2,7x), Ringe auf Geldscheinen (Itera Explains, 1,39 Mio.).
+Dazu: **Riesige genaue Zahl im Titel als Beweis für Aufwand** ("in 933.305 Teile geschnitten", Surface Cinema 6,9x) und **Nostalgie mit Sinn** (DDR Produkte, die klüger waren als heutige, Historische Zeit 9,2x).
 
-## Outlier Tabelle Shorts (gemessen)
+## Outlier Tabelle Shorts (gemessen am 31.12.)
 
 | Video (sinngemäß) | Kanal | Aufrufe | Kanal Schnitt | Vielfaches | Format | Länge |
 |---|---|---|---|---|---|---|
-| [Was steckt in einer Blutblase](https://www.youtube.com/watch?v=AkuMLP3b5LU) | Explainer Dood (7,18K Abos, 3D, Faceless) | 7.261.380 | 385K (n=20) | 18,9x | Was steckt wirklich in ___, 3D Schnitt | 59 s |
-| [Bild, das keiner für gemalt hält](https://www.youtube.com/watch?v=Qu3EF9um4lU) | F@ktenFunke (5,44K Abos, deutsch) | 853.640 | 37,5K (n=20) | 22,7x | Unglaube als Titel, Beweis im Bild | 24 s |
-| [Schmied ohne teure Maschinen](https://www.youtube.com/shorts/6KGMKvw6ibo) | F@ktenFunke | 151.553 | 37,5K | 4,0x | Gleiche Formel, Können statt Technik | null |
-| [Ist Fingerknacken ungesund?](https://www.youtube.com/watch?v=gOepaaXbZNU) | Lernen mit Ali (1,94K Abos, deutsch) | 455.580 | 26K (n=20) | 17,5x | Mythos aus deinem Alltag, Frage plus "die Wahrheit" | 38 s |
-| [Loch im Augenlid](https://www.youtube.com/watch?v=GelCljEAxMk) | Infotomy (931 Abos, 3D) | 1.958.200 | 212K (n=10) | 9,2x | Du hast ein Loch in ___, schau in den Spiegel | 44 s |
-| [Psychologischer Schrecken eines Rundgefängnisses](https://www.youtube.com/watch?v=_ihghltSrZc) | Ak Facts Yt (28,5K Abos, Hindi und Englisch) | 6.208.006 | 691K (n=20) | 9,0x | Gebäude, das Verhalten steuert | 97 s |
-| [Menschen ohne Kopfkino](https://www.youtube.com/watch?v=RVn8U1fGZ1A) | HirnWirbel (37K Abos, deutsch, animiert) | 370.189 | 68,6K (n=20) | 5,4x | Mitmach Test plus "Gehörst du dazu?" | 68 s |
-| [Gleiches Diktat, andere Note](https://www.youtube.com/shorts/74YGt33sUuI) | HirnWirbel | 249.198 | 68,6K | 3,6x | Experiment mit Ungerechtigkeit, Frage im Titel | null |
-| [Versprechen bis zu einem Spiele Start](https://www.youtube.com/shorts/-e0gEpBqo3s) | Krass Erklärt (492 Abos, deutsch, 3D) | 86K | 8,8K (n=20) | 9,8x | Popkultur Anlass als Aufhänger | null |
-| [Warum alle an diesem Mast anhielten](https://www.youtube.com/shorts/k7F-0Hw4dlA) | ApniKahani (18,2K Abos, animiert) | 3,7 Mio. | 1,37 Mio. (n=20) | 2,7x | Alle tun etwas Seltsames, Auflösung am Ende | null |
-| [Blechkasten in alten Kneipen](https://www.youtube.com/watch?v=NqplXHpgPLY) | Jonas weiß wie (12,2K Abos, deutsch) | 181.952 | 68,7K (n=20) | 2,7x | Wozu war dieser alte Gegenstand da? | 64 s |
-| [Ringe auf Geldscheinen gegen Kopierer](https://www.youtube.com/watch?v=DVuGtehu2jE) | Itera Explains (6,19K Abos) | 1.394.234 | 854K (n=18) | 1,6x | Bau Kette in Du Form ("du bist der Zahlmeister") | 134 s |
-| [Goldschein im Geldberg](https://www.youtube.com/shorts/zudURhvnvrA) | LOLWUT1092 (48,3K Abos) | 694.241 | 386K (n=20) | 1,8x | Suchbild mit Geld | null |
-| Deutsche Mystery Shorts (z. B. [Schuhe am Strand](https://www.youtube.com/shorts/eu9V1XFqZxM)) | Krass Erklärt und weitere | 776 bis 1.679 | 8,8K (Krass Erklärt) | 0,15x | Rätsel als Aussage plus "…" | null |
+| [Ein Tier, das du nicht bauen kannst](https://www.youtube.com/watch?v=YL7qMlHJgoc) | Who Built It? (84,9K Abos, 3D, Faceless) | 24.911.137 | 2,39 Mio. (n=13) | 10,0x | Problem Kette in Du Form, Natur als Ingenieur | 74 s |
+| [Geld verdienen im 17. Jahrhundert](https://www.youtube.com/watch?v=wFqGMebpbDw) | ECON (11,1K Abos, KI animiert) | 4.039.359 | 384K (n=20) | 10,4x | Problem Kette, Geschichte als Aufgabe | 76 s |
+| [Bügelbrett wird Fluchtauto](https://www.youtube.com/watch?v=gyBvAZ0RA6Q) | How Its Built 3D (19,5K Abos, 3D) | 3.977.703 | 740K (n=20) | 5,3x | Jedes Problem bringt ein neues Bauteil, eine Kamerafahrt | 77 s |
+| [Hinter der Geheimtür der Pyramide](https://www.youtube.com/watch?v=Py7cAnq-pe8) | IBD Stories (11,6K Abos, 3D) | 2.821.889 | 498K (n=20) | 5,6x | Was fanden Roboter hinter ___, 3D Fahrt | 173 s |
+| [Meeresboden hält den Tunnel](https://www.youtube.com/watch?v=fx41Zh_fnBk) | Hafiz Muhammad Uzair (7,78K Abos) | 1.693.861 | 140K (n=20) | 11,4x | Widerspruch zur Erwartung bei einem Bauwerk | 175 s |
+| [Wie die Natur einen Presslufthammer Vogel baute](https://www.youtube.com/shorts/WGOn_XA-I2Q) | Abhupfilms (44,6K Abos, 3D Blender) | 12 Mio. | 2,04 Mio. (n=8) | 5,9x | Natur als Ingenieur, Bauteil für Bauteil | null |
+| [Was steckt im Elefanten, in 933.305 Teilen](https://www.youtube.com/watch?v=Qr635wV7c-Y) | Surface Cinema (4,14K Abos, 3D) | 1.685.527 | 233K (n=20) | 6,9x | Schnitt durch etwas Großes, genaue Zahl im Titel, nur Geräusche | 26 s |
+| [Was deine Lieblingsfarbe über dich sagt](https://www.youtube.com/watch?v=QzrvzmrUxQk) | DriftingFlicker (4,1K Abos) | 1.040.541 | 17,3K (n=20) | 57,7x | Ich Test, Teilen als CTA | 21 s |
+| [Wenn Lila deine Lieblingsfarbe ist](https://www.youtube.com/shorts/EuW0lrojC5U) | Astrovera (40,1K Abos) | 3,3 Mio. | 137K (n=20) | 24,1x | Ich Test, eine Gruppe direkt angesprochen | null |
+| [Warum dein Kind nur bei dir ausrastet](https://www.youtube.com/watch?v=A8M6HwnfsCA) | Erfolgs Handbuch (24K Abos, deutsch) | 939.017 | 30,3K (n=20) | 31,0x | "Nur bei dir" als Selbstbezug, Erklärung statt Rat | 87 s |
+| [Seltenste Augenfarbe der Welt](https://www.youtube.com/watch?v=H-Yx7sHur74) | Klara (4,12K Abos, deutsch) | 360.152 | 97K (n=19) | 3,7x | Ich Test über den eigenen Körper | null |
+| [DDR Produkte, die einfach Sinn ergaben](https://www.youtube.com/watch?v=yCM0Z99_9GM) | Historische Zeit (25,5K Abos, deutsch) | 535.989 | 58,1K (n=20) | 9,2x | Nostalgie mit Sinn, Liste von Gegenständen | 93 s |
+| [Was wäre wenn, schreib es in die Kommentare](https://www.youtube.com/watch?v=Iv2hRIXQ1Sk) | zkai (1,96K Abos, deutsch, 2D) | 542.481 | 131K (n=7) | 4,2x | Was wäre wenn plus Kommentar Aufforderung im Titel | null |
+| [Mittelalterlicher Gang, von innen verriegelbar: gegen wen?](https://www.youtube.com/watch?v=6gEEzTUu8Rk) | Welt der Mysterien (1,84K Abos, deutsch) | 99.492 | 10,6K (n=20) | 9,4x | Echter Ort, Maße, Frage mit einem Wort am Ende | 133 s |
+| [Zu Fuß zur Titanic, wenn das Meer weg wäre](https://www.youtube.com/watch?v=R6c8Rr3ZmLk) | ThenAgain. (1,43K Abos, filmisch) | 266.205 | 6,3K (n=20) | 42,5x | Gedankenexperiment mit echten Daten, Open Loop "Tag 19" | 90 s |
+| [Warum jemand Gleise anmalt](https://www.youtube.com/shorts/1Z6qXscbtks) | Tech SE7EN (5,76K Abos) | 1,6 Mio. | 235K (n=7) | 6,8x | Jemand tut etwas Seltsames, Auflösung am Ende | null |
+| [Acht Dinge, die du wegwirfst und die viel wert sind](https://www.youtube.com/watch?v=PLlnz1N5E5M) | History Decoded Hub (60,4K Abos) | 287.539 | 64,7K (n=20) | 4,4x | Verlustangst plus Liste aus deinem Haushalt | 176 s |
+| [Indische Währungsgeschichte in 3D](https://www.youtube.com/shorts/yFnSbDI2sIk) | 3D Eye (325K Abos) | 2,5 Mio. | 3,18 Mio. (n=20) | 0,8x | Kein Outlier, nur Referenz: großer 3D Kanal, Geld funktioniert | null |
+| [Notizbuch macht einen Mann zum Reichsten](https://www.youtube.com/shorts/I3DJvQxBCCY) | Flow and Finance (68,9K Abos) | 456K | 371K (n=20) | 1,2x | Kein Outlier, nur Referenz | null |
 
-Ohne Kanalschnitt (Vielfaches null): [Ball spüren, der nicht da ist](https://www.youtube.com/shorts/QLUJSOLhSb8) 4,8 Mio., deutsch, Mitmach Wahrnehmungstest. [Ratte am Knopf](https://www.youtube.com/shorts/8Nj5kAyfvr0) inzwischen 2,4 Mio. (gestern 2,2 Mio.), ein zweiter Kanal kopiert das Thema schon ([372.345](https://www.youtube.com/shorts/RqyYciI9OLc)).
+Weiter laufende Referenzen von gestern: [Blutblase](https://www.youtube.com/watch?v=AkuMLP3b5LU) jetzt 7,2 Mio., [Rundgefängnis](https://www.youtube.com/watch?v=_ihghltSrZc) 6,2 Mio., [gemaltes Bild](https://www.youtube.com/watch?v=Qu3EF9um4lU) 853.660, [Fingerknacken](https://www.youtube.com/watch?v=gOepaaXbZNU) 457.212. Neu bei Lernen mit Ali: [weißer Belag auf der Zunge](https://www.youtube.com/watch?v=wu7PRyy-LmU) 317.775 bei 26K Schnitt vom 30.12. (etwa 12x, Schnitt nicht neu gemessen). Die Formel "Körper Frage plus der Grund" trägt also beim selben Kanal zweimal.
+
+Abgelehnt als Vorlage: Shorts zu "Dark Psychology" und Manipulation (1 bis 1,4 Mio. international). Starke Zahlen, aber für psychofakten tabu, weil sie zu Misstrauen und Kontrolle anleiten.
 
 ## Langvideos (gemessen)
 
 | Video (sinngemäß) | Kanal | Aufrufe | Kanal Schnitt | Vielfaches | Format | Länge |
 |---|---|---|---|---|---|---|
-| [Fünf Familien, denen Köln gehört, Nr. 1 steckt in deiner Chipstüte](https://www.youtube.com/watch?v=uK-DsVR8AT0) | Namen der Macht | 78.120 | 17,9K (n=5, aus der Suche) | 4,4x | Stadt plus Familien Ranking plus Alltagsprodukt | 18:16 |
-| [Wem gehört Wien wirklich](https://www.youtube.com/watch?v=fw9MgyT3p6k) | Verborgene Dynastien | 64.735 | 29,5K (n=6, aus der Suche) | 2,2x | Stadt plus Ranking plus "Nr. 1 wurde verspottet" | 19:57 |
-| [Wem gehören die Möbelhäuser](https://www.youtube.com/watch?v=UXLfiV9QuYE) | Die Vermögensakte | 65.736 | null | null | Branche, die du kennst, plus Eigentümer | 15:20 |
-| [Mächtigste Familien der Welt](https://www.youtube.com/watch?v=4BbtpbvMSUM) | ZDFdoku | 255.781 | null | null | Sender Doku, nur Referenz | 43:34 |
-| [Schauspieler in einer Prüfung eingeschleust](https://www.youtube.com/watch?v=4GWjd4ZbKko) | MAITHINK X | 2.125.540 | null | null | Selbst gemachtes Experiment, nicht faceless | 18:41 |
-| [Die verschwindende Insel](https://www.youtube.com/watch?v=JVLPMTqo82U) | TenXplore | 339.567 | null | null | Ort, der auf Karten stand und nie gefunden wurde | 26:55 |
-| [Fähre mit rätselhaftem Fund](https://www.youtube.com/watch?v=2KUmVJEQDqM) | ABSTRACT | 894.603 | null | null | Seefahrt Rätsel, kalter Einstieg | 1:06:03 |
+| [Die reichste Familie, der Zürich gehört](https://www.youtube.com/watch?v=NeS0EOHoS14) | Schweizer Elite | 96.645 | null | null | Stadt plus Familie plus "…" | 21:42 |
+| [Die reichsten Familien Hamburgs, eine lenkt Medien](https://www.youtube.com/watch?v=kJCFQHc9uKk) | Deutsche Vermögen | 88.851 | null | null | Stadt Ranking plus Macht Andeutung | 28:36 |
+| [Die reichste Familie, die keiner kennt](https://www.youtube.com/watch?v=tOEb159Syz4) | Die Machterben | 14.340 | null | null | Unbekannter Reichtum | 24:03 |
+| [Schauspieler in einer Prüfung eingeschleust](https://www.youtube.com/watch?v=4GWjd4ZbKko) | MAITHINK X | 2.152.288 | null | null | Eigenes Experiment, nicht faceless, nur Referenz | 18:41 |
+| [Gesunder Mann lässt sich einweisen](https://www.youtube.com/watch?v=AGTZtzNCuDo) | Blackbox | 17.353 | null | null | Historisches Experiment nacherzählt | 13:29 |
+| [Kroatien: 10 Fakten, die Urlauber nicht kennen](https://www.youtube.com/watch?v=kI9pwupD2aY) | WeltWunderTV | 43.014 | null | null | 10 Fakten an einen Ort gebunden, den viele kennen | 13:02 |
+| [Schiffbrüchige machen eine unmögliche Entdeckung](https://www.youtube.com/watch?v=gccMW-WwQlE) | Scary Interesting | 1.913.430 | null | null | Seefahrt Rätsel, Erzähler ohne Gesicht | 24:16 |
+| [Die rätselhaftesten Funde des Jahres](https://www.youtube.com/watch?v=1YgyqHsLLfw) | HISTORY | 895.433 | null | null | Jahresrückblick als Rangliste | 45:14 |
+| [Wie wurde dieser Tunnel im Himalaya gebaut](https://www.youtube.com/watch?v=dUM2E3hXmW0) | Rochak Kisse Hindi | 3.302.384 | null | null | Ein Bauwerk, jedes Ingenieursproblem einzeln | 12:34 |
+| [Eine Maschine, die als unmöglich galt](https://www.youtube.com/watch?v=-gS-N2HMBe8) | Aussie 2050 | 654.841 | null | null | Experten sagten nein, gebaut wurde trotzdem | 19:50 |
 
-Befund Langvideo Geld: Mindestens sechs deutsche Kanäle nutzen im Dezember dieselbe Formel "Wem gehört [Ort] wirklich? Die N reichsten Familien … und Nr. 1 [Überraschung]". Die Spanne reicht von 17 bis 78.120 Aufrufen. Vorn liegen die Folgen mit einem Alltagsgegenstand oder einer Demütigung im Titelende, hinten die reinen Ranglisten mit großen Ländern. Das Feld ist voll; nur mit eigenem Winkel einsteigen (Geschichte statt Gegenwart, siehe unten).
+Befund eigener Kanal: In der deutschen Suche "top 10 fakten" stehen zwei Langvideos von Top 10 Kurios (Weihnachten 82 Aufrufe, Haie 86 Aufrufe), deren Titel mit "die kaum jemand kennt" und "die du noch nicht kanntest" enden. Der beste deutsche Treffer derselben Suche (WeltWunderTV, 43.014) bindet die 10 Fakten an einen Ort, den die Zuschauer selbst besuchen. Nur Hinweis für den Viral Chef, eigene Zahlen gehen vor.
 
-Befund Mystery deutsch: Die meistgesehenen deutschen Mystery Shorts des Monats liegen alle zwischen 800 und 1.700 Aufrufen, auch bei Kanälen, deren Schnitt sonst höher liegt. Der deutsche Shorts Markt für reine Rätsel ist klein. Lange englische Rätsel Dokus mit Ort oder Schiff als Hauptfigur holen 300K bis 900K.
+Befund Langvideo Geld: Die Formel "reichste Familie, der [Stadt] gehört" läuft weiter (Zürich 96.645, Hamburg 88.851), unten im Feld 9.086. Unverändert: Feld ist voll, nur mit eigenem Winkel (Geschichte, Gegenstand) einsteigen.
 
 ---
 
 ## top10kurios (Top 10 Fakten gemischt)
 
-1. **Hook.** Shorts: a) Behauptung über deinen Körper in einem Satz ("Du hast ein Loch im Augenlid."), dann sofort die Aufforderung, es selbst zu prüfen. b) Unglaube: "Keiner glaubt, dass ___", Bild zeigt das Ding im ersten Frame groß, ohne die Auflösung. Erstes Bild: das Körperteil oder Objekt in extremer Nahaufnahme. Lang: Platz 1 als Teaser im ersten Satz, aber als Mitmach Frage ("Bevor wir anfangen: Leg zwei Finger auf dein Handgelenk").
-2. **Struktur und Trigger.** Selbstbezug durch Handlung, leichter Ekel (Blase, Flüssigkeit), Erleichterung als Payoff ("harmlos, lass es"), Mythos Check widerspricht einer Sorge, die viele haben. Auflösung nach etwa 70 Prozent, vorher die zweite Wendung.
-3. **Länge und Tempo.** 24 bis 59 Sekunden. Ein Bild pro Satz, die Kamera fährt in das Objekt hinein statt zu schneiden. 3D Trick: Schnittansicht, die sich wie eine Tür öffnet, Flüssigkeit oder Luft als leuchtende Teilchen. Text im Bild ein bis drei Wörter. Loop: letzter Satz ist wieder die Aufforderung vom Anfang ("Schau noch mal in den Spiegel").
-4. **Titel und Thumbnail.** 4 bis 8 Wörter. Formeln: "Was steckt wirklich in ___?", "Du hast ___ in deinem ___", "Ist ___ wirklich ungesund? Die Wahrheit", dazu ein Emoji am Ende (😳 oder passendes Objekt). Ein Objekt, extreme Nahaufnahme, keine Gesichter.
-5. **Kanalbeschreibung.** Muster der Outlier: Versprechen in drei bis sechs Wörtern (Infotomy: "alles, aufgeschnitten"), dann ein Satz Methode (kurze 3D Filme über die versteckte Seite von Dingen), dann Beispiele. Lernen mit Ali: "Dinge, die du dich immer fragst, aber nie googelst" plus Link zum Zweitkanal. Upload Rhythmus nur bei kleinen Kanälen genannt ("jeden Tag ein Short"). Banner: null.
-6. **Hashtags.** #wissen #fakten #körper #wusstestdu #shorts
-7. **CTA.** Entscheidungsfrage zum eigenen Verhalten ("Ehrlich: aufstechen oder in Ruhe lassen?"), steht in der Beschreibung und als letzter Satz. Explainer Dood setzt zusätzlich eine Quellenzeile und einen Satz "nur Information, kein ärztlicher Rat" darunter.
-8. **Sound (Ableitung).** Leiser, heller Teppich, ein weiches Schmatzen oder Blubbern als eigener Effekt beim Hineinzoomen, kurzer Treffer bei der Wendung, Stille eine halbe Sekunde vor der Auflösung. Stimme neugierig, mittleres Tempo.
-9. **Fünf Formatideen (Hook geprüft).**
-   - "Du hast vier kleine Löcher im Gesicht. Schau in den Spiegel, neben die Nase." A: Tränen kommen raus, B: sie fließen dort hinein. Erstes Bild: Augenwinkel in Nahaufnahme. (Thema Tränenkanal, eigener Text, eigene 3D Szene.)
-   - "Was steckt wirklich in einer Wasserblase?" A: Eiter oder Wasser, B: körpereigenes Pflaster. Erstes Bild: Blase im 3D Schnitt, Licht von hinten.
-   - "Knackt dein Knie beim Aufstehen? Das passiert da drin." Mythos Check, A: Verschleiß, B: meist Gas oder Sehne. Nur mit Quelle im Skript.
-   - "Keiner glaubt, dass das ein Tier ist." Unglaube plus langsamer Zoom auf ein getarntes Tier, Auflösung am Ende.
-   - Lang: "10 Dinge, die du jetzt sofort an deinem Körper testen kannst" mit Mitmach Aufgabe pro Platz.
-
-   Hook Check: Thema im ersten Satz (bestanden), eine Lesart (bestanden), Bezug über deinen Körper (bestanden), A gegen B benannt (bestanden).
+1. **Hook.** Shorts: a) Ich Test über den Körper: erster Satz nennt eine Eigenschaft, die jeder hat, zweiter Satz teilt in Gruppen ("Braune Augen? Dann ___. Blaue? Dann ___."). b) Körper Frage plus "das ist der Grund" (Zunge, Fingerknacken). c) Nostalgie mit Sinn: "Dinge von früher, die klüger waren als heute". Erstes Bild: ein Objekt oder Körperteil in Nahaufnahme, Antwort nicht sichtbar. Lang: die ersten 30 Sekunden zeigen Platz 1 nur als Silhouette und binden das Thema an etwas, das der Zuschauer kennt oder besucht.
+2. **Struktur und Trigger.** Selbstbezug, Zugehörigkeit (deine Gruppe), Nostalgie, leichte Verlustangst ("was du wegwirfst, war wertvoll"). Payoff nach etwa 70 Prozent, letzte Gruppe oder letzter Gegenstand ist der überraschendste.
+3. **Länge und Tempo.** Ich Test 20 bis 40 Sekunden, Listen von Gegenständen 90 bis 175 Sekunden. Ein Bild pro Satz, Text im Bild ein bis drei Wörter, bei Listen eine Zahl in der Ecke als Fortschritt. Loop: der letzte Satz fragt wieder nach der Gruppe vom Anfang.
+4. **Titel und Thumbnail.** 5 bis 8 Wörter. Formeln: "Was deine ___ über dich verrät", "___? Das ist der Grund", "Dinge von früher, die einfach Sinn ergaben". Ein Emoji am Ende. Thumbnail: ein Objekt, kein Gesicht. Lang: Endungen wie "die kaum jemand kennt" ersetzen durch einen Ort oder Gegenstand aus dem Alltag.
+5. **Kanalbeschreibung.** Outlier nutzen kurze Versprechen in einer Zeile ("Wilde Sachen, die dich interessieren"), größere Kanäle zwei Sätze Methode plus Abo Aufforderung. Rhythmus nur bei kleinen Kanälen. Banner: null.
+6. **Hashtags.** #fakten #wissen #wusstestdu #körper #shorts
+7. **CTA.** "Schick das jemandem mit ___ und frag ___" als letzter Satz und in der Beschreibung (teilen schlägt liken). Angehefteter Kommentar mit Gruppenfrage ("Welche Augenfarbe hast du?").
+8. **Sound (Ableitung).** Heller, ruhiger Teppich, ein kurzer Ton pro Gruppe oder Listenplatz als Takt, Stille vor der letzten Gruppe.
+9. **Fünf Formatideen (Hook geprüft: Thema im ersten Satz, eine Lesart, Bezug über deinen Körper oder Alltag, A gegen B).**
+   - "Was deine Augenfarbe über deinen Körper verrät. Nicht über deinen Charakter." A: Horoskop Gerede, B: echte Biologie (Lichtempfindlichkeit). Nur belegte Fakten. Erstes Bild: Iris in Nahaufnahme.
+   - "Morgens hast du einen weißen Belag auf der Zunge. Das ist der Grund." A: schmutzig, B: normaler Vorgang. Quelle im Skript.
+   - "Dinge aus Omas Küche, die klüger waren als heute." A: altmodisch, B: durchdacht. Liste mit 5 Gegenständen, keine Marken.
+   - "Du wirfst das jeden Tag weg. Früher war es Geld wert." A: Müll, B: Wertgegenstand (z. B. Salz, Knöpfe). Erstes Bild: Mülleimer, ein Ding leuchtet.
+   - Lang: "10 Fakten über deinen Urlaubsort, die du vor Ort sehen kannst" (ein Land oder Ort pro Folge statt "die kaum jemand kennt").
 
 ## psychofakten (Psychologie)
 
-1. **Hook.** Shorts: a) Mitmach Test als erster Satz ("Mach die Augen zu und stell dir einen Apfel vor."), zweiter Satz teilt die Zuschauer in Gruppen ("Siehst du ihn rot, blass oder gar nicht?"). b) Ungerechtigkeit im Experiment ("Gleicher Aufsatz, andere Note. Nur der Name war anders."). c) Ein Gebäude oder Raum, der Verhalten steuert (Rundgefängnis, rosa Zelle). Erstes Bild: das Objekt der Aufgabe (Apfel) oder der Raum von oben.
-2. **Struktur und Trigger.** Selbstbezug durch eigenes Ergebnis, Zugehörigkeit ("gehörst du dazu?"), Gerechtigkeitsgefühl, beim Gebäude Angst und Verbotenes. Payoff: der Fachbegriff kommt erst, nachdem der Zuschauer sein Ergebnis kennt. Keine Diagnose, kein Rat zu Erkrankungen: Ergebnis immer als Spielart des Denkens, nicht als Störung.
-3. **Länge und Tempo.** Mitmach 40 bis 70 Sekunden, Gebäude und Experiment bis etwa 100 Sekunden. Animierte 2D Figuren oder einfacher 3D Raum, eine Pause von etwa einer Sekunde für die Aufgabe (Bild bleibt stehen, Countdown als Text). Loop: Schlusssatz stellt die Aufgabe neu ("Versuch es noch einmal").
-4. **Titel und Thumbnail.** 6 bis 9 Wörter, Aussage plus Zugehörigkeitsfrage ("Manche Menschen ___. Gehörst du dazu?") oder Frage mit "Warum bist du ___, aber ___?". Ein Emoji am Ende. Thumbnail: ein Gegenstand oder ein Kopf mit leerer Denkblase, warme Farbe auf dunklem Grund.
-5. **Kanalbeschreibung.** HirnWirbel: Begrüßung, ein Bildsatz ("hier wird dein Kopf durchgewirbelt"), Liste der Formate inklusive "Tests zum Mitmachen". Ak Facts: Versprechen plus Themenliste mit Emojis. Rhythmus, Banner, Link: null.
-6. **Hashtags.** #psychologie #gehirn #wissen #fakten #mitmachen
-7. **CTA.** Zahlen Kommentar statt offener Frage: "Wie klar war es bei dir, 1 bis 5?" Das senkt die Hürde zum Kommentieren auf eine Ziffer. Angeheftet als erster Kommentar mit eigener Antwort des Kanals.
-8. **Sound (Ableitung).** Weicher Teppich, der während der Mitmach Pause ganz verstummt, ein leises Klicken als Startsignal, danach Wiedereinstieg mit hellem Ton. Stimme ruhig und nah.
+1. **Hook.** Shorts: a) Ich Test mit Gruppen ("Welche Farbe magst du am meisten? Merk sie dir."). b) "Warum ___ nur bei dir ___" als Selbstbezug über eine Beziehung, die jeder hat (Eltern, Freunde, Geschwister). c) Mitmach Aufgabe vom 30.12. bleibt gültig. Erstes Bild: Farbflächen oder eine Situation, in der der Zuschauer sich wiedererkennt. Lang: ein historisches Experiment, erster Satz ist die Bedingung ("Ein gesunder Mann lässt sich freiwillig einweisen.").
+2. **Struktur und Trigger.** Zugehörigkeit, Selbstbild, Erleichterung ("das ist normal, so funktioniert das Gehirn"). Payoff ist eine Erklärung, nie eine Diagnose oder ein Rat. Keine Dark Psychology, keine Manipulationstricks.
+3. **Länge und Tempo.** Ich Test 20 bis 40 Sekunden, Erklärung mit Beziehung bis 90 Sekunden. Eine Gruppe pro Sekunde bei Farbtests, danach langsamer. Loop: "Und jetzt frag jemanden nach seiner Farbe."
+4. **Titel und Thumbnail.** 5 bis 8 Wörter: "Was deine ___ über dich sagt", "Warum ___ nur bei dir ___". Thumbnail: eine Farbe oder ein Symbol groß auf dunklem Grund, keine echten Gesichter.
+5. **Kanalbeschreibung.** DriftingFlicker: drei Wörter Versprechen. Erfolgs Handbuch: ein Satz plus Pfeil auf Link. Für uns: Claim plus Satz "Wissen über dein Gehirn, keine Diagnose". Banner: null.
+6. **Hashtags.** #psychologie #gehirn #persönlichkeit #wissen #shorts
+7. **CTA.** Teilen mit Grund: "Schick das der Person, die du als Erstes im Kopf hattest." Kommentar als ein Wort (Farbe, Zahl).
+8. **Sound (Ableitung).** Weicher Teppich, je Gruppe ein eigener Ton (hoch, tief), kurze Stille vor der Pointe.
 9. **Fünf Formatideen (Hook geprüft, keine Diagnosen, kein Selbstverletzungsthema).**
-   - "Mach die Augen zu und denk an einen Apfel. Welche Farbe hat er?" A: jeder sieht Bilder, B: manche sehen nichts. Ergebnis 1 bis 5 in die Kommentare.
-   - "Gleiche Arbeit, andere Note. Lehrer sahen nur einen anderen Namen." Experiment mit Ungerechtigkeit, Schlussfrage "Wäre dir das aufgefallen?". Studie im Skript belegen.
-   - "In diesem runden Gefängnis sah ein Wärter alle Zellen, aber keiner sah ihn." A: Wärter kontrolliert, B: Gefangene kontrollieren sich selbst. Erstes Bild: Turm von oben.
-   - "Lies die Farbe, nicht das Wort. Schaffst du es in 5 Sekunden?" Mitmach, Auflösung warum das Gehirn stolpert.
-   - Lang: "7 Tests, die zeigen, wie dein Gehirn dich austrickst" mit Mitmach Aufgabe pro Kapitel und Zahlenfrage am Ende.
+   - "Merk dir deine Lieblingsfarbe. Dein Gehirn hat sie nicht zufällig gewählt." A: Zufall, B: Erinnerung und Umgebung. Nur belegte Studien, keine Persönlichkeitsdeutung als Fakt.
+   - "Warum du bei deinen Eltern sofort wieder wie 14 bist." A: du bist erwachsen, B: das Gehirn spielt alte Rollen ab.
+   - "Ein gesunder Mann ließ sich in eine Klinik einweisen. Keiner merkte es." Historisches Experiment, Payoff warum Erwartung Wahrnehmung lenkt. Erstes Bild: Tür mit Schild, keine echte Person.
+   - "Warum du dir Gesichter merkst, aber keine Namen." A: schlechtes Gedächtnis, B: zwei getrennte Systeme.
+   - Lang: "7 Experimente, die zeigen, dass du deinem Kopf nicht trauen kannst" mit Mitmach Aufgabe pro Kapitel.
 
 ## akteversessen (Mysterien)
 
-1. **Hook.** Shorts: Das Rätsel an einen Gegenstand oder Ort binden, den man sehen kann, und den Zuschauer hineinziehen ("Diese Karte zeigte 200 Jahre lang eine Insel. Es gab sie nie."). Kein Satz aus der Mitte, kein "…" ohne Frage. Erstes Bild: der Gegenstand groß (Karte, Tür, Fundstück). Lang: kalter Einstieg mit Datum und Ort, dann der Gegenstand, der nicht passt.
-2. **Struktur und Trigger.** Ort statt Person (Langvideos mit Insel oder Fähre 300K bis 900K, deutsche Personen Fälle für uns ohnehin tabu). Open Loop über den Gegenstand: was wurde gefunden, was fehlt. Zwei Lager zur Abstimmung am Ende.
-3. **Länge und Tempo.** Shorts 45 bis 70 Sekunden. Lang 25 bis 60 Minuten. 3D oder HTML Trick: Karte, auf der die Insel auftaucht und wieder verblasst; Gegenstand dreht sich langsam, ein Detail leuchtet auf.
-4. **Titel und Thumbnail.** Fakt plus Widerspruch statt Aussage mit drei Punkten. Die deutschen "…" Titel ("Tausende hören ein Brummen… keiner weiß woher") liegen alle unter 1.700. Thumbnail: ein Gegenstand, dunkler Grund, ein gelber Akzent auf dem Detail, das nicht passt.
-5. **Kanalbeschreibung.** Krass Erklärt: Versprechen plus Rhythmus ("jeden Tag ein neues Short") plus Abo Aufforderung. Englische Langkanäle: ein Satz Methode (aus Akten und Archiv). Banner, Link: null.
-6. **Hashtags.** #mysterien #rätsel #geschichte #ungelöst #wissen
-7. **CTA.** Abstimmung mit zwei Lagern im angehefteten Kommentar ("A: Irrtum der Kartenzeichner, B: es gab sie wirklich"). Short verweist auf die Langfassung mit dem Satz, was dort zusätzlich zu sehen ist.
-8. **Sound (Ableitung).** Tiefer Drone, Wind oder Wasser als eigener Effekt, ein Papier oder Kartengeräusch als wiederkehrendes Motiv, Stille vor der Schlussfrage.
+1. **Hook.** Shorts: echter Ort, sachlich mit Maß und Alter, am Ende eine Frage aus einem bis drei Wörtern ("Ein Gang, 800 Jahre alt, von innen verschließbar. Gegen wen?"). Erstes Bild: der Ort von innen, ein Detail im Licht (Riegel, Nische). Lang: kalter Einstieg mit Ort und Jahr, nach 30 Sekunden das Detail, das nicht passt.
+2. **Struktur und Trigger.** Konkrete Fakten statt Andeutungen, ein Open Loop pro Detail, Furcht leicht (enger Raum, Dunkelheit), Verbotenes (Schutz vor jemandem). Am Ende zwei Lager zur Abstimmung. Short verweist in der ersten Zeile der Beschreibung auf das lange Video.
+3. **Länge und Tempo.** Ort Shorts 90 bis 135 Sekunden funktionieren, wenn jede halbe Minute ein neues Detail kommt. HTML oder 3D Trick: Querschnitt durch den Boden, Gang wird Meter für Meter sichtbar, Zahlen erscheinen am Rand (Länge, Tiefe).
+4. **Titel und Thumbnail.** Ort plus Alter plus Eigenschaft plus Frage am Ende (statt "…"). Thumbnail: dunkler Gang, ein gelber Akzent auf dem Riegel oder der Tür.
+5. **Kanalbeschreibung.** Welt der Mysterien: Begrüßung, ein Satz Methode (Fotos, Archiv, eigene Grafiken), ein Satz Versprechen (was gefunden wurde, was offen ist), Aufforderung zu kommentieren, Bildnachweise. Banner, Rhythmus: null.
+6. **Hashtags.** #mysterien #rätsel #geschichte #wissen #shorts
+7. **CTA.** Frage aus dem Titel wiederholen und zwei Antworten anbieten ("A: Räuber, B: etwas ganz anderes"). Link zum Langvideo in Zeile eins der Beschreibung.
+8. **Sound (Ableitung).** Tiefer Drone, Tropfen und Steingeräusche als eigene Effekte, ein dumpfer Schlag beim Riegel, Stille vor der Frage.
 9. **Fünf Formatideen (Hook geprüft, keine Kriminalfälle mit lebenden Opfern).**
-   - "Diese Insel stand 200 Jahre auf Seekarten. Dann fuhr jemand hin." A: Karte stimmt, B: dort war nur Meer. Erstes Bild: alte Karte, Insel leuchtet. Jahreszahl im Skript belegen.
-   - "In dieser Höhle fand man Handabdrücke. Einige haben zu wenig Finger." A: Unfall, B: Absicht. Erstes Bild: Hand an der Felswand.
-   - "Ein Roboter kroch in einen engen Schacht einer Pyramide und fand eine kleine Tür. Dahinter: noch eine Tür." A: Gang führt ins Freie, B: verschlossen, Zweck offen. Erstes Bild: Schacht aus Sicht des Roboters.
-   - "Ein Leuchtturm, drei Wärter, ein gedeckter Tisch. Keiner war mehr da." Ort im Fokus, Frage am Ende, keine Namen.
-   - Lang: "Orte, die auf Karten standen und nie existierten" mit Karte als roter Faden.
-
-   Hinweis: Deutsche Mystery Shorts haben im Dezember eine niedrige Decke (unter 1.700 bei allen gesehenen Kanälen). Die Reichweite kommt eher aus Langvideos und aus Rätseln mit Selbstbezug (Gegenstand, den man selbst sehen kann).
+   - "Unter einem Feld liegt ein Gang, den man nur von innen verriegeln konnte. Gegen wen?" Eigener Ort wählen (Erdställe gibt es in Bayern und Österreich viele), Maße im Skript belegen.
+   - "In diese Felswand hat jemand Kammern geschlagen. Keiner weiß, wer." A: Grab, B: Lager oder Wohnung.
+   - "Ein Kirchturm steht schief, seit 600 Jahren. Er fällt trotzdem nicht." A: Baufehler, B: absichtlich. Frage am Ende: Warum?
+   - "Eine Glocke wurde im See versenkt. Fischer hören sie angeblich noch." Legende gegen Fakten, zwei Lager.
+   - Lang: "Unterirdische Gänge in Europa, die keiner erklären kann" mit Querschnitt als rotem Faden.
 
 ## geldkraftwerk (Geldgeschichte)
 
-1. **Hook.** Shorts: a) Alter Gegenstand mit Geldfunktion als Frage ("Wozu hing in Kneipen ein Kasten mit nummerierten Schlitzen?"). b) Bau Kette in Du Form mit Rolle ("Du bist Zahlmeister und bekommst gefälschte Münzen."). c) Unglaube mit Wert ("Dieser Zettel war mehr wert als ein Haus."). Erstes Bild: der Gegenstand allein. Lang: Familie oder Firma über ein Alltagsprodukt einführen ("Du hattest es heute schon in der Hand").
-2. **Struktur und Trigger.** Neugier auf Alltagsgeschichte, Selbstbezug über Produkte, Status und verborgene Macht. Payoff: die überraschende Pointe zum Schluss (bei Jonas: die Vergesslichen zahlten das Fest). Keine Anlageberatung, nur Geschichte.
-3. **Länge und Tempo.** Shorts 60 bis 135 Sekunden funktionieren, wenn jede Stufe ein neues Problem öffnet. Zahl als Text im Bild bei jeder Behauptung. Lang 15 bis 20 Minuten, Rangliste mit Nr. 1 als Schleife.
-4. **Titel und Thumbnail.** Shorts: "Wozu war ___?" oder "Die kleinen ___ auf ___, die ___". Lang: Ort oder Branche plus Familien plus überraschendes Ende mit Alltagsprodukt. Thumbnail: Produkt oder Münze groß, Preis oder Jahr als Zahl, kein echtes Gesicht nötig.
-5. **Kanalbeschreibung.** Itera: Methode in zwei Sätzen (einfachste Version, scheitert, wird verbessert). Jonas: Versprechen ("wie die Leute früher wirklich gelebt haben, und warum"), Abgrenzung ("selten Könige, dafür Öfen und Streit"). Banner, Rhythmus, Link: null.
-6. **Hashtags.** #geld #geschichte #wirtschaft #alltagsgeschichte #fakten
-7. **CTA.** Frage nach eigener Erinnerung ("Gab es so einen Kasten in deiner Stammkneipe?"). Beschreibung mit Quellenliste und dem Satz, dass Szenen nachgestellt und Personen erfunden sind (bei Itera und Jonas beide Male dabei, stärkt Vertrauen).
-8. **Sound (Ableitung).** Mechanische Eigengeräusche (Münze, Schloss, Klappe) als Takt, warmer Teppich, kurzer Treffer bei der Pointe.
+1. **Hook.** Shorts: Problem Kette in Du Form ("Du lebst im Jahr 1650 und willst reich werden. Aber ___."). Jede Lösung kostet etwas, das nächste Problem kommt sofort. Zweite Variante: Verlustangst aus dem Haushalt ("Das wirfst du weg. Früher war es ein Vermögen."). Erstes Bild: du als gesichtslose Figur mit leerer Hand oder ein Gegenstand allein. Lang: Familie über ein Produkt aus dem Alltag einführen (bleibt vom 30.12.).
+2. **Struktur und Trigger.** Open Loop je Stufe, Status, Verlustangst, Neugier auf Alltag früher. Payoff: der Trick, mit dem damals wirklich Geld verdient wurde. Keine Anlageberatung, nur Geschichte.
+3. **Länge und Tempo.** 70 bis 90 Sekunden, Problem Stufen alle 6 bis 10 Sekunden, eine Zahl im Bild bei jeder Stufe (Preis, Jahr). Eine durchgehende Kamerafahrt durch einen Ort (Hafen, Markt) statt Schnitte.
+4. **Titel und Thumbnail.** 5 bis 8 Wörter: "Wie man im Jahr ___ reich wurde", "Das wirfst du weg, früher war es ___ wert". Thumbnail: Münze oder Gegenstand groß, Jahreszahl, kein echtes Gesicht.
+5. **Kanalbeschreibung.** ECON: Versprechen (Wirtschaft einfach), wer dahinter steht (zwei Menschen), wie lange ein Video dauert (10 Stunden), Abo Bitte. Flow and Finance: Format in einem Satz (Kurzdokus über große Vermögen), dann drei Beispiele. Für uns: Claim, ein Satz Methode, drei Beispielthemen. Banner: null.
+6. **Hashtags.** #geld #geschichte #wirtschaft #fakten #shorts
+7. **CTA.** "Was hättest du damals gemacht? A oder B?" als letzter Satz. Beschreibung mit Quellen und Hinweis, dass Szenen nachgestellt sind.
+8. **Sound (Ableitung).** Münzklang und Marktgeräusche als Takt pro Stufe, steigender Riser bis zur Lösung, kurzer Treffer bei der Pointe.
 9. **Fünf Formatideen (Hook geprüft, keine Anlageberatung, keine echten Personen als Figuren).**
-   - "Du bist Zahlmeister im Jahr 1700 und jede zehnte Münze ist falsch. So wurde Geld fälschungssicher." Bau Kette bis zum Sicherheitsfaden. Eigenes Thema wählen, nicht die Kopierer Ringe (schon von Itera besetzt).
-   - "Wozu hatten alte Registrierkassen eine Glocke?" Gegenstand als Frage, Antwort mit Pointe zur Ehrlichkeit der Kassierer. Nur mit Quelle.
-   - "Dieser Zettel war im Jahr 1923 morgens ein Brot wert und abends nichts mehr." Unglaube plus Zahl, Inflation als Geschichte.
-   - "Warum Geldscheine nicht aus Papier sind." A: Papier, B: Baumwolle oder Kunststoff. Erstes Bild: Schein reißt nicht.
-   - Lang: "Die Familien hinter Dingen, die du jeden Tag benutzt, und wie sie vor 200 Jahren anfingen" (Geschichte statt aktueller Vermögensliste, damit wir nicht im vollen Feld stehen).
+   - "Du bist Kaufmann im Jahr 1650 und dein Schiff kommt vielleicht nie zurück. So wurde die Versicherung erfunden." Problem Kette bis zur ersten Police.
+   - "Du willst Gold aus Amerika nach Hause bringen. Aber Piraten warten. So entstand der Wechsel." A: Gold tragen, B: Papier tragen.
+   - "Salz war einmal so wertvoll, dass man damit bezahlt wurde." A: Gewürz, B: Geld. Erstes Bild: Salzkristall in Nahaufnahme.
+   - "Du baust die erste Bank. Aber alle wollen ihr Geld gleichzeitig zurück." Problem Kette bis zur Einlagensicherung, nur Geschichte.
+   - Lang: "Wie man in 10 Jahrhunderten reich wurde: ein Trick pro Jahrhundert" mit Problem Kette in jedem Kapitel.
 
-## megabuilt3d (englisch, Pause)
+## megabuilt3d (englisch, How it is built)
 
-Keine neue Messung heute. Eine Beobachtung aus dem Abendlauf: Der 3D Schnitt durch kleine Alltagsdinge (Blutblase 18,9x, Augenlid 9,2x) funktioniert international besser als große Bauwerke bei kleinen Kanälen. Für einen späteren Start: "What's inside ___" auch für kleine Maschinen (Kugelschreiber, Türschloss) testen, nicht nur für Megaprojekte.
+1. **Hook.** Shorts: "You have to build ___. But ___." Erster Satz Aufgabe, zweiter Satz das erste physikalische Problem (Gewicht, Wasser, Wind). Variante: Widerspruch zur Erwartung ("The ocean is what holds this tunnel together."). Erstes Bild: die leere Baustelle oder das Rohmaterial (ein Brett, ein Fluss), nicht das fertige Bauwerk. Lang: ein Bauwerk, jedes Problem ein Kapitel, im ersten Satz die Zahl, die es unmöglich wirken lässt.
+2. **Struktur und Trigger.** Open Loop je Bauteil, Kompetenzgefühl ("jetzt verstehe ich es"), Ehrfurcht vor Größe, Payoff ist das fertige Ding in einer Totale. Die Quellen in der Beschreibung (How Its Built 3D nennt sie) stärken Vertrauen.
+3. **Länge und Tempo.** 70 bis 80 Sekunden für Ketten, 25 Sekunden für Schnitte. Eine durchgehende 3D Kamerafahrt ohne Schnitt, Teile fliegen ein und rasten ein. Text im Bild nur das neue Bauteil. Loop: am Ende steht wieder das Rohmaterial daneben.
+4. **Titel und Thumbnail.** 5 bis 8 Wörter: "How a ___ becomes a ___", "You can't build this ___", "What's inside ___? Cut into [genaue Zahl] pieces". Thumbnail: Start und Ziel nebeneinander oder ein halb aufgeschnittenes Objekt.
+5. **Kanalbeschreibung.** How Its Built 3D: Versprechen über den Alltag ("du gehst jeden Tag daran vorbei"), Methode ("von null in 3D, ein Fehler nach dem anderen"), "jeder Fakt geprüft". Who Built It: Gegensatz Mensch gegen Natur als Ingenieur. Surface Cinema: Methode (kleine 3D Welten, aufgeschnitten). Banner, Rhythmus: null.
+6. **Hashtags.** #engineering #3danimation #howitsmade #megaprojects #shorts
+7. **CTA.** "What should we build next?" mit zwei Vorschlägen im angehefteten Kommentar. Short verweist auf das lange Video zum selben Bauwerk.
+8. **Sound.** Surface Cinema schreibt selbst "keine Musik, nur Geräusche": eigene Effekte für Schnitte, Klicks beim Einrasten, tiefes Grollen bei Gewicht. Ableitung für Ketten: steigender Puls je Stufe, Stille vor der Totale.
+9. **Fünf Formatideen (Hook geprüft).**
+   - "You have to build a bridge across a river that floods every spring. But the water is 40 metres deep." Problem Kette bis zur Hängebrücke, Zahl im Skript belegen.
+   - "How a single brick becomes a skyscraper." Jedes Stockwerk bringt ein neues Problem (Gewicht, Wind, Aufzug).
+   - "What's inside a dam? Cut into 500,000 pieces." Schnitt Format mit echter Zählung der eigenen Teile.
+   - "The sea is not a problem for this tunnel. It holds it in place." A: Wasser drückt, B: Wasser stabilisiert. Physik im Skript belegen.
+   - Lang: "Every problem engineers had to solve to build the world's longest tunnel" ein Kapitel pro Problem.
 
-## unsolved3d (englisch, Pause)
+## unsolved3d (englisch, Rätsel als 3D Doku)
 
-Keine neue Kanalmessung. Neue Referenzen: Ort als Hauptfigur trägt auch im Dezember ([verschwindende Insel](https://www.youtube.com/watch?v=JVLPMTqo82U), 339.567, 26:55; [Fähre](https://www.youtube.com/watch?v=2KUmVJEQDqM), 894.603, 1:06:03). Die übrigen Top Ergebnisse der Suche sind Kriminalfälle mit Personen und für uns tabu. Englische "unsolved mystery" Shorts drehen sich im Dezember fast nur um Spiele und Filme.
+1. **Hook.** Shorts: "What did robots find behind ___?" oder Gedankenexperiment mit echten Daten ("If the ocean vanished, could you walk to ___?"). Erstes Bild: die Kamera vor der Tür, dem Schacht oder dem Wrack, kein Personengesicht. Lang: kalter Einstieg mit Schiff oder Ort und Datum, das Detail, das nicht passt, innerhalb von 30 Sekunden.
+2. **Struktur und Trigger.** Open Loop über einen Raum hinter etwas (Tür, Wand, Meer), echter Fund als Payoff, nächster offener Punkt am Ende. Beim Gedankenexperiment ein Ziel mit Tag oder Meter ("achte auf Tag 19").
+3. **Länge und Tempo.** 90 bis 175 Sekunden, ruhige 3D Kamerafahrten mit einem Ziel, alle 10 bis 15 Sekunden ein neues Detail. Lang 24 bis 45 Minuten, Jahresrückblicke als Rangliste laufen bei großen Sendern.
+4. **Titel und Thumbnail.** 6 bis 10 Wörter: "What [Werkzeug] found behind [Ort]", "If ___ vanished, could you ___?". Thumbnail: Tür oder Schacht im Lichtkegel, Wrack trocken auf dem Meeresboden. ThenAgain kennzeichnet KI Bild und echtes Material in der Beschreibung.
+5. **Kanalbeschreibung.** ThenAgain: Versprechen ("außergewöhnliche Geschichten, echte Ereignisse, filmisch neu erzählt"), Format ("kurze Filme, große Geschichten"), Abo Bitte. Banner, Rhythmus: null.
+6. **Hashtags.** #mystery #unsolved #3danimation #history #shorts
+7. **CTA.** Frage nach der eigenen Theorie mit zwei Lagern, Hinweis auf die Langfolge. Ehrliche Zeile, was echt und was nachgebaut ist.
+8. **Sound (Ableitung).** Tiefer Drone, Wasser und Metall als eigene Effekte, Motor eines Roboters als wiederkehrendes Motiv, Stille vor dem Blick hinter die Tür.
+9. **Fünf Formatideen (Hook geprüft, keine Kriminalfälle mit lebenden Opfern, keine echten Personen als Figuren).**
+   - "If the Atlantic drained tonight, could you walk to the wreck of a lost ship? Watch day 12." Echte Tiefendaten, eigenes Schiff wählen.
+   - "What divers found behind a sealed door in a sunken ship." Eigener belegter Fall, 3D Fahrt bis zur Tür.
+   - "A lighthouse, three keepers, a set table. Then nothing." Ort im Fokus, keine Namen, Frage am Ende.
+   - "This map showed an island for 200 years. Nobody ever stood on it." A: Karte stimmt, B: nur Meer.
+   - Lang: "The strangest things found at the bottom of the sea" als Rangliste mit trockenem Meeresboden als roter Faden.
 
 ---
 
 ## Eine Änderung pro Kanal
 
-- **top10kurios:** Jeder dritte Short als Mitmach oder "Was steckt wirklich in ___" mit 3D Schnitt durch ein kleines Körperteil, erster Satz Behauptung über deinen Körper.
-- **psychofakten:** Shorts mit einer Mitmach Aufgabe als erstem Satz starten und den Kommentar als Zahl abfragen (1 bis 5).
-- **akteversessen:** Rätsel immer an einen sichtbaren Gegenstand oder Ort binden, Titel als Fakt plus Widerspruch, keine "…" Titel.
-- **geldkraftwerk:** Shorts über alte Alltagsgegenstände mit Geldfunktion als Frage ("Wozu war ___?"), Beschreibung mit Quellen und dem Hinweis, dass Szenen nachgestellt sind.
-- **megabuilt3d und unsolved3d:** Pause bleibt, keine Änderung.
+- **top10kurios:** Langvideo Titel ohne "die kaum jemand kennt", stattdessen an einen Ort oder Gegenstand aus dem Alltag binden; Shorts mit Ich Test über eine Eigenschaft, die jeder hat.
+- **psychofakten:** Jeder zweite Short als Ich Test mit Gruppen und dem letzten Satz "schick das der Person, an die du gedacht hast".
+- **akteversessen:** Shorts als echter Ort mit Maß und Alter und einer Frage aus einem bis drei Wörtern am Ende, Link zum Langvideo in Zeile eins der Beschreibung.
+- **geldkraftwerk:** Shorts als Problem Kette in Du Form ("Du bist Kaufmann im Jahr ___, aber ___"), 70 bis 90 Sekunden, eine Kamerafahrt.
+- **megabuilt3d:** Erstes Bild ist das Rohmaterial, nicht das fertige Bauwerk; Titel "How a ___ becomes a ___" oder Schnitt mit genauer Teilezahl.
+- **unsolved3d:** Gedankenexperiment mit echten Daten und einem Tag oder Meter als Open Loop in Titel und Beschreibung.
 
 ## Quellen
 
-Alle Links oben in den Tabellen, öffentliche Seiten, abgerufen am 30.12.2026. Kanalreiter: https://www.youtube.com/@hirn-wirbel/shorts, https://www.youtube.com/@FaktenFunke-13/shorts, https://www.youtube.com/@lernenmitali/shorts, https://www.youtube.com/@IteraExplains/shorts, https://www.youtube.com/@ExplainerDood/shorts, https://www.youtube.com/@ApniKahaniShorts/shorts, https://www.youtube.com/@akfactsyt7098/shorts, https://www.youtube.com/@krasserklaert/shorts, https://www.youtube.com/@jonasweisswie/shorts, https://www.youtube.com/@pockethazardfilms/shorts, https://www.youtube.com/@LOLWUT1092/shorts.
+Alle Videolinks oben in den Tabellen, öffentliche Seiten, abgerufen am 31.12.2026. Kanalreiter: https://www.youtube.com/@HowGodBuiltIt/shorts, https://www.youtube.com/@Econ-q2t/shorts, https://www.youtube.com/@howitsbuilt-3d/shorts, https://www.youtube.com/@IBDstoriess/shorts, https://www.youtube.com/@HafizMuhammadUzair-f3n/shorts, https://www.youtube.com/@surface_cinema/shorts, https://www.youtube.com/@Drifting-Flicker/shorts, https://www.youtube.com/@Astrovera-b1b/shorts, https://www.youtube.com/@Erfolgs.handbuch/shorts, https://www.youtube.com/@klara_stream/shorts, https://www.youtube.com/@historische_zeit/shorts, https://www.youtube.com/@zkai-t5g/shorts, https://www.youtube.com/@WeltDerMysterien/shorts, https://www.youtube.com/@ThenAgainFilms/shorts, https://www.youtube.com/@TechSE7EN/shorts, https://www.youtube.com/@HistoryDecodedHub-p7i/shorts, https://www.youtube.com/@3D_Eyee/shorts, https://www.youtube.com/@flowandfinance/shorts, https://www.youtube.com/@Abhupfilms/shorts.
