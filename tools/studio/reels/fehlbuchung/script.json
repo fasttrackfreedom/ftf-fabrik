@@ -1,0 +1,43 @@
+{
+ "id": "fehlbuchung",
+ "acct": "geldwissenkompakt",
+ "lang": "de",
+ "title": "900 Millionen aus Versehen überwiesen",
+ "caption": "900 Millionen Dollar. Aus Versehen überwiesen 🏦\n\nDrei Leute haben geprüft, keiner hat es gemerkt. Schick das dem, der jede Überweisung dreimal prüft.",
+ "tags": [
+  "#bank",
+  "#überweisung",
+  "#wusstestdu",
+  "#geldwissen",
+  "#geld"
+ ],
+ "sources": [
+  "US Berufungsgericht 2nd Circuit, 8. September 2022, In re Citibank August 11, 2020 Wire Transfers (894 Millionen plus 7,8 Millionen Zinsen, rund 500 Millionen nicht zurückgezahlt)",
+  "Insurance Journal, 12. September 2022"
+ ],
+ "sentences": [
+  "Eine Bank überweist neunhundert Millionen Dollar. Aus Versehen.",
+  "Geplant waren nur knapp acht Millionen. Zinsen für einen Kredit.",
+  "Der Fehler steckt in einer Maske am Computer. Drei Felder waren nötig, nur eins war angekreuzt.",
+  "Dabei haben drei Leute die Zahlung geprüft. Und alle drei sagten: Passt.",
+  "Erst am nächsten Morgen fällt es auf. Also schreibt die Bank: Bitte zurücküberweisen!",
+  "Viele tun das. Aber zehn Firmen behalten zusammen rund fünfhundert Millionen. Und ein Gericht gibt ihnen recht.",
+  "Erst zwei Jahre nach dem Fehler kippt ein höheres Gericht das Urteil. Gut für die Bank.",
+  "Schick das dem, der jede Überweisung dreimal prüft.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "0": "Eine Bank überweist 900 Millionen Dollar. Aus Versehen.",
+  "1": "Geplant waren nur knapp 8 Millionen. Zinsen für einen Kredit.",
+  "2": "Der Fehler steckt in einer Maske am Computer. 3 Felder waren nötig, nur 1 war angekreuzt.",
+  "5": "Viele tun das. Aber 10 Firmen behalten zusammen rund 500 Millionen. Und ein Gericht gibt ihnen recht."
+ },
+ "datum": "2027-01-01-04",
+ "viral": {
+  "muster": "Bank verliert genaue Summe durch kleinen Fehler",
+  "vorbild": "eigenes Reel oldcode, 136 Aufrufe, Wegwischquote 29",
+  "schlagzeile": "900.000.000 $",
+  "stimmung": "spannend"
+ }
+}

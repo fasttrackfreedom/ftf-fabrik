@@ -1,0 +1,40 @@
+{
+ "id": "tausch",
+ "acct": "psychofakten",
+ "lang": "de",
+ "title": "Vertauscht, und er merkt es nicht",
+ "caption": "Plötzlich steht da ein anderer Mann 🚪\n\nEin Versuch von 1998, und viele merkten nichts. Schick das dem, der neue Frisuren nie bemerkt.",
+ "tags": [
+  "#aufmerksamkeit",
+  "#gehirn",
+  "#experiment",
+  "#psychologie",
+  "#wissen"
+ ],
+ "sources": [
+  "Simons und Levin 1998, Failure to detect changes to people during a real-world interaction, Psychonomic Bulletin and Review (15 und 12 Personen, Cornell University)"
+ ],
+ "sentences": [
+  "Er hilft einem Fremden. Plötzlich steht da ein anderer Mann.",
+  "Und was macht er? Er erklärt einfach weiter den Weg.",
+  "So lief der Trick: Mitten im Gespräch tragen zwei Leute eine Tür dazwischen.",
+  "Dahinter wird getauscht, in etwa einer Sekunde. Andere Größe, andere Kleidung, andere Stimme.",
+  "Von fünfzehn Passanten merkten es nur sieben.",
+  "Dann kamen beide als Bauarbeiter verkleidet. Jetzt merkten es nur noch vier von zwölf.",
+  "Die Forscher vermuten: Der Kopf merkt sich nicht den Menschen, sondern nur die Schublade. Bauarbeiter. Fertig.",
+  "Schick das dem, der neue Frisuren nie bemerkt.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "4": "Von 15 Passanten merkten es nur 7.",
+  "5": "Dann kamen beide als Bauarbeiter verkleidet. Jetzt merkten es nur noch 4 von 12."
+ },
+ "datum": "2027-01-01-05",
+ "viral": {
+  "muster": "jemand übersieht etwas Offensichtliches, sofort sichtbar",
+  "vorbild": "eigenes Reel gorilla, 130 Aufrufe, Wegwischquote 35",
+  "schlagzeile": "Vertauscht!",
+  "stimmung": "witzig"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "seil",
+ "acct": "mindsetfabrik",
+ "lang": "de",
+ "title": "Die fünf hinter ihm tun nur so",
+ "caption": "Er zieht mit aller Kraft. Die fünf hinter ihm tun nur so 🪢\n\nEin Versuch von 1974 zeigt, was Hilfe mit deiner Kraft macht. Schick das dem, der im Team nie mitzieht.",
+ "tags": [
+  "#teamwork",
+  "#arbeit",
+  "#experiment",
+  "#psychologie",
+  "#mindset"
+ ],
+ "sources": [
+  "Ingham, Levinger, Graves und Peckham 1974, The Ringelmann effect, Journal of Experimental Social Psychology (USA)",
+  "Karau und Williams 1993: Auswertung vieler Studien zu Trittbrettfahren in Gruppen"
+ ],
+ "sentences": [
+  "Er zieht am Seil. Die fünf hinter ihm tun nur so.",
+  "Er weiß das nicht. Denn seine Augen sind verbunden.",
+  "Forscher in den USA wollten wissen: Zieht er genauso stark, wenn er glaubt, dass andere helfen?",
+  "Allein schafft er hundert Prozent. Mit einem angeblichen Helfer im Schnitt nur noch neunzig.",
+  "Und mit mehreren? Fünfundachtzig. Dabei zog er die ganze Zeit allein.",
+  "Und wenn sechs wirklich zusammen ziehen? Dann bringt jeder im Schnitt nur achtundsiebzig Prozent.",
+  "Dagegen hilft: Macht sichtbar, was jeder Einzelne schafft.",
+  "Schick das dem, der im Team nie mitzieht.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "0": "Er zieht am Seil. Die 5 hinter ihm tun nur so.",
+  "3": "Allein schafft er 100 Prozent. Mit einem angeblichen Helfer im Schnitt nur noch 90.",
+  "4": "Und mit mehreren? 85. Dabei zog er die ganze Zeit allein.",
+  "5": "Und wenn 6 wirklich zusammen ziehen? Dann bringt jeder im Schnitt nur 78 Prozent."
+ },
+ "datum": "2027-01-01-02",
+ "viral": {
+  "muster": "Experiment mit Wendung, eine Person wird getäuscht",
+  "vorbild": "eigenes Reel marshmallow, 131 Aufrufe, Wegwischquote 33",
+  "schlagzeile": "5 tun nur so",
+  "stimmung": "witzig"
+ }
+}

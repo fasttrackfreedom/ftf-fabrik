@@ -1,0 +1,42 @@
+{
+ "id": "festplatte",
+ "acct": "claudeweg",
+ "lang": "de",
+ "title": "8.000 Bitcoin im Müll",
+ "caption": "8.000 Bitcoin liegen im Müll 💾\n\nEin wahrer Fall aus Wales, und die Suche ging bis vor Gericht. Schick das dem, der nie ein Backup macht.",
+ "tags": [
+  "#festplatte",
+  "#bitcoin",
+  "#technik",
+  "#wissen",
+  "#wusstestdu"
+ ],
+ "sources": [
+  "Wikipedia: Bitcoin buried in Newport landfill (Fall seit 2013, Schätzung der Stadt 110.000 bis 200.000 Tonnen, Angebot von 25 Prozent 2021)",
+  "Tom's Hardware, Januar 2025: High Court weist die Klage ab, Wert damals über 750 Millionen Dollar"
+ ],
+ "sentences": [
+  "Er wirft eine Festplatte weg. Darauf liegen achttausend Bitcoin.",
+  "Er hat sie einfach verwechselt. Die falsche landet im Müllsack, und der fährt zur Deponie.",
+  "Erst im Herbst merkt er es. Da liegt sie schon unter mehr als hunderttausend Tonnen Müll, schätzt die Stadt.",
+  "Also plant er eine Suche mit Drohnen, KI und Roboterhunden.",
+  "Aber die Stadt sagt nein. Zu teuer und zu riskant für die Umwelt.",
+  "Er bietet ihr ein Viertel vom Schatz. Und die Stadt sagt wieder nein.",
+  "Also klagt er. Und verliert. Wert bei dem Urteil: rund siebenhundertfünfzig Millionen Dollar.",
+  "Schick das dem, der nie ein Backup macht.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Willst du damit Geld verdienen? Dann schau in die Bio."
+ ],
+ "display": {
+  "0": "Er wirft eine Festplatte weg. Darauf liegen 8.000 Bitcoin.",
+  "2": "Erst im Herbst merkt er es. Da liegt sie schon unter mehr als 100.000 Tonnen Müll, schätzt die Stadt.",
+  "6": "Also klagt er. Und verliert. Wert bei dem Urteil: rund 750 Millionen Dollar."
+ },
+ "datum": "2027-01-01-00",
+ "viral": {
+  "muster": "dritte Person verliert genaue Summe durch kleinen Fehler",
+  "vorbild": "eigenes Reel oldcode, 136 Aufrufe, Wegwischquote 29",
+  "schlagzeile": "8.000 Bitcoin",
+  "stimmung": "spannend"
+ }
+}

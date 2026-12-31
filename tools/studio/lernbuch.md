@@ -57,3 +57,15 @@ Kurze Erkenntnisse mit Datum. Nur zusammengefasste eigene Zahlen, nichts geschä
 - Thema "39 schlägt 34" aus dem Briefing verworfen, liegt als "Warum alles 9,99 kostet" schon in der Bank. Stattdessen fitness (17 Dollar pro Besuch), passend zu Vorsätzen.
 - Markt: Eine kleine öffentliche Auswertung (39 Erklär Shorts, YouTube) nennt 3D Reels über Dinge, die jeder benutzt, als stärkste Gruppe. Sonst nur Anbieter Seiten ohne belegte Zahlen.
 - Technik: Hände einer Figur erreichen vom Schulterpunkt höchstens 0,63. Zum Klopfen Tisch auf 0,95 und Ziel höchstens 0,35 vor die Figur. Große Einzelfinger immer mit Nachbarfingern zeigen, sonst unklar. Posen mit gehobenen Armen brauchen rund 0,5 Platz zu jeder Seite.
+
+## 2026-12-31
+- Zahlen von 17:46 UTC, 3D Reels 9 bis 114 Stunden alt. Median der letzten 10 Reels: claudeweg 113, theaifreeway 53, mindsetfabrik 79, dasgeldkraftwerk 120,5, geldwissenkompakt 117, psychofakten 119,5.
+- Einziger Ausreißer ab Faktor 3 bleibt aufzug (claudeweg) mit 580 Aufrufen, Faktor 5,1. Vier Folge Reels mit Gefahr kamen nicht über 126, das Muster wird deshalb nicht erneut wiederholt.
+- theaifreeway: oldcode 136 nach 18 Stunden (2,6), beste Wegwischquote des Kontos (29) bei 15,5 Sekunden. latefee 117 (2,2). Wiederholt mit typo. holzmaus weiter 0, einzeln unter 0,5, kein Themenurteil.
+- dasgeldkraftwerk: fitness 137 nach 9 Stunden (1,1), Wegwischquote 30, 16,7 Sekunden. Wiederholt mit abos.
+- claudeweg: ring 132 (1,2), aber Wegwischquote 57. Missgeschick am Körper beendet. geldkoffer 125 (1,1), Wegwischquote 49. gorilla 130 (1,1), 35. klopfen 55 nach 9 Stunden (0,7), 44.
+- Kein Konto mit 3D Reels zweimal hintereinander unter 0,5, kein weiteres Muster fällt weg.
+- Neu gebaut: festplatte, typo, seil, abos, fehlbuchung, tausch. Alle sechs beginnen mit einer dritten Person oder Firma, ohne Frage und ohne du, vier davon mit genauer Summe. Das ist der erste gemeinsame Test dieser Regel.
+- Faktencheck: Die bekannte Zahl "acht Männer ziehen nur halb so stark" gehört laut Originaltext nicht sicher zum Seilziehen, deshalb verworfen. seil nutzt den Versuch von 1974 (90, 85, 78 Prozent, Zahlen aus Sekundärquelle, Aufbau und Abflachen ab drei Personen zusätzlich bestätigt).
+- Markt: Auswertung von 46 animierten YouTube Shorts über 60 Mio. Aufrufe (cleancapture.co.uk): 43 bewegen sich in der ersten Sekunde, 16 von 18 Erklärvideos haben in den ersten 6 Sekunden keinen Schnitt. Ohne Vergleichsgruppe, nur ein Hinweis. Passt zu unseren langen Einstellungen.
+- Technik: Durchsichtige Tafeln vor anderen Tafeln (Haken auf Formular) brauchen renderOrder 5, sonst verschwinden sie je nach Kamerawinkel. Reihen von Figuren schräg aufstellen (x 0,3 und z 0,38 je Figur), sonst verdecken sie sich. Kleine Dinge am Boden (Roboterhunde) auf einen Hügel stellen, damit sie über den Untertiteln liegen.

@@ -1,0 +1,42 @@
+{
+ "id": "typo",
+ "acct": "theaifreeway",
+ "lang": "en",
+ "title": "The $150 million typo",
+ "caption": "One typo. $150 million gone. ⌨️\n\nFebruary 28, 2017. One wrong entry took down a big piece of the internet. Send this to someone who never double checks.",
+ "tags": [
+  "#coding",
+  "#cloud",
+  "#techfail",
+  "#techhistory",
+  "#tech"
+ ],
+ "sources": [
+  "AWS: Summary of the Amazon S3 Service Disruption, February 28, 2017",
+  "NPR, March 3, 2017: Amazon and the $150 Million Typo (loss estimate by Cyence for S&P 500 companies)"
+ ],
+ "sentences": [
+  "One typo costs companies an estimated one hundred fifty million dollars.",
+  "February twenty seventeen. An engineer wants to switch off just a few servers.",
+  "But one entry in the command is wrong. Enter. And way too many servers go dark.",
+  "Suddenly, apps and websites all over the internet stop working.",
+  "The fix sounds easy. Turn it off and on again. But nobody had fully restarted these systems in years.",
+  "And the status page? It couldn't show the outage. It needed the same broken system.",
+  "It took more than four hours. Now the tool blocks anyone who tries to remove too many servers.",
+  "Send this to someone who never double checks.",
+  "This channel runs on AI autopilot.",
+  "Want to make money with it? Check the link in my bio."
+ ],
+ "display": {
+  "0": "One typo costs companies an estimated $150 million.",
+  "1": "February 2017. An engineer wants to switch off just a few servers.",
+  "6": "It took more than 4 hours. Now the tool blocks anyone who tries to remove too many servers."
+ },
+ "datum": "2027-01-01-01",
+ "viral": {
+  "muster": "Technik geht schief, kleiner Fehler, genaue Summe im ersten Satz",
+  "vorbild": "eigenes Reel oldcode, 136 Aufrufe, Wegwischquote 29",
+  "schlagzeile": "$150,000,000",
+  "stimmung": "spannend"
+ }
+}
