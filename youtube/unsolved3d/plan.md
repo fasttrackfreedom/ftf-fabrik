@@ -12,7 +12,7 @@ Titel immer mit Zahl oder starkem Widerspruch. Keine Kriminalfälle mit lebenden
 | v02 | 230 Years of Digging and Oak Island Still Won't Give Up Its Secret | Der Schacht auf Oak Island | jetzt |
 | v03 | 129 Men Vanished in the Arctic. Then Their Ships Turned Up | HMS Erebus und HMS Terror | jetzt |
 | 4 | 115 Colonists Vanished and Left Behind One Carved Word | Roanoke Island | offen |
-| 5 | 80 Million Trees Fell in Siberia and Nobody Found a Crater | Tunguska Wald | offen |
+| v05 | Millions of Trees Fell in Siberia and Nobody Found a Crater | Tunguska Wald | jetzt |
 | 6 | A Balloon Flew to the North Pole. It Was Found 33 Years Later | Ballon und Lager auf Kvitøya | offen |
 | 7 | A 2,000 Year Old Computer Pulled From a Shipwreck | Antikythera Mechanismus | offen |
 | 8 | 240 Pages Nobody on Earth Can Read | Voynich Manuskript | offen |
