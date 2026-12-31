@@ -117,9 +117,13 @@
    "19:40",
    "20:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 2,
+  "done_thumb": false,
+  "id": "YnH4qwnog1c",
+  "done_link": false,
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
+  "note": "Upload Limit nach short2 erreicht (2026-12-31), short3 liegt als nicht geplanter Entwurf im Studio"
  },
  {
   "v": "geldkraftwerk/v07",
