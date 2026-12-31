@@ -158,6 +158,19 @@
  },
  {
   "acct": "claudeweg",
+  "kind": "reel",
+  "studio": "festplatte",
+  "url": "https://claudeweg.vercel.app/m/studio/festplatte.mp4",
+  "caption": "8.000 Bitcoin liegen im Müll 💾\n\nEin wahrer Fall aus Wales, und die Suche ging bis vor Gericht. Schick das dem, der nie ein Backup macht.\n\nDieser Kanal läuft KI automatisiert. Willst du damit Geld verdienen? Schau in meine Bio.\n\nFolge @claudeweg für mehr.\n\nQuelle: Wikipedia: Bitcoin buried in Newport landfill (Fall seit 2013, Schätzung der Stadt 110.000 bis 200.000 Tonnen, Angebot von 25 Prozent 2021); Tom's Hardware, Januar 2025: High Court weist die Klage ab, Wert damals über 750 Millionen Dollar\n\n#festplatte #bitcoin #technik #wissen #wusstestdu",
+  "at": "2027-01-01T08:00:00+00:00",
+  "sound": {
+   "id": "275476500527361",
+   "titel": "Evidence",
+   "laut": 9
+  }
+ },
+ {
+  "acct": "claudeweg",
   "kind": "carousel",
   "url": "https://claudeweg.vercel.app/m/2027-01-01/claudeweg/car2/s01.jpg",
   "urls": [
