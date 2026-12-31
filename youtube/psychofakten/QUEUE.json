@@ -217,9 +217,12 @@
    "17:45",
    "18:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 4,
+  "done_thumb": true,
+  "id": "pZlG0_bt21E",
+  "done_link": false,
+  "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
  },
  {
   "v": "psychofakten/v14",
@@ -232,8 +235,11 @@
    "17:45",
    "18:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 4,
+  "done_thumb": true,
+  "id": "CVi10dIReJg",
+  "done_link": false,
+  "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
  }
 ]
