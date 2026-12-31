@@ -1,16 +1,16 @@
 {
- "stand": "2026-12-30T16:21:51.672353+00:00",
+ "stand": "2026-12-31T16:18:59.218427+00:00",
  "music": [
   {
-   "id": "9759056157508092",
-   "titel": "Good Day",
-   "von": "Giulio Cercato",
-   "sek": 124,
+   "id": "2026264874069825",
+   "titel": "Thanks",
+   "von": "Man DeLorean",
+   "sek": 94,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 188
+   "bpm": 125
   },
   {
    "id": "902300348121950",
@@ -35,65 +35,10 @@
    "bpm": 144
   },
   {
-   "id": "2026264874069825",
-   "titel": "Thanks",
-   "von": "Man DeLorean",
-   "sek": 94,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 125
-  },
-  {
-   "id": "28740766638859492",
-   "titel": "Gentle Resolve",
-   "von": "Fellow Travelers",
-   "sek": 65,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 117
-  },
-  {
-   "id": "1780146962914232",
-   "titel": "Do You Want Me 2 (Instrumental)",
-   "von": "Global Genius",
-   "sek": 258,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 125
-  },
-  {
-   "id": "5536876156434988",
-   "titel": "Running Again",
-   "von": "Global Genius",
-   "sek": 207,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 156
-  },
-  {
-   "id": "1633593611476265",
-   "titel": "Slow Burn",
-   "von": "Luke Lasso",
-   "sek": 190,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": true,
-   "start_leise": false,
-   "bpm": 99
-  },
-  {
-   "id": "1177556876939651",
-   "titel": "Down At The Used Car Lot",
-   "von": "Brent Bourgeois",
-   "sek": 123,
+   "id": "1386811643506297",
+   "titel": "Home",
+   "von": "Giulio Cercato",
+   "sek": 55,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -101,109 +46,32 @@
    "bpm": 99
   },
   {
-   "id": "1058308195363402",
-   "titel": "Don't Let Me Stop (Reels Sound - Listicle)",
-   "von": "MDSM",
-   "sek": 15,
+   "id": "806476269035757",
+   "titel": "On Fire (Instrumental)",
+   "von": "Giulio Cercato",
+   "sek": 198,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
-   "bpm": 110
+   "bpm": 125
   },
   {
-   "id": "816682573666276",
-   "titel": "Mhinduro (Please Answer Our Prayers) (feat. Takakunda Mukundu)",
+   "id": "274025791934844",
+   "titel": "Amina (Give Me Love) (feat. Active Donsun)",
    "von": "Afro Sound Machine",
-   "sek": 267,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": true,
-   "bpm": 156
-  },
-  {
-   "id": "1130189768264977",
-   "titel": "Summer Night Cruising",
-   "von": "bbox",
-   "sek": 200,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 134
-  },
-  {
-   "id": "1359618238585743",
-   "titel": "Slow Mornings (Reels Sound - Photo Dump)",
-   "von": "POTG",
-   "sek": 15,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 104
-  },
-  {
-   "id": "898426548207030",
-   "titel": "Little David Play On",
-   "von": "Peter Collins",
-   "sek": 184,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 117
-  },
-  {
-   "id": "851164654425860",
-   "titel": "Space Walker",
-   "von": "anonymous audio",
-   "sek": 104,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 117
-  },
-  {
-   "id": "931018335471514",
-   "titel": "Love Czar",
-   "von": "Global Genius",
    "sek": 177,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": true,
    "start_leise": false,
-   "bpm": 99
+   "bpm": 125
   },
   {
-   "id": "620691180285404",
-   "titel": "Goat To The Sheep",
-   "von": "Oluf Dimitri Røe",
-   "sek": 175,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": false,
-   "bpm": 110
-  },
-  {
-   "id": "1014179848279125",
-   "titel": "Solving The Crime",
-   "von": "cloud cover",
-   "sek": 77,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": false,
-   "start_leise": true,
-   "bpm": 89
-  },
-  {
-   "id": "1477177119376437",
-   "titel": "Bittersweet",
-   "von": "The.Wav",
-   "sek": 166,
+   "id": "967605852135634",
+   "titel": "Anvil Of Anxiety (feat. Pancho Tomaselli)",
+   "von": "Ecklectic Music",
+   "sek": 206,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -211,10 +79,10 @@
    "bpm": 144
   },
   {
-   "id": "5257964154315074",
-   "titel": "Forever",
-   "von": "Black Box",
-   "sek": 194,
+   "id": "1963206574635508",
+   "titel": "We Could Stay",
+   "von": "cloud cover",
+   "sek": 64,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -222,10 +90,10 @@
    "bpm": 125
   },
   {
-   "id": "139421689171943",
-   "titel": "Enigma (feat. My City Glory)",
-   "von": "Ross Lara",
-   "sek": 153,
+   "id": "945214718593990",
+   "titel": "Spin This DJ",
+   "von": "Danny Peter Wolf",
+   "sek": 61,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -233,32 +101,131 @@
    "bpm": 110
   },
   {
-   "id": "850550476878670",
-   "titel": "Honey Baby (feat. Ben Sollee)",
-   "von": "Jayme Stone",
-   "sek": 167,
-   "suche": "trend",
-   "werbung_ok": null,
-   "gesang": true,
-   "start_leise": false,
-   "bpm": 104
-  },
-  {
-   "id": "2249471585814626",
-   "titel": "CoffeeNHouse",
-   "von": "cloud cover",
-   "sek": 67,
+   "id": "1460377586066363",
+   "titel": "Cigarettes And Espresso",
+   "von": "Fellow Travelers",
+   "sek": 200,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
+   "bpm": 99
+  },
+  {
+   "id": "4688036754753572",
+   "titel": "Mara",
+   "von": "cloud cover",
+   "sek": 72,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 134
+  },
+  {
+   "id": "2441615603017592",
+   "titel": "Kick Out The Cap",
+   "von": "Bloom",
+   "sek": 64,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 110
+  },
+  {
+   "id": "1094557812775901",
+   "titel": "Feel So Good",
+   "von": "Tony Dark Eyes",
+   "sek": 167,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 134
+  },
+  {
+   "id": "862607939632718",
+   "titel": "Home For The Holidays (Reels Sound - Before & After)",
+   "von": "Bryan Todd",
+   "sek": 33,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 104
+  },
+  {
+   "id": "1698178144474115",
+   "titel": "What I Want",
+   "von": "SteFano",
+   "sek": 168,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
    "bpm": 117
   },
   {
-   "id": "492541762741731",
-   "titel": "Secret Agent Symphony",
-   "von": "Global Genius",
+   "id": "1623352275706416",
+   "titel": "Vacation Remix (Bryan Todd)",
+   "von": "Sleeping Lion",
+   "sek": 158,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
+   "bpm": 144
+  },
+  {
+   "id": "776145453676072",
+   "titel": "Liar",
+   "von": "Julia Gartha",
+   "sek": 163,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
+   "bpm": 125
+  },
+  {
+   "id": "3392077881056182",
+   "titel": "Alas De Libertad (Wings Of Freedom) (feat. Helio Martín del Campo)",
+   "von": "Last Jerónimo",
+   "sek": 196,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 99
+  },
+  {
+   "id": "590318976107395",
+   "titel": "Running",
+   "von": "Dhruv Goel",
    "sek": 147,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 110
+  },
+  {
+   "id": "1372868871483374",
+   "titel": "Steps Into The Dawn",
+   "von": "Fellow Travelers",
+   "sek": 65,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": false,
+   "start_leise": false,
+   "bpm": 144
+  },
+  {
+   "id": "534574619222258",
+   "titel": "In My Heart",
+   "von": "Giulio Cercato",
+   "sek": 126,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
@@ -266,14 +233,47 @@
    "bpm": 125
   },
   {
-   "id": "1281585769779051",
-   "titel": "Treat Me Right (Portuguese) (Reels Sound - Photo Dump)",
-   "von": "Kiri T",
-   "sek": 20,
+   "id": "330381979356420",
+   "titel": "Toronto",
+   "von": "Julia Gartha",
+   "sek": 133,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
+   "bpm": 156
+  },
+  {
+   "id": "367425232839219",
+   "titel": "Couldn't Love You More (feat. Briana Tyson)",
+   "von": "Jonny Houlihan",
+   "sek": 249,
    "suche": "trend",
    "werbung_ok": null,
    "gesang": false,
    "start_leise": false,
+   "bpm": 134
+  },
+  {
+   "id": "1183723989896177",
+   "titel": "Fasaane",
+   "von": "Derawat",
+   "sek": 144,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": false,
+   "bpm": 99
+  },
+  {
+   "id": "582121464748602",
+   "titel": "Reset",
+   "von": "Bryan Todd",
+   "sek": 154,
+   "suche": "trend",
+   "werbung_ok": null,
+   "gesang": true,
+   "start_leise": true,
    "bpm": 117
   },
   {
@@ -587,26 +587,26 @@
  ],
  "original_sound": [
   {
-   "id": "29270357695882111",
+   "id": "30149762561375966",
    "titel": "Original-Audio",
-   "von": "sglowvfx",
-   "sek": 13,
+   "von": "canti.ok",
+   "sek": 9,
    "suche": "trend",
    "werbung_ok": null
   },
   {
-   "id": "29606502552342327",
+   "id": "30017964074466412",
    "titel": "Original-Audio",
-   "von": "blonded",
-   "sek": 352,
+   "von": "cine4phile",
+   "sek": 45,
    "suche": "trend",
    "werbung_ok": null
   },
   {
-   "id": "41400188129594509",
+   "id": "29608407332186154",
    "titel": "Original-Audio",
-   "von": "nikolohniva",
-   "sek": 26,
+   "von": "bunnyy.beee",
+   "sek": 7,
    "suche": "trend",
    "werbung_ok": null
   },
@@ -619,18 +619,10 @@
    "werbung_ok": null
   },
   {
-   "id": "30154813847455831",
-   "titel": "Нейро Мать",
-   "von": "zzlayaaya",
-   "sek": 7,
-   "suche": "trend",
-   "werbung_ok": null
-  },
-  {
-   "id": "29897653586513678",
+   "id": "30780980768155970",
    "titel": "Original-Audio",
-   "von": "__barsh_aa",
-   "sek": 8,
+   "von": "turismosanmigueldeallende",
+   "sek": 59,
    "suche": "trend",
    "werbung_ok": null
   },
@@ -643,18 +635,50 @@
    "werbung_ok": null
   },
   {
-   "id": "26757773760547539",
+   "id": "29548090674817483",
    "titel": "Original-Audio",
-   "von": "offical.lilo",
-   "sek": 11,
+   "von": "xo.nono",
+   "sek": 29,
    "suche": "trend",
    "werbung_ok": null
   },
   {
-   "id": "28669662316041661",
+   "id": "27833325043032327",
+   "titel": "lerrucho - 8 миллисекунд ушла",
+   "von": "lerrucho",
+   "sek": 9,
+   "suche": "trend",
+   "werbung_ok": null
+  },
+  {
+   "id": "29502614006054690",
    "titel": "Original-Audio",
-   "von": "nataliachamova",
-   "sek": 14,
+   "von": "ironmantri",
+   "sek": 35,
+   "suche": "trend",
+   "werbung_ok": null
+  },
+  {
+   "id": "40391183813860491",
+   "titel": "Original-Audio",
+   "von": "roakyofficial",
+   "sek": 16,
+   "suche": "trend",
+   "werbung_ok": null
+  },
+  {
+   "id": "29005177012511750",
+   "titel": "2026 x Ophelia x Viva La Vida - GIANNEX",
+   "von": "giannexmusic",
+   "sek": 62,
+   "suche": "trend",
+   "werbung_ok": null
+  },
+  {
+   "id": "27125043707096803",
+   "titel": "Original-Audio",
+   "von": "mias.office",
+   "sek": 11,
    "suche": "trend",
    "werbung_ok": null
   },
@@ -667,34 +691,18 @@
    "werbung_ok": null
   },
   {
-   "id": "29548090674817483",
-   "titel": "Original-Audio",
-   "von": "xo.nono",
-   "sek": 29,
+   "id": "30128301890128073",
+   "titel": "Wild Grateful Soul",
+   "von": "gratefullyjami",
+   "sek": 20,
    "suche": "trend",
    "werbung_ok": null
   },
   {
-   "id": "30925468627041555",
+   "id": "30141589195525348",
    "titel": "Original-Audio",
-   "von": "smirnovanatolii_",
-   "sek": 8,
-   "suche": "trend",
-   "werbung_ok": null
-  },
-  {
-   "id": "28822602480746279",
-   "titel": "Original-Audio",
-   "von": "matin.gold_bastak",
-   "sek": 9,
-   "suche": "trend",
-   "werbung_ok": null
-  },
-  {
-   "id": "29705264882416733",
-   "titel": "Original-Audio",
-   "von": "raptor.reality",
-   "sek": 16,
+   "von": "vadikzzr",
+   "sek": 51,
    "suche": "trend",
    "werbung_ok": null
   },
@@ -731,6 +739,14 @@
    "werbung_ok": null
   },
   {
+   "id": "1695904877896386",
+   "titel": "MEET ME HALFWAY X I FOLLOW RIVERS (ALTÉGO MIX)",
+   "von": "altego_music",
+   "sek": 40,
+   "suche": "trend",
+   "werbung_ok": null
+  },
+  {
    "id": "693239499323519",
    "titel": "Bruninho’s Theme Song",
    "von": "brunomars",
@@ -739,10 +755,18 @@
    "werbung_ok": null
   },
   {
-   "id": "1695904877896386",
-   "titel": "MEET ME HALFWAY X I FOLLOW RIVERS (ALTÉGO MIX)",
-   "von": "altego_music",
-   "sek": 40,
+   "id": "1016142193420494",
+   "titel": "Original-Audio",
+   "von": "f1rstmotors",
+   "sek": 29,
+   "suche": "trend",
+   "werbung_ok": null
+  },
+  {
+   "id": "1095751228583611",
+   "titel": "Chris Watson - This Is The 90s",
+   "von": "itischriswatson",
+   "sek": 90,
    "suche": "trend",
    "werbung_ok": null
   },
@@ -759,30 +783,6 @@
    "titel": "Original-Audio",
    "von": "justtrip.it",
    "sek": 36,
-   "suche": "trend",
-   "werbung_ok": null
-  },
-  {
-   "id": "1095751228583611",
-   "titel": "Chris Watson - This Is The 90s",
-   "von": "itischriswatson",
-   "sek": 90,
-   "suche": "trend",
-   "werbung_ok": null
-  },
-  {
-   "id": "1016142193420494",
-   "titel": "Original-Audio",
-   "von": "f1rstmotors",
-   "sek": 29,
-   "suche": "trend",
-   "werbung_ok": null
-  },
-  {
-   "id": "8026510554048989",
-   "titel": "billie eilish - chihiro (gravagerz remix)",
-   "von": "gravagerz",
-   "sek": 20,
    "suche": "trend",
    "werbung_ok": null
   }
