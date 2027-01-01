@@ -3793,5 +3793,55 @@
   "tries": 0,
   "media_id": "18132856999662109",
   "published_at": "2027-01-01T07:38:16.901109+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2027-01-01/claudeweg/car1/s01.jpg": {
+  "tries": 0,
+  "media_id": "18111124070640828",
+  "published_at": "2027-01-01T08:09:02.403292+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2027-01-01/mindsetfabrik/car1/s01.jpg": {
+  "tries": 1,
+  "media_id": "18137198416818450",
+  "published_at": "2027-01-01T08:09:02.403292+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2027-01-01/dasgeldkraftwerk/car1/s01.jpg": {
+  "tries": 1,
+  "media_id": "17969225934257979",
+  "published_at": "2027-01-01T08:09:02.403292+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2027-01-01/geldwissenkompakt/car1/s01.jpg": {
+  "tries": 1,
+  "media_id": "17928842658225547",
+  "published_at": "2027-01-01T08:09:02.403292+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2027-01-01/psychofakten/car1/s01.jpg": {
+  "tries": 1,
+  "media_id": "18121658009604444",
+  "published_at": "2027-01-01T08:09:02.403292+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/seil.mp4": {
+  "tries": 0,
+  "media_id": "18121105181273405",
+  "published_at": "2027-01-01T08:09:02.403292+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/fehlbuchung.mp4": {
+  "tries": 0,
+  "media_id": "18126413789051733",
+  "published_at": "2027-01-01T08:09:02.403292+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/tausch.mp4": {
+  "tries": 0,
+  "media_id": "18138476113805371",
+  "published_at": "2027-01-01T08:09:02.403292+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/festplatte.mp4": {
+  "tries": 0,
+  "media_id": "17887647867627625",
+  "published_at": "2027-01-01T08:09:02.403292+00:00"
+ },
+ "https://claudeweg.vercel.app/m/studio/abos.mp4": {
+  "tries": 0,
+  "media_id": "18353237191256033",
+  "published_at": "2027-01-01T08:09:02.403292+00:00"
  }
 }
