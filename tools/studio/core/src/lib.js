@@ -228,26 +228,31 @@ export function plane(k = 0.42, color = 0xffffff) {
   return g;
 }
 
-// ---------- Abspann: Kanal laeuft KI automatisiert, Bio ----------
+// ---------- Abspann: Folgen (ab 2027-01-01, kein Verweis auf die Bio mehr im Reel) ----------
 function outro({ makeStage, meta, lang, dur }) {
-  const de = lang !== 'en', scene = makeStage({ shadowSize: 3 });
-  const rb = robot(0xf4f6fa, meta.accent || 0x35c5ff); rb.position.set(-0.44, 0, 0.1); rb.scale.setScalar(0.92); rb.rotation.y = 0.25; scene.add(rb);
-  const col = '#' + new THREE.Color(meta.accent || 0x35c5ff).getHexString();
-  const ph = phone((x, w, h) => {
-    x.fillStyle = '#f4f6fb'; x.fillRect(0, 0, w, h); x.fillStyle = col; x.beginPath(); x.arc(w / 2, h * 0.17, w * 0.17, 0, 7); x.fill();
-    x.fillStyle = '#fff'; x.font = `800 ${w * 0.15}px Cap`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('KI'.replace('KI', de ? 'KI' : 'AI'), w / 2, h * 0.173);
-    x.fillStyle = '#1b2130'; let f = w * 0.075; x.font = `800 ${f}px Cap`; const hd = meta.handle || ''; while (x.measureText(hd).width > w * 0.9) x.font = `800 ${--f}px Cap`; x.fillText(hd, w / 2, h * 0.31);
-    x.fillStyle = '#d5dae6'; x.fillRect(w * 0.2, h * 0.36, w * 0.6, h * 0.016); x.fillRect(w * 0.27, h * 0.39, w * 0.46, h * 0.016);
-    x.fillStyle = col; x.beginPath(); x.roundRect(w * 0.1, h * 0.44, w * 0.8, h * 0.1, h * 0.03); x.fill(); x.fillStyle = '#fff'; x.font = `800 ${w * 0.082}px Cap`; x.fillText('LINK IN BIO', w / 2, h * 0.493);
-    const C = ['#ffd0a8', '#bfe3ff', '#ffc4d0', '#cfeec0', '#ffe59a', '#dccfff']; for (let i = 0; i < 6; i++) { x.fillStyle = C[i]; x.fillRect(w * (0.04 + (i % 3) * 0.31), h * (0.6 + Math.floor(i / 3) * 0.185), w * 0.29, h * 0.17); }
-  }, 1.75); scene.add(ph);
-  const cs = Array.from({ length: 22 }, (_, i) => { const c = coin(0.11, de ? '€' : '$'); scene.add(c); return [c, (i * 0.618) % 1, (i * 0.377) % 1, i]; });
-  const c = cam(34);
+  const de = lang !== 'en', scene = makeStage({ shadowSize: 3 }), hex = meta.accent || 0x35c5ff, col = '#' + new THREE.Color(hex).getHexString();
+  const rb = robot(0xf4f6fa, hex); rb.position.set(-0.44, 0, 0.1); rb.scale.setScalar(0.92); rb.rotation.y = 0.25; scene.add(rb);
+  const draw = on => (x, w, h) => {
+    x.fillStyle = '#f4f6fb'; x.fillRect(0, 0, w, h); x.fillStyle = col; x.beginPath(); x.arc(w / 2, h * 0.2, w * 0.2, 0, 7); x.fill();
+    x.fillStyle = '#fff'; x.font = `800 ${w * 0.17}px Cap`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(de ? 'KI' : 'AI', w / 2, h * 0.204);
+    x.fillStyle = '#1b2130'; let f = w * 0.085; x.font = `800 ${f}px Cap`; const hd = meta.handle || ''; while (x.measureText(hd).width > w * 0.9) x.font = `800 ${--f}px Cap`; x.fillText(hd, w / 2, h * 0.37);
+    x.fillStyle = on ? '#dfe4ee' : '#1877ff'; x.beginPath(); x.roundRect(w * 0.08, h * 0.44, w * 0.84, h * 0.13, h * 0.035); x.fill(); x.fillStyle = on ? '#1b2130' : '#fff'; x.font = `800 ${w * 0.115}px Cap`; x.fillText(on ? (de ? 'GEFOLGT ✓' : 'FOLLOWING ✓') : (de ? 'FOLGEN' : 'FOLLOW'), w / 2, h * 0.508);
+    const C = ['#ffd0a8', '#bfe3ff', '#ffc4d0', '#cfeec0', '#ffe59a', '#dccfff']; for (let i = 0; i < 6; i++) { x.fillStyle = C[i]; x.fillRect(w * (0.04 + (i % 3) * 0.31), h * (0.63 + Math.floor(i / 3) * 0.175), w * 0.29, h * 0.16); }
+  };
+  const ph = new THREE.Group(), off = phone(draw(false), 1.8), on = phone(draw(true), 1.8); ph.add(off, on); scene.add(ph);
+  // Tipp Finger
+  const fg = new THREE.Group(), sk = mat(0xf0b58c, { roughness: 0.6 }), fi = new THREE.Mesh(new THREE.CapsuleGeometry(0.055, 0.34, 8, 20), sk); fi.position.y = -0.22; fg.add(fi, ball(0.13, sk, [0.03, -0.5, 0], [1.1, 1, 0.9]), cyl(0.14, 0.16, 0.26, mat(hex), [0.05, -0.72, 0])); fg.rotation.z = 0.3; scene.add(shadow(fg));
+  const hs = new THREE.Shape(); hs.moveTo(0, -0.1); hs.bezierCurveTo(-0.16, 0.01, -0.1, 0.13, 0, 0.05); hs.bezierCurveTo(0.1, 0.13, 0.16, 0.01, 0, -0.1);
+  const hg = new THREE.ExtrudeGeometry(hs, { depth: 0.035, bevelSize: 0.014, bevelThickness: 0.014, bevelSegments: 4 }), hm = mat(0xff3f5f, { clearcoat: 1, roughness: 0.25 });
+  const H = Array.from({ length: 16 }, (_, i) => { const m = new THREE.Mesh(hg, hm); m.castShadow = true; scene.add(m); return [m, (i * 0.618) % 1, (i * 0.377) % 1, i]; });
+  const c = cam(34), T = dur * 0.6;
   return { scene, camera: c, update(t) {
-    rb.act(t + 1, 1); rb.position.y = Math.abs(Math.sin(t * 3)) * 0.03;
-    const k = pop(t, dur * 0.3, 0.5); ph.scale.setScalar(k); ph.position.set(0.45, 1.05 + Math.sin(t * 1.8) * 0.02, 0.3); ph.rotation.set(0, -0.28 + Math.sin(t * 1.1) * 0.08, 0);
-    const b = dur * 0.68; if (t > b) ph.scale.setScalar(1 + 0.04 * Math.abs(Math.sin((t - b) * 5)));
-    cs.forEach(([m, x, z, i]) => { const a = t - dur * 0.38 - i * 0.09; m.visible = a > 0; const y = 3.6 - ((a * 1.9) % 3.7); m.position.set((x - 0.5) * 2.6, y, -0.7 - z * 1.1); m.rotation.set(a * 2 + i, a * 3 + i, 0); });
-    place(c, [Math.sin(t * 0.35) * 0.35, 1.25, lerp(5.2, 4.6, smooth(t / dur))], [0, 0.92, 0]); return { dof: dof(c, [0, 1, 0.3], 0.002), bloom: 0.35 };
+    sfx(t, T, 'glocke'); const ja = t >= T;
+    rb.act(t + 1, 1); rb.position.y = Math.abs(Math.sin(t * (ja ? 7 : 3))) * (ja ? 0.09 : 0.03);
+    off.visible = !ja; on.visible = ja; const press = Math.exp(-(((t - T) / 0.09) ** 2));
+    ph.scale.setScalar(pop(t, 0.14, 0.45) * (1 - 0.04 * press)); ph.position.set(0.42, 1.05 + Math.sin(t * 1.8) * 0.02, 0.3); ph.rotation.set(0, -0.24 + Math.sin(t * 1.1) * 0.06, 0);
+    const k = easeInOut(range(t, T - 0.75, T)), weg = easeIn(range(t, T + 0.35, T + 0.9)); fg.visible = t > T - 0.75; fg.position.set(lerp(0.95, 0.44, k) + weg * 0.5, lerp(0.25, 1.0, k) - weg * 1.1, 0.62 - 0.1 * press);
+    H.forEach(([m, x, z, i]) => { const a = t - T - i * 0.05; m.visible = a > 0; m.position.set(0.42 + (x - 0.5) * 1.9 * Math.min(1, a * 1.4), 1.1 + a * (0.9 + z * 0.9), 0.25 - z * 0.7); m.rotation.set(0, Math.sin(a * 4 + i) * 0.6, Math.sin(a * 3 + i) * 0.3); m.scale.setScalar(Math.max(0.0001, Math.min(1, a * 5) * (1 - range(a, 1.1, 1.6)))); });
+    place(c, [Math.sin(t * 0.35) * 0.35, 1.25, lerp(5.2, 4.7, smooth(t / dur))], [0, 0.95, 0]); return { dof: dof(c, [0, 1, 0.3], 0.002), bloom: 0.35 };
   } };
 }

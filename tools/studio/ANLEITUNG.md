@@ -5,7 +5,7 @@ Freigegebener Stil (Alexander, 26.12.2026): bunte 3D Cartoon Welt, Stimme A, Unt
 Ein Reel = ein Ordner `tools/studio/reels/<id>/` mit zwei Dateien:
 
 1. `script.json`: id, acct (Konto aus config/accounts.json), lang, title, caption, tags (5), sources, sentences, display, datum (YYYY-MM-DD-NN, bestimmt die Reihenfolge).
-   - sentences: 7 bis 8 Sätze plus die zwei festen Abspann Sätze (aus einem bestehenden Skript übernehmen). Zahlen ausgeschrieben, so wie sie gesprochen werden.
+   - sentences: 7 bis 8 Sätze plus die zwei festen Abspann Sätze (DE: "Dieser Kanal läuft KI automatisiert." und "Folg ihm, morgen kommt das nächste Video." EN: "This channel runs on AI autopilot." und "Follow it, the next video drops tomorrow."). Zahlen ausgeschrieben, so wie sie gesprochen werden.
    - display: {"Satznummer ab 0": "Text mit Ziffern"} für die Untertitel.
 2. `shots.js`: je Satz eine Szene, `await L.timeline(import.meta.url, [[Anzahl Sätze, szene], ...], { handle, accent, sky })`. Den Abspann hängt timeline selbst an. Vorlagen: alle Ordner unter reels/.
 

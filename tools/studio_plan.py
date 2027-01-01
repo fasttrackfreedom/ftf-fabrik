@@ -22,9 +22,10 @@ def stock():
 
 def caption(d, handle):
     de = d["lang"] != "en"
-    c = d["caption"].strip()
-    c += (f"\n\nDieser Kanal läuft KI automatisiert. Willst du damit Geld verdienen? Schau in meine Bio.\n\nFolge {handle} für mehr." if de
-          else f"\n\nThis channel runs on AI autopilot. Want to make money with it? Check the link in my bio.\n\nFollow {handle} for more.")
+    kopf, _, rest = d["caption"].strip().partition("\n")
+    folgen = f"👉 Folge {handle}, jeden Tag ein neues Video." if de else f"👉 Follow {handle} for a new one every day."
+    c = f"{kopf}\n{folgen}" + (f"\n\n{rest.strip()}" if rest.strip() else "")
+    c += "\n\nDieser Kanal läuft KI automatisiert." if de else "\n\nThis channel runs on AI autopilot."
     if d.get("sources"):
         c += ("\n\nQuelle: " if de else "\n\nSource: ") + "; ".join(d["sources"])
     return c + "\n\n" + " ".join(d["tags"][:5])

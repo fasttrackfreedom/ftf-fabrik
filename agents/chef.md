@@ -101,3 +101,7 @@ Themenwahl: zuerst state/insights lesen. Ausreißer Faktor = Aufrufe geteilt dur
 
 ## Viral Regelbuch (ab 2026-12-29, verbindlich für alle Agenten)
 Bevor irgendein Skript, Karussell, eine Beschreibung oder Story geschrieben wird: tools/viral/REGELBUCH.md und das neueste state/viral/briefing/*.md lesen und anwenden. Karussells behalten Aufbau und Aussehen, übernommen werden Hook (Deckblatt höchstens 10 Wörter, konkrete Szene oder Verlust), Weiterleiten Satz, kurze Beschreibung und 3 bis 5 Hashtags. Im Bericht je Konto einen Satz: welches Muster heute benutzt wurde.
+
+## Folgen statt Bio (Vorgabe Alexander, 01.01.2027, ersetzt frühere Regeln zu Abspann und Mengen)
+Ziel Nummer 1 der Reels ist Follower. Jedes Reel endet mit "Folg ihm, morgen kommt das nächste Video." und hat die Folgen Zeile direkt unter der ersten Zeile der Beschreibung (macht tools/studio_plan.py). Reels verweisen nicht mehr auf Bio, Link oder Geld verdienen.
+Je Konto nur noch 1 Karussell und 1 Story am Tag (config/accounts.json). Der Plan braucht deshalb nur noch 1 starkes Karussell je Konto. Im Bericht täglich die Follower je Konto und die Veränderung zum Vortag nennen.

@@ -28,7 +28,7 @@ Faktor nur vertrauen, wenn auch die Aufrufe zur Größe des Kontos passen. Konte
 - **Satz 2 bis 3:** Einsatz erhöhen (was kann schiefgehen), noch keine Lösung.
 - **Mitte:** alle 4 bis 6 Sekunden eine neue Wendung mit "aber", "das Problem", "und jetzt". Eine einzige offene Frage durchs ganze Video (starke Reels stellen im Median 2 Fragen, schwache 0). Bild bewegt sich ständig, harte Schnitte sind nicht der Hebel (starke 1,3 und schwache 1,6 Schnitte je 10 Sekunden).
 - **Auflösung:** erst im letzten Drittel.
-- **Letzter Inhaltssatz: Weiterleiten.** "Schick das dem, der ...", so konkret, dass jedem sofort eine Person einfällt. Danach nur noch der feste Abspann.
+- **Ende: Folgen ist die einzige Aufforderung (Vorgabe Alexander, 01.01.2027).** Auflösung, dann sofort der feste Abspann mit "Folg ihm, morgen kommt das nächste Video." Kein Verweis auf Bio, Link oder Geld verdienen im Reel. Ein Satz zum Weiterleiten ist nicht mehr Pflicht (13 Reels damit: null Weiterleitungen), nur wenn er sich aus der Geschichte ergibt.
 - **Länge:** 25 bis 45 Sekunden mit Abspann.
 
 ## Psychologie, die zu nutzen ist
@@ -37,7 +37,7 @@ Serie mit Namen und Nummer trägt nicht von selbst: Ein deutsches Konto mit 334 
 Nicht nutzen: erfundene Verknappung, erfundene Zahlen, Anleitungen für Gefährliches.
 
 ## Beschreibung
-- Zeile 1: Hook in höchstens 10 Wörtern plus ein Emoji. Danach höchstens 2 kurze Sätze, einer davon Weiterleiten.
+- Zeile 1: Hook in höchstens 10 Wörtern plus ein Emoji. Die Folgen Zeile setzt das System direkt darunter, nicht selbst schreiben. Danach höchstens 2 kurze Sätze ohne weitere Aufforderung.
 - 3 bis 5 Hashtags, nie mehr (Instagram begrenzt auf 5, sie bringen laut Instagram Chef keine Reichweite, sie sortieren nur ein). Mix: 1 Anlass, 2 Thema, 1 bis 2 Nische. Beschreibungen mit über 10 Hashtags kamen nur auf 5 Prozent Ausreißer statt 14 (61 Reels).
 - Hinweis auf den Link in der Bio gehört ans Ende: Beschreibungen damit hatten seltener Ausreißer (10 statt 14 Prozent) und Median 0,90. Laut Instagram Chef (18.12.) bremst "Link in Bio" die Reichweite nicht, der Unterschied kommt vermutlich vom Werbeton.
 - Nie zum Kommentieren eines Schlüsselworts auffordern (Vorgabe Alexander). Verkauf nur über die Bio.

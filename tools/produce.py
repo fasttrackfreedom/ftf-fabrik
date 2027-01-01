@@ -292,7 +292,8 @@ def produce(date, offline=False, only=None, keep=None):
         simg = design.get_image(cars[0].get("img", "technology"), rng.randint(1, 10**6), offline)
         for i in range(n_story):
             fn = f"story{i+1}.jpg"
-            design.story(i, lang, tip, mo, os.path.join(outdir, fn), img=simg)
+            # bei 1 Story am Tag wechseln Tipp, Beweis und Angebot tageweise
+            design.story(date.toordinal() % 3 if n_story == 1 else i, lang, tip, mo, os.path.join(outdir, fn), img=simg)
             schedule.append({"acct": acct, "kind": "story", "url": f"{base_url}/m/{date}/{acct}/{fn}",
                              "caption": "", "at": to_utc(date, cfg["times"]["story"][i], tz)})
 
