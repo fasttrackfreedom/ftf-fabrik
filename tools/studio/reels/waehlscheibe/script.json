@@ -1,0 +1,42 @@
+{
+ "id": "waehlscheibe",
+ "acct": "dasgeldkraftwerk",
+ "lang": "de",
+ "title": "14.000 Dollar für zwei alte Telefone",
+ "caption": "14.000 Dollar für zwei alte Telefone ☎️\n\nEin kleiner Betrag im Monat, den niemand mehr prüft.",
+ "tags": [
+  "#vertrag",
+  "#kostenfalle",
+  "#geldsparen",
+  "#spartipps",
+  "#geld"
+ ],
+ "sources": [
+  "NBC News, September 2006: $14,000 spent on rented rotary phone (Summe laut Rechnung der Familie)"
+ ],
+ "sentences": [
+  "Sie zahlt vierzehntausend Dollar. Für zwei alte Telefone.",
+  "Gekauft hat sie die nie. Sie hat sie nur gemietet.",
+  "Rund neunundzwanzig Dollar stehen auf der Monatsrechnung.",
+  "Das fällt kaum auf. Aber es läuft zweiundvierzig Jahre lang.",
+  "Dann finden ihre Enkelinnen die Rechnungen. Und rechnen nach.",
+  "Und sie ist nicht allein. Zweitausendsechs mieten noch rund siebenhundertfünfzigtausend Kunden ihr Telefon.",
+  "Die Familie ist außer sich und beendet den Vertrag.",
+  "Und die Frau? Die hätte ihr altes Telefon gern zurück.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Folg ihm, morgen kommt das nächste Video."
+ ],
+ "display": {
+  "0": "Sie zahlt 14.000 Dollar. Für zwei alte Telefone.",
+  "2": "Rund 29 Dollar stehen auf der Monatsrechnung.",
+  "3": "Das fällt kaum auf. Aber es läuft 42 Jahre lang.",
+  "5": "Und sie ist nicht allein. 2006 mieten noch rund 750.000 Kunden ihr Telefon."
+ },
+ "datum": "2027-01-02-03",
+ "viral": {
+  "muster": "Person zahlt zu viel und merkt es nicht, eine Summe im ersten Satz",
+  "vorbild": "eigenes Reel fitness, 148 Aufrufe, Wegwischquote 31, https://www.instagram.com/reel/DhmyeIVtg74/",
+  "schlagzeile": "14.000 $",
+  "stimmung": "witzig"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "wrongunit",
+ "acct": "theaifreeway",
+ "lang": "en",
+ "title": "One wrong unit, $125 million gone",
+ "caption": "One wrong unit. $125 million gone. 🚀\n\nSeptember 1999. Two programs, two units, and nobody converted.",
+ "tags": [
+  "#space",
+  "#mars",
+  "#techfail",
+  "#techhistory",
+  "#tech"
+ ],
+ "sources": [
+  "NASA Safety Message, August 2009: The Mars Climate Orbiter Mishap",
+  "IEEE Spectrum: Why the Mars Probe Went Off Course"
+ ],
+ "sentences": [
+  "One wrong unit destroys a hundred twenty five million dollar spacecraft.",
+  "It flies for nine and a half months, all the way to Mars.",
+  "On the way, small thrusters nudge it. Software on Earth adds up every push.",
+  "But one program reports those pushes in pounds. The other one expects newtons.",
+  "So every push is really four and a half times stronger than they think.",
+  "The navigators sense that something is off. But nobody files the official form.",
+  "It should pass two hundred twenty six kilometers above Mars. It comes in at fifty seven.",
+  "It slips behind the planet. And it never calls home again.",
+  "This channel runs on AI autopilot.",
+  "Follow it, the next video drops tomorrow."
+ ],
+ "display": {
+  "0": "One wrong unit destroys a $125 million spacecraft.",
+  "1": "It flies for 9.5 months, all the way to Mars.",
+  "4": "So every push is really 4.5 times stronger than they think.",
+  "6": "It should pass 226 km above Mars. It comes in at 57."
+ },
+ "datum": "2027-01-02-01",
+ "viral": {
+  "muster": "Technik geht schief, ein Ereignis, eine Summe",
+  "vorbild": "eigenes Reel oldcode, 137 Aufrufe, Wegwischquote 30, https://www.instagram.com/reel/Dhl25UuBE_x/",
+  "schlagzeile": "$125,000,000",
+  "stimmung": "spannend"
+ }
+}

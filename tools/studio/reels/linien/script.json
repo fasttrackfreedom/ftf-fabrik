@@ -1,0 +1,42 @@
+{
+ "id": "linien",
+ "acct": "mindsetfabrik",
+ "lang": "de",
+ "title": "Alle sagen das Falsche",
+ "caption": "Alle sagen die falsche Antwort. Er auch. 📏\n\nEin Versuch aus den Fünfzigern, und ein Einziger reicht, um ihn zu kippen.",
+ "tags": [
+  "#gruppenzwang",
+  "#mut",
+  "#experiment",
+  "#psychologie",
+  "#mindset"
+ ],
+ "sources": [
+  "Asch 1951 und 1956, Konformitätsversuche am Swarthmore College, Zahlen nach Simply Psychology: Asch Conformity Experiment"
+ ],
+ "sentences": [
+  "Alle sagen die falsche Antwort. Er sagt sie auch.",
+  "Dabei ist die Aufgabe kinderleicht: Welche Linie ist gleich lang?",
+  "Das Problem: Die sieben anderen sind eingeweiht. Sie sagen absichtlich dasselbe Falsche.",
+  "Allein macht hier kaum jemand einen Fehler. Weniger als ein Prozent.",
+  "In der Gruppe bleiben zwei Drittel der Antworten richtig. Aber drei von vier knicken mindestens einmal ein.",
+  "Die meisten davon wussten es besser. Sie wollten nur nicht auffallen.",
+  "Und jetzt sagt ein Einziger die Wahrheit. Das Nachgeben fällt von zweiunddreißig auf fünf Prozent.",
+  "Es braucht also keine Mehrheit. Nur einen, der zuerst den Mund aufmacht.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Folg ihm, morgen kommt das nächste Video."
+ ],
+ "display": {
+  "2": "Das Problem: Die 7 anderen sind eingeweiht. Sie sagen absichtlich dasselbe Falsche.",
+  "3": "Allein macht hier kaum jemand einen Fehler. Weniger als 1 Prozent.",
+  "4": "In der Gruppe bleiben zwei Drittel der Antworten richtig. Aber 3 von 4 knicken mindestens einmal ein.",
+  "6": "Und jetzt sagt ein Einziger die Wahrheit. Das Nachgeben fällt von 32 auf 5 Prozent."
+ },
+ "datum": "2027-01-02-02",
+ "viral": {
+  "muster": "Versuchsszene, heimliches Mitmachen",
+  "vorbild": "eigenes Reel seil, 125 Aufrufe, Wegwischquote 35, https://www.instagram.com/reel/DhpWGhrhAma/",
+  "schlagzeile": "Alle falsch",
+  "stimmung": "neugierig"
+ }
+}

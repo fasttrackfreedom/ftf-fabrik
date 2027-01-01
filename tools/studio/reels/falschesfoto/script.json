@@ -1,0 +1,40 @@
+{
+ "id": "falschesfoto",
+ "acct": "psychofakten",
+ "lang": "de",
+ "title": "Falsches Foto, und er merkt es nicht",
+ "caption": "Er wählt ein Foto und bekommt das falsche 🃏\n\nEin Versuch von 2005. Die meisten merkten nichts und hatten trotzdem gute Gründe.",
+ "tags": [
+  "#gehirn",
+  "#entscheidung",
+  "#experiment",
+  "#psychologie",
+  "#wissen"
+ ],
+ "sources": [
+  "Johansson, Hall, Sikström, Olsson, Science 2005: Failure to detect mismatches between intention and outcome in a simple decision task"
+ ],
+ "sentences": [
+  "Er wählt ein Foto. Sie gibt ihm das falsche.",
+  "Und er merkt nichts. Er erklärt sogar, warum er genau dieses Gesicht wollte.",
+  "Der Versuch beginnt harmlos: zwei Fotos. Welches Gesicht gefällt dir besser?",
+  "Aber hinter dem Foto steckt heimlich das andere. Ein Kartentrick.",
+  "Dreihundertvierundfünfzig Mal wurde getauscht. Sofort bemerkt wurden nur dreizehn Prozent.",
+  "Die falsche Wahl wurde genauso sicher begründet wie die echte.",
+  "Und von denen, die gar nichts merkten, glaubten vierundachtzig Prozent: Mir würde das auffallen.",
+  "Der Kopf findet also Gründe für eine Wahl, die er nie getroffen hat.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Folg ihm, morgen kommt das nächste Video."
+ ],
+ "display": {
+  "4": "354 Mal wurde getauscht. Sofort bemerkt wurden nur 13 Prozent.",
+  "6": "Und von denen, die gar nichts merkten, glaubten 84 Prozent: Mir würde das auffallen."
+ },
+ "datum": "2027-01-02-05",
+ "viral": {
+  "muster": "jemand merkt etwas Offensichtliches nicht, sofort sichtbar",
+  "vorbild": "eigenes Reel tausch, 135 Aufrufe, Wegwischquote 35, https://www.instagram.com/reel/DhpWWoJBVBd/",
+  "schlagzeile": "Falsches Foto!",
+  "stimmung": "witzig"
+ }
+}

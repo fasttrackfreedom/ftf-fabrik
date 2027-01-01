@@ -1,0 +1,42 @@
+{
+ "id": "chefki",
+ "acct": "claudeweg",
+ "lang": "de",
+ "title": "Der Chef war eine KI",
+ "caption": "25 Millionen Dollar weg, nach einem Videoanruf 🎭\n\nHongkong, Anfang 2024. Gesichter und Stimmen stimmten, nur die Menschen nicht.",
+ "tags": [
+  "#ki",
+  "#deepfake",
+  "#betrug",
+  "#technik",
+  "#wusstestdu"
+ ],
+ "sources": [
+  "CNN über KRDO, 4.2.2024: Finance worker pays out $25 million after video call with deepfake chief financial officer",
+  "SC Media, Februar 2024 (15 Überweisungen, 5 Konten, Angaben der Polizei Hongkong)"
+ ],
+ "sentences": [
+  "Er überweist fünfundzwanzig Millionen Dollar. Der Chef war eine KI.",
+  "Hongkong, Anfang zweitausendvierundzwanzig. Der Finanzchef schreibt ihm: Es geht um eine geheime Überweisung.",
+  "Erst riecht er Betrug. Aber dann kommt die Einladung zum Videoanruf.",
+  "Da sitzen sein Chef und die Kollegen. Gesichter, Stimmen, alles passt.",
+  "Also überweist er. Fünfzehn Mal, auf fünf Konten.",
+  "Erst als er später in der Zentrale nachfragt, fliegt alles auf.",
+  "Jeder in diesem Anruf war gefälscht. Der einzige echte Mensch war er.",
+  "Was geholfen hätte: auflegen und den Chef selbst zurückrufen.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Folg ihm, morgen kommt das nächste Video."
+ ],
+ "display": {
+  "0": "Er überweist 25 Millionen Dollar. Der Chef war eine KI.",
+  "1": "Hongkong, Anfang 2024. Der Finanzchef schreibt ihm: Es geht um eine geheime Überweisung.",
+  "4": "Also überweist er. 15 Mal, auf 5 Konten."
+ },
+ "datum": "2027-01-02-00",
+ "viral": {
+  "muster": "ein Handelnder, ein Ereignis, eine Summe im ersten Satz",
+  "vorbild": "eigenes Reel fehlbuchung, Wegwischquote 28, https://www.instagram.com/reel/DhpWM5QyvrO/",
+  "schlagzeile": "25.000.000 $",
+  "stimmung": "spannend"
+ }
+}

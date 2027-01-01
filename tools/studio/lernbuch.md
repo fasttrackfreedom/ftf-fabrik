@@ -69,3 +69,15 @@ Kurze Erkenntnisse mit Datum. Nur zusammengefasste eigene Zahlen, nichts geschä
 - Faktencheck: Die bekannte Zahl "acht Männer ziehen nur halb so stark" gehört laut Originaltext nicht sicher zum Seilziehen, deshalb verworfen. seil nutzt den Versuch von 1974 (90, 85, 78 Prozent, Zahlen aus Sekundärquelle, Aufbau und Abflachen ab drei Personen zusätzlich bestätigt).
 - Markt: Auswertung von 46 animierten YouTube Shorts über 60 Mio. Aufrufe (cleancapture.co.uk): 43 bewegen sich in der ersten Sekunde, 16 von 18 Erklärvideos haben in den ersten 6 Sekunden keinen Schnitt. Ohne Vergleichsgruppe, nur ein Hinweis. Passt zu unseren langen Einstellungen.
 - Technik: Durchsichtige Tafeln vor anderen Tafeln (Haken auf Formular) brauchen renderOrder 5, sonst verschwinden sie je nach Kamerawinkel. Reihen von Figuren schräg aufstellen (x 0,3 und z 0,38 je Figur), sonst verdecken sie sich. Kleine Dinge am Boden (Roboterhunde) auf einen Hügel stellen, damit sie über den Untertiteln liegen.
+
+## 2027-01-01
+- Zahlen von 17:47 UTC, 3D Reels 10 bis 138 Stunden alt. Median der letzten 10 Reels: claudeweg 113, theaifreeway 104, mindsetfabrik 109, dasgeldkraftwerk 120,5, geldwissenkompakt 115, psychofakten 119,5.
+- Einziger Ausreißer ab Faktor 3 bleibt aufzug (580 Aufrufe, Faktor 5,1). Alle anderen 3D Reels ab 24 Stunden liegen zwischen 0,2 und 1,3 (holzmaus 0).
+- Neue Reels nach 10 Stunden: tausch 135 (1,1, einmal gespeichert), seil 125 (1,2), abos 121 (1,0, einmal gespeichert), fehlbuchung 110 (1,0), festplatte 50 (0,44, erstes Mal unter 0,5). typo nach 18 Stunden 108 (1,0).
+- Haltedauer und Wegwischquote: fehlbuchung 28 Prozent und 16,2 Sekunden, fitness 31 und 16,3, oldcode 30 und 15,4. Schwach: festplatte 49, abos 47 mit nur 7,6 Sekunden, typo 43.
+- Folge: Muster "ein Handelnder, ein Ereignis, eine Summe" für vier Konten, Muster "Versuchsszene, jemand merkt es nicht oder macht heimlich mit" für mindsetfabrik und psychofakten. Kein Konto mit 3D Reels zweimal hintereinander unter 0,5.
+- Neu gebaut: chefki, wrongunit, linien, waehlscheibe, zweitaste, falschesfoto. Kein Weiterleiten Satz, Ende nur Folgen.
+- theaifreeway hatte am 1.1. kein Reel, der Vorrat war leer. Bei drei Plätzen am Tag reicht ein neues Reel je Konto und Tag nur für einen Platz.
+- Faktencheck: Die Telefon Rechnung nennen zwei Quellen mit rund 29 Dollar im Monat, eine dritte pro Quartal. Nur die Monatsrate passt zu 14.000 Dollar in 42 Jahren, deshalb verwendet. Es waren zwei Telefone, nicht eines. Beim Fotoversuch sind "Lächeln" und "Haare" nur Beispiele, deshalb im Sprechertext nicht als Zitat.
+- Markt: Die gefundene Auswertung (virlo.ai, 69 Videos, Stand 22.12.) nennt für 3D Erklärvideos keine eigenen Aufrufzahlen. Kein belegtes neues Muster, eigene Zahlen gehen vor.
+- Technik: Figur im Bildschirm: Hüfte ausblenden, Pose hold, in einen Rahmen mit Tiefe stellen. Achteck Schild mit Rotation [PI/2, PI/8, 0], sonst kippt es und schneidet den Text. Soll eine Hand eine Taste treffen, Ziel mit localToWorld holen und Figur stark nach vorn beugen.

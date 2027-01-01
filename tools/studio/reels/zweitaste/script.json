@@ -1,0 +1,42 @@
+{
+ "id": "zweitaste",
+ "acct": "geldwissenkompakt",
+ "lang": "de",
+ "title": "Auf der Taste eingeschlafen",
+ "caption": "Kurz eingenickt: 222 Millionen Euro 😴\n\nEin echter Fall aus Hessen, und am Ende ging es um den falschen Job.",
+ "tags": [
+  "#bank",
+  "#überweisung",
+  "#wusstestdu",
+  "#geldwissen",
+  "#geld"
+ ],
+ "sources": [
+  "Hessisches Landesarbeitsgericht, Urteil vom 7.2.2013, 9 Sa 1315/12 (Rechtslupe, Betriebs-Berater)"
+ ],
+ "sentences": [
+  "Er schläft auf der Taste ein: zweihundertzweiundzwanzig Millionen Euro.",
+  "Dabei will ein Rentner nur zweiundsechzig Euro vierzig überweisen.",
+  "Doch der Bankmitarbeiter nickt kurz weg. Und sein Finger bleibt auf der Zwei.",
+  "Jetzt steht da eine Zahl mit elf Zweien.",
+  "Eine Kollegin soll das prüfen. Aber sie hat an dem Tag über achthundert Belege, die meisten schafft sie in unter zwei Sekunden.",
+  "Auch der geht durch. Erst das Computersystem bemerkt den Fehler und korrigiert ihn.",
+  "Und wem kündigt die Bank? Der Kollegin.",
+  "Sie klagt und gewinnt. Ein Fehler, aber keine Absicht. Eine Abmahnung hätte gereicht.",
+  "Dieser Kanal läuft KI automatisiert.",
+  "Folg ihm, morgen kommt das nächste Video."
+ ],
+ "display": {
+  "0": "Er schläft auf der Taste ein: 222 Millionen Euro.",
+  "1": "Dabei will ein Rentner nur 62,40 Euro überweisen.",
+  "3": "Jetzt steht da eine Zahl mit 11 Zweien.",
+  "4": "Eine Kollegin soll das prüfen. Aber sie hat an dem Tag über 800 Belege, die meisten schafft sie in unter 2 Sekunden."
+ },
+ "datum": "2027-01-02-04",
+ "viral": {
+  "muster": "Bank, ein kleiner Fehler, eine genaue Summe",
+  "vorbild": "eigenes Reel fehlbuchung, Wegwischquote 28, https://www.instagram.com/reel/DhpWM5QyvrO/",
+  "schlagzeile": "222.222.222,22 €",
+  "stimmung": "witzig"
+ }
+}
