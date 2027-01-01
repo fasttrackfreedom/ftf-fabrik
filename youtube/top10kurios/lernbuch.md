@@ -238,3 +238,39 @@ Geld Schwelle: 28 von 1.000 Abonnenten, 29,3 von 4.000 Stunden lange Videos, 31.
 
 ### Vorhersage
 Überleben (31.12.) liegt beim nächsten Lauf über 2 mal Median. Erde hört auf zu drehen (31.12. abends) bleibt unter Median. Der Median steigt beim nächsten Lauf über 35, weil Haushalt Gift und Pyramiden ins Fenster kommen.
+
+## 01.01.2027 abends
+
+**Status: GRÜN.** Median der letzten 20 gewerteten Shorts (bis 30.12. 19:40, Aufrufe aus dem Reiter Inhalte): 50, Morgenlauf 21,5, Vorwoche 68,5. Die Mittagsshorts vom 30.12. (Haushalt Gift) sind jetzt im Fenster.
+Kanal: 28 Abonnenten, 136,4 Stunden, 32.374 Aufrufe seit Start (Analytics noch bis 31.12.). Lange Videos Median 48,5, Haie jetzt 282, Erde dreht nicht mehr 131 nach einem Tag.
+
+### Gewinner (ab 100, 2 mal Median)
+- Das Geheimnis des Hammerkopfs 489 (9,8 mal), 50 Prozent angesehen statt weggewischt
+- Gefangen tausend Meter unter der Erde 134 (2,7 mal)
+- Knapp drunter: Der Raum, den niemand betrat 98, Atommüll Bergwerk 88, Rohe Bohnen sind giftig 73
+- Noch unter 48 Stunden, klar stark: Achtzig Minuten unter dem Eis 294, Der Sonntag, der zur Nacht wurde 204 (1.1.), Gefangen im gesunkenen Schiff 164, Acht Meter Schnee im Iran 149, Hagelkörner mit einem Kilo 127
+
+### Verlierer (unter 25)
+- Wer die Pyramiden wirklich baute 0 (30.12. 19:30), Die Pyramiden waren einst weiß 2 (19:15), Geisterstadt an der Ostsee 1 (19:30), Atombomben neben einem Eifeldorf 3 (19:15)
+- Der geheime Sinn der Haie 20 (12:15)
+
+### Muster (mindestens 3 Beiträge)
+1. Shorts ab 18:30 fallen durch, jetzt 7 von 7 (0 bis 5 Aufrufe). Die Regel kein Short nach 18:15 bleibt.
+2. Mensch in Lebensgefahr mit Zahl gewinnt: Achtzig Minuten 294, tausend Meter 134, Sturz ohne Fallschirm 93, gesunkenes Schiff 164.
+3. Neu: Wetter Extrem mit einer Zahl im Titel (Acht Meter Schnee 149, Kilo Hagel 127, Sonntag zur Nacht 204) holt am ersten Tag 2 bis 4 mal Median. Erklärung ohne Zahl (Warum Hurrikane sich drehen 0) nicht.
+4. Haltekurve: 3 von 3 gelesenen Gewinnern verlieren bei Sekunde 4 bis 7 am meisten (minus 41, 29, 25), danach 7 bis 10 (minus 19, 18, 13). Achtes Mal bestätigt.
+5. Lange Videos holen jetzt Aufrufe: 4 der letzten 6 über 50, Haie 282. Tier und Gefahr Titel vorne.
+
+### Haltekurven (Abfälle in Prozentpunkten)
+- Hammerkopf: Sekunde 4 bis 7 minus 41, 7 bis 10 minus 19, 11 bis 14 minus 9
+- Tausend Meter: 4 bis 7 minus 29, 7 bis 10 minus 18, 55 bis 58 minus 12
+- Raum, den niemand betrat: 4 bis 7 minus 25, 7 bis 10 minus 13, 24 bis 27 minus 9
+- Pyramiden gebaut, Pyramiden weiß, Geisterstadt: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Plan: Wetter Extrem mit Zahl wird Gewinner Muster. Überleben mit Zahl bleibt oben. Pyramiden und Antike gestrichen.
+- Kein Short nach 18:15 bleibt die wichtigste Upload Regel.
+- Skript: bis Sekunde 4 muss die Zahl oder das Bild der Gefahr stehen, nicht erst im dritten Satz.
+
+### Vorhersage
+Der Median steigt beim nächsten Lauf über 60, weil Überleben (31.12.) ins Fenster kommt. Die Insel Shorts vom 1.1. bleiben unter Median, wenn sie nach 18:15 liefen.

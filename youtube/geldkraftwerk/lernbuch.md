@@ -177,3 +177,31 @@ Geld Schwelle: 0 von 1.000 Abonnenten, 0 von 4.000 Stunden lange Videos, 1.534 v
 
 ### Vorhersage
 Fälscher und Firmenfehler bleiben unter 30 pro Short. Der erste Short mit 2 Sekunden Abspann liegt über Median. Der Median bleibt beim nächsten Lauf zwischen 40 und 60.
+
+## 01.01.2027 abends
+
+**Status: GELB.** Median der letzten 20 gewerteten Shorts (bis 30.12. 19:40): 50,5, Morgenlauf 53 (stabil), Vorwoche 71.
+Kanal: 0 Abonnenten, 5,1 Stunden, 1.533 Aufrufe seit Start. Alle 6 langen Videos stehen bei 0 Aufrufen.
+
+### Gewinner (ab 101, 2 mal Median)
+- Warum verschenkte er sein Vermögen? 163 (3,2 mal), 48,6 Prozent angesehen statt weggewischt
+- Warum zerschlug man den Riesenklumpen? 106 (2,1 mal)
+- Knapp drunter: Woher kommt das Gold 90, Keine neuen Pennys 80, Diamant im Schuh 70, Gold verboten 66
+- Noch unter 48 Stunden: Plattenfirma lehnte Beatles ab 20, Fälscher Shorts 4 bis 8
+
+### Verlierer (unter 25)
+- Warum wollte man den See leeren 0, Wie kauft man einen Kaiser 12, Warum löschte er erst später 13, Woher kommt das Wort Millionär 22
+
+### Muster (mindestens 3 Beiträge)
+1. Gold und Ding in der Hand gewinnt weiter: Riesenklumpen 106, Gold woher 90, Pennys 80, Diamant 70, Gold verboten 66.
+2. Ferne Geschichte ohne Bild verliert, viertes Mal bestätigt (Kaiser 12, löschte 13, Millionär 22, See leeren 0).
+3. Fälscher vom 31.12. starten schwach (4 bis 8 am ersten Tag), Titel ohne bekannten Namen.
+4. Haltekurve: 3 von 3 gelesenen Gewinnern verlieren am Ende viel (minus 37, 19, 18 ab Sekunde 38), Riesenklumpen am Ende am meisten. Der Abspann nach der Auflösung kostet.
+
+### Was sich ändert
+- Plan: Gold und Ding in deiner Hand bleiben vorne, neues Format aus dem Radar (Verkehrte Welt: etwas wird knapp, obwohl es das nicht sollte).
+- Nach der Auflösung höchstens 2 Sekunden, dann Schluss.
+- Lange Videos: 0 Aufrufe bei allen 6. Takt nicht erhöhen, Titel und Thumbnail der langen Videos prüfen lassen.
+
+### Vorhersage
+Der Median bleibt beim nächsten Lauf zwischen 40 und 60. Die Fälscher Shorts bleiben unter Median.

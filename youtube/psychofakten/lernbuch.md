@@ -188,3 +188,32 @@ Geld Schwelle: 4 von 1.000 Abonnenten, 2,9 von 4.000 Stunden lange Videos, 3.332
 
 ### Vorhersage
 Wahrnehmung (v08, 30.12.) landet normal bei 40 bis 70. Falsche Erinnerungen (v09) holen mit dem Mandela Effekt einen Gewinner über 118. Der Median bleibt beim nächsten Lauf unter 70, weil Casino und Aufschieben noch im Fenster liegen.
+
+## 01.01.2027 abends
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (bis 30.12. 19:40): 48, Morgenlauf 59 (minus 19 Prozent, kein Alarm), Vorwoche 146.
+Kanal: 4 Abonnenten, 10,3 Stunden, 3.370 Aufrufe seit Start. Lange Videos Median 4,5, alle 10 langen Videos unter 11 Aufrufe.
+
+### Gewinner (ab 96, 2 mal Median)
+- Der blinde Fleck in jedem Auge 188 (3,9 mal)
+- Der Cocktailparty Effekt 137 (2,9 mal)
+- Träume ohne Bilder 118 (2,5 mal)
+- Verloren, aber der Automat jubelt 98 (2,0 mal)
+- Noch unter 48 Stunden: Der Mandela Effekt erklärt 98 nach einem Tag
+
+### Verlierer (unter 24)
+- Warum du im Traum nicht wegläufst 2, Der Planungsfehlschluss 10, Vertauschte Fotos 17, Arbeit auf morgen 18, Studie aus Bochum 18, Experiment mit den Losen 19, Gehirn jubelt beim Verlieren 23
+
+### Muster (mindestens 3 Beiträge)
+1. Selbsttest für Augen und Ohren gewinnt weiter: blinder Fleck 188, Cocktailparty 137, Gorilla 178 aus dem Vorlauf.
+2. Fachbegriff oder Studie im Titel verliert: Planungsfehlschluss 10, Studie aus Bochum 18, Neuanfangseffekt 57. Warum Titel zum Aufschieben 18.
+3. Bekannter Name oder bekanntes Ding im Titel trägt: Mandela 98, Bugs Bunny 34, das Kleid 59, Casino Automat 98.
+4. Haltekurve: 3 von 3 gelesenen Gewinnern verlieren bei Sekunde 4 bis 7 am meisten (minus 53, 47, 34). Angesehen statt weggewischt nur 12 bis 31 Prozent, Ziel 60.
+
+### Was sich ändert
+- Plan: Selbsttest und bekanntes Ding bleiben oben, neues Format aus dem Radar (Tierexperiment als Spiegel, "du tust das auch").
+- Keine Fachbegriffe und keine Studienorte im Short Titel.
+- Der Mitmach Moment kommt bis Sekunde 4, sonst geht die Hälfte.
+
+### Vorhersage
+Mandela Effekt liegt nach 48 Stunden über 2 mal Median. Der Median bleibt beim nächsten Lauf unter 60.

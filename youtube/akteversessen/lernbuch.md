@@ -197,3 +197,30 @@ Geld Schwelle: 3 von 1.000 Abonnenten, 7,7 von 4.000 Stunden lange Videos, 6.063
 
 ### Vorhersage
 Inseln (30.12.) und Bauwerke (31.12.) bleiben unter 40 pro Short. Geisterschiffe (v13) verfehlen die 144 aus der letzten Vorhersage, Baychimo wird der beste mit unter 80. Der Median fällt beim nächsten Lauf nicht weiter um die Hälfte, er landet zwischen 15 und 30.
+
+## 01.01.2027 abends
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (bis 30.12. 19:40): 13, Morgenlauf 23,5 (minus 45 Prozent), davor 72. Vorwoche 237. Knapp unter der Alarm Grenze (zweimal hintereinander mehr als die Hälfte), Takt nicht erhöhen.
+Kanal: 3 Abonnenten, 30,3 Stunden, 6.489 Aufrufe seit Start. Lange Videos seit 28.12. alle bei 0 bis 23.
+
+### Gewinner (ab 26, 2 mal Median)
+- Kalifornien war eine Insel 40 (3,1 mal), Das Gespenst vom Brocken 39 (3,0 mal)
+- Die Insel voller Öl verschwand 33, Die Insel der Fünftausend 31, Die Insel in Google Earth 31, Unter dieser Stadt brennt es 29
+- Noch unter 48 Stunden: Baychimo trieb 38 Jahre allein 40, Kupferrolle 20, Voynich 20, Hängende Gärten 20
+
+### Verlierer (unter 7)
+- Eine Stadt fiel in die Erde 0, Die weiße Stadt im Dschungel 2 (19:30), Die Insel alle sieben Jahre 2, Vier Jahre für eine Fata Morgana 4, Stadt unter dem Nil 6, Stadt, die der Sand frisst 6
+
+### Muster (mindestens 3 Beiträge)
+1. Alle Zahlen sind jetzt niedrig. Auch die Gewinner liegen unter 45, die Shorts vom 24. bis 28.12. hatten 100 bis 550. Der Einbruch kam mit den Sagenorten und Legendenstädten ab 29.12.
+2. Phantominseln mit echtem Kartenbeweis tragen noch am besten (Kalifornien 40, Öl 33, Google Earth 31, Fünftausend 31).
+3. Stadt Titel ohne Fund verlieren, drittes Mal bestätigt (Nil 6, Sand 6, weiße Stadt 2, fiel in die Erde 0).
+4. Haltekurve: beide gelesenen Gewinner verlieren bei Sekunde 3 bis 7 am meisten (minus 58 und 42). Angesehen statt weggewischt nur 26 bis 27 Prozent.
+
+### Was sich ändert
+- Plan: zurück zu dem, was vor dem 29.12. 100 bis 550 holte: Schatz oder Wrack mit Fund, Verschwinden mit Zahl. Legendenstädte bleiben gestrichen.
+- Der erste Satz nennt den Fund oder die Zahl, keine Frage nach Bauherren ("Wer baute", "Wer meißelte" vom 1.1. stehen bei 0 bis 8).
+- Kein Short nach 18:15.
+
+### Vorhersage
+Baychimo liegt nach 48 Stunden über 2 mal Median. Die "Wer baute" Shorts vom 1.1. bleiben unter 10. Der Median steigt erst wieder über 30, wenn Wrack und Schatz Shorts laufen.

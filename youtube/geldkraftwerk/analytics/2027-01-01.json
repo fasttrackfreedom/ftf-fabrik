@@ -1,58 +1,111 @@
 {
  "datum": "2027-01-01",
+ "lauf": "abends, gelesen 01.01.2027 ab 19:40 Uhr deutscher Zeit",
  "kanal": "geldkraftwerk",
- "zeitraum": "Studio Statistik seit Veröffentlichung (Kanal jünger als 28 Tage), Daten bis 31.12.2026, gelesen am 01.01.2027 gegen 11:30 Uhr deutscher Zeit",
- "quelle": "YouTube Studio Analytics, erweiterter Modus, nur aggregierte Zahlen eigener Videos. Videos ohne einen einzigen Aufruf zeigt Studio dort nicht.",
+ "zeitraum": "seit Veröffentlichung, Kanal jünger als 28 Tage",
+ "quelle": "Aufrufe je Video: YouTube Studio Reiter Inhalte (Shorts und Videos), Stand 01.01.2027 abends, frischer als Analytics. Wiedergabe, Abos, Dauer: Studio Analytics erweiterter Modus, Daten bis 31.12.2026 (unverändert seit Morgenlauf, Werte aus analytics Morgenstand übernommen). Angesehen statt weggewischt und Haltekurve: Studio Videoanalyse je Video, in diesem Lauf neu gelesen für die 3 besten und 3 schwächsten gewerteten Shorts (retention_gelesen true), sonst Morgenstand. Nur aggregierte Zahlen eigener Videos. Videos mit Status Geplant sind nicht enthalten.",
  "felder": {
-  "aufrufe": "Aufrufe seit Veröffentlichung",
-  "angesehen_statt_weggewischt_prozent": "Studio Spalte Bis zum Ende angesehen statt weggewischt (Shorts Feed)",
-  "retention": "Haltekurve seit Veröffentlichung, die 3 stärksten Abfälle als Sekundenfenster mit Verlust in Prozentpunkten, null heißt Studio zeigt nicht genügend Daten",
-  "gewertet": "Teil der letzten 20 Shorts, die mindestens 48 Stunden online sind (veröffentlicht bis 30.12.2026 11:28)",
-  "faktor_median": "aufrufe geteilt durch median",
-  "kopie": "gleicher Titel wurde schon früher hochgeladen"
+  "aufrufe": "Aufrufe seit Veröffentlichung laut Reiter Inhalte",
+  "retention": "die 3 stärksten Abfälle der Haltekurve als Sekundenfenster mit Verlust in Prozentpunkten, null heißt Studio zeigt nicht genügend Daten oder nicht gelesen",
+  "gewertet": "Teil der letzten 20 Shorts, die mindestens 48 Stunden online sind (veröffentlicht bis 30.12.2026 19:40)",
+  "faktor_median": "aufrufe geteilt durch median"
  },
- "kanal_zahlen_seit_start": {
-  "aufrufe": 1534,
-  "wiedergabe_h": 5.1,
-  "abos": 0,
-  "avg_dauer": "0:26",
-  "avg_prozent": 54.5,
-  "angesehen_statt_weggewischt_prozent": 37.8
+ "kanal_zahlen": {
+  "abonnenten_aktuell": 0,
+  "aufrufe_28t": 1533,
+  "wiedergabe_h_28t": 5.1,
+  "quelle": "Studio Dashboard 01.01.2027 abends"
  },
  "einnahmen_schwelle": {
-  "stand": "01.01.2027, Summe aus Studio Analytics seit Kanalstart (kein Wert von der Einnahmen Seite)",
+  "stand": "01.01.2027 abends",
   "abonnenten": 0,
   "wiedergabe_h_lange_videos_12m": 0,
-  "shorts_aufrufe_90t": 1534,
-  "ziel": "1000 Abonnenten plus 4000 Stunden in 12 Monaten oder 10 Mio. Shorts Aufrufe in 90 Tagen"
+  "shorts_aufrufe_90t": 1541,
+  "hinweis": "Stunden lange Videos aus Analytics bis 31.12., Shorts Aufrufe als Summe der Reiter Inhalte",
+  "ziel_bis_2027_01_31": "1000 Abonnenten plus 4000 Stunden in 12 Monaten oder 10 Mio. Shorts Aufrufe in 90 Tagen",
+  "ziel_ab_2027_02_01_neue_kanaele": "1000 Abonnenten plus 8000 Stunden oder 20 Mio. Shorts Aufrufe in 90 Tagen"
  },
  "median": {
   "short": {
-   "median_letzte_20_gewertet": 53.0,
+   "median_letzte_20_gewertet": 50.5,
    "anzahl_gewertet": 20,
-   "ohne_doppelte_titel": 53.0,
-   "vorheriger_lauf_2026_12_30": 62.0,
-   "regel": "nur Shorts bis 30.12. 11:28 (48 Stunden), Daten bis 31.12."
+   "morgenlauf_2027_01_01": 53.0,
+   "hinweis": "Morgenlauf nutzte Analytics Aufrufe bis 31.12. und Grenze 30.12. 11:28, dieser Lauf frischere Aufrufe und Grenze 30.12. 19:40"
   },
   "lang": {
-   "median_gewertet": 0,
-   "anzahl_gewertet": null,
-   "hinweis": "Kein langes Video hat einen Aufruf, Studio listet sie deshalb nicht (Stand 30.12.: 4 von 4 bei 0)"
+   "median_gewertet": 0.0,
+   "anzahl_gewertet": 4
   }
  },
  "videos": [
+  {
+   "id": "f3S0oxq7lQ0",
+   "typ": "short",
+   "titel": "Citibank überwies 900 Millionen falsch",
+   "laenge_s": 52,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "7hcOOof8buU",
+   "typ": "short",
+   "titel": "Ein Tippfehler für 40 Milliarden Yen",
+   "laenge_s": 53,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "H1ZyOaPrgGA",
+   "typ": "short",
+   "titel": "Blockbuster lachte über Netflix",
+   "laenge_s": 48,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
   {
    "id": "MXT1bBqih6g",
    "typ": "short",
    "titel": "Diese Plattenfirma lehnte Beatles ab",
    "laenge_s": 50,
    "veroeffentlicht": "31.12.2026 18:40",
-   "aufrufe": 15,
+   "aufrufe": 20,
    "wiedergabe_h": 0.1,
    "abos": null,
    "avg_dauer_s": 27,
    "avg_prozent": 55.0,
    "angesehen_statt_weggewischt_prozent": 46.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -63,12 +116,14 @@
    "titel": "Er verkaufte Apple für 800 Dollar",
    "laenge_s": 51,
    "veroeffentlicht": "31.12.2026 18:20",
-   "aufrufe": 5,
+   "aufrufe": 8,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 34,
    "avg_prozent": 67.3,
    "angesehen_statt_weggewischt_prozent": 16.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -79,12 +134,14 @@
    "titel": "Der Fälscher, der kaum Geld machte",
    "laenge_s": 48,
    "veroeffentlicht": "31.12.2026 13:00",
-   "aufrufe": 4,
+   "aufrufe": 5,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 5,
    "avg_prozent": 11.5,
    "angesehen_statt_weggewischt_prozent": 25.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -95,12 +152,14 @@
    "titel": "Jeder dritte Dollar war falsch",
    "laenge_s": 49,
    "veroeffentlicht": "31.12.2026 12:40",
-   "aufrufe": 6,
+   "aufrufe": 7,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 5,
    "avg_prozent": 11.2,
    "angesehen_statt_weggewischt_prozent": 16.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -111,12 +170,14 @@
    "titel": "Diese Warnung stand auf Geld",
    "laenge_s": 48,
    "veroeffentlicht": "31.12.2026 12:20",
-   "aufrufe": 6,
+   "aufrufe": 7,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 42,
    "avg_prozent": 87.5,
    "angesehen_statt_weggewischt_prozent": 16.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -133,6 +194,8 @@
    "avg_dauer_s": null,
    "avg_prozent": null,
    "angesehen_statt_weggewischt_prozent": 0.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -149,6 +212,8 @@
    "avg_dauer_s": 19,
    "avg_prozent": 42.3,
    "angesehen_statt_weggewischt_prozent": 37.5,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -159,12 +224,14 @@
    "titel": "Die größte Fälschung aller Zeiten",
    "laenge_s": 51,
    "veroeffentlicht": "31.12.2026 11:20",
-   "aufrufe": 6,
+   "aufrufe": 8,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 16,
    "avg_prozent": 33.2,
    "angesehen_statt_weggewischt_prozent": 33.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -175,15 +242,17 @@
    "titel": "Warum war Gold in Amerika verboten?",
    "laenge_s": 49,
    "veroeffentlicht": "29.12.2026 19:30",
-   "aufrufe": 67,
+   "aufrufe": 66,
    "wiedergabe_h": 0.1,
    "abos": 0,
    "avg_dauer_s": 18,
    "avg_prozent": 37.4,
    "angesehen_statt_weggewischt_prozent": 31.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.26
+   "faktor_median": 1.31
   },
   {
    "id": "2RKPg7Sxj7I",
@@ -197,9 +266,11 @@
    "avg_dauer_s": 34,
    "avg_prozent": 81.1,
    "angesehen_statt_weggewischt_prozent": 29.2,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.98
+   "faktor_median": 1.03
   },
   {
    "id": "qTPt59063Hc",
@@ -207,12 +278,14 @@
    "titel": "Wer verkaufte ein erfundenes Land?",
    "laenge_s": 47,
    "veroeffentlicht": "29.12.2026 12:15",
-   "aufrufe": 44,
+   "aufrufe": 42,
    "wiedergabe_h": 0.1,
    "abos": 0,
    "avg_dauer_s": 24,
    "avg_prozent": 51.7,
    "angesehen_statt_weggewischt_prozent": 44.2,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
    "faktor_median": 0.83
@@ -229,10 +302,11 @@
    "avg_dauer_s": 22,
    "avg_prozent": 55.6,
    "angesehen_statt_weggewischt_prozent": 19.2,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.42,
-   "retention": null
+   "faktor_median": 0.44
   },
   {
    "id": "GXaRb9Y0Wyk",
@@ -246,9 +320,11 @@
    "avg_dauer_s": 48,
    "avg_prozent": 116.4,
    "angesehen_statt_weggewischt_prozent": 30.6,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.72
+   "faktor_median": 0.75
   },
   {
    "id": "lTMKc5pMxJk",
@@ -262,9 +338,11 @@
    "avg_dauer_s": 18,
    "avg_prozent": 42.6,
    "angesehen_statt_weggewischt_prozent": 44.2,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.7
+   "faktor_median": 0.73
   },
   {
    "id": "KaZ8FjYu8lM",
@@ -272,15 +350,35 @@
    "titel": "Warum kostete eine Tulpe ein Haus?",
    "laenge_s": 46,
    "veroeffentlicht": "29.12.2026 11:15",
-   "aufrufe": 51,
+   "aufrufe": 49,
    "wiedergabe_h": 0.2,
    "abos": 0,
    "avg_dauer_s": 29,
    "avg_prozent": 64.4,
    "angesehen_statt_weggewischt_prozent": 50.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.96
+   "faktor_median": 0.97
+  },
+  {
+   "id": "ljq1V02akU4",
+   "typ": "short",
+   "titel": "Warum wollte man den See leeren?",
+   "laenge_s": 51,
+   "veroeffentlicht": "27.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": true,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.0
   },
   {
    "id": "jvJC63bRYxM",
@@ -294,26 +392,27 @@
    "avg_dauer_s": 30,
    "avg_prozent": 64.2,
    "angesehen_statt_weggewischt_prozent": 40.5,
-   "kopie": false,
-   "gewertet": true,
-   "faktor_median": 2.0,
    "retention": [
     {
      "von_s": 39,
      "bis_s": 42,
-     "verlust_punkte": 41
+     "verlust_punkte": 37
     },
     {
      "von_s": 42,
-     "bis_s": 46,
-     "verlust_punkte": 14
+     "bis_s": 45,
+     "verlust_punkte": 15
     },
     {
-     "von_s": 4,
-     "bis_s": 7,
-     "verlust_punkte": 12
+     "von_s": 3,
+     "bis_s": 6,
+     "verlust_punkte": 10
     }
-   ]
+   ],
+   "retention_gelesen": true,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 2.1
   },
   {
    "id": "2Jh2XhWk5a0",
@@ -327,9 +426,11 @@
    "avg_dauer_s": 21,
    "avg_prozent": 49.3,
    "angesehen_statt_weggewischt_prozent": 25.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.02
+   "faktor_median": 1.07
   },
   {
    "id": "aV9Fn9k5RZA",
@@ -343,9 +444,27 @@
    "avg_dauer_s": 26,
    "avg_prozent": 53.7,
    "angesehen_statt_weggewischt_prozent": 41.8,
+   "retention": [
+    {
+     "von_s": 4,
+     "bis_s": 7,
+     "verlust_punkte": 29
+    },
+    {
+     "von_s": 41,
+     "bis_s": 44,
+     "verlust_punkte": 19
+    },
+    {
+     "von_s": 10,
+     "bis_s": 13,
+     "verlust_punkte": 15
+    }
+   ],
+   "retention_gelesen": true,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.7
+   "faktor_median": 1.78
   },
   {
    "id": "_BYHGgsxOx0",
@@ -359,9 +478,11 @@
    "avg_dauer_s": 22,
    "avg_prozent": 45.6,
    "angesehen_statt_weggewischt_prozent": 22.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.91
+   "faktor_median": 0.95
   },
   {
    "id": "q6ACtSs10bA",
@@ -375,9 +496,11 @@
    "avg_dauer_s": 28,
    "avg_prozent": 54.0,
    "angesehen_statt_weggewischt_prozent": 44.9,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.32
+   "faktor_median": 1.39
   },
   {
    "id": "xsFrTBfHDnY",
@@ -391,26 +514,27 @@
    "avg_dauer_s": 23,
    "avg_prozent": 50.2,
    "angesehen_statt_weggewischt_prozent": 48.6,
-   "kopie": false,
-   "gewertet": true,
-   "faktor_median": 3.08,
    "retention": [
     {
-     "von_s": 4,
-     "bis_s": 7,
-     "verlust_punkte": 23
-    },
-    {
-     "von_s": 39,
-     "bis_s": 42,
+     "von_s": 5,
+     "bis_s": 8,
      "verlust_punkte": 20
     },
     {
-     "von_s": 13,
-     "bis_s": 16,
+     "von_s": 38,
+     "bis_s": 41,
+     "verlust_punkte": 18
+    },
+    {
+     "von_s": 23,
+     "bis_s": 26,
      "verlust_punkte": 10
     }
-   ]
+   ],
+   "retention_gelesen": true,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 3.23
   },
   {
    "id": "EOA3eO5M8hA",
@@ -424,9 +548,11 @@
    "avg_dauer_s": 22,
    "avg_prozent": 47.8,
    "angesehen_statt_weggewischt_prozent": 56.2,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.21
+   "faktor_median": 1.27
   },
   {
    "id": "AGlE3m1bMNc",
@@ -440,10 +566,11 @@
    "avg_dauer_s": 33,
    "avg_prozent": 63.6,
    "angesehen_statt_weggewischt_prozent": 50.0,
+   "retention": null,
+   "retention_gelesen": true,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.23,
-   "retention": null
+   "faktor_median": 0.24
   },
   {
    "id": "WHSyE72gv2M",
@@ -457,10 +584,11 @@
    "avg_dauer_s": 28,
    "avg_prozent": 54.3,
    "angesehen_statt_weggewischt_prozent": 43.8,
+   "retention": null,
+   "retention_gelesen": true,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.25,
-   "retention": null
+   "faktor_median": 0.26
   },
   {
    "id": "4RTYTJ920TY",
@@ -474,9 +602,11 @@
    "avg_dauer_s": 39,
    "avg_prozent": 68.8,
    "angesehen_statt_weggewischt_prozent": 42.1,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.74
+   "faktor_median": 0.77
   },
   {
    "id": "MvcpCZHfNZU",
@@ -490,9 +620,11 @@
    "avg_dauer_s": 25,
    "avg_prozent": 52.5,
    "angesehen_statt_weggewischt_prozent": 34.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.51
+   "faktor_median": 1.58
   },
   {
    "id": "RPNDt2bQ7Ik",
@@ -506,9 +638,11 @@
    "avg_dauer_s": 27,
    "avg_prozent": 54.1,
    "angesehen_statt_weggewischt_prozent": 50.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.17
+   "faktor_median": 1.23
   },
   {
    "id": "9UjJPr3ktFI",
@@ -516,15 +650,12 @@
    "titel": "Woraus sind Geldscheine gemacht?",
    "laenge_s": 53,
    "veroeffentlicht": "26.12.2026 19:00",
-   "aufrufe": 152,
+   "aufrufe": 151,
    "wiedergabe_h": 0.5,
    "abos": 0,
    "avg_dauer_s": 29,
    "avg_prozent": 55.9,
    "angesehen_statt_weggewischt_prozent": 32.3,
-   "kopie": false,
-   "gewertet": true,
-   "faktor_median": 2.87,
    "retention": [
     {
      "von_s": 47,
@@ -541,7 +672,11 @@
      "bis_s": 16,
      "verlust_punkte": 12
     }
-   ]
+   ],
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "R84P-nxTeTw",
@@ -555,9 +690,11 @@
    "avg_dauer_s": 29,
    "avg_prozent": 57.2,
    "angesehen_statt_weggewischt_prozent": 33.9,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 0.87
+   "faktor_median": null
   },
   {
    "id": "bzJswrSW80Y",
@@ -571,9 +708,11 @@
    "avg_dauer_s": 24,
    "avg_prozent": 50.5,
    "angesehen_statt_weggewischt_prozent": 26.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 2.15
+   "faktor_median": null
   },
   {
    "id": "x-6YRfff8oQ",
@@ -587,9 +726,119 @@
    "avg_dauer_s": 22,
    "avg_prozent": 47.7,
    "angesehen_statt_weggewischt_prozent": 40.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 1.06
+   "faktor_median": null
+  },
+  {
+   "id": "YnH4qwnog1c",
+   "typ": "lang",
+   "titel": "15 Fehler, die Firmen ein Vermögen kosteten",
+   "laenge_s": 766,
+   "veroeffentlicht": "31.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "nxL_63tDSxw",
+   "typ": "lang",
+   "titel": "9 Geldfälscher der Geschichte und wie man sie erwischte",
+   "laenge_s": 760,
+   "veroeffentlicht": "31.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "t0wCgr5S-1U",
+   "typ": "lang",
+   "titel": "Warum zahlte man ein Haus für eine Tulpe?",
+   "laenge_s": 674,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": null
+  },
+  {
+   "id": "sbLLq3uFJ2I",
+   "typ": "lang",
+   "titel": "Warum ist Gold so wertvoll?",
+   "laenge_s": 670,
+   "veroeffentlicht": "27.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": null
+  },
+  {
+   "id": "aBJ4nd9e9Ps",
+   "typ": "lang",
+   "titel": "Wer war der reichste Mensch der Geschichte?",
+   "laenge_s": 669,
+   "veroeffentlicht": "27.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": null
+  },
+  {
+   "id": "gTfq5vtTG3Y",
+   "typ": "lang",
+   "titel": "Warum ist ein Stück Papier eigentlich Geld wert?",
+   "laenge_s": 646,
+   "veroeffentlicht": "26.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": null
   }
  ]
 }

@@ -33,5 +33,6 @@ Hook Prüfung (viral-chef) für alle offenen Themen: starkes erstes Bild (Ort in
 erster Satz ohne Vorwissen verständlich, Neugier oder Verbot als Gefühl. Zahlen aus youtube/unsolved3d/analytics/ fehlen noch:
 Plan nach den ersten 10 gewerteten Beiträgen neu verteilen (7 Gewinner Muster, 2 mit einer Änderung, 1 neues Format).
 
-## Viral Chef, Stand 01.01.2027
-Erst 6 gewertete Shorts (Median 8, nur öffentliche Aufrufe, Studio mit dem Konto support nicht erreichbar). Plan bleibt bis 10 gewertete Beiträge. Reihenfolge der offenen Themen unverändert, bekannte Namen zuerst (Antikythera, Voynich, Nazca).
+## Viral Chef, Stand 01.01.2027 abends
+Erst 6 gewertete Shorts (Median 8,5, jetzt mit Studio Zahlen über das Konto office@, Haltekurven noch ohne genügend Daten). Plan bleibt bis 10 gewertete Beiträge.
+Seit 29.12. ist nichts online: v02 bis v05 stehen nicht in QUEUE.json. Zuerst v02 Oak Island hochladen, dann v03, v05. Reihenfolge der offenen Themen sonst unverändert, bekannte Namen zuerst (Antikythera, Voynich, Nazca).

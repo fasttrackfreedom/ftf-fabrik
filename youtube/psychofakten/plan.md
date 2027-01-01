@@ -13,25 +13,25 @@
 9. 10 falsche Erinnerungen, die sich komplett ECHT anfühlten (v09)
 10. 10 Angst Experimente, die selbst Forscher ÜBERRASCHTEN (v10)
 
-## Offene Themen (Viral Chef, Stand 01.01.2027, siehe lernbuch.md)
-Produziert bis v16 (v11 verbotene Experimente, v12 Entscheidungen, v13 Selbsttests, v14 Studien mit normalen Menschen, v15 beeinflussen, v16 Gruppe lag falsch). Diese Liste ersetzt die offenen Themen vom 30.12.
-Alle Themen haben die Hook Prüfung bestanden. Jeder Short startet mit einer Aufgabe zum Mitmachen oder einem Trick, der dir selbst passiert, nie mit einem Fachbegriff. Der zweite Satz zeigt bis Sekunde 3 die Aufgabe im Bild (3 von 3 Gewinnern verlieren bei Sekunde 4 bis 7 am meisten, Köder Trick minus 47).
-Casino, Aufschieben und reine Erklärthemen (Träume, Gehirn heimlich, Planungsfehlschluss) werden nicht wiederholt. Keine Diagnosen, keine Ratschläge zu psychischen Erkrankungen, keine Anleitungen zum Manipulieren.
+## Offene Themen (Viral Chef, Stand 01.01.2027 abends, siehe lernbuch.md)
+Produziert bis v16. Diese Liste ersetzt die offenen Themen vom Morgen.
+Alle Themen haben die Hook Prüfung bestanden. Jeder Short startet mit einer Aufgabe zum Mitmachen oder einem bekannten Ding, nie mit einem Fachbegriff oder Studienort im Titel (Planungsfehlschluss 10, Studie aus Bochum 18). Der Mitmach Moment steht bis Sekunde 4 im Bild (3 von 3 Gewinnern verlieren bei Sekunde 4 bis 7 am meisten, Träume ohne Bilder minus 53).
+Casino, Aufschieben und reine Erklärthemen werden nicht wiederholt. Keine Diagnosen, keine Ratschläge zu psychischen Erkrankungen, keine Anleitungen zum Manipulieren.
 
-Gewinner Muster (Trick im Alltag, Selbsttest, echtes Experiment):
-1. 10 Tricks im Supermarkt, die dein Gehirn jeden Tag übersieht (Köder 225, Musik im Laden 83), erzählt als erkennen, nie als anwenden
-2. 10 Preis Tricks, bei denen dein Gehirn falsch rechnet (kostenlos testen 168, gratis 72, Zahl manipuliert 77)
-3. 10 Selbsttests für Augen und Ohren, die du sofort machen kannst (blinder Fleck 187, Cocktailparty 137, Gorilla 178)
+Gewinner Muster (Selbsttest, bekanntes Ding, echtes Experiment):
+1. 10 Selbsttests für Augen und Ohren, die du sofort machen kannst (blinder Fleck 188, Cocktailparty 137, Gorilla 178)
+2. 10 Dinge, an die sich fast alle falsch erinnern (Mandela 98 nach einem Tag, Kleid 59), ohne Logos zu zeigen
+3. 10 Preis Tricks, bei denen dein Gehirn falsch rechnet (Köder 225, kostenlos testen 168), erzählt als erkennen
 4. 10 Experimente mit Fremden auf der Straße, die keiner vergisst (Experiment 377, niemand hilft 126)
-5. 10 Experimente mit Belohnung, die zeigen, warum wir schwach werden
-6. 10 Experimente, in denen nur der Name oder das Aussehen anders war
-7. 10 Fragen, bei denen fast jeder falsch antwortet (Selbsttest zum Mitmachen)
+5. 10 Fragen, bei denen fast jeder falsch antwortet (Mitmachen)
+6. 10 Experimente, in denen nur das Aussehen anders war
+7. 10 Täuschungen für deine Ohren, die du sofort testen kannst (Cocktailparty 137)
 
-Gewinner mit genau einer Änderung (Länge: Shorts 30 bis 40 Sekunden statt über 50):
-8. 10 Täuschungen für deine Augen, die selbst Forscher verblüffen
-9. 10 Experimente mit Kindern, die unser Denken verändert haben
+Gewinner mit genau einer Änderung:
+8. 10 Selbsttests in 30 Sekunden (Änderung Länge: Shorts 30 bis 40 Sekunden statt über 55)
+9. 10 Experimente, die mit einem bekannten Ding anfangen (Änderung Hook: bekanntes Ding als erstes Wort, Bugs Bunny, Kleid, Automat)
 
-Neues Format aus der Marktprüfung (Ich Test ohne Aufwand: eine Sache, die fast jeder hat oder tut, was eine echte Studie darüber sagt, am Ende "schick das jemandem, der es anders macht". Vorbild Format Radar 31.12.: Lieblingsfarbe Test 57,7 mal, deutscher Kanal "nur bei dir" 31,0 mal Kanalschnitt, siehe radar/2026-12-31.md. Nur mit echter Studie, kein Horoskop, keine Persönlichkeitsdeutung ohne Beleg):
-10. Welche Gruppe bist du? 10 Alltags Tests mit echter Studie dahinter (Daumen beim Händefalten, Lieblingszahl, wie du dein Handy hältst)
+Neues Format aus der Marktprüfung (Tierexperiment als Spiegel: ein Tier tut etwas, der letzte Satz sagt "du tust das auch". Vorbild Format Radar 01.01.: Ratte und Knopf, 2,71 Mio. bei 253K Schnitt, 10,7 mal, radar/2027-01-01.md. Erklärung statt Anleitung, keine Diagnose, keinen Text übernehmen):
+10. 10 Tierexperimente, in denen du dich selbst erkennst
 
-Später: Mach mit, 10 Tests, wie dein Kopf Bilder macht (Radar 30.12., 5,4 mal); 10 Sätze, die du nie sagen solltest, laut Psychologie; Farben und Stimmung, Musik und Gehirn, Glück, Sprache, Geld irrational ausgeben (nur als Experiment erzählen).
+Später: Welche Gruppe bist du? 10 Alltags Tests mit echter Studie (Radar 31.12.); Mach mit, wie dein Kopf Bilder macht; Farben und Stimmung, Musik und Gehirn.

@@ -1,57 +1,129 @@
 {
  "datum": "2027-01-01",
+ "lauf": "abends, gelesen 01.01.2027 ab 19:40 Uhr deutscher Zeit",
  "kanal": "psychofakten",
- "zeitraum": "Studio Statistik seit Veröffentlichung (Kanal jünger als 28 Tage), Daten bis 31.12.2026, gelesen am 01.01.2027 gegen 11:30 Uhr deutscher Zeit",
- "quelle": "YouTube Studio Analytics, erweiterter Modus, nur aggregierte Zahlen eigener Videos. Videos ohne einen einzigen Aufruf zeigt Studio dort nicht.",
+ "zeitraum": "seit Veröffentlichung, Kanal jünger als 28 Tage",
+ "quelle": "Aufrufe je Video: YouTube Studio Reiter Inhalte (Shorts und Videos), Stand 01.01.2027 abends, frischer als Analytics. Wiedergabe, Abos, Dauer: Studio Analytics erweiterter Modus, Daten bis 31.12.2026 (unverändert seit Morgenlauf, Werte aus analytics Morgenstand übernommen). Angesehen statt weggewischt und Haltekurve: Studio Videoanalyse je Video, in diesem Lauf neu gelesen für die 3 besten und 3 schwächsten gewerteten Shorts (retention_gelesen true), sonst Morgenstand. Nur aggregierte Zahlen eigener Videos. Videos mit Status Geplant sind nicht enthalten.",
  "felder": {
-  "aufrufe": "Aufrufe seit Veröffentlichung",
-  "angesehen_statt_weggewischt_prozent": "Studio Spalte Bis zum Ende angesehen statt weggewischt (Shorts Feed)",
-  "retention": "Haltekurve seit Veröffentlichung, die 3 stärksten Abfälle als Sekundenfenster mit Verlust in Prozentpunkten, null heißt Studio zeigt nicht genügend Daten",
-  "gewertet": "Teil der letzten 20 Shorts, die mindestens 48 Stunden online sind (veröffentlicht bis 30.12.2026 11:28)",
-  "faktor_median": "aufrufe geteilt durch median",
-  "kopie": "gleicher Titel wurde schon früher hochgeladen"
+  "aufrufe": "Aufrufe seit Veröffentlichung laut Reiter Inhalte",
+  "retention": "die 3 stärksten Abfälle der Haltekurve als Sekundenfenster mit Verlust in Prozentpunkten, null heißt Studio zeigt nicht genügend Daten oder nicht gelesen",
+  "gewertet": "Teil der letzten 20 Shorts, die mindestens 48 Stunden online sind (veröffentlicht bis 30.12.2026 19:40)",
+  "faktor_median": "aufrufe geteilt durch median"
  },
- "kanal_zahlen_seit_start": {
-  "aufrufe": 3370,
-  "wiedergabe_h": 10.3,
-  "abos": 3,
-  "avg_dauer": "0:32",
-  "avg_prozent": 42.2,
-  "angesehen_statt_weggewischt_prozent": 26.6
+ "kanal_zahlen": {
+  "abonnenten_aktuell": 4,
+  "aufrufe_28t": 3370,
+  "wiedergabe_h_28t": 10.3,
+  "quelle": "Studio Dashboard 01.01.2027 abends"
  },
  "einnahmen_schwelle": {
-  "stand": "01.01.2027, Studio Analytics nach Inhaltstyp seit Kanalstart, Abonnenten insgesamt laut Studio Übersicht",
+  "stand": "01.01.2027 abends",
   "abonnenten": 4,
   "wiedergabe_h_lange_videos_12m": 2.9,
-  "shorts_aufrufe_90t": 3332,
-  "ziel": "1000 Abonnenten plus 4000 Stunden in 12 Monaten oder 10 Mio. Shorts Aufrufe in 90 Tagen"
+  "shorts_aufrufe_90t": 3373,
+  "hinweis": "Stunden lange Videos aus Analytics bis 31.12., Shorts Aufrufe als Summe der Reiter Inhalte",
+  "ziel_bis_2027_01_31": "1000 Abonnenten plus 4000 Stunden in 12 Monaten oder 10 Mio. Shorts Aufrufe in 90 Tagen",
+  "ziel_ab_2027_02_01_neue_kanaele": "1000 Abonnenten plus 8000 Stunden oder 20 Mio. Shorts Aufrufe in 90 Tagen"
  },
  "median": {
   "short": {
-   "median_letzte_20_gewertet": 59.0,
+   "median_letzte_20_gewertet": 48.0,
    "anzahl_gewertet": 20,
-   "ohne_doppelte_titel": 59.0,
-   "vorheriger_lauf_2026_12_30": 82.0,
-   "regel": "nur Shorts bis 30.12. 11:28 (48 Stunden), Daten bis 31.12."
+   "morgenlauf_2027_01_01": 59.0,
+   "hinweis": "Morgenlauf nutzte Analytics Aufrufe bis 31.12. und Grenze 30.12. 11:28, dieser Lauf frischere Aufrufe und Grenze 30.12. 19:40"
   },
   "lang": {
    "median_gewertet": 4.5,
-   "anzahl_gewertet": 6
+   "anzahl_gewertet": 8
   }
  },
  "videos": [
+  {
+   "id": "CLb1uKUdeT4",
+   "typ": "short",
+   "titel": "Die Brücke, die verliebt macht",
+   "laenge_s": 59,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 4,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "k2GWfAKu-MQ",
+   "typ": "short",
+   "titel": "Angst hat einen Geruch",
+   "laenge_s": 58,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 9,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "6AKZyZ7rflc",
+   "typ": "short",
+   "titel": "Furchtlos, bis zu diesem Test",
+   "laenge_s": 62,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 6,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "EgI6J9VaAnM",
+   "typ": "short",
+   "titel": "Die Frau, die keine Angst kennt",
+   "laenge_s": 60,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 15,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
   {
    "id": "PmVBBjl1oJI",
    "typ": "short",
    "titel": "Die Entführung, die nie war",
    "laenge_s": 57,
    "veroeffentlicht": "31.12.2026 18:00",
-   "aufrufe": 25,
+   "aufrufe": 26,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 5,
    "avg_prozent": 9.0,
    "angesehen_statt_weggewischt_prozent": 9.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -68,6 +140,8 @@
    "avg_dauer_s": 7,
    "avg_prozent": 12.8,
    "angesehen_statt_weggewischt_prozent": 8.1,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -78,12 +152,14 @@
    "titel": "Der Mandela Effekt erklärt",
    "laenge_s": 60,
    "veroeffentlicht": "31.12.2026 17:30",
-   "aufrufe": 87,
+   "aufrufe": 98,
    "wiedergabe_h": 0.2,
    "abos": null,
    "avg_dauer_s": 24,
    "avg_prozent": 41.1,
    "angesehen_statt_weggewischt_prozent": 22.8,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -100,22 +176,8 @@
    "avg_dauer_s": null,
    "avg_prozent": null,
    "angesehen_statt_weggewischt_prozent": 0.0,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
-  },
-  {
-   "id": "kRGpmyLDS74",
-   "typ": "lang",
-   "titel": "10 falsche Erinnerungen, die sich komplett ECHT anfühlten",
-   "laenge_s": 688,
-   "veroeffentlicht": "31.12.2026 17:00",
-   "aufrufe": 0,
-   "wiedergabe_h": 0.0,
-   "abos": null,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -126,15 +188,17 @@
    "titel": "Das Kleid, das alle spaltete",
    "laenge_s": 61,
    "veroeffentlicht": "30.12.2026 18:00",
-   "aufrufe": 62,
+   "aufrufe": 59,
    "wiedergabe_h": 0.0,
    "abos": 0,
    "avg_dauer_s": 8,
    "avg_prozent": 14.1,
    "angesehen_statt_weggewischt_prozent": 16.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 1.23
   },
   {
    "id": "N4mbZfj5eVg",
@@ -142,15 +206,17 @@
    "titel": "Die Gummihand fühlt sich echt an",
    "laenge_s": 61,
    "veroeffentlicht": "30.12.2026 17:45",
-   "aufrufe": 48,
+   "aufrufe": 46,
    "wiedergabe_h": 0.0,
    "abos": 0,
    "avg_dauer_s": 5,
    "avg_prozent": 8.7,
    "angesehen_statt_weggewischt_prozent": 16.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 0.96
   },
   {
    "id": "rai-3OMW8oQ",
@@ -158,15 +224,17 @@
    "titel": "Niemand merkte den Austausch",
    "laenge_s": 62,
    "veroeffentlicht": "30.12.2026 17:30",
-   "aufrufe": 39,
+   "aufrufe": 38,
    "wiedergabe_h": 0.1,
    "abos": 0,
    "avg_dauer_s": 16,
    "avg_prozent": 26.1,
    "angesehen_statt_weggewischt_prozent": 22.2,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 0.79
   },
   {
    "id": "orYj_XijNc4",
@@ -174,31 +242,17 @@
    "titel": "Vertauschte Fotos, niemand merkt es",
    "laenge_s": 62,
    "veroeffentlicht": "30.12.2026 17:15",
-   "aufrufe": 18,
+   "aufrufe": 17,
    "wiedergabe_h": 0.0,
    "abos": 0,
    "avg_dauer_s": 24,
    "avg_prozent": 39.2,
-   "angesehen_statt_weggewischt_prozent": 27.3,
+   "angesehen_statt_weggewischt_prozent": 26.1,
+   "retention": null,
+   "retention_gelesen": true,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
-  },
-  {
-   "id": "YSpCtDGswHQ",
-   "typ": "lang",
-   "titel": "10 Wahrnehmungstests, bei denen fast JEDER durchfällt",
-   "laenge_s": 685,
-   "veroeffentlicht": "30.12.2026 17:00",
-   "aufrufe": 6,
-   "wiedergabe_h": 0.3,
-   "abos": null,
-   "avg_dauer_s": 150,
-   "avg_prozent": 22.0,
-   "angesehen_statt_weggewischt_prozent": null,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 0.35
   },
   {
    "id": "vRFu6lbUwWs",
@@ -212,9 +266,11 @@
    "avg_dauer_s": 23,
    "avg_prozent": 39.0,
    "angesehen_statt_weggewischt_prozent": 12.5,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.32
+   "faktor_median": 0.4
   },
   {
    "id": "atzMuH3i_UA",
@@ -222,15 +278,17 @@
    "titel": "Verloren, aber der Automat jubelt",
    "laenge_s": 61,
    "veroeffentlicht": "29.12.2026 17:45",
-   "aufrufe": 99,
+   "aufrufe": 98,
    "wiedergabe_h": 0.2,
    "abos": 0,
    "avg_dauer_s": 18,
    "avg_prozent": 30.1,
    "angesehen_statt_weggewischt_prozent": 31.1,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.68
+   "faktor_median": 2.04
   },
   {
    "id": "MP-_xcFDuac",
@@ -238,15 +296,17 @@
    "titel": "Der geheime Duft im Casino",
    "laenge_s": 62,
    "veroeffentlicht": "29.12.2026 17:30",
-   "aufrufe": 47,
+   "aufrufe": 46,
    "wiedergabe_h": 0.1,
    "abos": 0,
    "avg_dauer_s": 19,
    "avg_prozent": 31.4,
    "angesehen_statt_weggewischt_prozent": 24.5,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.8
+   "faktor_median": 0.96
   },
   {
    "id": "vnkzWXHdJhA",
@@ -254,31 +314,17 @@
    "titel": "Dein Gehirn jubelt beim Verlieren",
    "laenge_s": 59,
    "veroeffentlicht": "29.12.2026 17:15",
-   "aufrufe": 24,
+   "aufrufe": 23,
    "wiedergabe_h": 0.0,
    "abos": 0,
    "avg_dauer_s": 6,
    "avg_prozent": 11.1,
    "angesehen_statt_weggewischt_prozent": 6.5,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.41
-  },
-  {
-   "id": "NJiHrN1YUKo",
-   "typ": "lang",
-   "titel": "10 Psychotricks, mit denen CASINOS dein Geld behalten",
-   "laenge_s": 679,
-   "veroeffentlicht": "29.12.2026 17:00",
-   "aufrufe": 4,
-   "wiedergabe_h": 0.1,
-   "abos": 0,
-   "avg_dauer_s": 114,
-   "avg_prozent": 16.9,
-   "angesehen_statt_weggewischt_prozent": null,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "faktor_median": 0.48
   },
   {
    "id": "Eow8k76ZTOI",
@@ -292,10 +338,11 @@
    "avg_dauer_s": 59,
    "avg_prozent": 92.7,
    "angesehen_statt_weggewischt_prozent": 25.0,
+   "retention": null,
+   "retention_gelesen": true,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.17,
-   "retention": null
+   "faktor_median": 0.21
   },
   {
    "id": "ElW8TGs-TRM",
@@ -309,9 +356,11 @@
    "avg_dauer_s": 25,
    "avg_prozent": 39.9,
    "angesehen_statt_weggewischt_prozent": 40.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.97
+   "faktor_median": 1.19
   },
   {
    "id": "b21JQpC74As",
@@ -325,9 +374,11 @@
    "avg_dauer_s": 26,
    "avg_prozent": 43.3,
    "angesehen_statt_weggewischt_prozent": 35.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.31
+   "faktor_median": 0.38
   },
   {
    "id": "QQZsNLWJGVM",
@@ -341,26 +392,11 @@
    "avg_dauer_s": 26,
    "avg_prozent": 42.2,
    "angesehen_statt_weggewischt_prozent": 22.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.31,
-   "retention": null
-  },
-  {
-   "id": "Pj2NAl_wBhM",
-   "typ": "lang",
-   "titel": "10 Gründe, warum wir Dinge AUFSCHIEBEN, laut Psychologie",
-   "laenge_s": 708,
-   "veroeffentlicht": "28.12.2026 17:00",
-   "aufrufe": 3,
-   "wiedergabe_h": 0.1,
-   "abos": 0,
-   "avg_dauer_s": 179,
-   "avg_prozent": 25.3,
-   "angesehen_statt_weggewischt_prozent": null,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "faktor_median": 0.38
   },
   {
    "id": "j8RPWWha58A",
@@ -374,9 +410,27 @@
    "avg_dauer_s": 18,
    "avg_prozent": 29.8,
    "angesehen_statt_weggewischt_prozent": 23.1,
+   "retention": [
+    {
+     "von_s": 4,
+     "bis_s": 7,
+     "verlust_punkte": 47
+    },
+    {
+     "von_s": 13,
+     "bis_s": 16,
+     "verlust_punkte": 9
+    },
+    {
+     "von_s": 7,
+     "bis_s": 10,
+     "verlust_punkte": 9
+    }
+   ],
+   "retention_gelesen": true,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 2.32
+   "faktor_median": 2.85
   },
   {
    "id": "aglt1WYik9A",
@@ -384,20 +438,17 @@
    "titel": "Der blinde Fleck in jedem Auge",
    "laenge_s": 62,
    "veroeffentlicht": "27.12.2026 17:45",
-   "aufrufe": 187,
+   "aufrufe": 188,
    "wiedergabe_h": 0.3,
    "abos": 1,
    "avg_dauer_s": 14,
    "avg_prozent": 22.7,
-   "angesehen_statt_weggewischt_prozent": 26.1,
-   "kopie": false,
-   "gewertet": true,
-   "faktor_median": 3.17,
+   "angesehen_statt_weggewischt_prozent": 26.4,
    "retention": [
     {
      "von_s": 4,
      "bis_s": 7,
-     "verlust_punkte": 38
+     "verlust_punkte": 34
     },
     {
      "von_s": 8,
@@ -407,9 +458,13 @@
     {
      "von_s": 18,
      "bis_s": 21,
-     "verlust_punkte": 15
+     "verlust_punkte": 12
     }
-   ]
+   ],
+   "retention_gelesen": true,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 3.92
   },
   {
    "id": "2iMz-FT5Ovg",
@@ -417,15 +472,17 @@
    "titel": "Das Geheimnis hinter dem Kitzeln",
    "laenge_s": 65,
    "veroeffentlicht": "27.12.2026 17:30",
-   "aufrufe": 61,
+   "aufrufe": 63,
    "wiedergabe_h": 0.1,
    "abos": 0,
    "avg_dauer_s": 25,
    "avg_prozent": 39.9,
    "angesehen_statt_weggewischt_prozent": 24.6,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.03
+   "faktor_median": 1.31
   },
   {
    "id": "Ehia3qaXqKE",
@@ -439,9 +496,11 @@
    "avg_dauer_s": 16,
    "avg_prozent": 26.1,
    "angesehen_statt_weggewischt_prozent": 25.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.85
+   "faktor_median": 1.04
   },
   {
    "id": "0g6AKz9FWpI",
@@ -455,9 +514,11 @@
    "avg_dauer_s": 39,
    "avg_prozent": 71.3,
    "angesehen_statt_weggewischt_prozent": 35.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.9
+   "faktor_median": 1.1
   },
   {
    "id": "MHLYRisLTh4",
@@ -471,9 +532,27 @@
    "avg_dauer_s": 19,
    "avg_prozent": 35.0,
    "angesehen_statt_weggewischt_prozent": 12.1,
+   "retention": [
+    {
+     "von_s": 4,
+     "bis_s": 7,
+     "verlust_punkte": 53
+    },
+    {
+     "von_s": 0,
+     "bis_s": 3,
+     "verlust_punkte": 13
+    },
+    {
+     "von_s": 12,
+     "bis_s": 15,
+     "verlust_punkte": 7
+    }
+   ],
+   "retention_gelesen": true,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 2.0
+   "faktor_median": 2.46
   },
   {
    "id": "ndR0g0mEnFc",
@@ -481,16 +560,17 @@
    "titel": "Warum du im Traum nicht wegläufst",
    "laenge_s": 57,
    "veroeffentlicht": "26.12.2026 17:30",
-   "aufrufe": 1,
+   "aufrufe": 2,
    "wiedergabe_h": 0.0,
    "abos": 0,
    "avg_dauer_s": 0,
    "avg_prozent": 1.5,
    "angesehen_statt_weggewischt_prozent": 100.0,
+   "retention": null,
+   "retention_gelesen": true,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.02,
-   "retention": null
+   "faktor_median": 0.04
   },
   {
    "id": "1wqGvYHf884",
@@ -504,25 +584,11 @@
    "avg_dauer_s": 30,
    "avg_prozent": 55.1,
    "angesehen_statt_weggewischt_prozent": 32.1,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.34
-  },
-  {
-   "id": "Zk7kSoms65I",
-   "typ": "lang",
-   "titel": "10 Fakten über Träume, die du noch NICHT kanntest",
-   "laenge_s": 706,
-   "veroeffentlicht": "26.12.2026 17:00",
-   "aufrufe": 4,
-   "wiedergabe_h": 0.1,
-   "abos": 0,
-   "avg_dauer_s": 114,
-   "avg_prozent": 16.2,
-   "angesehen_statt_weggewischt_prozent": null,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "faktor_median": 1.65
   },
   {
    "id": "GnWQQPtiI6o",
@@ -536,9 +602,6 @@
    "avg_dauer_s": 17,
    "avg_prozent": 30.3,
    "angesehen_statt_weggewischt_prozent": 26.8,
-   "kopie": false,
-   "gewertet": true,
-   "faktor_median": 2.85,
    "retention": [
     {
      "von_s": 4,
@@ -555,7 +618,11 @@
      "bis_s": 11,
      "verlust_punkte": 12
     }
-   ]
+   ],
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "BVr-iY16r3U",
@@ -569,9 +636,6 @@
    "avg_dauer_s": 16,
    "avg_prozent": 31.5,
    "angesehen_statt_weggewischt_prozent": 21.8,
-   "kopie": false,
-   "gewertet": true,
-   "faktor_median": 3.81,
    "retention": [
     {
      "von_s": 4,
@@ -588,7 +652,11 @@
      "bis_s": 18,
      "verlust_punkte": 7
     }
-   ]
+   ],
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "VbwdMJBqE00",
@@ -602,9 +670,11 @@
    "avg_dauer_s": 19,
    "avg_prozent": 34.6,
    "angesehen_statt_weggewischt_prozent": 29.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": true,
-   "faktor_median": 1.41
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "p5xj2UdXyFI",
@@ -618,22 +688,8 @@
    "avg_dauer_s": 38,
    "avg_prozent": 68.8,
    "angesehen_statt_weggewischt_prozent": 19.5,
-   "kopie": false,
-   "gewertet": true,
-   "faktor_median": 1.22
-  },
-  {
-   "id": "h6a8UrFceoY",
-   "typ": "lang",
-   "titel": "10 Psychotricks, die Werbung JEDEN Tag bei dir benutzt",
-   "laenge_s": 718,
-   "veroeffentlicht": "25.12.2026 17:00",
-   "aufrufe": 5,
-   "wiedergabe_h": 0.7,
-   "abos": 0,
-   "avg_dauer_s": 595,
-   "avg_prozent": 83.0,
-   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -650,9 +706,11 @@
    "avg_dauer_s": 34,
    "avg_prozent": 61.4,
    "angesehen_statt_weggewischt_prozent": 48.1,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 6.39
+   "faktor_median": null
   },
   {
    "id": "hEQt0aS-zhM",
@@ -660,15 +718,17 @@
    "titel": "Würdest du der Gruppe folgen?",
    "laenge_s": 57,
    "veroeffentlicht": "24.12.2026 17:45",
-   "aufrufe": 119,
+   "aufrufe": 120,
    "wiedergabe_h": 0.2,
    "abos": 0,
    "avg_dauer_s": 24,
    "avg_prozent": 43.0,
    "angesehen_statt_weggewischt_prozent": 18.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 2.02
+   "faktor_median": null
   },
   {
    "id": "_aKvS0JC3eg",
@@ -682,9 +742,11 @@
    "avg_dauer_s": 15,
    "avg_prozent": 28.2,
    "angesehen_statt_weggewischt_prozent": 15.8,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 2.14
+   "faktor_median": null
   },
   {
    "id": "2KW3WB_-UCw",
@@ -698,22 +760,8 @@
    "avg_dauer_s": 22,
    "avg_prozent": 38.5,
    "angesehen_statt_weggewischt_prozent": 29.7,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": 3.02
-  },
-  {
-   "id": "DCjhi58VUOg",
-   "typ": "lang",
-   "titel": "10 Experimente, die zeigen, wie Menschen WIRKLICH ticken",
-   "laenge_s": 732,
-   "veroeffentlicht": "24.12.2026 17:00",
-   "aufrufe": 10,
-   "wiedergabe_h": 0.9,
-   "abos": 0,
-   "avg_dauer_s": 297,
-   "avg_prozent": 40.7,
-   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -730,9 +778,11 @@
    "avg_dauer_s": 29,
    "avg_prozent": 51.5,
    "angesehen_statt_weggewischt_prozent": 52.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 1.31
+   "faktor_median": null
   },
   {
    "id": "-bKQTv1ZRFE",
@@ -746,9 +796,11 @@
    "avg_dauer_s": 24,
    "avg_prozent": 47.8,
    "angesehen_statt_weggewischt_prozent": 22.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 2.85
+   "faktor_median": null
   },
   {
    "id": "-y9hwc3XYNA",
@@ -762,9 +814,11 @@
    "avg_dauer_s": 25,
    "avg_prozent": 46.3,
    "angesehen_statt_weggewischt_prozent": 30.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 5.51
+   "faktor_median": null
   },
   {
    "id": "MoYmc6E4sO0",
@@ -778,9 +832,173 @@
    "avg_dauer_s": 8,
    "avg_prozent": 14.5,
    "angesehen_statt_weggewischt_prozent": 14.2,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 2.02
+   "faktor_median": null
+  },
+  {
+   "id": "J9wIVQ_P1L8",
+   "typ": "lang",
+   "titel": "10 Angst Experimente, die selbst Forscher ÜBERRASCHTEN",
+   "laenge_s": 678,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "kRGpmyLDS74",
+   "typ": "lang",
+   "titel": "10 falsche Erinnerungen, die sich komplett ECHT anfühlten",
+   "laenge_s": 688,
+   "veroeffentlicht": "31.12.2026 17:00",
+   "aufrufe": 2,
+   "wiedergabe_h": 0.0,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "YSpCtDGswHQ",
+   "typ": "lang",
+   "titel": "10 Wahrnehmungstests, bei denen fast JEDER durchfällt",
+   "laenge_s": 685,
+   "veroeffentlicht": "30.12.2026 17:00",
+   "aufrufe": 8,
+   "wiedergabe_h": 0.3,
+   "abos": null,
+   "avg_dauer_s": 150,
+   "avg_prozent": 22.0,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 1.78
+  },
+  {
+   "id": "NJiHrN1YUKo",
+   "typ": "lang",
+   "titel": "10 Psychotricks, mit denen CASINOS dein Geld behalten",
+   "laenge_s": 679,
+   "veroeffentlicht": "29.12.2026 17:00",
+   "aufrufe": 4,
+   "wiedergabe_h": 0.1,
+   "abos": 0,
+   "avg_dauer_s": 114,
+   "avg_prozent": 16.9,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.89
+  },
+  {
+   "id": "Pj2NAl_wBhM",
+   "typ": "lang",
+   "titel": "10 Gründe, warum wir Dinge AUFSCHIEBEN, laut Psychologie",
+   "laenge_s": 708,
+   "veroeffentlicht": "28.12.2026 17:00",
+   "aufrufe": 3,
+   "wiedergabe_h": 0.1,
+   "abos": 0,
+   "avg_dauer_s": 179,
+   "avg_prozent": 25.3,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.67
+  },
+  {
+   "id": "aldujikYmM0",
+   "typ": "lang",
+   "titel": "10 Dinge, die dein Gehirn HEIMLICH ohne dich erledigt",
+   "laenge_s": 692,
+   "veroeffentlicht": "27.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.0
+  },
+  {
+   "id": "Zk7kSoms65I",
+   "typ": "lang",
+   "titel": "10 Fakten über Träume, die du noch NICHT kanntest",
+   "laenge_s": 706,
+   "veroeffentlicht": "26.12.2026 17:00",
+   "aufrufe": 4,
+   "wiedergabe_h": 0.1,
+   "abos": 0,
+   "avg_dauer_s": 114,
+   "avg_prozent": 16.2,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.89
+  },
+  {
+   "id": "h6a8UrFceoY",
+   "typ": "lang",
+   "titel": "10 Psychotricks, die Werbung JEDEN Tag bei dir benutzt",
+   "laenge_s": 718,
+   "veroeffentlicht": "25.12.2026 17:00",
+   "aufrufe": 5,
+   "wiedergabe_h": 0.7,
+   "abos": 0,
+   "avg_dauer_s": 595,
+   "avg_prozent": 83.0,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 1.11
+  },
+  {
+   "id": "DCjhi58VUOg",
+   "typ": "lang",
+   "titel": "10 Experimente, die zeigen, wie Menschen WIRKLICH ticken",
+   "laenge_s": 732,
+   "veroeffentlicht": "24.12.2026 17:00",
+   "aufrufe": 10,
+   "wiedergabe_h": 0.9,
+   "abos": 0,
+   "avg_dauer_s": 297,
+   "avg_prozent": 40.7,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 2.22
   },
   {
    "id": "E7CfglxNoHA",
@@ -794,9 +1012,11 @@
    "avg_dauer_s": 718,
    "avg_prozent": 102.1,
    "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 1.33
   }
  ]
 }

@@ -1,57 +1,291 @@
 {
  "datum": "2027-01-01",
+ "lauf": "abends, gelesen 01.01.2027 ab 19:40 Uhr deutscher Zeit",
  "kanal": "akteversessen",
- "zeitraum": "Studio Statistik seit Veröffentlichung (Kanal jünger als 28 Tage), Daten bis 31.12.2026, gelesen am 01.01.2027 gegen 11:30 Uhr deutscher Zeit",
- "quelle": "YouTube Studio Analytics, erweiterter Modus, nur aggregierte Zahlen eigener Videos. Videos ohne einen einzigen Aufruf zeigt Studio dort nicht.",
+ "zeitraum": "seit Veröffentlichung, Kanal jünger als 28 Tage",
+ "quelle": "Aufrufe je Video: YouTube Studio Reiter Inhalte (Shorts und Videos), Stand 01.01.2027 abends, frischer als Analytics. Wiedergabe, Abos, Dauer: Studio Analytics erweiterter Modus, Daten bis 31.12.2026 (unverändert seit Morgenlauf, Werte aus analytics Morgenstand übernommen). Angesehen statt weggewischt und Haltekurve: Studio Videoanalyse je Video, in diesem Lauf neu gelesen für die 3 besten und 3 schwächsten gewerteten Shorts (retention_gelesen true), sonst Morgenstand. Nur aggregierte Zahlen eigener Videos. Videos mit Status Geplant sind nicht enthalten.",
  "felder": {
-  "aufrufe": "Aufrufe seit Veröffentlichung",
-  "angesehen_statt_weggewischt_prozent": "Studio Spalte Bis zum Ende angesehen statt weggewischt (Shorts Feed)",
-  "retention": "Haltekurve seit Veröffentlichung, die 3 stärksten Abfälle als Sekundenfenster mit Verlust in Prozentpunkten, null heißt Studio zeigt nicht genügend Daten",
-  "gewertet": "Teil der letzten 20 Shorts, die mindestens 48 Stunden online sind (veröffentlicht bis 30.12.2026 11:28)",
-  "faktor_median": "aufrufe geteilt durch median",
-  "kopie": "gleicher Titel wurde schon früher hochgeladen"
+  "aufrufe": "Aufrufe seit Veröffentlichung laut Reiter Inhalte",
+  "retention": "die 3 stärksten Abfälle der Haltekurve als Sekundenfenster mit Verlust in Prozentpunkten, null heißt Studio zeigt nicht genügend Daten oder nicht gelesen",
+  "gewertet": "Teil der letzten 20 Shorts, die mindestens 48 Stunden online sind (veröffentlicht bis 30.12.2026 19:40)",
+  "faktor_median": "aufrufe geteilt durch median"
  },
- "kanal_zahlen_seit_start": {
-  "aufrufe": 6490,
-  "wiedergabe_h": 30.3,
-  "abos": 3,
-  "avg_dauer": "0:38",
-  "avg_prozent": 42.9,
-  "angesehen_statt_weggewischt_prozent": 40.8
+ "kanal_zahlen": {
+  "abonnenten_aktuell": 3,
+  "aufrufe_28t": 6489,
+  "wiedergabe_h_28t": 30.3,
+  "quelle": "Studio Dashboard 01.01.2027 abends"
  },
  "einnahmen_schwelle": {
-  "stand": "01.01.2027, Summe aus Studio Analytics seit Kanalstart (kein Wert von der Einnahmen Seite)",
+  "stand": "01.01.2027 abends",
   "abonnenten": 3,
   "wiedergabe_h_lange_videos_12m": 7.7,
-  "shorts_aufrufe_90t": 6063,
-  "ziel": "1000 Abonnenten plus 4000 Stunden in 12 Monaten oder 10 Mio. Shorts Aufrufe in 90 Tagen"
+  "shorts_aufrufe_90t": 6147,
+  "hinweis": "Stunden lange Videos aus Analytics bis 31.12., Shorts Aufrufe als Summe der Reiter Inhalte",
+  "ziel_bis_2027_01_31": "1000 Abonnenten plus 4000 Stunden in 12 Monaten oder 10 Mio. Shorts Aufrufe in 90 Tagen",
+  "ziel_ab_2027_02_01_neue_kanaele": "1000 Abonnenten plus 8000 Stunden oder 20 Mio. Shorts Aufrufe in 90 Tagen"
  },
  "median": {
   "short": {
-   "median_letzte_20_gewertet": 23.5,
+   "median_letzte_20_gewertet": 13.0,
    "anzahl_gewertet": 20,
-   "ohne_doppelte_titel": 23.5,
-   "vorheriger_lauf_2026_12_30": 72.0,
-   "regel": "nur Shorts bis 30.12. 11:28 (48 Stunden), Daten bis 31.12."
+   "morgenlauf_2027_01_01": 23.5,
+   "hinweis": "Morgenlauf nutzte Analytics Aufrufe bis 31.12. und Grenze 30.12. 11:28, dieser Lauf frischere Aufrufe und Grenze 30.12. 19:40"
   },
   "lang": {
-   "median_gewertet": 10,
-   "anzahl_gewertet": 7
+   "median_gewertet": 4,
+   "anzahl_gewertet": 11
   }
  },
  "videos": [
+  {
+   "id": "G2JKV_bDnvo",
+   "typ": "short",
+   "titel": "Was malte man in Lascaux im Dunkeln?",
+   "laenge_s": 52,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "4L7AJqGFMlc",
+   "typ": "short",
+   "titel": "Was lag unter Teotihuacán?",
+   "laenge_s": 48,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "QUzfqGADHio",
+   "typ": "short",
+   "titel": "Wer baute die Stadt unter Derinkuyu?",
+   "laenge_s": 50,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "e0j8xg7wd4s",
+   "typ": "short",
+   "titel": "Wer meißelte die Grotten von Longyou?",
+   "laenge_s": 48,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "MNWjy8KMm54",
+   "typ": "short",
+   "titel": "Wer grub die Tunnel unter Bayern?",
+   "laenge_s": 50,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 8,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "-J1j7tKFz7E",
+   "typ": "short",
+   "titel": "Was zeigt die Scheibe von Nebra?",
+   "laenge_s": 57,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "wFKOCkLfyBg",
+   "typ": "short",
+   "titel": "Wozu dienten Roms Dodekaeder?",
+   "laenge_s": 55,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 10,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "fJhGfUXcQww",
+   "typ": "short",
+   "titel": "Wo ist der Schatz der Beale Zahlen?",
+   "laenge_s": 54,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 10,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "C_IgiZZmzj4",
+   "typ": "short",
+   "titel": "Wo liegt das Gold der Kupferrolle?",
+   "laenge_s": 51,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 20,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "3FAQJDjvcEU",
+   "typ": "short",
+   "titel": "Wer stempelte den Diskus von Phaistos?",
+   "laenge_s": 51,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 3,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "dKybzULVly8",
+   "typ": "short",
+   "titel": "Wer kann das Voynich Buch lesen?",
+   "laenge_s": 54,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 20,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "VQNgjbq0yPY",
+   "typ": "short",
+   "titel": "Der Fliegende Holländer im Logbuch",
+   "laenge_s": 52,
+   "veroeffentlicht": "31.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "Bb0C7MXJJ7I",
+   "typ": "short",
+   "titel": "Der Schreibtisch aus der Resolute",
+   "laenge_s": 57,
+   "veroeffentlicht": "31.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
   {
    "id": "IG3hn2d0PFM",
    "typ": "short",
    "titel": "Das Funkgerät der Joyita",
    "laenge_s": 56,
    "veroeffentlicht": "31.12.2026 19:20",
-   "aufrufe": 7,
+   "aufrufe": 10,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 46,
    "avg_prozent": 82.4,
    "angesehen_statt_weggewischt_prozent": 33.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -62,12 +296,14 @@
    "titel": "Baychimo trieb achtunddreißig Jahre allein",
    "laenge_s": 55,
    "veroeffentlicht": "31.12.2026 19:00",
-   "aufrufe": 34,
+   "aufrufe": 40,
    "wiedergabe_h": 0.1,
    "abos": null,
    "avg_dauer_s": 20,
    "avg_prozent": 37.3,
    "angesehen_statt_weggewischt_prozent": 22.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -78,12 +314,14 @@
    "titel": "Die Katze der Carroll Deering",
    "laenge_s": 54,
    "veroeffentlicht": "31.12.2026 18:40",
-   "aufrufe": 11,
+   "aufrufe": 10,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 10,
    "avg_prozent": 20.1,
    "angesehen_statt_weggewischt_prozent": 38.5,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -94,28 +332,14 @@
    "titel": "Was auf der Mary Celeste lag",
    "laenge_s": 56,
    "veroeffentlicht": "31.12.2026 18:20",
-   "aufrufe": 8,
+   "aufrufe": 12,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 7,
    "avg_prozent": 13.8,
    "angesehen_statt_weggewischt_prozent": 11.1,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
-  },
-  {
-   "id": "Q7-CxtFjnxs",
-   "typ": "lang",
-   "titel": "15 Geisterschiffe und was man an Bord fand",
-   "laenge_s": 757,
-   "veroeffentlicht": "31.12.2026 18:00",
-   "aufrufe": 19,
-   "wiedergabe_h": 0.9,
-   "abos": null,
-   "avg_dauer_s": 201,
-   "avg_prozent": 26.6,
-   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -132,6 +356,8 @@
    "avg_dauer_s": 21,
    "avg_prozent": 40.7,
    "angesehen_statt_weggewischt_prozent": 16.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -142,12 +368,14 @@
    "titel": "Neros goldener Palast unter Rom",
    "laenge_s": 51,
    "veroeffentlicht": "31.12.2026 12:40",
-   "aufrufe": 10,
+   "aufrufe": 12,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 12,
    "avg_prozent": 24.1,
    "angesehen_statt_weggewischt_prozent": 20.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -158,12 +386,14 @@
    "titel": "Der Brandstifter von Ephesos",
    "laenge_s": 54,
    "veroeffentlicht": "31.12.2026 12:20",
-   "aufrufe": 3,
+   "aufrufe": 4,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 26,
    "avg_prozent": 49.4,
    "angesehen_statt_weggewischt_prozent": 33.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -180,6 +410,8 @@
    "avg_dauer_s": 12,
    "avg_prozent": 23.6,
    "angesehen_statt_weggewischt_prozent": 20.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -196,6 +428,8 @@
    "avg_dauer_s": 36,
    "avg_prozent": 67.0,
    "angesehen_statt_weggewischt_prozent": 25.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -206,28 +440,50 @@
    "titel": "Der Koloss von Rhodos fiel",
    "laenge_s": 53,
    "veroeffentlicht": "31.12.2026 11:20",
-   "aufrufe": 12,
+   "aufrufe": 13,
    "wiedergabe_h": 0.0,
    "abos": null,
    "avg_dauer_s": 27,
    "avg_prozent": 52.0,
    "angesehen_statt_weggewischt_prozent": 45.5,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
   },
   {
-   "id": "JewBHd1FrVE",
-   "typ": "lang",
-   "titel": "15 legendäre Bauwerke, die spurlos verschwunden sind",
-   "laenge_s": 740,
-   "veroeffentlicht": "31.12.2026 11:00",
-   "aufrufe": 0,
-   "wiedergabe_h": 0.0,
+   "id": "iOwJht7pTZA",
+   "typ": "short",
+   "titel": "Die offene Bibel im Haus",
+   "laenge_s": 52,
+   "veroeffentlicht": "30.12.2026",
+   "aufrufe": 1,
+   "wiedergabe_h": null,
    "abos": null,
    "avg_dauer_s": null,
    "avg_prozent": null,
    "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "f3ff4lUZ4Rk",
+   "typ": "short",
+   "titel": "Die Stadt unter dem See",
+   "laenge_s": 55,
+   "veroeffentlicht": "30.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -238,15 +494,17 @@
    "titel": "Unter dieser Stadt brennt es",
    "laenge_s": 52,
    "veroeffentlicht": "30.12.2026 19:00",
-   "aufrufe": 32,
+   "aufrufe": 29,
    "wiedergabe_h": 0.0,
    "abos": 0,
    "avg_dauer_s": 14,
    "avg_prozent": 28.0,
    "angesehen_statt_weggewischt_prozent": 13.2,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 2.23
   },
   {
    "id": "4GthDyLv964",
@@ -260,9 +518,11 @@
    "avg_dauer_s": 4,
    "avg_prozent": 9.1,
    "angesehen_statt_weggewischt_prozent": 25.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 0.46
   },
   {
    "id": "Fk3XyhYOCCA",
@@ -270,15 +530,17 @@
    "titel": "Der Fluch der Goldstadt",
    "laenge_s": 54,
    "veroeffentlicht": "30.12.2026 18:30",
-   "aufrufe": 18,
+   "aufrufe": 16,
    "wiedergabe_h": 0.0,
    "abos": 0,
    "avg_dauer_s": 28,
    "avg_prozent": 52.8,
    "angesehen_statt_weggewischt_prozent": 20.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 1.23
   },
   {
    "id": "RRDOJ2DCTLc",
@@ -286,31 +548,17 @@
    "titel": "Die Insel der Fünftausend",
    "laenge_s": 53,
    "veroeffentlicht": "30.12.2026 18:15",
-   "aufrufe": 32,
+   "aufrufe": 31,
    "wiedergabe_h": 0.0,
    "abos": 0,
    "avg_dauer_s": 13,
    "avg_prozent": 24.7,
    "angesehen_statt_weggewischt_prozent": 15.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
-  },
-  {
-   "id": "0aYt7QKfKMs",
-   "typ": "lang",
-   "titel": "15 Geisterstädte, die über Nacht verlassen wurden",
-   "laenge_s": 727,
-   "veroeffentlicht": "30.12.2026 18:00",
-   "aufrufe": 1,
-   "wiedergabe_h": 0.2,
-   "abos": 0,
-   "avg_dauer_s": 726,
-   "avg_prozent": 99.9,
-   "angesehen_statt_weggewischt_prozent": null,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 2.38
   },
   {
    "id": "em85FAztoYg",
@@ -324,9 +572,11 @@
    "avg_dauer_s": null,
    "avg_prozent": null,
    "angesehen_statt_weggewischt_prozent": 0.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 0.31
   },
   {
    "id": "DxSIvIAdxSg",
@@ -340,9 +590,11 @@
    "avg_dauer_s": 10,
    "avg_prozent": 23.2,
    "angesehen_statt_weggewischt_prozent": 19.4,
+   "retention": null,
+   "retention_gelesen": true,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 2.54
   },
   {
    "id": "yGPkE9Fwves",
@@ -356,9 +608,27 @@
    "avg_dauer_s": 13,
    "avg_prozent": 27.6,
    "angesehen_statt_weggewischt_prozent": 27.3,
+   "retention": [
+    {
+     "von_s": 4,
+     "bis_s": 7,
+     "verlust_punkte": 42
+    },
+    {
+     "von_s": 16,
+     "bis_s": 19,
+     "verlust_punkte": 17
+    },
+    {
+     "von_s": 10,
+     "bis_s": 13,
+     "verlust_punkte": 17
+    }
+   ],
+   "retention_gelesen": true,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 3.08
   },
   {
    "id": "yM206vpsrX4",
@@ -372,9 +642,11 @@
    "avg_dauer_s": 28,
    "avg_prozent": 59.9,
    "angesehen_statt_weggewischt_prozent": 13.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 1.0
   },
   {
    "id": "poT_aoZlf1I",
@@ -388,9 +660,11 @@
    "avg_dauer_s": null,
    "avg_prozent": null,
    "angesehen_statt_weggewischt_prozent": 0.0,
+   "retention": null,
+   "retention_gelesen": true,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 0.15
   },
   {
    "id": "PuJpdqxlXHQ",
@@ -404,25 +678,11 @@
    "avg_dauer_s": 31,
    "avg_prozent": 57.2,
    "angesehen_statt_weggewischt_prozent": 18.2,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.32
-  },
-  {
-   "id": "D1N_8OnksIc",
-   "typ": "lang",
-   "titel": "15 Inseln, die es NIE gab, aber auf alten Karten standen",
-   "laenge_s": 676,
-   "veroeffentlicht": "30.12.2026 11:00",
-   "aufrufe": 1,
-   "wiedergabe_h": 0.0,
-   "abos": 0,
-   "avg_dauer_s": null,
-   "avg_prozent": null,
-   "angesehen_statt_weggewischt_prozent": null,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "faktor_median": 2.38
   },
   {
    "id": "OZzt4S9lL8w",
@@ -436,10 +696,29 @@
    "avg_dauer_s": null,
    "avg_prozent": null,
    "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": true,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.09,
-   "retention": null
+   "faktor_median": 0.15
+  },
+  {
+   "id": "8q66PRc9A58",
+   "typ": "short",
+   "titel": "Eine Stadt fiel in die Erde",
+   "laenge_s": 54,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": true,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.0
   },
   {
    "id": "vnYKP-gWUR8",
@@ -453,9 +732,11 @@
    "avg_dauer_s": 25,
    "avg_prozent": 49.2,
    "angesehen_statt_weggewischt_prozent": 15.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.55
+   "faktor_median": 1.0
   },
   {
    "id": "qbXtZ2Xn5SA",
@@ -469,9 +750,11 @@
    "avg_dauer_s": 7,
    "avg_prozent": 14.1,
    "angesehen_statt_weggewischt_prozent": 10.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.77
+   "faktor_median": 1.38
   },
   {
    "id": "zWlve9mspao",
@@ -479,15 +762,17 @@
    "titel": "Die Stadt unter dem Nil",
    "laenge_s": 53,
    "veroeffentlicht": "29.12.2026 18:30",
-   "aufrufe": 7,
+   "aufrufe": 6,
    "wiedergabe_h": 0.0,
    "abos": 0,
    "avg_dauer_s": null,
    "avg_prozent": null,
    "angesehen_statt_weggewischt_prozent": 0.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.3
+   "faktor_median": 0.46
   },
   {
    "id": "A5xA8BmhatI",
@@ -501,9 +786,11 @@
    "avg_dauer_s": 26,
    "avg_prozent": 48.8,
    "angesehen_statt_weggewischt_prozent": 18.2,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.38
+   "faktor_median": 0.69
   },
   {
    "id": "VI1xF188bxM",
@@ -517,9 +804,27 @@
    "avg_dauer_s": 15,
    "avg_prozent": 32.1,
    "angesehen_statt_weggewischt_prozent": 26.3,
+   "retention": [
+    {
+     "von_s": 3,
+     "bis_s": 6,
+     "verlust_punkte": 58
+    },
+    {
+     "von_s": 6,
+     "bis_s": 9,
+     "verlust_punkte": 20
+    },
+    {
+     "von_s": 21,
+     "bis_s": 24,
+     "verlust_punkte": 10
+    }
+   ],
+   "retention_gelesen": true,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 1.66
+   "faktor_median": 3.0
   },
   {
    "id": "kohTSfKOxRg",
@@ -533,9 +838,11 @@
    "avg_dauer_s": 20,
    "avg_prozent": 43.0,
    "angesehen_statt_weggewischt_prozent": 30.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.43
+   "faktor_median": 0.77
   },
   {
    "id": "-ZTeIZ5cPPQ",
@@ -549,9 +856,11 @@
    "avg_dauer_s": 20,
    "avg_prozent": 37.3,
    "angesehen_statt_weggewischt_prozent": 27.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.38
+   "faktor_median": 0.69
   },
   {
    "id": "o652T8iysqY",
@@ -565,9 +874,11 @@
    "avg_dauer_s": 20,
    "avg_prozent": 42.5,
    "angesehen_statt_weggewischt_prozent": 21.1,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": true,
-   "faktor_median": 0.72
+   "faktor_median": 1.31
   },
   {
    "id": "mGFjehV2UJc",
@@ -581,9 +892,11 @@
    "avg_dauer_s": 15,
    "avg_prozent": 30.1,
    "angesehen_statt_weggewischt_prozent": 33.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": true,
-   "faktor_median": 1.23
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "cUM8RpL8HFA",
@@ -597,9 +910,11 @@
    "avg_dauer_s": 43,
    "avg_prozent": 83.5,
    "angesehen_statt_weggewischt_prozent": 14.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": true,
-   "faktor_median": 1.57
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "Lx7Wl6X7rMU",
@@ -613,10 +928,11 @@
    "avg_dauer_s": 5,
    "avg_prozent": 9.8,
    "angesehen_statt_weggewischt_prozent": 100.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": true,
-   "faktor_median": 0.04,
-   "retention": null
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "GJEfYTE2g6M",
@@ -624,16 +940,17 @@
    "titel": "Die Grube von Oak Island",
    "laenge_s": 49,
    "veroeffentlicht": "28.12.2026 19:15",
-   "aufrufe": 7,
+   "aufrufe": 9,
    "wiedergabe_h": 0.1,
    "abos": 0,
    "avg_dauer_s": 37,
    "avg_prozent": 75.6,
    "angesehen_statt_weggewischt_prozent": 83.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": true,
-   "faktor_median": 0.3,
-   "retention": null
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "-ZYdOcRPuEg",
@@ -647,9 +964,6 @@
    "avg_dauer_s": 17,
    "avg_prozent": 30.0,
    "angesehen_statt_weggewischt_prozent": 44.1,
-   "kopie": false,
-   "gewertet": true,
-   "faktor_median": 5.91,
    "retention": [
     {
      "von_s": 4,
@@ -666,7 +980,11 @@
      "bis_s": 52,
      "verlust_punkte": 7
     }
-   ]
+   ],
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "0BN77lp1ndA",
@@ -674,15 +992,17 @@
    "titel": "Die Krone im englischen Schlamm",
    "laenge_s": 53,
    "veroeffentlicht": "28.12.2026 18:45",
-   "aufrufe": 53,
+   "aufrufe": 52,
    "wiedergabe_h": 0.1,
    "abos": 0,
    "avg_dauer_s": 11,
    "avg_prozent": 22.3,
    "angesehen_statt_weggewischt_prozent": 60.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": true,
-   "faktor_median": 2.26
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "kfPe2aCfwzI",
@@ -690,15 +1010,12 @@
    "titel": "Das reichste Wrack der Welt",
    "laenge_s": 53,
    "veroeffentlicht": "28.12.2026 18:30",
-   "aufrufe": 237,
+   "aufrufe": 236,
    "wiedergabe_h": 0.8,
    "abos": 0,
    "avg_dauer_s": 30,
    "avg_prozent": 56.7,
    "angesehen_statt_weggewischt_prozent": 36.0,
-   "kopie": false,
-   "gewertet": true,
-   "faktor_median": 10.09,
    "retention": [
     {
      "von_s": 4,
@@ -715,7 +1032,11 @@
      "bis_s": 11,
      "verlust_punkte": 7
     }
-   ]
+   ],
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "wJAK5dFXhMc",
@@ -729,9 +1050,6 @@
    "avg_dauer_s": 26,
    "avg_prozent": 51.5,
    "angesehen_statt_weggewischt_prozent": 41.5,
-   "kopie": false,
-   "gewertet": true,
-   "faktor_median": 7.36,
    "retention": [
     {
      "von_s": 45,
@@ -748,20 +1066,8 @@
      "bis_s": 5,
      "verlust_punkte": 13
     }
-   ]
-  },
-  {
-   "id": "zZaAXMvN-pk",
-   "typ": "lang",
-   "titel": "10 verschollene Schätze, nach denen bis heute gesucht wird",
-   "laenge_s": 830,
-   "veroeffentlicht": "28.12.2026 18:00",
-   "aufrufe": 10,
-   "wiedergabe_h": 0.2,
-   "abos": 0,
-   "avg_dauer_s": 426,
-   "avg_prozent": 51.4,
-   "angesehen_statt_weggewischt_prozent": null,
+   ],
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -772,15 +1078,17 @@
    "titel": "Prallte dieser Meteor einfach ab?",
    "laenge_s": 47,
    "veroeffentlicht": "28.12.2026 12:30",
-   "aufrufe": 121,
+   "aufrufe": 123,
    "wiedergabe_h": 0.3,
    "abos": 0,
    "avg_dauer_s": 23,
    "avg_prozent": 50.8,
    "angesehen_statt_weggewischt_prozent": 30.8,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": true,
-   "faktor_median": 5.15
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "NtBklRXHIO8",
@@ -794,9 +1102,11 @@
    "avg_dauer_s": 23,
    "avg_prozent": 48.1,
    "angesehen_statt_weggewischt_prozent": 34.8,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": true,
-   "faktor_median": 3.19
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "L_ci4ysTjA4",
@@ -810,9 +1120,11 @@
    "avg_dauer_s": 22,
    "avg_prozent": 42.0,
    "angesehen_statt_weggewischt_prozent": 21.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 1.62
+   "faktor_median": null
   },
   {
    "id": "R24Yvwu8Rgs",
@@ -820,15 +1132,17 @@
    "titel": "Gibt es Blitze als Kugel?",
    "laenge_s": 50,
    "veroeffentlicht": "28.12.2026 11:45",
-   "aufrufe": 100,
+   "aufrufe": 102,
    "wiedergabe_h": 0.2,
    "abos": 0,
    "avg_dauer_s": 13,
    "avg_prozent": 27.3,
    "angesehen_statt_weggewischt_prozent": 34.8,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 4.26
+   "faktor_median": null
   },
   {
    "id": "PPp_2CzjRHE",
@@ -842,9 +1156,11 @@
    "avg_dauer_s": 15,
    "avg_prozent": 30.3,
    "angesehen_statt_weggewischt_prozent": 26.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 1.57
+   "faktor_median": null
   },
   {
    "id": "B3mYrOkOe1M",
@@ -852,15 +1168,35 @@
    "titel": "Was leuchtet im Tal von Hessdalen?",
    "laenge_s": 51,
    "veroeffentlicht": "28.12.2026 11:15",
-   "aufrufe": 69,
+   "aufrufe": 68,
    "wiedergabe_h": 0.3,
    "abos": 0,
    "avg_dauer_s": 27,
    "avg_prozent": 54.8,
    "angesehen_statt_weggewischt_prozent": 50.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 2.94
+   "faktor_median": null
+  },
+  {
+   "id": "05A5Tai3gMs",
+   "typ": "short",
+   "titel": "Wie überlebte der Baumhummer?",
+   "laenge_s": 54,
+   "veroeffentlicht": "27.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
   },
   {
    "id": "spL5dyZWbG4",
@@ -874,9 +1210,11 @@
    "avg_dauer_s": null,
    "avg_prozent": null,
    "angesehen_statt_weggewischt_prozent": 0.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 0.04
+   "faktor_median": null
   },
   {
    "id": "02FGV6DKqe8",
@@ -890,9 +1228,11 @@
    "avg_dauer_s": 32,
    "avg_prozent": 58.5,
    "angesehen_statt_weggewischt_prozent": 35.9,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 2.3
+   "faktor_median": null
   },
   {
    "id": "q17NA7tPIs0",
@@ -906,9 +1246,11 @@
    "avg_dauer_s": 27,
    "avg_prozent": 50.4,
    "angesehen_statt_weggewischt_prozent": 21.1,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 1.32
+   "faktor_median": null
   },
   {
    "id": "LfxhLNJn558",
@@ -922,9 +1264,11 @@
    "avg_dauer_s": 29,
    "avg_prozent": 54.8,
    "angesehen_statt_weggewischt_prozent": 36.6,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 3.87
+   "faktor_median": null
   },
   {
    "id": "whNps-YPzbE",
@@ -938,22 +1282,8 @@
    "avg_dauer_s": 36,
    "avg_prozent": 64.0,
    "angesehen_statt_weggewischt_prozent": 33.3,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": 5.4
-  },
-  {
-   "id": "XznZuKKp5DA",
-   "typ": "lang",
-   "titel": "Was geschah auf diesen einsamen Inseln?",
-   "laenge_s": 706,
-   "veroeffentlicht": "27.12.2026 18:00",
-   "aufrufe": 76,
-   "wiedergabe_h": 1.6,
-   "abos": 0,
-   "avg_dauer_s": 163,
-   "avg_prozent": 23.1,
-   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -970,9 +1300,11 @@
    "avg_dauer_s": 16,
    "avg_prozent": 31.7,
    "angesehen_statt_weggewischt_prozent": 53.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 3.28
+   "faktor_median": null
   },
   {
    "id": "hQ2lyqxoT5c",
@@ -986,9 +1318,11 @@
    "avg_dauer_s": 26,
    "avg_prozent": 55.0,
    "angesehen_statt_weggewischt_prozent": 46.8,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 11.96
+   "faktor_median": null
   },
   {
    "id": "jrIcNDc7yjQ",
@@ -1002,9 +1336,11 @@
    "avg_dauer_s": 29,
    "avg_prozent": 54.5,
    "angesehen_statt_weggewischt_prozent": 36.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 6.17
+   "faktor_median": null
   },
   {
    "id": "xElWA1jyw8s",
@@ -1018,9 +1354,11 @@
    "avg_dauer_s": 30,
    "avg_prozent": 56.6,
    "angesehen_statt_weggewischt_prozent": 29.9,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 2.98
+   "faktor_median": null
   },
   {
    "id": "1uoFdbOoP0M",
@@ -1034,9 +1372,11 @@
    "avg_dauer_s": 22,
    "avg_prozent": 48.5,
    "angesehen_statt_weggewischt_prozent": 23.1,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 3.74
+   "faktor_median": null
   },
   {
    "id": "blFk1oVCMAQ",
@@ -1050,22 +1390,8 @@
    "avg_dauer_s": 19,
    "avg_prozent": 35.2,
    "angesehen_statt_weggewischt_prozent": 46.4,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": 4.34
-  },
-  {
-   "id": "Fupur5LNWLc",
-   "typ": "lang",
-   "titel": "Wohin verschwinden ganze Expeditionen?",
-   "laenge_s": 662,
-   "veroeffentlicht": "27.12.2026 11:00",
-   "aufrufe": 122,
-   "wiedergabe_h": 1.4,
-   "abos": 0,
-   "avg_dauer_s": 204,
-   "avg_prozent": 30.9,
-   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -1082,9 +1408,11 @@
    "avg_dauer_s": 27,
    "avg_prozent": 54.9,
    "angesehen_statt_weggewischt_prozent": 57.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 10.77
+   "faktor_median": null
   },
   {
    "id": "TM5TXENGV8Y",
@@ -1098,9 +1426,11 @@
    "avg_dauer_s": 18,
    "avg_prozent": 34.6,
    "angesehen_statt_weggewischt_prozent": 30.4,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 1.45
+   "faktor_median": null
   },
   {
    "id": "dDCyNY2fDuU",
@@ -1114,9 +1444,11 @@
    "avg_dauer_s": 30,
    "avg_prozent": 54.8,
    "angesehen_statt_weggewischt_prozent": 33.5,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 7.45
+   "faktor_median": null
   },
   {
    "id": "PbOipSqZ0OM",
@@ -1130,9 +1462,11 @@
    "avg_dauer_s": 21,
    "avg_prozent": 44.1,
    "angesehen_statt_weggewischt_prozent": 41.1,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 9.23
+   "faktor_median": null
   },
   {
    "id": "agKha7inEzY",
@@ -1146,9 +1480,11 @@
    "avg_dauer_s": 30,
    "avg_prozent": 55.3,
    "angesehen_statt_weggewischt_prozent": 31.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 2.17
+   "faktor_median": null
   },
   {
    "id": "nCvvhXwjlb4",
@@ -1162,22 +1498,8 @@
    "avg_dauer_s": 23,
    "avg_prozent": 45.2,
    "angesehen_statt_weggewischt_prozent": 35.1,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": 3.62
-  },
-  {
-   "id": "FaW-tNma-w0",
-   "typ": "lang",
-   "titel": "Warum kommen manche Flugzeuge nie an?",
-   "laenge_s": 666,
-   "veroeffentlicht": "26.12.2026 18:00",
-   "aufrufe": 4,
-   "wiedergabe_h": 0.3,
-   "abos": 0,
-   "avg_dauer_s": 254,
-   "avg_prozent": 38.3,
-   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -1194,9 +1516,11 @@
    "avg_dauer_s": 35,
    "avg_prozent": 63.0,
    "angesehen_statt_weggewischt_prozent": 35.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 5.49
+   "faktor_median": null
   },
   {
    "id": "q-lOFHxMSj8",
@@ -1210,9 +1534,11 @@
    "avg_dauer_s": 30,
    "avg_prozent": 56.4,
    "angesehen_statt_weggewischt_prozent": 40.6,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 20.34
+   "faktor_median": null
   },
   {
    "id": "D-SzEAuJWb4",
@@ -1226,9 +1552,11 @@
    "avg_dauer_s": 43,
    "avg_prozent": 76.1,
    "angesehen_statt_weggewischt_prozent": 58.6,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 23.66
+   "faktor_median": null
   },
   {
    "id": "Yyw0nOFvr00",
@@ -1242,22 +1570,8 @@
    "avg_dauer_s": 25,
    "avg_prozent": 44.3,
    "angesehen_statt_weggewischt_prozent": 55.5,
-   "kopie": false,
-   "gewertet": false,
-   "faktor_median": 21.02
-  },
-  {
-   "id": "QggCmT4eN-M",
-   "typ": "lang",
-   "titel": "10 versunkene Orte, die das Meer VERSCHLUNGEN hat",
-   "laenge_s": 690,
-   "veroeffentlicht": "25.12.2026 16:00",
-   "aufrufe": 4,
-   "wiedergabe_h": 0.1,
-   "abos": 0,
-   "avg_dauer_s": 167,
-   "avg_prozent": 24.2,
-   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
    "faktor_median": null
@@ -1274,9 +1588,11 @@
    "avg_dauer_s": 33,
    "avg_prozent": 57.7,
    "angesehen_statt_weggewischt_prozent": 51.7,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 9.66
+   "faktor_median": null
   },
   {
    "id": "S8vhnAhoOWA",
@@ -1290,9 +1606,11 @@
    "avg_dauer_s": 31,
    "avg_prozent": 57.1,
    "angesehen_statt_weggewischt_prozent": 48.5,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 10.77
+   "faktor_median": null
   },
   {
    "id": "jm27cBMPa90",
@@ -1306,9 +1624,11 @@
    "avg_dauer_s": 21,
    "avg_prozent": 39.0,
    "angesehen_statt_weggewischt_prozent": 24.3,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 11.49
+   "faktor_median": null
   },
   {
    "id": "YI5BsNP_nhY",
@@ -1322,9 +1642,263 @@
    "avg_dauer_s": 68,
    "avg_prozent": 124.1,
    "angesehen_statt_weggewischt_prozent": 47.0,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
    "gewertet": false,
-   "faktor_median": 8.38
+   "faktor_median": null
+  },
+  {
+   "id": "OPRr6b2DKIc",
+   "typ": "lang",
+   "titel": "15 Höhlen und Tunnel, die niemand erklären kann",
+   "laenge_s": 677,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 1,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "BwKHuT8HxVQ",
+   "typ": "lang",
+   "titel": "15 Fundstücke, die bis heute NIEMAND erklären kann",
+   "laenge_s": 740,
+   "veroeffentlicht": "01.01.2027",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "Q7-CxtFjnxs",
+   "typ": "lang",
+   "titel": "15 Geisterschiffe und was man an Bord fand",
+   "laenge_s": 757,
+   "veroeffentlicht": "31.12.2026 18:00",
+   "aufrufe": 23,
+   "wiedergabe_h": 0.9,
+   "abos": null,
+   "avg_dauer_s": 201,
+   "avg_prozent": 26.6,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "JewBHd1FrVE",
+   "typ": "lang",
+   "titel": "15 legendäre Bauwerke, die spurlos verschwunden sind",
+   "laenge_s": 740,
+   "veroeffentlicht": "31.12.2026 11:00",
+   "aufrufe": 0,
+   "wiedergabe_h": 0.0,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": false,
+   "faktor_median": null
+  },
+  {
+   "id": "0aYt7QKfKMs",
+   "typ": "lang",
+   "titel": "15 Geisterstädte, die über Nacht verlassen wurden",
+   "laenge_s": 727,
+   "veroeffentlicht": "30.12.2026 18:00",
+   "aufrufe": 1,
+   "wiedergabe_h": 0.2,
+   "abos": 0,
+   "avg_dauer_s": 726,
+   "avg_prozent": 99.9,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.25
+  },
+  {
+   "id": "D1N_8OnksIc",
+   "typ": "lang",
+   "titel": "15 Inseln, die es NIE gab, aber auf alten Karten standen",
+   "laenge_s": 676,
+   "veroeffentlicht": "30.12.2026 11:00",
+   "aufrufe": 0,
+   "wiedergabe_h": 0.0,
+   "abos": 0,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.0
+  },
+  {
+   "id": "L-vgvLMJvMk",
+   "typ": "lang",
+   "titel": "15 Städte aus Legenden, die man WIRKLICH gefunden hat",
+   "laenge_s": 724,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.0
+  },
+  {
+   "id": "mdFS_oNOf0c",
+   "typ": "lang",
+   "titel": "16 Sagenorte in Deutschland und was WIRKLICH dahintersteckt",
+   "laenge_s": 696,
+   "veroeffentlicht": "29.12.2026",
+   "aufrufe": 1,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.25
+  },
+  {
+   "id": "zZaAXMvN-pk",
+   "typ": "lang",
+   "titel": "10 verschollene Schätze, nach denen bis heute gesucht wird",
+   "laenge_s": 830,
+   "veroeffentlicht": "28.12.2026 18:00",
+   "aufrufe": 10,
+   "wiedergabe_h": 0.2,
+   "abos": 0,
+   "avg_dauer_s": 426,
+   "avg_prozent": 51.4,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 2.5
+  },
+  {
+   "id": "xI9qn-0lgSw",
+   "typ": "lang",
+   "titel": "Was leuchtet da am Himmel?",
+   "laenge_s": 677,
+   "veroeffentlicht": "28.12.2026",
+   "aufrufe": 0,
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 0.0
+  },
+  {
+   "id": "XznZuKKp5DA",
+   "typ": "lang",
+   "titel": "Was geschah auf diesen einsamen Inseln?",
+   "laenge_s": 706,
+   "veroeffentlicht": "27.12.2026 18:00",
+   "aufrufe": 75,
+   "wiedergabe_h": 1.6,
+   "abos": 0,
+   "avg_dauer_s": 163,
+   "avg_prozent": 23.1,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 18.75
+  },
+  {
+   "id": "Fupur5LNWLc",
+   "typ": "lang",
+   "titel": "Wohin verschwinden ganze Expeditionen?",
+   "laenge_s": 662,
+   "veroeffentlicht": "27.12.2026 11:00",
+   "aufrufe": 122,
+   "wiedergabe_h": 1.4,
+   "abos": 0,
+   "avg_dauer_s": 204,
+   "avg_prozent": 30.9,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 30.5
+  },
+  {
+   "id": "FaW-tNma-w0",
+   "typ": "lang",
+   "titel": "Warum kommen manche Flugzeuge nie an?",
+   "laenge_s": 666,
+   "veroeffentlicht": "26.12.2026 18:00",
+   "aufrufe": 4,
+   "wiedergabe_h": 0.3,
+   "abos": 0,
+   "avg_dauer_s": 254,
+   "avg_prozent": 38.3,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 1.0
+  },
+  {
+   "id": "QggCmT4eN-M",
+   "typ": "lang",
+   "titel": "10 versunkene Orte, die das Meer VERSCHLUNGEN hat",
+   "laenge_s": 690,
+   "veroeffentlicht": "25.12.2026 16:00",
+   "aufrufe": 5,
+   "wiedergabe_h": 0.1,
+   "abos": 0,
+   "avg_dauer_s": 167,
+   "avg_prozent": 24.2,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
+   "kopie": false,
+   "gewertet": true,
+   "faktor_median": 1.25
   },
   {
    "id": "SWG0iw83O_g",
@@ -1332,15 +1906,17 @@
    "titel": "10 Schiffe, die SPURLOS verschwunden sind",
    "laenge_s": 725,
    "veroeffentlicht": "24.12.2026 16:00",
-   "aufrufe": 190,
+   "aufrufe": 191,
    "wiedergabe_h": 3.0,
    "abos": 0,
    "avg_dauer_s": 173,
    "avg_prozent": 23.9,
    "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "retention_gelesen": false,
    "kopie": false,
-   "gewertet": false,
-   "faktor_median": null
+   "gewertet": true,
+   "faktor_median": 47.75
   }
  ]
 }
