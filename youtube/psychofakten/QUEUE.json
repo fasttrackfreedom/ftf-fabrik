@@ -277,5 +277,35 @@
   "id": "6ssJs9ani74",
   "done_link": false,
   "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
+ },
+ {
+  "v": "psychofakten/v17",
+  "kanal": "psychofakten",
+  "date": "2027-01-08",
+  "long": "17:00",
+  "shorts": [
+   "17:15",
+   "17:30",
+   "17:45",
+   "18:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
+ },
+ {
+  "v": "psychofakten/v18",
+  "kanal": "psychofakten",
+  "date": "2027-01-09",
+  "long": "17:00",
+  "shorts": [
+   "17:15",
+   "17:30",
+   "17:45",
+   "18:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
