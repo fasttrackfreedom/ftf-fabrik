@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:57:28.577101+00:00",
+ "generated": "2027-01-01T16:23:03.020676+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -36,13 +36,13 @@
      "permalink": "https://www.instagram.com/reel/DhpWeHMB1-A/",
      "timestamp": "2027-01-01T08:16:25+0000",
      "insights": {
-      "reach": 31,
+      "reach": 40,
       "saved": 0,
       "shares": 0,
-      "views": 34,
+      "views": 41,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 11639,
-      "reels_skip_rate": 39.4
+      "ig_reels_avg_watch_time": 11767,
+      "reels_skip_rate": 47.5
      }
     },
     {
@@ -729,10 +729,27 @@
    "info": {
     "id": "17841480402443410",
     "followers_count": 4,
-    "media_count": 96,
+    "media_count": 97,
     "username": "the.ai.freeway"
    },
    "media": [
+    {
+     "id": "18364196374174183",
+     "caption": "Your resolution starts today. Gone by February? 🗓️\n\nSave these prompts for your first week. Send this to the friend who ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhp_VB7mxxV/",
+     "timestamp": "2027-01-01T14:13:01+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
     {
      "id": "18012001734010924",
      "caption": "One typo. $150 million gone. ⌨️\n\nFebruary 28, 2017. One wrong entry took down a big piece of the internet. Send this to ",
@@ -1426,23 +1443,6 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 3996,
       "reels_skip_rate": 50.5
-     }
-    },
-    {
-     "id": "17999184495069729",
-     "caption": "The year is almost over. These questions give you an honest review in 20 minutes and a plan that actually holds.\n\nThe 7 ",
-     "comments_count": 0,
-     "like_count": 0,
-     "media_product_type": "FEED",
-     "media_type": "CAROUSEL_ALBUM",
-     "permalink": "https://www.instagram.com/p/DhVYLCNDYT8/",
-     "timestamp": "2026-12-24T14:06:02+0000",
-     "insights": {
-      "reach": 0,
-      "saved": 0,
-      "shares": 0,
-      "views": 0,
-      "total_interactions": 0
      }
     }
    ]
@@ -2626,13 +2626,13 @@
      "permalink": "https://www.instagram.com/reel/DhpWM5QyvrO/",
      "timestamp": "2027-01-01T08:14:14+0000",
      "insights": {
-      "reach": 86,
+      "reach": 106,
       "saved": 0,
       "shares": 0,
-      "views": 95,
+      "views": 110,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 16185,
-      "reels_skip_rate": 28.6
+      "ig_reels_avg_watch_time": 16219,
+      "reels_skip_rate": 28.3
      }
     },
     {
@@ -3198,13 +3198,13 @@
      "permalink": "https://www.instagram.com/reel/DhpWWoJBVBd/",
      "timestamp": "2027-01-01T08:15:45+0000",
      "insights": {
-      "reach": 115,
+      "reach": 116,
       "saved": 1,
       "shares": 0,
-      "views": 134,
+      "views": 135,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 11853,
-      "reels_skip_rate": 34.8
+      "ig_reels_avg_watch_time": 11775,
+      "reels_skip_rate": 35.3
      }
     },
     {
