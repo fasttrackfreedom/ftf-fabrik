@@ -118,49 +118,15 @@
    "20:00"
   ],
   "done_long": true,
-  "done_shorts": 2,
+  "done_shorts": 6,
   "done_thumb": false,
   "id": "YnH4qwnog1c",
   "done_link": false,
   "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
-  "note": "Upload Limit nach short2 erreicht (2026-12-31), short3 liegt als nicht geplanter Entwurf im Studio"
+  "note": "Upload Limit nach short2 erreicht (2026-12-31); short3 bis short6 am 2027-01-01 um 19:00, 19:20, 19:40, 20:00 nachgeholt (kein Entwurf mehr im Studio gefunden)"
  },
  {
   "v": "geldkraftwerk/v07",
-  "kanal": "geldkraftwerk",
-  "date": "2027-01-01",
-  "long": "11:00",
-  "shorts": [
-   "11:20",
-   "11:40",
-   "12:00",
-   "12:20",
-   "12:40",
-   "13:00"
-  ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
- },
- {
-  "v": "geldkraftwerk/v08",
-  "kanal": "geldkraftwerk",
-  "date": "2027-01-01",
-  "long": "18:00",
-  "shorts": [
-   "18:20",
-   "18:40",
-   "19:00",
-   "19:20",
-   "19:40",
-   "20:00"
-  ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
- },
- {
-  "v": "geldkraftwerk/v09",
   "kanal": "geldkraftwerk",
   "date": "2027-01-02",
   "long": "11:00",
@@ -174,6 +140,43 @@
   ],
   "done_long": false,
   "done_shorts": 0,
-  "done_thumb": false
+  "done_thumb": false,
+  "note": "von 2027-01-01 auf 2027-01-02 verschoben, Termin lag in der Vergangenheit"
+ },
+ {
+  "v": "geldkraftwerk/v08",
+  "kanal": "geldkraftwerk",
+  "date": "2027-01-02",
+  "long": "18:00",
+  "shorts": [
+   "18:20",
+   "18:40",
+   "19:00",
+   "19:20",
+   "19:40",
+   "20:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false,
+  "note": "von 2027-01-01 auf 2027-01-02 verschoben, Reihenfolge nach v07"
+ },
+ {
+  "v": "geldkraftwerk/v09",
+  "kanal": "geldkraftwerk",
+  "date": "2027-01-03",
+  "long": "11:00",
+  "shorts": [
+   "11:20",
+   "11:40",
+   "12:00",
+   "12:20",
+   "12:40",
+   "13:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false,
+  "note": "von 2027-01-02 auf 2027-01-03 verschoben, Reihenfolge nach v07"
  }
 ]
