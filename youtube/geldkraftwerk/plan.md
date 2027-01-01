@@ -14,6 +14,7 @@ Jedes Thema wird ein langes Video aus 15 bis 18 Kettenfragen. Keine Anlageberatu
 8. 15 Staaten, die PLEITE gingen: von Spanien bis Argentinien (v08)
 9. Wozu war das? 15 alte Dinge, mit denen man bezahlte oder sparte (v09, aus Gewinner Muster 7)
 10. 15 Dinge in deiner Küche, die früher ein VERMÖGEN kosteten (v10, aus Gewinner Muster 4)
+11. 15 Geheimnisse in deinem PORTEMONNAIE, die kaum einer kennt (v11, aus Gewinner Muster 1)
 Hinweis: v04 (Tulpe) ist für 28.12. geplant gewesen, steht aber nicht im Studio. v05 bis v08 fehlen in QUEUE.json.
 
 ## Offene Themen (Viral Chef, Stand 01.01.2027, siehe lernbuch.md)
@@ -22,7 +23,7 @@ Für alle Shorts: der zweite Satz bringt bis Sekunde 3 ein neues Bild oder eine 
 Diese Liste ersetzt die offenen Themen vom 30.12.
 
 Gewinner Muster (Ding in deiner Hand, Person mit Wendung, Goldfund):
-1. Was steckt in deinem Portemonnaie? 10 Geheimnisse von Scheinen und Münzen (Scheine 152, Münzen 114)
+1. Was steckt in deinem Portemonnaie? 10 Geheimnisse von Scheinen und Münzen (Scheine 152, Münzen 114) (produziert v11)
 2. 10 Menschen, die ein Vermögen verschenkten oder verloren (Vermögen verschenkt 163)
 3. Sie erfanden es, reich wurden andere: 10 Erfinder, die leer ausgingen
 4. 10 Marken, die du jeden Tag siehst, und die Menschen dahinter
