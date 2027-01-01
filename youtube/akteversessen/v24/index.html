@@ -375,7 +375,7 @@ window.seek=t=>{
   if(ov==='sonar')sonar(lp,t);else if(ov==='radar')radar(lp,t);else if(ov==='morse')morse(lp);
   const lab=p.lab[j]||'';
   if(lab==='GLOBE'){drawGlobe(pi,lp,seg(llt,0,.35)*(1-seg(lp,.94,1)))}
-  else if(lab.startsWith('!'))stamp(lab.slice(1).split('|')[0],lp,llt);
+  else if(lab.startsWith('!'))stamp(lab.slice(1).replace('|',' ').toUpperCase(),lp,llt);
   else if(lab==='MORSE'){}
   else if(lab)card(lab,lp,llt,j%2,pi,j);
   chapter(pi,lt);hud(pi);
