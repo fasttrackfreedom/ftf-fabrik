@@ -40,5 +40,22 @@
   "done_link": false,
   "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal",
   "note": "von 2026-12-31 auf 2027-01-01 verschoben, Termin lag in der Vergangenheit"
+ },
+ {
+  "v": "megabuilt3d/v03",
+  "kanal": "megabuilt3d",
+  "date": "2027-01-03",
+  "long": "11:00",
+  "shorts": [
+   "11:20",
+   "11:40",
+   "12:00",
+   "12:20",
+   "12:40",
+   "13:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
