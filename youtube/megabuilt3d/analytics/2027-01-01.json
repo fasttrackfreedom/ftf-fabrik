@@ -1,0 +1,203 @@
+{
+ "datum": "2027-01-01",
+ "zeitraum": "öffentliche Kanalseite, gelesen am 01.01.2027 gegen 11:40 Uhr deutscher Zeit",
+ "quelle": "Öffentliche Aufrufzahlen der Kanalseite (Reiter Shorts und Videos). YouTube Studio dieses Kanals ist mit dem Konto support@fasttrackfreedom.de nicht erreichbar (Studio antwortet mit 403), der Kanal liegt im Konto office@rwxconsultingllc.com. Deshalb fehlen Haltekurve, angesehen statt weggewischt, Wiedergabezeit und Abonnenten je Video.",
+ "einnahmen_schwelle": {
+  "abonnenten": null,
+  "wiedergabe_h_lange_videos_12m": null,
+  "shorts_aufrufe_90t": null,
+  "ziel": "1000 Abonnenten plus 4000 Stunden in 12 Monaten oder 10 Mio. Shorts Aufrufe in 90 Tagen"
+ },
+ "kanal": "megabuilt3d",
+ "videos": [
+  {
+   "typ": "lang",
+   "titel": "15 Tallest Structures on Earth, Compared in 3D",
+   "aufrufe": 16,
+   "veroeffentlicht": "29.12.2026 19:45 (laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": true
+  },
+  {
+   "typ": "lang",
+   "titel": "15 Biggest Machines Ever Built, Compared in 3D",
+   "aufrufe": 2,
+   "veroeffentlicht": "01.01.2027 00:45 (laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": false
+  },
+  {
+   "typ": "short",
+   "titel": "Secret Height of Burj Khalifa",
+   "aufrufe": 53,
+   "veroeffentlicht": "29.12.2026 20:05 bis 21:45 (v01, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": true
+  },
+  {
+   "typ": "short",
+   "titel": "First Kilometer Tall Building Rising",
+   "aufrufe": 52,
+   "veroeffentlicht": "29.12.2026 20:05 bis 21:45 (v01, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": true
+  },
+  {
+   "typ": "short",
+   "titel": "Tallest Thing Ever Built Collapsed",
+   "aufrufe": 46,
+   "veroeffentlicht": "29.12.2026 20:05 bis 21:45 (v01, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": true
+  },
+  {
+   "typ": "short",
+   "titel": "Record Built in Thirty Days",
+   "aufrufe": 29,
+   "veroeffentlicht": "29.12.2026 20:05 bis 21:45 (v01, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": true
+  },
+  {
+   "typ": "short",
+   "titel": "Ruling That Made It Tallest",
+   "aufrufe": 18,
+   "veroeffentlicht": "29.12.2026 20:05 bis 21:45 (v01, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": true
+  },
+  {
+   "typ": "short",
+   "titel": "Secret Word Hidden in Skytree",
+   "aufrufe": 12,
+   "veroeffentlicht": "29.12.2026 20:05 bis 21:45 (v01, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": true
+  },
+  {
+   "typ": "short",
+   "titel": "Longest Ship Ever Sank, Returned",
+   "aufrufe": 162,
+   "veroeffentlicht": "01.01.2027 01:05 bis 02:45 (v02, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": false
+  },
+  {
+   "typ": "short",
+   "titel": "Heaviest Plane Ever, Gone Forever",
+   "aufrufe": 29,
+   "veroeffentlicht": "01.01.2027 01:05 bis 02:45 (v02, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": false
+  },
+  {
+   "typ": "short",
+   "titel": "Heaviest Land Vehicle on Earth",
+   "aufrufe": 21,
+   "veroeffentlicht": "01.01.2027 01:05 bis 02:45 (v02, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": false
+  },
+  {
+   "typ": "short",
+   "titel": "Giant Tunnel Machine Got Stuck",
+   "aufrufe": 20,
+   "veroeffentlicht": "01.01.2027 01:05 bis 02:45 (v02, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": false
+  },
+  {
+   "typ": "short",
+   "titel": "Rocket Truck Burns One Gallon",
+   "aufrufe": 17,
+   "veroeffentlicht": "01.01.2027 01:05 bis 02:45 (v02, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": false
+  },
+  {
+   "typ": "short",
+   "titel": "Ship That Blocked Suez Canal",
+   "aufrufe": 13,
+   "veroeffentlicht": "01.01.2027 01:05 bis 02:45 (v02, laut QUEUE.json)",
+   "wiedergabe_h": null,
+   "abos": null,
+   "avg_dauer_s": null,
+   "avg_prozent": null,
+   "angesehen_statt_weggewischt_prozent": null,
+   "retention": null,
+   "gewertet": false
+  }
+ ],
+ "median": {
+  "short": {
+   "median_letzte_20_gewertet": 37.5,
+   "anzahl_gewertet": 6,
+   "regel": "nur Shorts älter als 48 Stunden, Zuordnung zu v01 nach Thema und QUEUE.json"
+  }
+ }
+}

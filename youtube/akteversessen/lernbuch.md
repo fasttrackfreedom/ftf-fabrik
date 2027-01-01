@@ -150,3 +150,50 @@ Geld Schwelle: 3 von 1.000 Abonnenten, 6,8 von 4.000 Stunden lange Videos, 5.793
 
 ### Vorhersage
 Geisterschiffe (v13) und Fundstücke (v14) holen über 144 pro Short. Shorts nach 19:00 bleiben unter 10. Der Median bleibt beim nächsten Lauf unter 80, weil Sagenorte und Legendenstädte vom 29.12. ins Fenster kommen.
+
+## 01.01.2027
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (28.12. 12:15 bis 30.12. 11:15, Daten bis 31.12.): 23,5 Aufrufe, Vorlauf 72 (minus 67 Prozent). Erster Fall über der Hälfte. Fällt der Median beim nächsten Lauf wieder um mehr als die Hälfte: Alarm.
+Ursache: das Fenster besteht jetzt zu mehr als der Hälfte aus dem 29.12. (Sagenorte Deutschland und Legendenstädte, 12 Shorts bei 2 bis 39). Die Vorhersage "Median unter 80" ist eingetroffen.
+Kanal seit Start: 6.490 Aufrufe, 30,3 Stunden, 3 Abonnenten. Angesehen statt weggewischt 40,8 Prozent.
+Geld Schwelle: 3 von 1.000 Abonnenten, 7,7 von 4.000 Stunden lange Videos, 6.063 von 10 Mio. Shorts Aufrufen.
+
+### Gewinner (ab 47, 2 mal Median)
+- Das reichste Wrack der Welt: 237 (10,1 mal)
+- Kisten am Grund des Sees: 173 (7,4 mal)
+- Der Schatz auf der Kokosinsel: 139 (5,9 mal)
+- Prallte dieser Meteor einfach ab?: 121 (5,1 mal)
+- Warum wurden die Nächte hell? 75, Die Krone im englischen Schlamm 53 (60 Prozent nicht weggewischt)
+
+### Verlierer (unter 12)
+- Wie verschwindet ein ganzes Zimmer 1 (19:30), Die weiße Stadt im Dschungel 2 (19:30), Die Grube von Oak Island 7 (19:15)
+- Legendenstädte: Die Stadt unter dem Nil 7, Das Labyrinth gab es wirklich 9
+- Sagenorte: Die Frau auf dem Felsen 9, Die echte Burg Frankenstein 10
+
+### Warum
+- Wrack, Kisten, Kokosinsel, Krone: Schatz oder Fund an einem Ort, Neugier und Gier, Aussage im Titel, 51 bis 57 s
+- Meteor, Nächte hell: Himmel mit Frage, 47 bis 48 s
+- Legendenstädte 29.12. (Labyrinth, Nil, Babel 18, weiße Stadt): "gab es wirklich" ohne Fund oder Gegenstand, 53 bis 54 s. Am 25.12. liefen Atlantis 556 und Rungholt 494 noch stark, die Wiederholung trägt nicht.
+- Sagenorte Deutschland 29.12. (Brocken 39, Hameln 37, Bischof 29, Quelle 17, Frankenstein 10, Frau 9): Sage ohne Fund, 48 bis 55 s
+
+### Muster (mindestens 3 Beiträge)
+1. Schatz oder Fund mit Ort gewinnt: Wrack 237, Kisten 173, Kokosinsel 139, Krone 53. Drittes Mal bestätigt.
+2. Späte Shorts ab 19:15 fallen durch: Zimmer 1, weiße Stadt 2, Oak Island 7. Drittes Mal bestätigt. Am 31.12. gingen trotzdem noch Shorts um 19:00 und 19:20 online (Joyita 7).
+3. Sagenorte Deutschland verlieren: 6 von 6 unter 40. Vorhersage vom 30.12. bestätigt.
+4. Legendenstädte ohne Fund verlieren: Nil 7, Labyrinth 9, Babel 18, weiße Stadt 2.
+5. Haltekurve: 2 von 3 Gewinnern verlieren im Abspann am meisten oder fast am meisten (Wrack Sekunde 47 bis 50 minus 23, Kisten 45 bis 48 minus 25). Dazu wie immer Sekunde 4 bis 7 (Kokosinsel minus 55).
+
+### Haltekurven
+- Wrack: Sekunde 4 bis 7 minus 26, 47 bis 50 minus 23, 7 bis 11 minus 7
+- Kisten: 45 bis 48 minus 25, 5 bis 8 minus 21, 2 bis 5 minus 13
+- Kokosinsel: 4 bis 7 minus 55, 9 bis 12 minus 15, 48 bis 52 minus 7
+- Zimmer, weiße Stadt, Oak Island: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Plan: Sagenorte und Legendenstädte ohne Fund gestrichen. Fund mit Ort, Verschwinden mit Zahl und Himmel mit Frage vorne.
+- Neues Format aus dem Radar 31.12.: echter Ort, Maße und Zahlen, am Ende eine Frage mit einem Wort (Vorbild Format, deutscher Mystery Kanal, 9,4 mal Kanalschnitt).
+- Test Abspann höchstens 2 Sekunden bleibt, Kisten und Wrack zeigen wieder den Verlust dort.
+- Upload Hinweis: kein Short nach 18:15.
+
+### Vorhersage
+Inseln (30.12.) und Bauwerke (31.12.) bleiben unter 40 pro Short. Geisterschiffe (v13) verfehlen die 144 aus der letzten Vorhersage, Baychimo wird der beste mit unter 80. Der Median fällt beim nächsten Lauf nicht weiter um die Hälfte, er landet zwischen 15 und 30.

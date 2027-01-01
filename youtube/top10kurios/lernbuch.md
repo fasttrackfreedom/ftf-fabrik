@@ -191,3 +191,50 @@ Geld Schwelle: 28 von 1.000 Abonnenten, 22,3 von 4.000 Stunden lange Videos, 29.
 
 ### Vorhersage
 Der Median steigt beim nächsten Lauf wieder über 40, wenn der 29.12. ins Fenster kommt (Hammerkopf 402, tausend Meter 125). Haushalt Gift (30.12.) und Inseln (01.01.) holen über 2 mal Median. Pyramiden bleiben unter Median.
+
+## 01.01.2027
+
+**Status: GRÜN.** Median der letzten 20 gewerteten Shorts (28.12. 12:00 bis 30.12. 11:15, Daten bis 31.12.): 21,5 Aufrufe, Vorlauf 0,5 (ohne Kopien 21,0, Vorlauf 10,5). Der Median steigt, weil die Kopien aus dem Fenster fallen. Die Vorhersage über 40 trifft nicht zu.
+Kanal seit Start: 32.375 Aufrufe, 136,4 Stunden, 28 Abonnenten. Angesehen statt weggewischt 37,9 Prozent, Ziel 60.
+Geld Schwelle: 28 von 1.000 Abonnenten, 29,3 von 4.000 Stunden lange Videos, 31.021 von 10 Mio. Shorts Aufrufen.
+
+### Gewinner (ab 43, 2 mal Median)
+- Das Geheimnis des Hammerkopfs: 487 (22,7 mal), angesehen statt weggewischt 49,9 Prozent
+- Gefangen tausend Meter unter der Erde: 136 (6,3 mal)
+- Das Atommüll Bergwerk in Niedersachsen: 88 (4,1 mal)
+- Die Insel, die niemand betreten darf 74, Das älteste Wirbeltier der Welt 72, Die Weltreise von Hai Nicole 57, Jungfernzeugung bei Haien 43, Diese Putzmittel niemals mischen 43
+- Noch unter 48 Stunden, aber klar stark: Achtzig Minuten unter dem Eis 269, Gefangen im gesunkenen Schiff 151, Der Raum, den niemand betrat 100, Der höchste Sturz ohne Fallschirm 91
+
+### Verlierer (unter 11)
+- Geisterstadt an der Ostsee 1 (19:30), Atombomben neben einem Eifeldorf 3 (19:15)
+- Münze rein, Weihwasser raus 1 (19:00), Dampfkraft 1 (18:30), Nanotechnologie 5 (18:45)
+- Schneegestöber 10 und Basel 8 und 6 (je zweimal hochgeladen)
+
+### Warum
+- Hammerkopf: Tier mit Geheimnis, Rätsel im Titel, 61 s, 29.12. mittags
+- Tausend Meter, Atommüll: unter der Erde, Gefahr, Deutschland Bezug, Aussage im Titel, 59 bis 63 s
+- Haie (Nicole, Jungfernzeugung, Wirbeltier): Tier plus Überraschung, normal bis Gewinner
+- Geisterstadt, Eifeldorf, Weihwasser, Nanotechnologie, Dampfkraft: alle ab 18:30 online, drei davon ab 19:00
+- Überleben (31.12., unter 48 Stunden): Mensch in Lebensgefahr, Zahl im Titel (Achtzig Minuten), 61 bis 64 s
+
+### Muster (mindestens 3 Beiträge)
+1. Unter der Erde und Tiefe gewinnt weiter: tausend Meter 136, Atommüll 88, dazu Marianengraben 438 und tiefster Punkt 191 aus dem Vorlauf.
+2. Späte Shorts ab 18:30 fallen durch: 5 von 5 im Fenster bei 1 bis 5 Aufrufen. Dasselbe Muster wie bei Akte Vergessen. Auch 30.12. 19:15 Pyramiden weiß 2.
+3. Antike Technik verliert, drittes Mal bestätigt (Weihwasser 1, Dampfkraft 1, Nanotechnologie 5).
+4. Haltekurve: 3 von 3 Gewinnern verlieren bei Sekunde 3 bis 8 am meisten (minus 43, 35, 32). Siebtes Mal bestätigt.
+5. Doppelte Uploads: seit 29.12. keine neuen Kopien gesehen.
+
+### Haltekurven (Abfälle in Prozentpunkten)
+- Hammerkopf: Sekunde 4 bis 7 minus 43, 7 bis 10 minus 16, 10 bis 14 minus 9
+- Tausend Meter: 4 bis 8 minus 35, 17 bis 20 minus 15, 8 bis 11 minus 13
+- Atommüll: 3 bis 6 minus 32, 6 bis 10 minus 20, 15 bis 18 minus 16
+- Geisterstadt, Weihwasser, Eifeldorf: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Plan: Tier mit Geheimnis, unter der Erde und Überleben als Gewinner Muster. Dörfer und Mittelalter verboten bleiben. Antike und Physik bleiben gestrichen.
+- Neues Format bleibt "Was steckt wirklich in ___" (Radar 31.12.: Schnitt durch einen Elefanten 6,9 mal, Blutblase jetzt 7,2 Mio.).
+- Upload Hinweis: kein Short nach 18:15. Die Abendshorts ab 18:30 holen seit drei Tagen fast nichts.
+- Der zweite Satz muss bis Sekunde 3 ein neues Bild bringen, das bleibt die wichtigste Regel im Skript.
+
+### Vorhersage
+Überleben (31.12.) liegt beim nächsten Lauf über 2 mal Median. Erde hört auf zu drehen (31.12. abends) bleibt unter Median. Der Median steigt beim nächsten Lauf über 35, weil Haushalt Gift und Pyramiden ins Fenster kommen.

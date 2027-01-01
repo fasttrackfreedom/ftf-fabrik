@@ -143,3 +143,48 @@ Geld Schwelle: 3 von 1.000 Abonnenten, 2,6 von 4.000 Stunden lange Videos, 3.040
 
 ### Vorhersage
 Verbotene Experimente (v11) holen über 164 pro Short. Casino bleibt unter Median. Der Median steigt beim nächsten Lauf nicht über 100, weil Aufschieben und Casino im Fenster liegen.
+
+## 01.01.2027
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (25.12. bis 29.12., Daten bis 31.12.): 59 Aufrufe, Vorlauf 82 (minus 28 Prozent, kein Alarm).
+Kanal seit Start: 3.370 Aufrufe, 10,3 Stunden, 4 Abonnenten. Angesehen statt weggewischt 26,6 Prozent, Ziel 60. Lange Videos Median 4,5.
+Geld Schwelle: 4 von 1.000 Abonnenten, 2,9 von 4.000 Stunden lange Videos, 3.332 von 10 Mio. Shorts Aufrufen.
+
+### Gewinner (ab 118, 2 mal Median)
+- Der Köder Trick bei Abos: 225 (3,8 mal)
+- Der blinde Fleck in jedem Auge: 187 (3,2 mal)
+- Der Trick hinter kostenlos testen: 168 (2,8 mal)
+- Der Cocktailparty Effekt: 137 (2,3 mal)
+- Träume ohne Bilder: 118 (2,0 mal)
+- Außerhalb des Fensters weiter vorne: Das erschreckendste Experiment 377, 26 Mal Schwarz beim Roulette 325
+
+### Verlierer (unter 30)
+- Warum du im Traum nicht wegläufst 1, Der Planungsfehlschluss 10, Studie aus Bochum 18, Arbeit auf morgen 18
+- Casino: Das Experiment mit den Losen 19, Dein Gehirn jubelt beim Verlieren 24
+
+### Warum
+- Köder Trick, kostenlos testen: ein Trick, der dir selbst passiert, Selbstbezug, 53 bis 57 s
+- Blinder Fleck, Cocktailparty: Selbsttest, den man sofort am eigenen Körper prüft, 62 bis 63 s
+- Aufschieben: Erklärung ohne Gefühl, Fachbegriff im Titel, 62 bis 64 s
+- Casino: fremde Welt statt eigener Alltag, 59 bis 62 s, nur "Verloren, aber der Automat jubelt" mit 99 über Median
+
+### Muster (mindestens 3 Beiträge)
+1. Trick, der dir im Alltag passiert, liegt über Median: Köder 225, kostenlos 168, Musik im Laden 83, gratis 72.
+2. Selbsttest gewinnt: blinder Fleck 187, Cocktailparty 137, dazu Gorilla 178 aus dem Vorlauf.
+3. Aufschieben verliert, drittes Mal bestätigt (10, 18, 18).
+4. Casino bleibt unter Median: 3 von 4 Shorts (19, 24, 47). Vorhersage vom 30.12. bestätigt.
+5. Haltekurve: 3 von 3 Gewinnern verlieren bei Sekunde 4 bis 7 am meisten (minus 47, 38, 41). Viertes Mal bestätigt.
+
+### Haltekurven
+- Köder Trick: Sekunde 4 bis 7 minus 47, 7 bis 11 minus 17, 14 bis 18 minus 7
+- Blinder Fleck: 4 bis 7 minus 38, 8 bis 11 minus 16, 18 bis 21 minus 15
+- Kostenlos testen: 4 bis 7 minus 41, 14 bis 17 minus 14, 7 bis 11 minus 12
+- Traum wegläufst, Planungsfehlschluss, Bochum: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Plan: Trick im Alltag und Selbsttest vorne. Casino und Aufschieben raus.
+- Neues Format aus dem Radar 31.12.: Ich Test ohne Aufwand, eine Sache, die jeder hat, und was echte Studien dazu sagen, mit Aufforderung zum Weiterschicken (Vorbild Format 24 bis 57 mal Kanalschnitt, deutsch 31 mal). Nur mit echter Studie, kein Horoskop.
+- Skript: der zweite Satz muss bis Sekunde 3 die Aufgabe zeigen, nicht erklären.
+
+### Vorhersage
+Wahrnehmung (v08, 30.12.) landet normal bei 40 bis 70. Falsche Erinnerungen (v09) holen mit dem Mandela Effekt einen Gewinner über 118. Der Median bleibt beim nächsten Lauf unter 70, weil Casino und Aufschieben noch im Fenster liegen.

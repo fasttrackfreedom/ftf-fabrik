@@ -132,3 +132,48 @@ Geld Schwelle: 0 von 1.000 Abonnenten, 0 von 4.000 Stunden lange Videos, 1.480 v
 
 ### Vorhersage
 Fälscher (v05) und Firmenfehler (v06) Shorts holen 60 bis 120. Ein Short mit Gegenstand in der Hand schafft über 124. Lange Videos bleiben bei 0.
+
+## 01.01.2027
+
+**Status: ROT.** Median der letzten 20 gewerteten Shorts (26.12. 19:00 bis 29.12., Daten bis 31.12.): 53 Aufrufe, Vorlauf 62 (minus 15 Prozent, kein Alarm). Am 30.12. ging nichts online.
+Kanal seit Start: 1.534 Aufrufe, 5,1 Stunden, 0 Abonnenten. Angesehen statt weggewischt 37,8 Prozent.
+Lange Videos: keines hat einen Aufruf (Studio listet sie gar nicht). Fälscher (v05) und Firmenfehler (v06) dazu.
+Geld Schwelle: 0 von 1.000 Abonnenten, 0 von 4.000 Stunden lange Videos, 1.534 von 10 Mio. Shorts Aufrufen.
+
+### Gewinner (ab 106, 2 mal Median)
+- Warum verschenkte er sein Vermögen?: 163 (3,1 mal)
+- Woraus sind Geldscheine gemacht?: 152 (2,9 mal)
+- Warum zerschlug man den Riesenklumpen?: 106 (2,0 mal)
+
+### Verlierer (unter 27)
+- Wie kauft man einen Kaiser? 12, Warum löschte er erst später? 13, Woher kommt das Wort Millionär? 22
+
+### Warum
+- Vermögen verschenkt: Person mit Wendung, 46 s
+- Geldscheine: Ding in deiner Hand, Neugier, 53 s
+- Riesenklumpen: Goldfund mit Rekord, Rätsel, 48 s
+- Kaiser, löschte, Millionär: ferne Geschichte oder Wort ohne Bild im Kopf, 41 bis 53 s
+- Blasen und Gold am 29.12. (Tulpe 51, Silber 52, Land 44, Newton 38, Südsee 37, Gold verboten 67): alle normal
+- Fälscher am 31.12. (unter 48 Stunden): 4 bis 8 pro Short. Vorhersage 60 bis 120 trifft bisher nicht zu.
+
+### Muster (mindestens 3 Beiträge)
+1. Ding in deiner Hand liegt über Median: Geldscheine 152, Pennys 80, Goldmedaille 54 (dazu Münzen 114 knapp vor dem Fenster).
+2. Ferne Geschichte ohne Bild verliert: Kaiser 12, löschte 13, Millionär 22. Drittes Mal bestätigt.
+3. Haltekurve: 3 von 3 Gewinnern verlieren in den letzten 8 Sekunden (Abspann) 20 bis 41 Punkte, bei Riesenklumpen und Geldscheinen ist das der größte Abfall überhaupt. Fünftes Mal gesehen.
+4. Spekulation und Blasen liegen nur normal: 6 von 6 zwischen 0,7 und 1,3 mal Median.
+5. Lange Videos: 6 von 6 bei 0.
+
+### Haltekurven
+- Vermögen verschenkt: Sekunde 4 bis 7 minus 23, 39 bis 42 minus 20, 13 bis 16 minus 10
+- Geldscheine: 47 bis 50 minus 20, 5 bis 8 minus 14, 13 bis 16 minus 12
+- Riesenklumpen: 39 bis 42 minus 41, 42 bis 46 minus 14, 4 bis 7 minus 12
+- Kaiser, löschte, Millionär: Studio zeigt nicht genügend Daten
+
+### Was sich ändert
+- Skript ab sofort für alle Shorts: Auflösung im letzten Satz, danach höchstens 2 Sekunden Abspann. Das war ein Test, die Kurven zeigen den Verlust jetzt bei allen drei Gewinnern.
+- Plan: Ding in der Hand, Person mit Wendung und Goldfund vorne. Spekulation nur noch über eine Person.
+- Neues Format aus dem Radar 31.12.: Problem Kette in Du Form, "du lebst im Jahr ___ und brauchst Geld" (Vorbild Format in dieser Nische 10,4 mal Kanalschnitt).
+- Lange Videos: Takt nicht erhöhen.
+
+### Vorhersage
+Fälscher und Firmenfehler bleiben unter 30 pro Short. Der erste Short mit 2 Sekunden Abspann liegt über Median. Der Median bleibt beim nächsten Lauf zwischen 40 und 60.

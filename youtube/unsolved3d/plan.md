@@ -32,3 +32,6 @@ Titel immer mit Zahl oder starkem Widerspruch. Keine Kriminalfälle mit lebenden
 Hook Prüfung (viral-chef) für alle offenen Themen: starkes erstes Bild (Ort in 3D), Frage bleibt bis zum Schluss offen,
 erster Satz ohne Vorwissen verständlich, Neugier oder Verbot als Gefühl. Zahlen aus youtube/unsolved3d/analytics/ fehlen noch:
 Plan nach den ersten 10 gewerteten Beiträgen neu verteilen (7 Gewinner Muster, 2 mit einer Änderung, 1 neues Format).
+
+## Viral Chef, Stand 01.01.2027
+Erst 6 gewertete Shorts (Median 8, nur öffentliche Aufrufe, Studio mit dem Konto support nicht erreichbar). Plan bleibt bis 10 gewertete Beiträge. Reihenfolge der offenen Themen unverändert, bekannte Namen zuerst (Antikythera, Voynich, Nazca).
