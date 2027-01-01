@@ -78,7 +78,9 @@ M = {"title": S["title"][:100], "description": desc, "seconds": sec, "shorts": S
 sys.path.insert(0, f"{ROOT}/youtube/top10kurios/tools")
 from thumb import make
 th = S.get("thumb", {}); tt = th.get("time") or (T["parts"][0]["start"] + T["parts"][0]["end"]) / 2
+if not (0 <= float(tt) < T["total"] - 0.5): log("thumb time ausserhalb", tt); tt = (T["parts"][0]["start"] + T["parts"][0]["end"]) / 2
 ff("-ss", str(tt), "-i", f"{W}/long.mp4", "-frames:v", "1", "-q:v", "2", f"{W}/thumb_src.jpg")
+if not os.path.exists(f"{W}/thumb_src.jpg"): ff("-ss", "3", "-i", f"{W}/long.mp4", "-frames:v", "1", "-q:v", "2", f"{W}/thumb_src.jpg")
 lines = th.get("lines") or [S["title"].upper()]
 if len(lines) == 1:
     ws = lines[0].split(); lines = [" ".join(ws[:len(ws) // 2]), " ".join(ws[len(ws) // 2:])]
