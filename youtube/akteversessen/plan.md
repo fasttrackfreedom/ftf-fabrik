@@ -22,6 +22,8 @@
 19. 15 Funde aus Eis und Moor: uralt und wie NEU (v19)
 20. 15 Steinkreise, deren Zweck bis heute NIEMAND kennt (v20, offenes Thema 7)
 21. 15 Kronjuwelen und Meisterwerke, die plötzlich VERSCHWANDEN (v21, offenes Thema 6)
+22. 15 Schiffswracks mit völlig UNERWARTETEM Inhalt (v22, Gewinner Muster 1)
+23. 15 Schätze, die Bauern und Spaziergänger ZUFÄLLIG fanden (v23, Gewinner Muster 2)
 
 ## Offene Themen (Viral Chef, Stand 01.01.2027, siehe lernbuch.md)
 Produziert bis v21 (v16 Goldschiffe, v17 Taucherfunde, v18 Schatzinseln, v19 Eis und Moor, v20 Steinkreise, v21 Kronjuwelen). Diese Liste ersetzt die offenen Themen vom 30.12.
