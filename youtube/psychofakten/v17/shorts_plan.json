@@ -1,0 +1,26 @@
+{
+ "per_video": 4,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "LINKS ODER RECHTS?",
+   "title": "Wo ist der Biss im Apfel?"
+  },
+  {
+   "seg": "p10",
+   "hook": "WO HÄNGT DEIN FEUERLÖSCHER?",
+   "title": "Wo hängt dein Feuerlöscher?"
+  },
+  {
+   "seg": "p2",
+   "hook": "DIESEN SATZ GIBT ES NICHT",
+   "title": "Darth Vader sagt das nie"
+  },
+  {
+   "seg": "p7",
+   "hook": "KEIN WIKINGER TRUG DAS",
+   "title": "Wikinger hatten keine Hörner"
+  }
+ ]
+}

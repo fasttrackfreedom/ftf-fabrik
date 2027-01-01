@@ -20,7 +20,7 @@ Casino, Aufschieben und reine Erklärthemen werden nicht wiederholt. Keine Diagn
 
 Gewinner Muster (Selbsttest, bekanntes Ding, echtes Experiment):
 1. 10 Selbsttests für Augen und Ohren, die du sofort machen kannst (blinder Fleck 188, Cocktailparty 137, Gorilla 178)
-2. 10 Dinge, an die sich fast alle falsch erinnern (Mandela 98 nach einem Tag, Kleid 59), ohne Logos zu zeigen
+2. 10 Dinge, an die sich fast alle falsch erinnern, produziert als v17 (Mandela 98 nach einem Tag, Kleid 59), ohne Logos zu zeigen
 3. 10 Preis Tricks, bei denen dein Gehirn falsch rechnet (Köder 225, kostenlos testen 168), erzählt als erkennen
 4. 10 Experimente mit Fremden auf der Straße, die keiner vergisst (Experiment 377, niemand hilft 126)
 5. 10 Fragen, bei denen fast jeder falsch antwortet (Mitmachen)
@@ -32,6 +32,6 @@ Gewinner mit genau einer Änderung:
 9. 10 Experimente, die mit einem bekannten Ding anfangen (Änderung Hook: bekanntes Ding als erstes Wort, Bugs Bunny, Kleid, Automat)
 
 Neues Format aus der Marktprüfung (Tierexperiment als Spiegel: ein Tier tut etwas, der letzte Satz sagt "du tust das auch". Vorbild Format Radar 01.01.: Ratte und Knopf, 2,71 Mio. bei 253K Schnitt, 10,7 mal, radar/2027-01-01.md. Erklärung statt Anleitung, keine Diagnose, keinen Text übernehmen):
-10. 10 Tierexperimente, in denen du dich selbst erkennst
+10. 10 Tierexperimente, in denen du dich selbst erkennst, produziert als v18
 
 Später: Welche Gruppe bist du? 10 Alltags Tests mit echter Studie (Radar 31.12.); Mach mit, wie dein Kopf Bilder macht; Farben und Stimmung, Musik und Gehirn.

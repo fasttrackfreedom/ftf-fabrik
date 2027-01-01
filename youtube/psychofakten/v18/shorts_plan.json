@@ -1,0 +1,26 @@
+{
+ "per_video": 4,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "TAUSENDE MAL PRO STUNDE",
+   "title": "Die Ratte, die nicht aufhörte"
+  },
+  {
+   "seg": "p7",
+   "hook": "ER WARF DIE GURKE WEG",
+   "title": "Der Affe wirft die Gurke"
+  },
+  {
+   "seg": "p10",
+   "hook": "GÄHN MAL NEBEN DEINEM HUND",
+   "title": "Gähn mal neben deinem Hund"
+  },
+  {
+   "seg": "p9",
+   "hook": "ER HAT NICHTS GETAN",
+   "title": "Der Blick ist keine Schuld"
+  }
+ ]
+}

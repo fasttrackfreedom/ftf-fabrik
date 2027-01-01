@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "SIEBZEHN TAGE OHNE ZEICHEN",
+   "title": "Der Zettel aus siebenhundert Metern"
+  },
+  {
+   "seg": "p6",
+   "hook": "FÜR TOT ERKLÄRT",
+   "title": "Für tot erklärt am Everest"
+  },
+  {
+   "seg": "p8",
+   "hook": "VIER TAGE UNTER DEM BOOT",
+   "title": "Vier Tage unter dem Boot"
+  },
+  {
+   "seg": "p2",
+   "hook": "NEUN TAGE IN DER HÖHLE",
+   "title": "Neun Tage in der Höhle"
+  },
+  {
+   "seg": "p5",
+   "hook": "FÜNFZEHN TAGE UNTER TRÜMMERN",
+   "title": "Fünfzehn Tage unter Trümmern"
+  },
+  {
+   "seg": "p7",
+   "hook": "DAS WASSER STIEG WEITER",
+   "title": "Neun Männer, das Wasser stieg"
+  }
+ ]
+}

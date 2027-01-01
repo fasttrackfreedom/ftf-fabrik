@@ -1,0 +1,54 @@
+{
+ "intro": [
+  "Weather",
+  "Thunderstorm"
+ ],
+ "p10": [
+  "Guadeloupe",
+  "Rain"
+ ],
+ "p9": [
+  "Quriyat",
+  "Muscat Governorate",
+  "Oman"
+ ],
+ "p8": [
+  "Silver Lake, Colorado",
+  "Snow",
+  "Rocky Mountains"
+ ],
+ "p7": [
+  "Megaflash",
+  "Lightning",
+  "Great Plains"
+ ],
+ "p6": [
+  "Holt, Missouri",
+  "Flash flood"
+ ],
+ "p5": [
+  "1925 Tri-State tornado",
+  "Tornado"
+ ],
+ "p4": [
+  "Browning, Montana",
+  "Glacier National Park (U.S.)"
+ ],
+ "p3": [
+  "Loma, Montana",
+  "Chinook wind"
+ ],
+ "p2": [
+  "Cyclone Denise",
+  "Réunion",
+  "Piton des Neiges"
+ ],
+ "p1": [
+  "Spearfish, South Dakota",
+  "Black Hills",
+  "Chinook wind"
+ ],
+ "outro": [
+  "Cumulonimbus cloud"
+ ]
+}

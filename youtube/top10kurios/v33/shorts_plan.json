@@ -1,0 +1,36 @@
+{
+ "per_video": 6,
+ "max_seconds": 40,
+ "picks": [
+  {
+   "seg": "p1",
+   "hook": "IN ZWEI MINUTEN SOMMER",
+   "title": "Zwei Minuten, siebenundzwanzig Grad"
+  },
+  {
+   "seg": "p2",
+   "hook": "REGEN HÖHER ALS DU",
+   "title": "Regen höher als ein Mensch"
+  },
+  {
+   "seg": "p7",
+   "hook": "LÄNGER ALS HAMBURG MÜNCHEN",
+   "title": "Ein Blitz, achthundert Kilometer lang"
+  },
+  {
+   "seg": "p9",
+   "hook": "NACHTS ZWEIUNDVIERZIG GRAD",
+   "title": "Nachts zweiundvierzig Grad"
+  },
+  {
+   "seg": "p4",
+   "hook": "MINUS NEUNUNDVIERZIG ÜBER NACHT",
+   "title": "Minus neunundvierzig über Nacht"
+  },
+  {
+   "seg": "p8",
+   "hook": "ZWEI METER SCHNEE AN EINEM TAG",
+   "title": "Zwei Meter Schnee an einem Tag"
+  }
+ ]
+}

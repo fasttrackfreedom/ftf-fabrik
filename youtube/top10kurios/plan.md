@@ -5,8 +5,8 @@ Jedes Thema hat die Hook Prüfung bestanden: betrifft den Zuschauer oder löst A
 Für alle: bis Sekunde 4 steht die Zahl oder das Bild der Gefahr (3 von 3 Gewinnern verlieren bei Sekunde 4 bis 7 am meisten, Hammerkopf minus 41). Jeder Short Titel nur einmal hochladen. Kein Short nach 18:15 (7 von 7 Shorts ab 18:30 bei 0 bis 5 Aufrufen).
 
 ## Gewinner Muster, neues Thema (Überleben mit Zahl, Wetter Extrem mit Zahl, Tier mit Geheimnis, Tiefe, Rand der Welt)
-1. 10 Menschen, die in letzter Minute gerettet wurden (Achtzig Minuten unter dem Eis 294, gesunkenes Schiff 164, tausend Meter 134)
-2. 10 Wetter Rekorde, die an einem einzigen Tag passierten (Acht Meter Schnee 149, Kilo Hagel 127, Sonntag wurde zur Nacht 204)
+1. 10 Menschen, die in letzter Minute gerettet wurden, produziert als v32 (Achtzig Minuten unter dem Eis 294, gesunkenes Schiff 164, tausend Meter 134)
+2. 10 Wetter Rekorde, die an einem einzigen Tag passierten, produziert als v33 (Acht Meter Schnee 149, Kilo Hagel 127, Sonntag wurde zur Nacht 204)
 3. 10 Tiere mit einem Geheimnis, das Forscher erst jetzt verstehen (Hammerkopf 489)
 4. 10 Orte unter dem Meer, die noch kein Mensch gesehen hat (Marianengraben 438, tiefster Punkt 191)
 5. 10 Naturgewalten, die eine ganze Stadt in Minuten verändert haben (Wetter Extrem mit Zahl)
