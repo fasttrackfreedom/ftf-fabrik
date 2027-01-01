@@ -24,6 +24,8 @@
 21. 15 Kronjuwelen und Meisterwerke, die plötzlich VERSCHWANDEN (v21, offenes Thema 6)
 22. 15 Schiffswracks mit völlig UNERWARTETEM Inhalt (v22, Gewinner Muster 1)
 23. 15 Schätze, die Bauern und Spaziergänger ZUFÄLLIG fanden (v23, Gewinner Muster 2)
+24. 15 Flugzeuge, die nach JAHRZEHNTEN wieder auftauchten (v24, Gewinner Muster 5)
+25. 15 Steine vom Himmel und was WIRKLICH in ihnen steckte (v25, Gewinner Muster 4)
 
 ## Offene Themen (Viral Chef, Stand 01.01.2027 abends, siehe lernbuch.md)
 Produziert bis v23. Diese Liste ersetzt die offenen Themen vom Morgen. Median gefallen auf 13, Takt nicht erhöhen.
