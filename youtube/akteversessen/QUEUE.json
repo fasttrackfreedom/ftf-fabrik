@@ -338,9 +338,12 @@
    "12:40",
    "13:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "oZxJPo1jqOM",
+  "done_link": false,
+  "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
  },
  {
   "v": "akteversessen/v19",
