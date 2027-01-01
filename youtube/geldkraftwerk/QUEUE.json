@@ -138,10 +138,13 @@
    "12:40",
    "13:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
+  "done_long": true,
+  "done_shorts": 5,
   "done_thumb": false,
-  "note": "von 2027-01-01 auf 2027-01-02 verschoben, Termin lag in der Vergangenheit"
+  "note": "von 2027-01-01 auf 2027-01-02 verschoben, Termin lag in der Vergangenheit. Upload Limit bei short6 erreicht (2027-01-01), short6 liegt als nicht geplanter Entwurf im Studio",
+  "id": "-PumurkzHU0",
+  "done_link": false,
+  "thumb_note": "Thumbnail braucht Identitaetsbestaetigung auf diesem Kanal"
  },
  {
   "v": "geldkraftwerk/v08",
