@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:47:35.350117+00:00",
+ "generated": "2027-01-01T22:25:17.254311+00:00",
  "accounts": {
   "claudeweg": {
    "info": {
@@ -36,13 +36,13 @@
      "permalink": "https://www.instagram.com/reel/DhpWeHMB1-A/",
      "timestamp": "2027-01-01T08:16:25+0000",
      "insights": {
-      "reach": 47,
+      "reach": 105,
       "saved": 0,
       "shares": 0,
-      "views": 50,
+      "views": 111,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 11480,
-      "reels_skip_rate": 48.9
+      "ig_reels_avg_watch_time": 11293,
+      "reels_skip_rate": 52.4
      }
     },
     {
@@ -760,13 +760,13 @@
      "permalink": "https://www.instagram.com/reel/Dhob4QIiyhi/",
      "timestamp": "2026-12-31T23:44:44+0000",
      "insights": {
-      "reach": 104,
+      "reach": 105,
       "saved": 0,
       "shares": 0,
-      "views": 108,
+      "views": 109,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 9052,
-      "reels_skip_rate": 43.3
+      "ig_reels_avg_watch_time": 9348,
+      "reels_skip_rate": 42.9
      }
     },
     {
@@ -2626,7 +2626,7 @@
      "permalink": "https://www.instagram.com/reel/DhpWM5QyvrO/",
      "timestamp": "2027-01-01T08:14:14+0000",
      "insights": {
-      "reach": 106,
+      "reach": 107,
       "saved": 0,
       "shares": 0,
       "views": 110,
