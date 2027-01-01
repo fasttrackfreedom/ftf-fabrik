@@ -358,9 +358,12 @@
    "19:40",
    "20:00"
   ],
-  "done_long": false,
-  "done_shorts": 0,
-  "done_thumb": false
+  "done_long": true,
+  "done_shorts": 6,
+  "done_thumb": true,
+  "id": "vUDB7oUy_8U",
+  "done_link": false,
+  "link_note": "Verknuepfen erst nach Veroeffentlichung moeglich"
  },
  {
   "v": "akteversessen/v20",
