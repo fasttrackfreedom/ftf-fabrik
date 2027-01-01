@@ -3768,5 +3768,30 @@
   "tries": 0,
   "media_id": "18125737762972807",
   "published_at": "2027-01-01T01:10:42.290854+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2027-01-01/claudeweg/story1.jpg": {
+  "tries": 0,
+  "media_id": "17975648208235521",
+  "published_at": "2027-01-01T07:38:16.901109+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2027-01-01/mindsetfabrik/story1.jpg": {
+  "tries": 0,
+  "media_id": "18050585552839021",
+  "published_at": "2027-01-01T07:38:16.901109+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2027-01-01/dasgeldkraftwerk/story1.jpg": {
+  "tries": 0,
+  "media_id": "18110622689561375",
+  "published_at": "2027-01-01T07:38:16.901109+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2027-01-01/geldwissenkompakt/story1.jpg": {
+  "tries": 0,
+  "media_id": "18124996669788867",
+  "published_at": "2027-01-01T07:38:16.901109+00:00"
+ },
+ "https://claudeweg.vercel.app/m/2027-01-01/psychofakten/story1.jpg": {
+  "tries": 0,
+  "media_id": "18132856999662109",
+  "published_at": "2027-01-01T07:38:16.901109+00:00"
  }
 }
