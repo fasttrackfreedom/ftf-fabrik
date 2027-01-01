@@ -77,7 +77,7 @@ Kurze Erkenntnisse mit Datum. Nur zusammengefasste eigene Zahlen, nichts geschä
 - Haltedauer und Wegwischquote: fehlbuchung 28 Prozent und 16,2 Sekunden, fitness 31 und 16,3, oldcode 30 und 15,4. Schwach: festplatte 49, abos 47 mit nur 7,6 Sekunden, typo 43.
 - Folge: Muster "ein Handelnder, ein Ereignis, eine Summe" für vier Konten, Muster "Versuchsszene, jemand merkt es nicht oder macht heimlich mit" für mindsetfabrik und psychofakten. Kein Konto mit 3D Reels zweimal hintereinander unter 0,5.
 - Neu gebaut: chefki, wrongunit, linien, waehlscheibe, zweitaste, falschesfoto. Kein Weiterleiten Satz, Ende nur Folgen.
-- theaifreeway hatte am 1.1. kein Reel, der Vorrat war leer. Bei drei Plätzen am Tag reicht ein neues Reel je Konto und Tag nur für einen Platz.
+- Der Vorrat war am Abend bei allen Konten leer, theaifreeway bekam am 1.1. nur noch den letzten Platz (wrongunit, 23:30 UTC). Bei drei Plätzen am Tag reicht ein neues Reel je Konto und Tag nur für einen Platz.
 - Faktencheck: Die Telefon Rechnung nennen zwei Quellen mit rund 29 Dollar im Monat, eine dritte pro Quartal. Nur die Monatsrate passt zu 14.000 Dollar in 42 Jahren, deshalb verwendet. Es waren zwei Telefone, nicht eines. Beim Fotoversuch sind "Lächeln" und "Haare" nur Beispiele, deshalb im Sprechertext nicht als Zitat.
 - Markt: Die gefundene Auswertung (virlo.ai, 69 Videos, Stand 22.12.) nennt für 3D Erklärvideos keine eigenen Aufrufzahlen. Kein belegtes neues Muster, eigene Zahlen gehen vor.
 - Technik: Figur im Bildschirm: Hüfte ausblenden, Pose hold, in einen Rahmen mit Tiefe stellen. Achteck Schild mit Rotation [PI/2, PI/8, 0], sonst kippt es und schneidet den Text. Soll eine Hand eine Taste treffen, Ziel mit localToWorld holen und Figur stark nach vorn beugen.
