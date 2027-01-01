@@ -1,118 +1,428 @@
 {
- "stand": "2026-12-31T16:18:59.218427+00:00",
- "reels": 2085,
+ "stand": "2027-01-01T16:18:37.736582+00:00",
+ "reels": 2060,
  "alle": {
   "hook_frage": {
-   "mit": 0.93,
+   "mit": 0.91,
    "ohne": 1.01,
-   "quote_ab_3_mit": 0.119,
-   "quote_ab_3_ohne": 0.147,
-   "n_mit": 405
+   "quote_ab_3_mit": 0.133,
+   "quote_ab_3_ohne": 0.151,
+   "n_mit": 415
   },
   "hook_zahl": {
-   "mit": 1.0,
+   "mit": 0.97,
    "ohne": 1.0,
    "quote_ab_3_mit": 0.162,
-   "quote_ab_3_ohne": 0.136,
-   "n_mit": 450
+   "quote_ab_3_ohne": 0.144,
+   "n_mit": 458
   },
   "hook_du": {
-   "mit": 0.99,
+   "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.144,
-   "quote_ab_3_ohne": 0.14,
-   "n_mit": 796
+   "quote_ab_3_mit": 0.152,
+   "quote_ab_3_ohne": 0.145,
+   "n_mit": 809
   },
   "hook_warum_wie": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.132,
-   "quote_ab_3_ohne": 0.143,
-   "n_mit": 235
+   "quote_ab_3_mit": 0.153,
+   "quote_ab_3_ohne": 0.147,
+   "n_mit": 242
   },
   "hook_negativ": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.128,
-   "quote_ab_3_ohne": 0.143,
-   "n_mit": 187
+   "quote_ab_3_mit": 0.151,
+   "quote_ab_3_ohne": 0.147,
+   "n_mit": 185
   },
   "cta_folgen": {
    "mit": 1.06,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.121,
-   "quote_ab_3_ohne": 0.145,
+   "quote_ab_3_mit": 0.137,
+   "quote_ab_3_ohne": 0.149,
    "n_mit": 306
   },
   "cta_speichern": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.109,
-   "quote_ab_3_ohne": 0.142,
-   "n_mit": 46
+   "quote_ab_3_mit": 0.091,
+   "quote_ab_3_ohne": 0.149,
+   "n_mit": 44
   },
   "cta_kommentieren": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.172,
-   "quote_ab_3_ohne": 0.132,
-   "n_mit": 477
+   "quote_ab_3_mit": 0.152,
+   "quote_ab_3_ohne": 0.146,
+   "n_mit": 492
   },
   "cta_teilen": {
-   "mit": 1.04,
+   "mit": 1.03,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.185,
-   "quote_ab_3_ohne": 0.135,
-   "n_mit": 271
+   "quote_ab_3_mit": 0.176,
+   "quote_ab_3_ohne": 0.143,
+   "n_mit": 267
   },
   "cta_link_bio": {
-   "mit": 0.9,
+   "mit": 0.81,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.096,
-   "quote_ab_3_ohne": 0.144,
-   "n_mit": 114
+   "quote_ab_3_mit": 0.093,
+   "quote_ab_3_ohne": 0.151,
+   "n_mit": 108
   },
   "cta_frage_am_ende": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.133,
-   "quote_ab_3_ohne": 0.142,
+   "quote_ab_3_mit": 0.145,
+   "quote_ab_3_ohne": 0.148,
    "n_mit": 173
   },
   "caption_unter_150": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.141,
-   "quote_ab_3_ohne": 0.142,
-   "n_mit": 982
+   "quote_ab_3_mit": 0.147,
+   "quote_ab_3_ohne": 0.148,
+   "n_mit": 930
   },
   "caption_ueber_600": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.154,
-   "quote_ab_3_ohne": 0.137,
-   "n_mit": 547
+   "quote_ab_3_mit": 0.151,
+   "quote_ab_3_ohne": 0.146,
+   "n_mit": 549
   },
   "keine_hashtags": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.149,
-   "quote_ab_3_ohne": 0.129,
-   "n_mit": 1285
+   "quote_ab_3_mit": 0.156,
+   "quote_ab_3_ohne": 0.133,
+   "n_mit": 1300
   },
   "hashtags_1_bis_5": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.144,
-   "quote_ab_3_ohne": 0.14,
-   "n_mit": 653
+   "quote_ab_3_mit": 0.149,
+   "quote_ab_3_ohne": 0.147,
+   "n_mit": 618
   },
   "hashtags_ueber_10": {
    "mit": 1.02,
    "ohne": 1.0,
    "quote_ab_3_mit": 0.049,
-   "quote_ab_3_ohne": 0.144,
+   "quote_ab_3_ohne": 0.151,
    "n_mit": 61
+  },
+  "top_hashtags_bei_ausreissern": [
+   [
+    "#ai",
+    19
+   ],
+   [
+    "#aitools",
+    13
+   ],
+   [
+    "#artificialintelligence",
+    10
+   ],
+   [
+    "#galileo",
+    9
+   ],
+   [
+    "#altersvorsorgedepot",
+    8
+   ],
+   [
+    "#wissen",
+    8
+   ],
+   [
+    "#altersvorsorge",
+    7
+   ],
+   [
+    "#howitsmade",
+    7
+   ],
+   [
+    "#science",
+    7
+   ],
+   [
+    "#mindset",
+    6
+   ],
+   [
+    "#digitaleprodukte",
+    6
+   ],
+   [
+    "#ki",
+    6
+   ],
+   [
+    "#onlinekurs",
+    6
+   ],
+   [
+    "#moneytips",
+    6
+   ],
+   [
+    "#moneytalks",
+    6
+   ]
+  ]
+ },
+ "geld": {
+  "hook_frage": {
+   "mit": 0.78,
+   "ohne": 1.05,
+   "quote_ab_3_mit": 0.128,
+   "quote_ab_3_ohne": 0.132,
+   "n_mit": 109
+  },
+  "hook_zahl": {
+   "mit": 1.14,
+   "ohne": 0.99,
+   "quote_ab_3_mit": 0.168,
+   "quote_ab_3_ohne": 0.12,
+   "n_mit": 95
+  },
+  "hook_du": {
+   "mit": 0.88,
+   "ohne": 1.05,
+   "quote_ab_3_mit": 0.121,
+   "quote_ab_3_ohne": 0.14,
+   "n_mit": 182
+  },
+  "hook_warum_wie": {
+   "mit": 0.89,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.156,
+   "quote_ab_3_ohne": 0.129,
+   "n_mit": 32
+  },
+  "hook_negativ": {
+   "mit": 0.87,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.122,
+   "quote_ab_3_ohne": 0.132,
+   "n_mit": 49
+  },
+  "cta_folgen": {
+   "mit": 1.14,
+   "ohne": 0.99,
+   "quote_ab_3_mit": 0.169,
+   "quote_ab_3_ohne": 0.122,
+   "n_mit": 77
+  },
+  "cta_speichern": {
+   "mit": 0.77,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.059,
+   "quote_ab_3_ohne": 0.134,
+   "n_mit": 17
+  },
+  "cta_kommentieren": {
+   "mit": 1.03,
+   "ohne": 0.99,
+   "quote_ab_3_mit": 0.127,
+   "quote_ab_3_ohne": 0.134,
+   "n_mit": 150
+  },
+  "cta_teilen": {
+   "mit": 1.12,
+   "ohne": 0.98,
+   "quote_ab_3_mit": 0.153,
+   "quote_ab_3_ohne": 0.127,
+   "n_mit": 72
+  },
+  "cta_link_bio": {
+   "mit": 0.73,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.154,
+   "quote_ab_3_ohne": 0.13,
+   "n_mit": 26
+  },
+  "cta_frage_am_ende": {
+   "mit": 0.73,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.105,
+   "quote_ab_3_ohne": 0.134,
+   "n_mit": 38
+  },
+  "caption_unter_150": {
+   "mit": 1.0,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.127,
+   "quote_ab_3_ohne": 0.134,
+   "n_mit": 165
+  },
+  "caption_ueber_600": {
+   "mit": 0.91,
+   "ohne": 1.03,
+   "quote_ab_3_mit": 0.132,
+   "quote_ab_3_ohne": 0.131,
+   "n_mit": 121
+  },
+  "keine_hashtags": {
+   "mit": 0.99,
+   "ohne": 1.09,
+   "quote_ab_3_mit": 0.111,
+   "quote_ab_3_ohne": 0.168,
+   "n_mit": 261
+  },
+  "hashtags_1_bis_5": {
+   "mit": 1.15,
+   "ohne": 0.97,
+   "quote_ab_3_mit": 0.202,
+   "quote_ab_3_ohne": 0.107,
+   "n_mit": 104
+  },
+  "top_hashtags_bei_ausreissern": [
+   [
+    "#altersvorsorgedepot",
+    8
+   ],
+   [
+    "#altersvorsorge",
+    7
+   ],
+   [
+    "#moneytips",
+    6
+   ],
+   [
+    "#moneytalks",
+    6
+   ],
+   [
+    "#financetips",
+    6
+   ],
+   [
+    "#finanzfluss",
+    6
+   ],
+   [
+    "#etf",
+    5
+   ],
+   [
+    "#finanzen",
+    5
+   ],
+   [
+    "#frauenundfinanzen",
+    4
+   ],
+   [
+    "#finanzbildung",
+    4
+   ],
+   [
+    "#geld",
+    4
+   ],
+   [
+    "#madamemoneypenny",
+    3
+   ],
+   [
+    "#geldanlage",
+    3
+   ],
+   [
+    "#etfs",
+    3
+   ],
+   [
+    "#aktien",
+    3
+   ]
+  ]
+ },
+ "ki_technik": {
+  "hook_frage": {
+   "mit": 1.76,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.438,
+   "quote_ab_3_ohne": 0.115,
+   "n_mit": 16
+  },
+  "hook_zahl": {
+   "mit": 1.03,
+   "ohne": 0.99,
+   "quote_ab_3_mit": 0.143,
+   "quote_ab_3_ohne": 0.13,
+   "n_mit": 91
+  },
+  "hook_du": {
+   "mit": 0.95,
+   "ohne": 1.02,
+   "quote_ab_3_mit": 0.143,
+   "quote_ab_3_ohne": 0.132,
+   "n_mit": 56
+  },
+  "hook_negativ": {
+   "mit": 0.92,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.115,
+   "quote_ab_3_ohne": 0.137,
+   "n_mit": 26
+  },
+  "cta_folgen": {
+   "mit": 1.02,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.043,
+   "quote_ab_3_ohne": 0.155,
+   "n_mit": 47
+  },
+  "cta_kommentieren": {
+   "mit": 0.99,
+   "ohne": 1.01,
+   "quote_ab_3_mit": 0.14,
+   "quote_ab_3_ohne": 0.133,
+   "n_mit": 57
+  },
+  "cta_teilen": {
+   "mit": 1.03,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.238,
+   "quote_ab_3_ohne": 0.126,
+   "n_mit": 21
+  },
+  "caption_unter_150": {
+   "mit": 0.91,
+   "ohne": 1.02,
+   "quote_ab_3_mit": 0.158,
+   "quote_ab_3_ohne": 0.125,
+   "n_mit": 76
+  },
+  "caption_ueber_600": {
+   "mit": 1.08,
+   "ohne": 0.91,
+   "quote_ab_3_mit": 0.177,
+   "quote_ab_3_ohne": 0.096,
+   "n_mit": 124
+  },
+  "keine_hashtags": {
+   "mit": 0.97,
+   "ohne": 1.02,
+   "quote_ab_3_mit": 0.125,
+   "quote_ab_3_ohne": 0.147,
+   "n_mit": 144
+  },
+  "hashtags_1_bis_5": {
+   "mit": 1.01,
+   "ohne": 0.98,
+   "quote_ab_3_mit": 0.147,
+   "quote_ab_3_ohne": 0.126,
+   "n_mit": 109
   },
   "top_hashtags_bei_ausreissern": [
    [
@@ -128,314 +438,15 @@
     10
    ],
    [
-    "#altersvorsorgedepot",
-    9
-   ],
-   [
-    "#altersvorsorge",
-    8
-   ],
-   [
-    "#howitsmade",
-    7
-   ],
-   [
-    "#finanzfluss",
-    7
-   ],
-   [
-    "#galileo",
-    7
-   ],
-   [
-    "#science",
-    7
-   ],
-   [
-    "#mindset",
-    6
-   ],
-   [
-    "#onlinekurs",
-    6
-   ],
-   [
-    "#ki",
-    6
-   ],
-   [
-    "#digitaleprodukte",
-    6
-   ],
-   [
-    "#financetips",
-    6
-   ],
-   [
-    "#moneytips",
-    6
-   ]
-  ]
- },
- "geld": {
-  "hook_frage": {
-   "mit": 0.85,
-   "ohne": 1.05,
-   "quote_ab_3_mit": 0.128,
-   "quote_ab_3_ohne": 0.125,
-   "n_mit": 109
-  },
-  "hook_zahl": {
-   "mit": 1.11,
-   "ohne": 0.99,
-   "quote_ab_3_mit": 0.167,
-   "quote_ab_3_ohne": 0.115,
-   "n_mit": 90
-  },
-  "hook_du": {
-   "mit": 0.87,
-   "ohne": 1.05,
-   "quote_ab_3_mit": 0.12,
-   "quote_ab_3_ohne": 0.132,
-   "n_mit": 184
-  },
-  "hook_warum_wie": {
-   "mit": 0.86,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.129,
-   "quote_ab_3_ohne": 0.126,
-   "n_mit": 31
-  },
-  "hook_negativ": {
-   "mit": 0.85,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.1,
-   "quote_ab_3_ohne": 0.13,
-   "n_mit": 50
-  },
-  "cta_folgen": {
-   "mit": 1.15,
-   "ohne": 0.99,
-   "quote_ab_3_mit": 0.154,
-   "quote_ab_3_ohne": 0.12,
-   "n_mit": 78
-  },
-  "cta_speichern": {
-   "mit": 0.77,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.059,
-   "quote_ab_3_ohne": 0.129,
-   "n_mit": 17
-  },
-  "cta_kommentieren": {
-   "mit": 1.06,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.122,
-   "quote_ab_3_ohne": 0.129,
-   "n_mit": 148
-  },
-  "cta_teilen": {
-   "mit": 1.17,
-   "ohne": 0.99,
-   "quote_ab_3_mit": 0.137,
-   "quote_ab_3_ohne": 0.124,
-   "n_mit": 73
-  },
-  "cta_link_bio": {
-   "mit": 0.72,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.148,
-   "quote_ab_3_ohne": 0.125,
-   "n_mit": 27
-  },
-  "cta_frage_am_ende": {
-   "mit": 0.72,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.105,
-   "quote_ab_3_ohne": 0.128,
-   "n_mit": 38
-  },
-  "caption_unter_150": {
-   "mit": 1.0,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.122,
-   "quote_ab_3_ohne": 0.129,
-   "n_mit": 164
-  },
-  "caption_ueber_600": {
-   "mit": 0.89,
-   "ohne": 1.04,
-   "quote_ab_3_mit": 0.125,
-   "quote_ab_3_ohne": 0.127,
-   "n_mit": 120
-  },
-  "keine_hashtags": {
-   "mit": 0.96,
-   "ohne": 1.06,
-   "quote_ab_3_mit": 0.107,
-   "quote_ab_3_ohne": 0.161,
-   "n_mit": 261
-  },
-  "hashtags_1_bis_5": {
-   "mit": 1.18,
-   "ohne": 0.96,
-   "quote_ab_3_mit": 0.194,
-   "quote_ab_3_ohne": 0.103,
-   "n_mit": 103
-  },
-  "top_hashtags_bei_ausreissern": [
-   [
-    "#altersvorsorgedepot",
-    9
-   ],
-   [
-    "#altersvorsorge",
-    8
-   ],
-   [
-    "#finanzfluss",
-    7
-   ],
-   [
-    "#financetips",
-    6
-   ],
-   [
-    "#moneytips",
-    6
-   ],
-   [
-    "#moneytalks",
-    6
-   ],
-   [
-    "#etf",
+    "#chatgpt",
     5
    ],
    [
-    "#frauenundfinanzen",
-    4
-   ],
-   [
-    "#finanzen",
-    4
-   ],
-   [
-    "#avd",
-    4
-   ],
-   [
-    "#geldanlage",
-    3
-   ],
-   [
-    "#aktie",
-    3
-   ],
-   [
-    "#etfs",
-    3
-   ],
-   [
-    "#geld",
-    3
-   ],
-   [
-    "#aktien",
-    3
-   ]
-  ]
- },
- "ki_technik": {
-  "hook_zahl": {
-   "mit": 1.02,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.144,
-   "quote_ab_3_ohne": 0.133,
-   "n_mit": 90
-  },
-  "hook_du": {
-   "mit": 0.95,
-   "ohne": 1.02,
-   "quote_ab_3_mit": 0.13,
-   "quote_ab_3_ohne": 0.139,
-   "n_mit": 54
-  },
-  "hook_negativ": {
-   "mit": 1.02,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.115,
-   "quote_ab_3_ohne": 0.14,
-   "n_mit": 26
-  },
-  "cta_folgen": {
-   "mit": 1.04,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.07,
-   "quote_ab_3_ohne": 0.151,
-   "n_mit": 43
-  },
-  "cta_kommentieren": {
-   "mit": 1.0,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.143,
-   "quote_ab_3_ohne": 0.136,
-   "n_mit": 56
-  },
-  "cta_teilen": {
-   "mit": 1.03,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.227,
-   "quote_ab_3_ohne": 0.129,
-   "n_mit": 22
-  },
-  "caption_unter_150": {
-   "mit": 0.94,
-   "ohne": 1.02,
-   "quote_ab_3_mit": 0.154,
-   "quote_ab_3_ohne": 0.13,
-   "n_mit": 78
-  },
-  "caption_ueber_600": {
-   "mit": 1.06,
-   "ohne": 0.94,
-   "quote_ab_3_mit": 0.18,
-   "quote_ab_3_ohne": 0.098,
-   "n_mit": 122
-  },
-  "keine_hashtags": {
-   "mit": 0.98,
-   "ohne": 1.02,
-   "quote_ab_3_mit": 0.126,
-   "quote_ab_3_ohne": 0.152,
-   "n_mit": 143
-  },
-  "hashtags_1_bis_5": {
-   "mit": 1.01,
-   "ohne": 0.98,
-   "quote_ab_3_mit": 0.152,
-   "quote_ab_3_ohne": 0.127,
-   "n_mit": 105
-  },
-  "top_hashtags_bei_ausreissern": [
-   [
-    "#ai",
-    17
-   ],
-   [
-    "#aitools",
-    13
-   ],
-   [
-    "#artificialintelligence",
-    10
-   ],
-   [
-    "#chatgpt",
-    4
-   ],
-   [
     "#claude",
+    5
+   ],
+   [
+    "#gemini",
     4
    ],
    [
@@ -444,10 +455,6 @@
    ],
    [
     "#contentcreation",
-    3
-   ],
-   [
-    "#gemini",
     3
    ],
    [
@@ -471,11 +478,11 @@
     2
    ],
    [
-    "#aiart",
+    "#artificialintelligencenews",
     2
    ],
    [
-    "#artificialintelligencenews",
+    "#aiart",
     2
    ]
   ]
@@ -483,112 +490,112 @@
  "mindset": {
   "hook_frage": {
    "mit": 0.83,
-   "ohne": 1.01,
-   "quote_ab_3_mit": 0.157,
-   "quote_ab_3_ohne": 0.211,
-   "n_mit": 51
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.158,
+   "quote_ab_3_ohne": 0.198,
+   "n_mit": 57
   },
   "hook_zahl": {
-   "mit": 1.06,
-   "ohne": 0.99,
-   "quote_ab_3_mit": 0.274,
-   "quote_ab_3_ohne": 0.189,
+   "mit": 1.0,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.25,
+   "quote_ab_3_ohne": 0.18,
    "n_mit": 84
   },
   "hook_du": {
    "mit": 1.0,
-   "ohne": 1.03,
-   "quote_ab_3_mit": 0.212,
-   "quote_ab_3_ohne": 0.194,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.19,
+   "quote_ab_3_ohne": 0.198,
    "n_mit": 269
   },
   "hook_warum_wie": {
    "mit": 1.11,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.239,
-   "quote_ab_3_ohne": 0.201,
-   "n_mit": 46
+   "quote_ab_3_mit": 0.255,
+   "quote_ab_3_ohne": 0.185,
+   "n_mit": 47
   },
   "hook_negativ": {
-   "mit": 1.05,
+   "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.156,
-   "quote_ab_3_ohne": 0.209,
-   "n_mit": 32
+   "quote_ab_3_mit": 0.162,
+   "quote_ab_3_ohne": 0.196,
+   "n_mit": 37
   },
   "cta_folgen": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.122,
-   "quote_ab_3_ohne": 0.222,
-   "n_mit": 74
+   "quote_ab_3_mit": 0.056,
+   "quote_ab_3_ohne": 0.219,
+   "n_mit": 71
   },
   "cta_kommentieren": {
-   "mit": 1.0,
+   "mit": 0.99,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.233,
-   "quote_ab_3_ohne": 0.184,
-   "n_mit": 189
+   "quote_ab_3_mit": 0.191,
+   "quote_ab_3_ohne": 0.194,
+   "n_mit": 188
   },
   "cta_teilen": {
-   "mit": 1.0,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.269,
-   "quote_ab_3_ohne": 0.185,
-   "n_mit": 104
+   "mit": 1.06,
+   "ohne": 0.99,
+   "quote_ab_3_mit": 0.222,
+   "quote_ab_3_ohne": 0.183,
+   "n_mit": 108
   },
   "cta_link_bio": {
-   "mit": 0.76,
+   "mit": 0.73,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.095,
-   "quote_ab_3_ohne": 0.21,
-   "n_mit": 21
+   "quote_ab_3_mit": 0.056,
+   "quote_ab_3_ohne": 0.199,
+   "n_mit": 18
   },
   "cta_frage_am_ende": {
    "mit": 0.97,
-   "ohne": 1.01,
-   "quote_ab_3_mit": 0.145,
-   "quote_ab_3_ohne": 0.216,
-   "n_mit": 69
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.153,
+   "quote_ab_3_ohne": 0.201,
+   "n_mit": 72
   },
   "caption_unter_150": {
-   "mit": 1.01,
-   "ohne": 0.97,
-   "quote_ab_3_mit": 0.165,
-   "quote_ab_3_ohne": 0.241,
-   "n_mit": 212
+   "mit": 1.0,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.171,
+   "quote_ab_3_ohne": 0.212,
+   "n_mit": 210
   },
   "caption_ueber_600": {
-   "mit": 0.98,
+   "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.262,
-   "quote_ab_3_ohne": 0.182,
-   "n_mit": 126
+   "quote_ab_3_mit": 0.223,
+   "quote_ab_3_ohne": 0.18,
+   "n_mit": 130
   },
   "keine_hashtags": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.217,
-   "quote_ab_3_ohne": 0.165,
-   "n_mit": 341
+   "quote_ab_3_mit": 0.206,
+   "quote_ab_3_ohne": 0.149,
+   "n_mit": 345
   },
   "hashtags_1_bis_5": {
-   "mit": 0.98,
+   "mit": 0.96,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.286,
-   "quote_ab_3_ohne": 0.195,
-   "n_mit": 49
+   "quote_ab_3_mit": 0.24,
+   "quote_ab_3_ohne": 0.187,
+   "n_mit": 50
   },
   "hashtags_ueber_10": {
-   "mit": 1.13,
+   "mit": 1.11,
    "ohne": 1.0,
    "quote_ab_3_mit": 0.067,
-   "quote_ab_3_ohne": 0.215,
+   "quote_ab_3_ohne": 0.202,
    "n_mit": 30
   },
   "top_hashtags_bei_ausreissern": [
    [
-    "#onlinekurs",
+    "#digitaleprodukte",
     6
    ],
    [
@@ -596,7 +603,7 @@
     6
    ],
    [
-    "#digitaleprodukte",
+    "#onlinekurs",
     6
    ],
    [
@@ -605,10 +612,6 @@
    ],
    [
     "#motivation",
-    3
-   ],
-   [
-    "#ad",
     3
    ],
    [
@@ -624,6 +627,22 @@
     2
    ],
    [
+    "#mindovermatter",
+    2
+   ],
+   [
+    "#grindmode",
+    2
+   ],
+   [
+    "#nolimits",
+    2
+   ],
+   [
+    "#striveforgreatness",
+    2
+   ],
+   [
     "#empoweryourself",
     2
    ],
@@ -632,160 +651,152 @@
     2
    ],
    [
-    "#striveforgreatness",
-    2
-   ],
-   [
-    "#nolimits",
-    2
-   ],
-   [
-    "#achievegreatness",
-    2
-   ],
-   [
-    "#dreambig",
+    "#chaseyourdreams",
     2
    ]
   ]
  },
  "psychologie": {
   "hook_frage": {
-   "mit": 1.04,
-   "ohne": 0.99,
-   "quote_ab_3_mit": 0.078,
-   "quote_ab_3_ohne": 0.13,
-   "n_mit": 64
+   "mit": 0.93,
+   "ohne": 1.0,
+   "quote_ab_3_mit": 0.11,
+   "quote_ab_3_ohne": 0.164,
+   "n_mit": 73
   },
   "hook_zahl": {
-   "mit": 1.0,
+   "mit": 0.92,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.136,
-   "quote_ab_3_ohne": 0.118,
-   "n_mit": 44
+   "quote_ab_3_mit": 0.161,
+   "quote_ab_3_ohne": 0.151,
+   "n_mit": 56
   },
   "hook_du": {
    "mit": 1.02,
    "ohne": 0.97,
-   "quote_ab_3_mit": 0.102,
-   "quote_ab_3_ohne": 0.141,
-   "n_mit": 177
+   "quote_ab_3_mit": 0.159,
+   "quote_ab_3_ohne": 0.145,
+   "n_mit": 195
   },
   "hook_warum_wie": {
-   "mit": 0.98,
+   "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.125,
-   "quote_ab_3_ohne": 0.119,
-   "n_mit": 48
+   "quote_ab_3_mit": 0.17,
+   "quote_ab_3_ohne": 0.15,
+   "n_mit": 53
   },
   "hook_negativ": {
-   "mit": 1.01,
+   "mit": 0.94,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.125,
-   "quote_ab_3_ohne": 0.119,
+   "quote_ab_3_mit": 0.175,
+   "quote_ab_3_ohne": 0.15,
    "n_mit": 40
   },
   "cta_folgen": {
-   "mit": 0.99,
+   "mit": 1.42,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.128,
-   "quote_ab_3_ohne": 0.119,
+   "quote_ab_3_mit": 0.319,
+   "quote_ab_3_ohne": 0.127,
    "n_mit": 47
   },
   "cta_kommentieren": {
-   "mit": 1.0,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.138,
-   "quote_ab_3_ohne": 0.115,
-   "n_mit": 80
+   "mit": 0.99,
+   "ohne": 1.01,
+   "quote_ab_3_mit": 0.129,
+   "quote_ab_3_ohne": 0.161,
+   "n_mit": 93
   },
   "cta_teilen": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.115,
-   "quote_ab_3_ohne": 0.121,
-   "n_mit": 52
+   "quote_ab_3_mit": 0.133,
+   "quote_ab_3_ohne": 0.155,
+   "n_mit": 45
   },
   "cta_link_bio": {
-   "mit": 0.9,
+   "mit": 0.88,
    "ohne": 1.01,
-   "quote_ab_3_mit": 0.05,
-   "quote_ab_3_ohne": 0.13,
-   "n_mit": 40
+   "quote_ab_3_mit": 0.051,
+   "quote_ab_3_ohne": 0.165,
+   "n_mit": 39
   },
   "cta_frage_am_ende": {
-   "mit": 1.29,
-   "ohne": 0.98,
-   "quote_ab_3_mit": 0.125,
-   "quote_ab_3_ohne": 0.12,
-   "n_mit": 24
+   "mit": 1.26,
+   "ohne": 0.99,
+   "quote_ab_3_mit": 0.174,
+   "quote_ab_3_ohne": 0.151,
+   "n_mit": 23
   },
   "caption_unter_150": {
    "mit": 1.06,
-   "ohne": 0.98,
-   "quote_ab_3_mit": 0.172,
-   "quote_ab_3_ohne": 0.088,
-   "n_mit": 128
+   "ohne": 0.99,
+   "quote_ab_3_mit": 0.177,
+   "quote_ab_3_ohne": 0.138,
+   "n_mit": 130
   },
   "caption_ueber_600": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.079,
-   "quote_ab_3_ohne": 0.146,
-   "n_mit": 127
+   "quote_ab_3_mit": 0.089,
+   "quote_ab_3_ohne": 0.186,
+   "n_mit": 123
   },
   "keine_hashtags": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.153,
-   "quote_ab_3_ohne": 0.091,
-   "n_mit": 157
+   "quote_ab_3_mit": 0.222,
+   "quote_ab_3_ohne": 0.08,
+   "n_mit": 180
   },
   "hashtags_1_bis_5": {
    "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.105,
-   "quote_ab_3_ohne": 0.133,
-   "n_mit": 153
+   "quote_ab_3_mit": 0.093,
+   "quote_ab_3_ohne": 0.197,
+   "n_mit": 151
   },
   "hashtags_ueber_10": {
    "mit": 1.0,
    "ohne": 1.0,
    "quote_ab_3_mit": 0.0,
-   "quote_ab_3_ohne": 0.129,
+   "quote_ab_3_ohne": 0.163,
    "n_mit": 23
   },
   "top_hashtags_bei_ausreissern": [
+   [
+    "#mentalhealth",
+    4
+   ],
+   [
+    "#therapy",
+    4
+   ],
    [
     "#charisma",
     4
    ],
    [
-    "#healing",
+    "#manifestation",
     3
    ],
    [
-    "#mentalhealth",
-    3
-   ],
-   [
-    "#therapy",
-    3
+    "#connection",
+    2
    ],
    [
     "#peopleskills",
     2
    ],
    [
-    "#scienceofpeople",
+    "#healing",
     2
    ],
    [
-    "#newyear",
+    "#awakening",
     2
    ],
    [
-    "#connection",
+    "#spirituality",
     2
    ],
    [
@@ -793,19 +804,15 @@
     2
    ],
    [
-    "#lewishowes",
+    "#motivation",
     2
    ],
    [
-    "#greatness",
+    "#lawofattraction",
     2
    ],
    [
-    "#chasinggreatness",
-    2
-   ],
-   [
-    "#neuroscience",
+    "#abrahamhicks",
     2
    ],
    [
@@ -820,115 +827,111 @@
  },
  "wissen": {
   "hook_frage": {
-   "mit": 0.9,
+   "mit": 0.94,
    "ohne": 1.04,
-   "quote_ab_3_mit": 0.084,
-   "quote_ab_3_ohne": 0.133,
-   "n_mit": 167
+   "quote_ab_3_mit": 0.106,
+   "quote_ab_3_ohne": 0.135,
+   "n_mit": 160
   },
   "hook_zahl": {
    "mit": 0.85,
-   "ohne": 1.02,
-   "quote_ab_3_mit": 0.113,
-   "quote_ab_3_ohne": 0.122,
-   "n_mit": 142
+   "ohne": 1.04,
+   "quote_ab_3_mit": 0.114,
+   "quote_ab_3_ohne": 0.131,
+   "n_mit": 132
   },
   "hook_du": {
-   "mit": 0.99,
+   "mit": 0.96,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.098,
-   "quote_ab_3_ohne": 0.125,
-   "n_mit": 112
+   "quote_ab_3_mit": 0.103,
+   "quote_ab_3_ohne": 0.133,
+   "n_mit": 107
   },
   "hook_warum_wie": {
-   "mit": 0.95,
+   "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.078,
-   "quote_ab_3_ohne": 0.128,
-   "n_mit": 102
+   "quote_ab_3_mit": 0.09,
+   "quote_ab_3_ohne": 0.135,
+   "n_mit": 100
   },
   "hook_negativ": {
-   "mit": 1.13,
+   "mit": 1.22,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.154,
-   "quote_ab_3_ohne": 0.118,
-   "n_mit": 39
+   "quote_ab_3_mit": 0.182,
+   "quote_ab_3_ohne": 0.124,
+   "n_mit": 33
   },
   "cta_folgen": {
-   "mit": 1.04,
+   "mit": 1.0,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.109,
-   "quote_ab_3_ohne": 0.121,
+   "quote_ab_3_mit": 0.125,
+   "quote_ab_3_ohne": 0.128,
    "n_mit": 64
   },
   "cta_teilen": {
-   "mit": 1.04,
+   "mit": 1.05,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.05,
-   "quote_ab_3_ohne": 0.122,
-   "n_mit": 20
+   "quote_ab_3_mit": 0.048,
+   "quote_ab_3_ohne": 0.13,
+   "n_mit": 21
   },
   "cta_link_bio": {
-   "mit": 1.01,
+   "mit": 0.98,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.115,
-   "quote_ab_3_ohne": 0.12,
-   "n_mit": 26
+   "quote_ab_3_mit": 0.12,
+   "quote_ab_3_ohne": 0.128,
+   "n_mit": 25
   },
   "cta_frage_am_ende": {
    "mit": 0.97,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.118,
-   "quote_ab_3_ohne": 0.12,
-   "n_mit": 34
+   "quote_ab_3_mit": 0.125,
+   "quote_ab_3_ohne": 0.128,
+   "n_mit": 32
   },
   "caption_unter_150": {
    "mit": 1.0,
-   "ohne": 1.0,
-   "quote_ab_3_mit": 0.122,
-   "quote_ab_3_ohne": 0.116,
-   "n_mit": 400
+   "ohne": 0.99,
+   "quote_ab_3_mit": 0.129,
+   "quote_ab_3_ohne": 0.126,
+   "n_mit": 349
   },
   "caption_ueber_600": {
-   "mit": 0.92,
+   "mit": 0.95,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.077,
-   "quote_ab_3_ohne": 0.124,
-   "n_mit": 52
+   "quote_ab_3_mit": 0.098,
+   "quote_ab_3_ohne": 0.13,
+   "n_mit": 51
   },
   "keine_hashtags": {
-   "mit": 1.02,
-   "ohne": 0.96,
-   "quote_ab_3_mit": 0.125,
-   "quote_ab_3_ohne": 0.113,
-   "n_mit": 383
+   "mit": 1.01,
+   "ohne": 0.97,
+   "quote_ab_3_mit": 0.122,
+   "quote_ab_3_ohne": 0.137,
+   "n_mit": 370
   },
   "hashtags_1_bis_5": {
    "mit": 0.98,
    "ohne": 1.0,
-   "quote_ab_3_mit": 0.115,
-   "quote_ab_3_ohne": 0.123,
-   "n_mit": 243
+   "quote_ab_3_mit": 0.142,
+   "quote_ab_3_ohne": 0.12,
+   "n_mit": 204
   },
   "top_hashtags_bei_ausreissern": [
+   [
+    "#galileo",
+    9
+   ],
+   [
+    "#wissen",
+    8
+   ],
    [
     "#howitsmade",
     7
    ],
    [
-    "#galileo",
-    7
-   ],
-   [
-    "#wissen",
-    6
-   ],
-   [
     "#silvester",
-    4
-   ],
-   [
-    "#rs",
     4
    ],
    [
@@ -940,19 +943,11 @@
     4
    ],
    [
-    "#fyp",
-    3
-   ],
-   [
     "#rs6",
     3
    ],
    [
-    "#fakten",
-    3
-   ],
-   [
-    "#ecofriendly",
+    "#rs",
     3
    ],
    [
@@ -968,7 +963,19 @@
     3
    ],
    [
+    "#terrax",
+    3
+   ],
+   [
     "#böller",
+    2
+   ],
+   [
+    "#feuerwerk",
+    2
+   ],
+   [
+    "#fyp",
     2
    ]
   ]
