@@ -12,6 +12,7 @@ on:
         required: false
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: html-produce
   cancel-in-progress: false
@@ -25,7 +26,7 @@ jobs:
       - id: f
         run: |
           if [ -n "${{ github.event.inputs.v }}" ]; then L="${{ github.event.inputs.v }}"; else
-            L=$(for d in youtube/*/v*/; do k=$(basename $(dirname $d)); n=$(basename $d); [ ! -f youtube/$k/PAUSE ] && [ -f $d/script.json ] && [ -f $d/index.html ] && [ ! -f $d/produced.json ] && echo $k:$n; done | sort | head -1); fi
+            L=$(python3 youtube/html/next_open.py); fi
           echo "v=$L" >> $GITHUB_OUTPUT; echo "Offen: $L"
   tts:
     needs: find
@@ -124,3 +125,11 @@ jobs:
           rm -f youtube/html/_outro_run.html
           V="${{ needs.find.outputs.v }}"; K=${V%%:*}; case "$K" in htmltest*) export SKIP_QUEUE=1;; esac
           bash youtube/safe_commit.sh $K ${V#*:} "YouTube HTML Stil produziert: $V"
+      - name: Naechstes offenes Video anstossen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull -q --rebase || true
+          N=$(python3 youtube/html/next_open.py)
+          echo "Naechstes: $N"
+          if [ -n "$N" ]; then gh workflow run html_produce.yml -R ${{ github.repository }} -f v=$N; fi
