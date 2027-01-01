@@ -1,0 +1,55 @@
+{
+ "duration": 39.29,
+ "sentences": [
+  {
+   "text": "One wrong unit destroys a hundred twenty five million dollar spacecraft.",
+   "start": 0.0,
+   "end": 3.717
+  },
+  {
+   "text": "It flies for nine and a half months, all the way to Mars.",
+   "start": 3.837,
+   "end": 6.881
+  },
+  {
+   "text": "On the way, small thrusters nudge it. Software on Earth adds up every push.",
+   "start": 7.001,
+   "end": 12.244
+  },
+  {
+   "text": "But one program reports those pushes in pounds. The other one expects newtons.",
+   "start": 12.364,
+   "end": 16.865
+  },
+  {
+   "text": "So every push is really four and a half times stronger than they think.",
+   "start": 16.985,
+   "end": 20.487
+  },
+  {
+   "text": "The navigators sense that something is off. But nobody files the official form.",
+   "start": 20.607,
+   "end": 25.246
+  },
+  {
+   "text": "It should pass two hundred twenty six kilometers above Mars. It comes in at fifty seven.",
+   "start": 25.366,
+   "end": 30.519
+  },
+  {
+   "text": "It slips behind the planet. And it never calls home again.",
+   "start": 30.639,
+   "end": 33.976
+  },
+  {
+   "text": "This channel runs on AI autopilot.",
+   "start": 34.096,
+   "end": 36.326
+  },
+  {
+   "text": "Follow it, the next video drops tomorrow.",
+   "start": 36.446,
+   "end": 38.77
+  }
+ ]
+}
