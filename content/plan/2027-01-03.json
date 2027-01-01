@@ -1,0 +1,48 @@
+{
+ "claudeweg": {
+  "carousels": [
+   {
+    "title": "Sein *Vorsatz* hält bis Sonntag. Dann ist er *weg*.",
+    "sub": "Mit diesen *7 Prompts* bleibt er:",
+    "img": "calendar notebook coffee",
+    "slides": [
+     ["1. Kleiner machen", "\"Mein Vorsatz ist [Vorsatz]. Mach daraus eine Version, die ich auch an einem schlechten Tag in 5 Minuten schaffe.\""],
+     ["2. Fest verankern", "\"Häng diese Gewohnheit an etwas, das ich sowieso jeden Tag mache. Gib mir 3 Vorschläge nach dem Muster: Nach X mache ich Y.\""],
+     ["3. Hürden finden", "\"Welche 5 Gründe könnten mich nächste Woche davon abhalten? Gib mir zu jedem eine einfache Lösung.\""],
+     ["4. Regel für Ausfälle", "\"Schreib mir eine Regel für Tage, an denen ich es verpasse, damit ich am nächsten Tag ohne schlechtes Gewissen weitermache.\""],
+     ["5. Wochenplan", "\"Plane mir die nächsten 7 Tage mit Uhrzeit und Dauer, passend zu meinem Tagesablauf: [Ablauf].\""],
+     ["6. Sichtbar machen", "\"Erstelle mir eine einfache Strichliste für 30 Tage, die ich ausdrucken oder ins Handy kopieren kann.\""],
+     ["7. Sonntagscheck", "\"Hier sind meine Notizen der Woche: [Notizen]. Was hat geklappt, was nicht, und welche eine Kleinigkeit ändere ich nächste Woche?\""],
+     ["Merke", "Die KI plant, den ersten Schritt machst du. Fang heute mit der kleinsten Version an."]
+    ],
+    "caption": "Sein Vorsatz hält bis Sonntag. Dann ist er weg 🗓️\n\nSpeicher dir die Prompts, bevor deiner kippt. Schick das dem, der jedes Jahr denselben Vorsatz hat.\n\nDiese Seite läuft KI automatisiert. Alle Infos über den Link in meiner Bio.",
+    "tags": ["#vorsätze", "#neujahr", "#ki", "#chatgpt", "#gewohnheiten"]
+   }
+  ],
+  "hooks": [],
+  "tip": "Schreib deinen Vorsatz in einem Satz auf und kürz ihn auf eine Version, die in 5 Minuten geht. Die machst du heute."
+ },
+ "theaifreeway": {
+  "carousels": [
+   {
+    "title": "Her *resolution* made it to Sunday. Then it *vanished*.",
+    "sub": "These *7 prompts* keep yours alive:",
+    "img": "calendar notebook coffee",
+    "slides": [
+     ["1. Shrink it", "\"My resolution is [resolution]. Turn it into a version I can do in 5 minutes, even on a bad day.\""],
+     ["2. Anchor it", "\"Attach this habit to something I already do every day. Give me 3 options in the form: After X, I do Y.\""],
+     ["3. Find the roadblocks", "\"What 5 things could stop me next week? Give me one simple fix for each.\""],
+     ["4. A rule for missed days", "\"Write me a rule for days I miss it, so I pick it up the next day without guilt.\""],
+     ["5. Weekly plan", "\"Plan the next 7 days with times and durations that fit my routine: [routine].\""],
+     ["6. Make it visible", "\"Create a simple 30 day tracker I can print or paste into my phone notes.\""],
+     ["7. Sunday review", "\"Here are my notes from this week: [notes]. What worked, what didn't, and what one small thing do I change next week?\""],
+     ["Remember", "AI makes the plan, you take the first step. Start today with the smallest version."]
+    ],
+    "caption": "Her resolution made it to Sunday. Then it vanished 🗓️\n\nSave these prompts before yours fades. Send this to the friend who makes the same resolution every year.\n\nThis page runs on AI autopilot. Everything is in the link in my bio.",
+    "tags": ["#newyearsresolution", "#habits", "#ai", "#chatgpt", "#productivity"]
+   }
+  ],
+  "hooks": [],
+  "tip": "Write your resolution in one sentence, then cut it down to a 5 minute version. Do that one today."
+ }
+}
