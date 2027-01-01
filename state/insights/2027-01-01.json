@@ -1,0 +1,3739 @@
+{
+ "generated": "2027-01-01T12:57:28.577101+00:00",
+ "accounts": {
+  "claudeweg": {
+   "info": {
+    "id": "17841470620113460",
+    "followers_count": 2,
+    "media_count": 115,
+    "username": "claudeweg"
+   },
+   "media": [
+    {
+     "id": "18671405359036395",
+     "caption": "Du willst 2027 online verkaufen, aber weißt nicht was? 💡\n\nSpeicher dir die Prompts für dein erstes Produkt. Schick das d",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhpxvXtl3Al/",
+     "timestamp": "2027-01-01T12:14:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17887647867627625",
+     "caption": "8.000 Bitcoin liegen im Müll 💾\n\nEin wahrer Fall aus Wales, und die Suche ging bis vor Gericht. Schick das dem, der nie e",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhpWeHMB1-A/",
+     "timestamp": "2027-01-01T08:16:25+0000",
+     "insights": {
+      "reach": 31,
+      "saved": 0,
+      "shares": 0,
+      "views": 34,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 11639,
+      "reels_skip_rate": 39.4
+     }
+    },
+    {
+     "id": "18111124070640828",
+     "caption": "Dein Vorsatz startet heute. Im Februar ist er weg? 🗓️\n\nSpeicher dir die Prompts für die erste Woche. Schick das dem, der",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhpVw_HjwbO/",
+     "timestamp": "2027-01-01T08:09:49+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18131233759902227",
+     "caption": "Hier entscheidet kein Mensch, was morgen erscheint ⚙️\n\nSo läuft die Planung jeden Tag. Schick das dem, der seine Beiträg",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnWyn9DhgU/",
+     "timestamp": "2026-12-31T13:40:18+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17905407534512290",
+     "caption": "Du hast 2026 Ideen gesammelt und keine umgesetzt? 📒\n\nSpeicher dir die Prompts für den Januar. Schick das dem, der jede W",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnMn0zG52t/",
+     "timestamp": "2026-12-31T12:11:41+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17934826959440622",
+     "caption": "Der Ring geht nicht mehr ab? Nicht ziehen! 💍\n\nMit Zahnseide wandert er Runde für Runde vom Finger. Finger blau oder taub",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhmyCrbh-Lu/",
+     "timestamp": "2026-12-31T08:19:41+0000",
+     "insights": {
+      "reach": 129,
+      "saved": 0,
+      "shares": 0,
+      "views": 132,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 8861,
+      "reels_skip_rate": 56.6
+     }
+    },
+    {
+     "id": "17883561216566412",
+     "caption": "Mitternacht, und dein Handy ist voller Neujahrsgrüße 🎆\n\nSpeicher dir die Prompts für heute Nacht. Schick das dem, der je",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhmxRN5Gstr/",
+     "timestamp": "2026-12-31T08:12:26+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17993762310106085",
+     "caption": "Um 9 Uhr erscheint hier ein Beitrag. Niemand stellt dafür einen Wecker.\n\nSo entscheidet diese Seite, wann gepostet wird:",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkyFV9FFkM/",
+     "timestamp": "2026-12-30T13:41:13+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17901919947684495",
+     "caption": "Besucher entscheiden schnell, ob sie bleiben. Mit KI schreibst du eine Bio, die sofort klar ist.\n\nSo gehst du vor, in 7 ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhkn3e6Db6s/",
+     "timestamp": "2026-12-30T12:11:47+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18103039979400081",
+     "caption": "1000 Grad in deiner Hand 🎇\n\nDie Funken sind nicht das Problem. Schick das dem, der Kindern Wunderkerzen in die Hand drüc",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhkM0_mJsBo/",
+     "timestamp": "2026-12-30T08:16:07+0000",
+     "insights": {
+      "reach": 114,
+      "saved": 0,
+      "shares": 0,
+      "views": 126,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 9921,
+      "reels_skip_rate": 49.6
+     }
+    },
+    {
+     "id": "18169109428498185",
+     "caption": "Dein Vorsatz für 2027 ist zu groß? Die KI zerlegt ihn in kleine Wochenschritte.\n\nDie 7 Prompts dafür:\n\nSpeicher dir den ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkMYTcnvB5/",
+     "timestamp": "2026-12-30T08:11:36+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17881206903586352",
+     "caption": "Woher kommen die Bilder auf dieser Seite? Kein Fotograf, keine geklauten Fotos.\n\nSo entsteht jedes Deckblatt:\n\nSpeicher ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiMz4Gj93l/",
+     "timestamp": "2026-12-29T13:36:53+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18028330652941920",
+     "caption": "70 km/h, direkt aufs Auge? 🍾\n\nUnd etwas in der Flasche ist noch 20 mal schneller. Schick das dem, der an Silvester die F",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhiDTJFqfL7/",
+     "timestamp": "2026-12-29T12:14:11+0000",
+     "insights": {
+      "reach": 103,
+      "saved": 0,
+      "shares": 0,
+      "views": 113,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 8149,
+      "reels_skip_rate": 39.4
+     }
+    },
+    {
+     "id": "18041913347850874",
+     "caption": "Du weißt nicht, was deine Zielgruppe wirklich fragt? Die Antworten liegen schon da.\n\nSo findest du sie mit KI in 7 Schri",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiCd-PDaMw/",
+     "timestamp": "2026-12-29T12:06:29+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18122532143124033",
+     "caption": "Versinkst du im Treibsand ganz?\n\nIm Film zieht er dich komplett runter. Die Physik sagt etwas anderes, und die echte Gef",
+     "comments_count": 0,
+     "like_count": 2,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhhn5-MB2KW/",
+     "timestamp": "2026-12-29T08:14:51+0000",
+     "insights": {
+      "reach": 117,
+      "saved": 0,
+      "shares": 0,
+      "views": 124,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 12309,
+      "reels_skip_rate": 42.6
+     }
+    },
+    {
+     "id": "18033461339871681",
+     "caption": "Du schreibst jede Caption von Null? Mit diesen Prompts klingt die KI wie du.\n\nDie 7 Schritte dafür:\n\nSpeicher dir den Be",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhhnFMQnnOB/",
+     "timestamp": "2026-12-29T08:07:11+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18075401240788817",
+     "caption": "Was passiert, wenn bei dieser Seite etwas schiefgeht? Kein Mensch drückt auf Neu laden.\n\nSo geht das System mit Fehlern ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhfoE5Qkqqe/",
+     "timestamp": "2026-12-28T13:37:26+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 6,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18169543120496130",
+     "caption": "Das neue Jahr beginnt in 4 Tagen. So planst du mit KI dein erstes digitales Produkt.\n\nEin 4 Wochen Plan:\n\nSpeicher dir d",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhfdpEyG2ev/",
+     "timestamp": "2026-12-28T12:06:14+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18225155875363426",
+     "caption": "Geht die Flugzeugtür mitten im Flug auf?\n\nDer Griff ist für jeden erreichbar. Trotzdem hält etwas die Tür zu, das du nic",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhfDA9KiZPL/",
+     "timestamp": "2026-12-28T08:13:58+0000",
+     "insights": {
+      "reach": 104,
+      "saved": 0,
+      "shares": 0,
+      "views": 113,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 11552,
+      "reels_skip_rate": 37.5
+     }
+    },
+    {
+     "id": "17921157543668083",
+     "caption": "Tabellen machen dich wahnsinnig? Die KI schreibt dir die Formel und erklärt sie.\n\nDie 7 Prompts dafür:\n\nSpeicher dir den",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhfCSDFiXdp/",
+     "timestamp": "2026-12-28T08:07:10+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17960384568308289",
+     "caption": "Deine Nachricht reist über den Meeresboden\n\nDas Internet zwischen den Kontinenten hängt an Kabeln, kaum dicker als ein G",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhdDOSuTNfS/",
+     "timestamp": "2026-12-27T13:37:32+0000",
+     "insights": {
+      "reach": 103,
+      "saved": 0,
+      "shares": 0,
+      "views": 106,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 10065,
+      "reels_skip_rate": 48
+     }
+    },
+    {
+     "id": "18423469837080328",
+     "caption": "Woher weiß diese Seite, was funktioniert? Sie misst sich selbst, jeden Tag.\n\nSo läuft die tägliche Auswertung:\n\nSpeicher",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhdDKsODgdR/",
+     "timestamp": "2026-12-27T13:36:24+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18113417627364069",
+     "caption": "So viele Disketten passen in dein Handy\n\nRund 87.000 Stück für 128 Gigabyte. Und trotzdem ist die Diskette bis heute das",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhc46cChUEU/",
+     "timestamp": "2026-12-27T12:07:17+0000",
+     "insights": {
+      "reach": 64,
+      "saved": 0,
+      "shares": 0,
+      "views": 66,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4841,
+      "reels_skip_rate": 63.1
+     }
+    },
+    {
+     "id": "18120569822185411",
+     "caption": "Du hast eine Idee, aber keinen Namen? So findest du mit KI einen, der wirklich passt.\n\nIn 7 Schritten:\n\nSpeicher dir den",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhc42Yij6n-/",
+     "timestamp": "2026-12-27T12:06:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18076658618788267",
+     "caption": "Hilft Springen im abstürzenden Aufzug?\n\nDie beliebteste Überlebensidee der Welt hat ein Problem.\n\nDieser Kanal läuft KI ",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhcd-unpiuw/",
+     "timestamp": "2026-12-27T08:11:53+0000",
+     "insights": {
+      "reach": 544,
+      "saved": 0,
+      "shares": 0,
+      "views": 580,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 13905,
+      "reels_skip_rate": 35
+     }
+    },
+    {
+     "id": "18151839580586910",
+     "caption": "Deine Mails werden nicht zu Ende gelesen? Mit KI werden sie kurz und klar.\n\nDie 7 Prompts dafür:\n\nSpeicher dir den Beitr",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhcdhTpl6J0/",
+     "timestamp": "2026-12-27T08:07:27+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17900856093616843",
+     "caption": "Warum ein Fehler Bug heißt\n\nDer bekannteste Fehler der Computergeschichte war ein Insekt.\n\nDieser Kanal läuft KI automat",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhaeer5zozE/",
+     "timestamp": "2026-12-26T13:37:43+0000",
+     "insights": {
+      "reach": 19,
+      "saved": 0,
+      "shares": 0,
+      "views": 20,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7995,
+      "reels_skip_rate": 63.2
+     }
+    },
+    {
+     "id": "18363102802170361",
+     "caption": "Diese Seite hat einen Tagesablauf. Nur sitzt kein Mensch davor.\n\nSo sieht ein Tag hinter den Kulissen aus:\n\nSpeicher dir",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhaeZyADsf2/",
+     "timestamp": "2026-12-26T13:36:41+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18118756829125599",
+     "caption": "Warum du Ampeln anklickst\n\nEin kleines Kästchen mit einer langen Geschichte.\n\nDieser Kanal läuft KI automatisiert. Wills",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhaUEMEBBvl/",
+     "timestamp": "2026-12-26T12:06:59+0000",
+     "insights": {
+      "reach": 11,
+      "saved": 0,
+      "shares": 0,
+      "views": 13,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3913,
+      "reels_skip_rate": 63.6
+     }
+    },
+    {
+     "id": "18114704180576562",
+     "caption": "Viele Produktseiten übertreiben. Mit KI schreibst du eine, die erklärt statt verspricht.\n\nDie 7 Bausteine mit Prompt:\n\nS",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhaUC4HjFYQ/",
+     "timestamp": "2026-12-26T12:06:10+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18059631725816867",
+     "caption": "Der Test, den KI 2025 bestanden hat\n\n75 Jahre nach Turing. Die Studie ist ein Preprint, noch nicht begutachtet.\n\nDieser ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhZ4-NXgJwF/",
+     "timestamp": "2026-12-26T08:10:02+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2375,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "17897122749686668",
+     "caption": "Deine KI fängt jedes Mal bei null an? Schreib ihr einmal ein Profil, und jeder Chat kennt dich.\n\nSo baust du es in 7 Sch",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhZ46_2DVud/",
+     "timestamp": "2026-12-26T08:09:20+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18198974998408247",
+     "caption": "Tippst du deine Preise in jede DM neu?\n\nGib drei Infos ein, in 24 Stunden steht deine Landingpage. Mit KI gebaut, fertig",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhYU5TkAiF1/",
+     "timestamp": "2026-12-25T17:35:36+0000",
+     "insights": {
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "views": 3,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1107,
+      "reels_skip_rate": 100
+     }
+    },
+    {
+     "id": "17922072912473399",
+     "caption": "Warum KI nicht weiß, welcher Tag ist\n\nEin Satz im Prompt löst das Problem: Such im Netz, bevor du antwortest.\n\nDieser Ka",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhX5p33toGu/",
+     "timestamp": "2026-12-25T13:37:31+0000",
+     "insights": {
+      "reach": 7,
+      "saved": 0,
+      "shares": 0,
+      "views": 7,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2447,
+      "reels_skip_rate": 71.4
+     }
+    },
+    {
+     "id": "17947615878391436",
+     "caption": "Warum deine KI-Antworten mittelmäßig sind und die Formel, die das sofort ändert.\n\nDie 5 Bausteine:\n\nSpeicher dir den Bei",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhX5j2RDlTx/",
+     "timestamp": "2026-12-25T13:36:16+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18513715267100408",
+     "caption": "Warum KI Fakten erfindet\n\nDarum: Bei Zahlen und Fakten immer nach der Quelle fragen.\n\nDieser Kanal läuft KI automatisier",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhXvPr3tmRD/",
+     "timestamp": "2026-12-25T12:06:36+0000",
+     "insights": {
+      "reach": 14,
+      "saved": 1,
+      "shares": 0,
+      "views": 15,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 2568,
+      "reels_skip_rate": 64.3
+     }
+    },
+    {
+     "id": "18117775696896172",
+     "caption": "Die meisten bauen zuerst das Produkt und suchen dann Käufer. Prüfe es vorher. Mit 7 Prompts.\n\nSo testest du eine Produkt",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhXvLX8jSLf/",
+     "timestamp": "2026-12-25T12:05:32+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18130927556301667",
+     "caption": "Warum KI nicht zählen kann\n\nEin Grund, warum du KI Aufgaben immer in kleine Schritte zerlegen solltest.\n\nDieser Kanal lä",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhXT6rmMGfD/",
+     "timestamp": "2026-12-25T08:07:48+0000",
+     "insights": {
+      "reach": 13,
+      "saved": 0,
+      "shares": 0,
+      "views": 13,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1440,
+      "reels_skip_rate": 92.3
+     }
+    },
+    {
+     "id": "18136458937935887",
+     "caption": "Zwischen den Jahren ist es ruhig. Nutze eine Stunde und lass die KI deinen Papierkram sortieren.\n\nDie 7 Aufgaben mit Pro",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhXT4TejdPL/",
+     "timestamp": "2026-12-25T08:07:10+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17975048331233562",
+     "caption": "Wohin führt eigentlich dein Link in der Bio?\n\nGib drei Infos ein, in 24 Stunden steht deine Landingpage. Mit KI gebaut, ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhVw4hUhyqJ/",
+     "timestamp": "2026-12-24T17:42:15+0000",
+     "insights": {
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "views": 6,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1497,
+      "reels_skip_rate": 83.3
+     }
+    }
+   ]
+  },
+  "theaifreeway": {
+   "info": {
+    "id": "17841480402443410",
+    "followers_count": 4,
+    "media_count": 96,
+    "username": "the.ai.freeway"
+   },
+   "media": [
+    {
+     "id": "18012001734010924",
+     "caption": "One typo. $150 million gone. ⌨️\n\nFebruary 28, 2017. One wrong entry took down a big piece of the internet. Send this to ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhob4QIiyhi/",
+     "timestamp": "2026-12-31T23:44:44+0000",
+     "insights": {
+      "reach": 104,
+      "saved": 0,
+      "shares": 0,
+      "views": 108,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 9052,
+      "reels_skip_rate": 43.3
+     }
+    },
+    {
+     "id": "17974429500229157",
+     "caption": "No human decides what gets posted here tomorrow ⚙️\n\nThis is how the planning runs every day. Send this to the friend who",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhob1M4DRLd/",
+     "timestamp": "2026-12-31T23:43:45+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18046704731778236",
+     "caption": "You collected ideas in 2026 and launched none? 📒\n\nSave these prompts for January. Send this to the friend with a new bus",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhn2zjPHpHg/",
+     "timestamp": "2026-12-31T18:20:02+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18088203458751490",
+     "caption": "Midnight, and your phone is full of New Year texts 🎆\n\nSave these prompts for tonight. Send this to the friend who always",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnaaBNFnV4/",
+     "timestamp": "2026-12-31T14:11:53+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17976883668207375",
+     "caption": "$460 million gone in 45 minutes 💸\n\nAugust 1, 2012. One server missed one update. Send this to someone who pushes code on",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhl25UuBE_x/",
+     "timestamp": "2026-12-30T23:43:08+0000",
+     "insights": {
+      "reach": 123,
+      "saved": 0,
+      "shares": 0,
+      "views": 137,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 15427,
+      "reels_skip_rate": 29.8
+     }
+    },
+    {
+     "id": "18005510148012604",
+     "caption": "A post goes up here at 9 am. Nobody sets an alarm for it.\n\nHow this page decides when to post:\n\nSave this post so you ca",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhl22dYDaiL/",
+     "timestamp": "2026-12-30T23:42:08+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18015556766776453",
+     "caption": "Visitors decide fast whether to stay. With AI you write a bio that's instantly clear.\n\nHere's how, in 7 steps:\n\nSave thi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhlQ3yigGwi/",
+     "timestamp": "2026-12-30T18:10:05+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17950199943396935",
+     "caption": "Your goal for 2027 is too big? AI breaks it into small weekly steps.\n\nHere are the 7 prompts:\n\nSave this post so you can",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhk1da1Dxzo/",
+     "timestamp": "2026-12-30T14:10:33+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18032841014767172",
+     "caption": "A $91,250 late fee. For one movie. 📼\n\nBlame the year 2000. Send this to someone who still fears late fees.\n\nThis channel",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhjSAR2h0ZY/",
+     "timestamp": "2026-12-29T23:42:18+0000",
+     "insights": {
+      "reach": 109,
+      "saved": 0,
+      "shares": 0,
+      "views": 117,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 12940,
+      "reels_skip_rate": 30.6
+     }
+    },
+    {
+     "id": "18138318859844153",
+     "caption": "Where do the images on this page come from? No photographer, no stolen photos.\n\nHow every cover is made:\n\nSave this post",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhjR-1LDq2P/",
+     "timestamp": "2026-12-29T23:41:18+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18135323323847957",
+     "caption": "Not sure what your audience really asks? The answers are already out there.\n\nHow to find them with AI in 7 steps:\n\nSave ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhisbxTpBwY/",
+     "timestamp": "2026-12-29T18:13:13+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18110708686997019",
+     "caption": "Writing every caption from scratch? With these prompts AI sounds like you.\n\nThe 7 steps:\n\nSave this post so you can find",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiQfznFLJE/",
+     "timestamp": "2026-12-29T14:09:06+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17921825295503217",
+     "caption": "The first computer mouse was made of wood\n\nCalifornia, 1964. One little block of wood, and the inventor never got a cent",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhgszY0BiTL/",
+     "timestamp": "2026-12-28T23:40:28+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "18131953837928169",
+     "caption": "What happens when something goes wrong on this page? Nobody hits refresh.\n\nHow the system handles errors:\n\nSave this pos",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhgswwhGn0-/",
+     "timestamp": "2026-12-28T23:37:46+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18109619549539431",
+     "caption": "The new year starts in 4 days. Plan your first digital product with AI.\n\nA 4 week plan:\n\nSave this post so you can find ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhgHOtDmAkB/",
+     "timestamp": "2026-12-28T18:09:51+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18059819495589929",
+     "caption": "Spreadsheets drive you crazy? AI writes the formula and explains it.\n\nThe 7 prompts for it:\n\nSave this post so you can f",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhfreroFKsC/",
+     "timestamp": "2026-12-28T14:07:09+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17920850952589190",
+     "caption": "The first webcam watched a coffee pot\n\nCambridge, 1991. A tiny grey picture that millions of people looked at.\n\nThis cha",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DheIBjrOhUc/",
+     "timestamp": "2026-12-27T23:38:33+0000",
+     "insights": {
+      "reach": 81,
+      "saved": 0,
+      "shares": 0,
+      "views": 100,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 16675,
+      "reels_skip_rate": 38.6
+     }
+    },
+    {
+     "id": "18174081217474805",
+     "caption": "How does this page know what works? It measures itself, every day.\n\nHere's the daily review:\n\nSave this post so you can ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DheH-23ieoX/",
+     "timestamp": "2026-12-27T23:37:54+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18151424860589118",
+     "caption": "You have an idea but no name? Here's how AI helps you find one that actually fits.\n\nIn 7 steps:\n\nSave this post so you c",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhdiR6XI7-3/",
+     "timestamp": "2026-12-27T18:08:29+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18175541692414447",
+     "caption": "The chess robot from 1770\n\nIt fooled audiences for decades. The secret was sitting inside the box.\n\nThis channel runs on",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhdGnU3B5ZA/",
+     "timestamp": "2026-12-27T14:07:19+0000",
+     "insights": {
+      "reach": 108,
+      "saved": 0,
+      "shares": 0,
+      "views": 129,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 14408,
+      "reels_skip_rate": 39.1
+     }
+    },
+    {
+     "id": "18033918230872135",
+     "caption": "People don't finish your emails? With AI they get short and clear.\n\nThe 7 prompts:\n\nSave this post so you can find it ag",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhdGlzlkkxA/",
+     "timestamp": "2026-12-27T14:06:21+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17916273483311312",
+     "caption": "The first computer bug was a real bug\n\nHarvard, 1947. The moth is still taped to the page.\n\nThis channel runs on AI auto",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhbjV6zCmHd/",
+     "timestamp": "2026-12-26T23:39:31+0000",
+     "insights": {
+      "reach": 104,
+      "saved": 0,
+      "shares": 0,
+      "views": 124,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 14293,
+      "reels_skip_rate": 30.5
+     }
+    },
+    {
+     "id": "18358482727265088",
+     "caption": "This page has a daily routine. There's just no human sitting in front of it.\n\nA day behind the scenes:\n\nSave this post s",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhbjRnEic66/",
+     "timestamp": "2026-12-26T23:38:41+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18084459674407513",
+     "caption": "Most product pages overpromise. With AI you can write one that explains instead.\n\nThe 7 building blocks with prompts:\n\nS",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dha9G8ED18T/",
+     "timestamp": "2026-12-26T18:05:00+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18673576651032240",
+     "caption": "The test AI passed in 2025\n\n75 years after Turing. The study is a preprint and not yet peer reviewed.\n\nThis channel runs",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhah9sQILp5/",
+     "timestamp": "2026-12-26T14:08:17+0000",
+     "insights": {
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "views": 6,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4351,
+      "reels_skip_rate": 50
+     }
+    },
+    {
+     "id": "18390676186238995",
+     "caption": "Your AI starts from zero every time? Write it a profile once, and every chat knows you.\n\nBuild it in 7 steps:\n\nSave this",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhah2KWjC6K/",
+     "timestamp": "2026-12-26T14:06:46+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18003907959018576",
+     "caption": "Why AI doesn't know what day it is\n\nOne line in your prompt fixes it: search the web before you answer.\n\nThis channel ru",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhY-cr-MxPy/",
+     "timestamp": "2026-12-25T23:38:42+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 707,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "18139249444740822",
+     "caption": "Why your AI answers are average and the formula that fixes it instantly.\n\nThe 5 building blocks:\n\nSave this post so you ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhY-bgPEjMm/",
+     "timestamp": "2026-12-25T23:38:03+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18140130547883087",
+     "caption": "Still typing your prices into every DM?\n\nAnswer three questions and get your landing page within 24 hours. Built with AI",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhYfRg8Oee2/",
+     "timestamp": "2026-12-25T19:06:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "18123578111066623",
+     "caption": "Why AI makes things up\n\nThat's why you should always ask for the source when numbers matter.\n\nThis channel runs on AI au",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhYYqobCnZc/",
+     "timestamp": "2026-12-25T18:08:31+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "18115719902525345",
+     "caption": "Most people build the product first and look for buyers later. Test it before. With 7 prompts.\n\nHow to test a product id",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhYYno2CVey/",
+     "timestamp": "2026-12-25T18:07:50+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18050471741895017",
+     "caption": "Why AI can't count letters\n\nOne reason to always break AI tasks into small steps.\n\nThis channel runs on AI autopilot. Wa",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhX9MOav2OK/",
+     "timestamp": "2026-12-25T14:08:27+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4344,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "17918242542597184",
+     "caption": "The days between the holidays are quiet. Use one hour and let AI sort your admin.\n\nThe 7 tasks with prompts:\n\nSave this ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhX9JlmlPl6/",
+     "timestamp": "2026-12-25T14:07:48+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18176187460481782",
+     "caption": "The best time to start was yesterday. The second best is now.\n\nSave this for the days when it gets hard.\n\nFollow @the.ai",
+     "comments_count": 0,
+     "like_count": 6,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhWZUlhhD4P/",
+     "timestamp": "2026-12-24T23:35:36+0000",
+     "insights": {
+      "reach": 107,
+      "saved": 0,
+      "shares": 1,
+      "views": 120,
+      "total_interactions": 7,
+      "ig_reels_avg_watch_time": 3056,
+      "reels_skip_rate": 63
+     }
+    },
+    {
+     "id": "17938654626425655",
+     "caption": "It's Christmas Eve. This page still posts. Because everything is planned two days ahead.\n\nThe process behind it:\n\nSave t",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhWZS-GksQw/",
+     "timestamp": "2026-12-24T23:35:07+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18059196569819145",
+     "caption": "Where does your link in bio send people?\n\nAnswer three questions and get your landing page within 24 hours. Built with A",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhV6R0ChV6O/",
+     "timestamp": "2026-12-24T19:04:23+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 0,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "18056885339606497",
+     "caption": "I can't code. I don't have an agency.\n\nAll the details are behind the link in my bio.\n\nFollow @the.ai.freeway and let AI",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhVzdxvheaK/",
+     "timestamp": "2026-12-24T18:04:56+0000",
+     "insights": {
+      "reach": 108,
+      "saved": 0,
+      "shares": 0,
+      "views": 122,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4017,
+      "reels_skip_rate": 48.6
+     }
+    },
+    {
+     "id": "18193294996420792",
+     "caption": "Visitors don't buy when one question is left open. Here's how AI checks your sales page in 10 minutes.\n\nThe 7 questions ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhVzbrijz3D/",
+     "timestamp": "2026-12-24T18:04:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18122534768043688",
+     "caption": "He who has a why to live can bear almost any how. Friedrich Nietzsche\n\nSave this for the days when it gets hard.\n\nFollow",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhVYRjlv-UK/",
+     "timestamp": "2026-12-24T14:07:23+0000",
+     "insights": {
+      "reach": 102,
+      "saved": 0,
+      "shares": 0,
+      "views": 115,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3996,
+      "reels_skip_rate": 50.5
+     }
+    },
+    {
+     "id": "17999184495069729",
+     "caption": "The year is almost over. These questions give you an honest review in 20 minutes and a plan that actually holds.\n\nThe 7 ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhVYLCNDYT8/",
+     "timestamp": "2026-12-24T14:06:02+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    }
+   ]
+  },
+  "mindsetfabrik": {
+   "info": {
+    "id": "17841409929305056",
+    "followers_count": 0,
+    "media_count": 20,
+    "username": "die.mindsetfabrik"
+   },
+   "media": [
+    {
+     "id": "17996784012080529",
+     "caption": "Warum Vorsätze oft im Februar enden. Und 5 Dinge, die stattdessen helfen.\n\nWeniger Wille, mehr System:\n\nSpeicher dir den",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhpx0Q9Df9b/",
+     "timestamp": "2027-01-01T12:14:55+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18121105181273405",
+     "caption": "Er zieht mit aller Kraft. Die fünf hinter ihm tun nur so 🪢\n\nEin Versuch von 1974 zeigt, was Hilfe mit deiner Kraft macht",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhpWGhrhAma/",
+     "timestamp": "2027-01-01T08:13:23+0000",
+     "insights": {
+      "reach": 117,
+      "saved": 0,
+      "shares": 0,
+      "views": 125,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 13737,
+      "reels_skip_rate": 35
+     }
+    },
+    {
+     "id": "18137198416818450",
+     "caption": "Die 2 Minuten Regel: So trickst du das Aufschieben aus.\n\nIn 5 Schritten:\n\nSpeicher dir den Beitrag, damit du ihn wiederf",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhpV2GmH99t/",
+     "timestamp": "2027-01-01T08:10:32+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17886089889543471",
+     "caption": "Diese Seite postet jeden Tag. Und niemand sitzt dafür am Handy.\n\nSo funktioniert das System:\n\nSpeicher dir den Beitrag, ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnW6NAkoHq/",
+     "timestamp": "2026-12-31T13:41:20+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18133926133913557",
+     "caption": "Warum du morgens keine Energie hast: 5 Ursachen.\n\nNummer 1 macht fast jeder:\n\nSpeicher dir den Beitrag, damit du ihn wie",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnM25jm3Te/",
+     "timestamp": "2026-12-31T12:13:39+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18131677879678047",
+     "caption": "Sie klopft ein Lied. Keiner erkennt es 🎵\n\nFür dich ist alles klar, für andere ist es nur Klopfen. Schick das dem, der im",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhmykjohcGi/",
+     "timestamp": "2026-12-31T08:24:17+0000",
+     "insights": {
+      "reach": 102,
+      "saved": 0,
+      "shares": 0,
+      "views": 110,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 11252,
+      "reels_skip_rate": 43
+     }
+    },
+    {
+     "id": "17953141038367881",
+     "caption": "6 stoische Regeln für einen ruhigen Kopf.\n\nSeit 2000 Jahren bewährt:\n\nSpeicher dir den Beitrag, damit du ihn wiederfinde",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhmxXaxD5dD/",
+     "timestamp": "2026-12-31T08:13:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18024780596984042",
+     "caption": "5 Sätze, die dein Selbstvertrauen zerstören. Und was du stattdessen sagst.\n\nAb heute anders:\n\nSpeicher dir den Beitrag, ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkyYPvlJba/",
+     "timestamp": "2026-12-30T13:43:39+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18365846404175417",
+     "caption": "Disziplin schlägt Motivation. 6 Wege, wie du sie aufbaust.\n\nOhne Willenskraft:\n\nSpeicher dir den Beitrag, damit du ihn w",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhkn_5rjCga/",
+     "timestamp": "2026-12-30T12:12:56+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17891930241524198",
+     "caption": "Denk jetzt nicht an einen weißen Bären 🐻‍❄️\n\nGenau deshalb scheitern Verbote im Kopf. Schick das dem, der gerade etwas v",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhkNO2XCelT/",
+     "timestamp": "2026-12-30T08:19:29+0000",
+     "insights": {
+      "reach": 71,
+      "saved": 0,
+      "shares": 0,
+      "views": 75,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7274,
+      "reels_skip_rate": 46.5
+     }
+    },
+    {
+     "id": "18409084888200465",
+     "caption": "7 Gewohnheiten von Menschen, die nie aufgeben.\n\nNummer 5 ändert alles:\n\nSpeicher dir den Beitrag, damit du ihn wiederfin",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkMeWPnrdb/",
+     "timestamp": "2026-12-30T08:12:25+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17926887297525625",
+     "caption": "Wie diese Seite ohne Handy jeden Tag postet. Der Ablauf dahinter.\n\nIn 6 Schritten:\n\nSpeicher dir den Beitrag, damit du i",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiM6cckedj/",
+     "timestamp": "2026-12-29T13:37:47+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18135493168619926",
+     "caption": "Fluchen hilft wirklich gegen Schmerz\n\nForscher haben es mit Eiswasser getestet. Ein Quatschwort reicht nicht.\n\nDieser Ka",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhiC1iZBMVg/",
+     "timestamp": "2026-12-29T12:10:29+0000",
+     "insights": {
+      "reach": 102,
+      "saved": 0,
+      "shares": 1,
+      "views": 109,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 8803,
+      "reels_skip_rate": 48
+     }
+    },
+    {
+     "id": "17882504337636562",
+     "caption": "Selbstdisziplin ist kein Talent. 5 Wege, wie du sie trainierst.\n\nWie ein Muskel:\n\nSpeicher dir den Beitrag, damit du ihn",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiCiyqADpS/",
+     "timestamp": "2026-12-29T12:07:09+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18662118814062230",
+     "caption": "Fang nie bei null an\n\nZwei geschenkte Stempel, und fast doppelt so viele halten durch.\n\nDieser Kanal läuft KI automatisi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhhnYpXvgoz/",
+     "timestamp": "2026-12-29T08:10:17+0000",
+     "insights": {
+      "reach": 103,
+      "saved": 0,
+      "shares": 0,
+      "views": 110,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 11201,
+      "reels_skip_rate": 45.1
+     }
+    },
+    {
+     "id": "18137893885753888",
+     "caption": "Fokus statt Multitasking: 6 Regeln für konzentriertes Arbeiten.\n\nMehr schaffen in weniger Zeit:\n\nSpeicher dir den Beitra",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhhnJ8GpP_P/",
+     "timestamp": "2026-12-29T08:07:50+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18142962484637850",
+     "caption": "Dir fällt nichts ein? Steh auf.\n\nGehen bringt mehr Ideen. Aber nicht bei jeder Aufgabe.\n\nDieser Kanal läuft KI automatis",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhfCmpTzdeB/",
+     "timestamp": "2026-12-28T08:10:26+0000",
+     "insights": {
+      "reach": 23,
+      "saved": 0,
+      "shares": 0,
+      "views": 25,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 8274,
+      "reels_skip_rate": 30.4
+     }
+    },
+    {
+     "id": "18090224000707358",
+     "caption": "5 Sätze, die du dir sagen kannst, wenn nichts klappt.\n\nSpeicher dir das für schwere Tage:\n\nSpeicher dir den Beitrag, dam",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhfCXFuFTHV/",
+     "timestamp": "2026-12-28T08:07:51+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18036950540879689",
+     "caption": "Der Marshmallow Test misst etwas anderes\n\nGeduld hat oft weniger mit Disziplin zu tun, als alle sagen.\n\nDieser Kanal läu",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhceDS3B298/",
+     "timestamp": "2026-12-27T08:12:33+0000",
+     "insights": {
+      "reach": 114,
+      "saved": 0,
+      "shares": 0,
+      "views": 131,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 10853,
+      "reels_skip_rate": 32.5
+     }
+    },
+    {
+     "id": "18037152509865921",
+     "caption": "6 Fragen für einen ehrlichen Jahresrückblick.\n\nNimm dir 20 Minuten:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindes",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhcdmdMDlfj/",
+     "timestamp": "2026-12-27T08:08:09+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18030673007930389",
+     "caption": "21 Tage für eine Gewohnheit? Falsch.\n\nWenn es nach drei Wochen noch schwer ist, bist du nicht falsch. Du bist einfach no",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhZ5SNPo2sB/",
+     "timestamp": "2026-12-26T08:12:48+0000",
+     "insights": {
+      "reach": 4,
+      "saved": 0,
+      "shares": 0,
+      "views": 4,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 1118,
+      "reels_skip_rate": 100
+     }
+    },
+    {
+     "id": "18404752858163926",
+     "caption": "Warum Vorsätze oft im Februar enden. Und 5 Dinge, die stattdessen helfen.\n\nWeniger Wille, mehr System:\n\nSpeicher dir den",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhZ5PctjTct/",
+     "timestamp": "2026-12-26T08:12:08+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18142394785672807",
+     "caption": "Warum Vorsätze im Januar sterben\n\nDer gefährlichste Tag für deinen Vorsatz kommt Mitte Januar. Speicher dir das für den ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhXUL-IA8k5/",
+     "timestamp": "2026-12-25T08:10:21+0000",
+     "insights": {
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "views": 2,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 627,
+      "reels_skip_rate": 100
+     }
+    },
+    {
+     "id": "18158228602553248",
+     "caption": "Die 2 Minuten Regel: So trickst du das Aufschieben aus.\n\nIn 5 Schritten:\n\nSpeicher dir den Beitrag, damit du ihn wiederf",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhXUJbGDc_B/",
+     "timestamp": "2026-12-25T08:09:30+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18150188851584707",
+     "caption": "Niemand kommt, um dich zu retten. Das ist die schlechte Nachricht. Die gute: Du brauchst niemanden.\n\nSpeicher dir das fü",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhUv3cGvw9i/",
+     "timestamp": "2026-12-24T08:14:06+0000",
+     "insights": {
+      "reach": 101,
+      "saved": 1,
+      "shares": 0,
+      "views": 109,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3706,
+      "reels_skip_rate": 53.5
+     }
+    },
+    {
+     "id": "18122272799086127",
+     "caption": "Warum du morgens keine Energie hast: 5 Ursachen.\n\nNummer 1 macht fast jeder:\n\nSpeicher dir den Beitrag, damit du ihn wie",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhUvy_kIHOv/",
+     "timestamp": "2026-12-24T08:13:25+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17904907842390667",
+     "caption": "Disziplin ist, das zu tun, was du dir vorgenommen hast. Auch wenn die Lust schon lange weg ist.\n\nSpeicher dir das für di",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhSKdKyhBCn/",
+     "timestamp": "2026-12-23T08:08:53+0000",
+     "insights": {
+      "reach": 77,
+      "saved": 0,
+      "shares": 0,
+      "views": 84,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 2946,
+      "reels_skip_rate": 66.7
+     }
+    },
+    {
+     "id": "17950849068376486",
+     "caption": "6 stoische Regeln für einen ruhigen Kopf.\n\nSeit 2000 Jahren bewährt:\n\nSpeicher dir den Beitrag, damit du ihn wiederfinde",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhSKbf6DMD1/",
+     "timestamp": "2026-12-23T08:08:13+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17996306604118424",
+     "caption": "Vergiss Dropshipping. Vergiss Copy Trading.\n\nAlle Infos findest du über den Link in meiner Bio.\n\nFolge @die.mindsetfabri",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhQBYwYTgY0/",
+     "timestamp": "2026-12-22T12:11:08+0000",
+     "insights": {
+      "reach": 98,
+      "saved": 0,
+      "shares": 0,
+      "views": 111,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2974,
+      "reels_skip_rate": 70.4
+     }
+    },
+    {
+     "id": "18383509024240934",
+     "caption": "5 Sätze, die dein Selbstvertrauen zerstören. Und was du stattdessen sagst.\n\nAb heute anders:\n\nSpeicher dir den Beitrag, ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhQBR14DQUO/",
+     "timestamp": "2026-12-22T12:09:57+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18104950256664439",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhKnoWgjfKs/",
+     "timestamp": "2026-12-20T09:49:24+0000",
+     "caption": "",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18122014783812059",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhAeJaijWni/",
+     "timestamp": "2026-12-16T11:14:08+0000",
+     "caption": "",
+     "insights": {}
+    }
+   ]
+  },
+  "dasgeldkraftwerk": {
+   "info": {
+    "id": "17841411120905728",
+    "followers_count": 2,
+    "media_count": 20,
+    "username": "dasgeldkraftwerk"
+   },
+   "media": [
+    {
+     "id": "17983139385172761",
+     "caption": "6 Fragen vor jedem größeren Kauf.\n\nSpart Geld und Reue:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\nDiese Se",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhpx5N4m_eO/",
+     "timestamp": "2027-01-01T12:15:36+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18353237191256033",
+     "caption": "86 Dollar geschätzt, 219 gezahlt 📺\n\nSo weit lagen Befragte in den USA bei ihren Abos daneben. Schick das dem, der sein P",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhpWjJVxFEI/",
+     "timestamp": "2027-01-01T08:17:26+0000",
+     "insights": {
+      "reach": 114,
+      "saved": 1,
+      "shares": 0,
+      "views": 121,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 7619,
+      "reels_skip_rate": 47.4
+     }
+    },
+    {
+     "id": "17969225934257979",
+     "caption": "Der Notgroschen: 5 Fragen, die du dir stellen solltest.\n\nBevor das Unerwartete kommt:\n\nSpeicher dir den Beitrag, damit d",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhpV8P-DsFp/",
+     "timestamp": "2027-01-01T08:11:21+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18125205068098655",
+     "caption": "Diese Seite postet jeden Tag. Und niemand sitzt dafür am Handy.\n\nSo funktioniert das System:\n\nSpeicher dir den Beitrag, ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnXASuDAsq/",
+     "timestamp": "2026-12-31T13:42:10+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18008774019010530",
+     "caption": "Die 50/30/20 Regel einfach erklärt.\n\nDas simpelste Budget der Welt:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindes",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnNFCZm5tf/",
+     "timestamp": "2026-12-31T12:15:34+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18214098892372364",
+     "caption": "17 Dollar pro Besuch im Fitnessstudio 🏋️\n\nDer Vertrag ist nicht das Problem, der Plan im Kopf schon. Schick das dem, der",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhmyeIVtg74/",
+     "timestamp": "2026-12-31T08:23:35+0000",
+     "insights": {
+      "reach": 135,
+      "saved": 0,
+      "shares": 0,
+      "views": 148,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 16284,
+      "reels_skip_rate": 30.6
+     }
+    },
+    {
+     "id": "18126449486605496",
+     "caption": "Reich vs. wohlhabend: 6 Unterschiede.\n\nEs geht nicht um das Auto:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhmxiatDR_0/",
+     "timestamp": "2026-12-31T08:14:56+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 1,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18188101702428647",
+     "caption": "5 Geldfallen, in die fast jeder tappt.\n\nNummer 2 kostet am meisten:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindes",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkymZAFHb6/",
+     "timestamp": "2026-12-30T13:45:44+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18100379897274432",
+     "caption": "Der Zinseszins erklärt in 6 Folien.\n\nDas achte Weltwunder, einfach gerechnet:\n\nSpeicher dir den Beitrag, damit du ihn wi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkoPDIjr-9/",
+     "timestamp": "2026-12-30T12:15:11+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18137285143874348",
+     "caption": "Erst an Neujahr tanken? 10 Euro weg ⛽\n\nRechnerisch, bei 60 Litern und rund 17 Cent. Stand 29.12.2026. Schick das dem, de",
+     "comments_count": 0,
+     "like_count": 2,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhkM6-Eh8R8/",
+     "timestamp": "2026-12-30T08:17:07+0000",
+     "insights": {
+      "reach": 130,
+      "saved": 0,
+      "shares": 0,
+      "views": 134,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 8141,
+      "reels_skip_rate": 40.3
+     }
+    },
+    {
+     "id": "17937377712162119",
+     "caption": "7 Geldregeln, die dir niemand in der Schule beigebracht hat.\n\nSpeicher dir das:\n\nSpeicher dir den Beitrag, damit du ihn ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkMjqdGqBR/",
+     "timestamp": "2026-12-30T08:13:09+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18120079979127535",
+     "caption": "Wie diese Seite ohne Handy jeden Tag postet. Der Ablauf dahinter.\n\nIn 6 Schritten:\n\nSpeicher dir den Beitrag, damit du i",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiNAMIHEB_/",
+     "timestamp": "2026-12-29T13:38:33+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18119822972617714",
+     "caption": "Warum ist Popcorn im Kino so teuer?\n\nDahinter steckt ein Trick, der dein Ticket günstiger macht.\n\nDieser Kanal läuft KI ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhiC8rhhLhu/",
+     "timestamp": "2026-12-29T12:11:09+0000",
+     "insights": {
+      "reach": 100,
+      "saved": 0,
+      "shares": 0,
+      "views": 114,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 12017,
+      "reels_skip_rate": 45
+     }
+    },
+    {
+     "id": "18051106544838607",
+     "caption": "Wohin geht dein Geld? In 5 Schritten zum Überblick.\n\nOhne komplizierte Tabellen:\n\nSpeicher dir den Beitrag, damit du ihn",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiCoZwn7ho/",
+     "timestamp": "2026-12-29T12:07:56+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18139648114882514",
+     "caption": "Warum du nie hungrig einkaufen solltest\n\nHunger macht Lust auf alles. Sogar auf Dinge, die man gar nicht essen kann.\n\nDi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhhndfQhH1u/",
+     "timestamp": "2026-12-29T08:11:17+0000",
+     "insights": {
+      "reach": 120,
+      "saved": 0,
+      "shares": 0,
+      "views": 128,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 9398,
+      "reels_skip_rate": 46.2
+     }
+    },
+    {
+     "id": "18189758968425862",
+     "caption": "Die 24 Stunden Regel gegen Spontankäufe.\n\nSo funktioniert sie:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\nD",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhhnOQQDmVX/",
+     "timestamp": "2026-12-29T08:08:26+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18132809725914399",
+     "caption": "Was das Wort gratis mit dir macht\n\nNur ein Cent Unterschied, und die Mehrheit greift plötzlich anders zu.\n\nDieser Kanal ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhfCtnBB8Q5/",
+     "timestamp": "2026-12-28T08:11:18+0000",
+     "insights": {
+      "reach": 115,
+      "saved": 0,
+      "shares": 0,
+      "views": 125,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 14668,
+      "reels_skip_rate": 31.6
+     }
+    },
+    {
+     "id": "18121618853031762",
+     "caption": "Mehr verdienen, aber nicht mehr übrig? Das steckt dahinter.\n\nLifestyle Inflation in 5 Folien:\n\nSpeicher dir den Beitrag,",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhfCbvfDHph/",
+     "timestamp": "2026-12-28T08:08:29+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 1,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18004456002020463",
+     "caption": "Mit Karte zahlst du mehr, ohne es zu merken\n\nGleiches Ticket, gleiches Spiel, mehr als doppelt so hohes Gebot.\n\nDieser K",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhceLm0Bc2q/",
+     "timestamp": "2026-12-27T08:13:34+0000",
+     "insights": {
+      "reach": 25,
+      "saved": 0,
+      "shares": 0,
+      "views": 25,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4854,
+      "reels_skip_rate": 60
+     }
+    },
+    {
+     "id": "18125605352594123",
+     "caption": "Fixkosten prüfen: 6 Posten, die viele vergessen.\n\nEinmal im Jahr durchgehen:\n\nSpeicher dir den Beitrag, damit du ihn wie",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhcdtH6EpXP/",
+     "timestamp": "2026-12-27T08:09:04+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18020068061989092",
+     "caption": "Was dein Kaffee wirklich kostet\n\nKein Aufruf zum Verzicht. Nur eine Rechnung, damit du bewusst entscheidest. Keine Anlag",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhZ5sQDA63c/",
+     "timestamp": "2026-12-26T08:16:19+0000",
+     "insights": {
+      "reach": 108,
+      "saved": 1,
+      "shares": 0,
+      "views": 120,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 8065,
+      "reels_skip_rate": 61.7
+     }
+    },
+    {
+     "id": "18117569465176386",
+     "caption": "6 Fragen vor jedem größeren Kauf.\n\nSpart Geld und Reue:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\nDiese Se",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhZ5lQyIdHv/",
+     "timestamp": "2026-12-26T08:15:07+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 1,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17963881167016415",
+     "caption": "Zehn Jahre, 140.000 Euro Unterschied\n\nBeim Sparen zählt nicht der Betrag am meisten, sondern der Startzeitpunkt. Eigene ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhXUey4hStQ/",
+     "timestamp": "2026-12-25T08:12:54+0000",
+     "insights": {
+      "reach": 111,
+      "saved": 0,
+      "shares": 0,
+      "views": 119,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 8284,
+      "reels_skip_rate": 48.2
+     }
+    },
+    {
+     "id": "18103696742235859",
+     "caption": "Der Notgroschen: 5 Fragen, die du dir stellen solltest.\n\nBevor das Unerwartete kommt:\n\nSpeicher dir den Beitrag, damit d",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhXUcNBDWG0/",
+     "timestamp": "2026-12-25T08:12:05+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18033142115699172",
+     "caption": "Niemand kommt, um dich zu retten. Das ist die schlechte Nachricht. Die gute: Du brauchst niemanden.\n\nSpeicher dir das fü",
+     "comments_count": 0,
+     "like_count": 2,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhUwNX-twMx/",
+     "timestamp": "2026-12-24T08:17:12+0000",
+     "insights": {
+      "reach": 110,
+      "saved": 0,
+      "shares": 0,
+      "views": 119,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3641,
+      "reels_skip_rate": 38.2
+     }
+    },
+    {
+     "id": "18141118621658220",
+     "caption": "Die 50/30/20 Regel einfach erklärt.\n\nDas simpelste Budget der Welt:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindes",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhUwGDboA8X/",
+     "timestamp": "2026-12-24T08:16:00+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18062253011813247",
+     "caption": "Disziplin ist, das zu tun, was du dir vorgenommen hast. Auch wenn die Lust schon lange weg ist.\n\nSpeicher dir das für di",
+     "comments_count": 0,
+     "like_count": 2,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhSKnsQqM35/",
+     "timestamp": "2026-12-23T08:10:20+0000",
+     "insights": {
+      "reach": 112,
+      "saved": 1,
+      "shares": 0,
+      "views": 121,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 3632,
+      "reels_skip_rate": 56.4
+     }
+    },
+    {
+     "id": "18141272981508922",
+     "caption": "Reich vs. wohlhabend: 6 Unterschiede.\n\nEs geht nicht um das Auto:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhSKmB_nS9R/",
+     "timestamp": "2026-12-23T08:09:40+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 1,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18119474381134708",
+     "caption": "Vergiss Dropshipping. Vergiss Copy Trading.\n\nAlle Infos findest du über den Link in meiner Bio.\n\nFolge @dasgeldkraftwerk",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhQBx4kCoDo/",
+     "timestamp": "2026-12-22T12:14:41+0000",
+     "insights": {
+      "reach": 53,
+      "saved": 0,
+      "shares": 0,
+      "views": 60,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3027,
+      "reels_skip_rate": 72.2
+     }
+    },
+    {
+     "id": "18111443053982988",
+     "caption": "5 Geldfallen, in die fast jeder tappt.\n\nNummer 2 kostet am meisten:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindes",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhQBpeRJdoF/",
+     "timestamp": "2026-12-22T12:13:10+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18008581977031309",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhKoJ6tjQLk/",
+     "timestamp": "2026-12-20T09:53:59+0000",
+     "caption": "",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18182662123451406",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhAepa6Dd9m/",
+     "timestamp": "2026-12-16T11:18:30+0000",
+     "caption": "",
+     "insights": {}
+    }
+   ]
+  },
+  "geldwissenkompakt": {
+   "info": {
+    "id": "17841449805897142",
+    "followers_count": 0,
+    "media_count": 20,
+    "username": "geld.wissenkompakt"
+   },
+   "media": [
+    {
+     "id": "18003509787024511",
+     "caption": "Der Dispo: 5 Fakten zum Überziehungskredit.\n\nWas viele nicht wissen:\n\nSpeicher dir den Beitrag, damit du ihn wiederfinde",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhpx9lljLcs/",
+     "timestamp": "2027-01-01T12:16:12+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18126413789051733",
+     "caption": "900 Millionen Dollar. Aus Versehen überwiesen 🏦\n\nDrei Leute haben geprüft, keiner hat es gemerkt. Schick das dem, der je",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhpWM5QyvrO/",
+     "timestamp": "2027-01-01T08:14:14+0000",
+     "insights": {
+      "reach": 86,
+      "saved": 0,
+      "shares": 0,
+      "views": 95,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 16185,
+      "reels_skip_rate": 28.6
+     }
+    },
+    {
+     "id": "17928842658225547",
+     "caption": "Sollzins oder Effektivzins? Der Unterschied einfach erklärt.\n\nWichtig bei jedem Kredit:\n\nSpeicher dir den Beitrag, damit",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhpWAx8HVix/",
+     "timestamp": "2027-01-01T08:11:58+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18119776289034862",
+     "caption": "Diese Seite postet jeden Tag. Und niemand sitzt dafür am Handy.\n\nSo funktioniert das System:\n\nSpeicher dir den Beitrag, ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnXGlHkqrx/",
+     "timestamp": "2026-12-31T13:43:01+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17890722603510838",
+     "caption": "Brutto vs. Netto: Wohin dein Gehalt wirklich geht.\n\nDas steht auf deiner Abrechnung:\n\nSpeicher dir den Beitrag, damit du",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnNUUpm3Ix/",
+     "timestamp": "2026-12-31T12:17:42+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18175874011483883",
+     "caption": "Eine Million Euro in Fünfzigern 💼\n\nDer Koffer aus dem Film ist in echt ein Kraftakt. Schick das dem, der jedem Film den ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhmyIHDJjsU/",
+     "timestamp": "2026-12-31T08:20:24+0000",
+     "insights": {
+      "reach": 114,
+      "saved": 0,
+      "shares": 0,
+      "views": 125,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 11835,
+      "reels_skip_rate": 49.1
+     }
+    },
+    {
+     "id": "18383686594242261",
+     "caption": "Schufa: 5 Fakten, die du kennen solltest.\n\nNummer 1 nutzt kaum jemand:\n\nSpeicher dir den Beitrag, damit du ihn wiederfin",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhmxv1yGvaE/",
+     "timestamp": "2026-12-31T08:16:36+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18138966232804744",
+     "caption": "Inflation erklärt: Warum dein Geld jedes Jahr weniger wert ist.\n\nMit Rechenbeispiel:\n\nSpeicher dir den Beitrag, damit du",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhky1M-FAly/",
+     "timestamp": "2026-12-30T13:47:45+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18137428102837916",
+     "caption": "Was ist ein ETF? In 6 Folien erklärt.\n\nOhne Fachchinesisch:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\nDies",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkohXmDSdi/",
+     "timestamp": "2026-12-30T12:17:42+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18113199272357992",
+     "caption": "Dieser Gutschein stirbt an Silvester 🎁\n\nGilt in der Regel für Gutscheine von 2023 ohne Datum. Keine Rechtsberatung. Schi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhkMwNKiRNk/",
+     "timestamp": "2026-12-30T08:15:16+0000",
+     "insights": {
+      "reach": 110,
+      "saved": 0,
+      "shares": 0,
+      "views": 116,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 10435,
+      "reels_skip_rate": 39.4
+     }
+    },
+    {
+     "id": "17878023006644004",
+     "caption": "7 Finanzbegriffe, die jeder Erwachsene kennen sollte.\n\nIn je einem Satz erklärt:\n\nSpeicher dir den Beitrag, damit du ihn",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkMo3LDtBL/",
+     "timestamp": "2026-12-30T08:13:52+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18043087091849357",
+     "caption": "Wie diese Seite ohne Handy jeden Tag postet. Der Ablauf dahinter.\n\nIn 6 Schritten:\n\nSpeicher dir den Beitrag, damit du i",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiNFjIGpVB/",
+     "timestamp": "2026-12-29T13:39:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17984420118159062",
+     "caption": "Alles Gold der Welt in einem Würfel\n\nSo klein ist der Würfel wirklich. Und so schwer.\n\nDieser Kanal läuft KI automatisie",
+     "comments_count": 0,
+     "like_count": 2,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhiDBnnxg7O/",
+     "timestamp": "2026-12-29T12:11:51+0000",
+     "insights": {
+      "reach": 115,
+      "saved": 0,
+      "shares": 0,
+      "views": 125,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 15754,
+      "reels_skip_rate": 29.6
+     }
+    },
+    {
+     "id": "17877135588645656",
+     "caption": "Brutto, Netto, Steuerklasse: 5 Begriffe auf deiner Lohnabrechnung.\n\nKurz erklärt:\n\nSpeicher dir den Beitrag, damit du ih",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiCvdCkuby/",
+     "timestamp": "2026-12-29T12:08:54+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18177035422461505",
+     "caption": "Dein Hund frisst 50 Euro. Geld weg?\n\nEs gibt eine Stelle, die kaputte Scheine rettet. Sogar verdaute.\n\nDieser Kanal läuf",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhhnr0QRUje/",
+     "timestamp": "2026-12-29T08:12:49+0000",
+     "insights": {
+      "reach": 102,
+      "saved": 0,
+      "shares": 0,
+      "views": 118,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 12508,
+      "reels_skip_rate": 45.1
+     }
+    },
+    {
+     "id": "18360923938282627",
+     "caption": "Das magische Dreieck der Geldanlage.\n\n3 Ziele, die sich gegenseitig bremsen:\n\nSpeicher dir den Beitrag, damit du ihn wie",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhhnTEmDjX5/",
+     "timestamp": "2026-12-29T08:09:05+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18021670823996566",
+     "caption": "Warum hat diese Münze Rillen?\n\nDie Rillen am Rand waren ein Schutz gegen Betrüger. Heute haben sie eine neue Aufgabe.\n\nD",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhfCyMYpwUl/",
+     "timestamp": "2026-12-28T08:12:11+0000",
+     "insights": {
+      "reach": 102,
+      "saved": 0,
+      "shares": 0,
+      "views": 114,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 11971,
+      "reels_skip_rate": 55
+     }
+    },
+    {
+     "id": "17988466080066920",
+     "caption": "Kalte Progression einfach erklärt.\n\nWarum eine Erhöhung weniger bringt, als sie scheint:\n\nSpeicher dir den Beitrag, dami",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhfCgMyGzAZ/",
+     "timestamp": "2026-12-28T08:09:05+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18659914870029545",
+     "caption": "Wann verdoppelt sich dein Geld?\n\nTeile 72 durch den Zinssatz. Faustregel, genau gerechnet sind es bei drei Prozent etwa ",
+     "comments_count": 0,
+     "like_count": 1,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhcd5r-viDA/",
+     "timestamp": "2026-12-27T08:11:13+0000",
+     "insights": {
+      "reach": 127,
+      "saved": 0,
+      "shares": 0,
+      "views": 143,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 7799,
+      "reels_skip_rate": 55.1
+     }
+    },
+    {
+     "id": "17923876758468239",
+     "caption": "Was ist Diversifikation? In 6 Folien erklärt.\n\nEin Grundbegriff der Geldanlage:\n\nSpeicher dir den Beitrag, damit du ihn ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhcdzh1mygD/",
+     "timestamp": "2026-12-27T08:09:55+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17995652925094841",
+     "caption": "Bank pleite, Geld weg?\n\nKonto und Depot sind bei einer Bankpleite zwei völlig verschiedene Dinge.\n\nDieser Kanal läuft KI",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhZ5_BVBnKk/",
+     "timestamp": "2026-12-26T08:18:55+0000",
+     "insights": {
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "views": 2,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 9155,
+      "reels_skip_rate": 100
+     }
+    },
+    {
+     "id": "18123382573993824",
+     "caption": "Der Dispo: 5 Fakten zum Überziehungskredit.\n\nWas viele nicht wissen:\n\nSpeicher dir den Beitrag, damit du ihn wiederfinde",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhZ59dXoakD/",
+     "timestamp": "2026-12-26T08:18:14+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18159058003542694",
+     "caption": "Warum 100 Euro schrumpfen\n\nBargeld ist sicher vor Diebstahl, nicht vor Inflation. Eigene Rechnung, keine Anlageberatung.",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhXUyy0Og4B/",
+     "timestamp": "2026-12-25T08:15:19+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 4457,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "18664954012003720",
+     "caption": "Sollzins oder Effektivzins? Der Unterschied einfach erklärt.\n\nWichtig bei jedem Kredit:\n\nSpeicher dir den Beitrag, damit",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhXUwNwjSeG/",
+     "timestamp": "2026-12-25T08:14:48+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18206119396388845",
+     "caption": "Niemand kommt, um dich zu retten. Das ist die schlechte Nachricht. Die gute: Du brauchst niemanden.\n\nSpeicher dir das fü",
+     "comments_count": 0,
+     "like_count": 4,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhUwg1Fhlc7/",
+     "timestamp": "2026-12-24T08:19:46+0000",
+     "insights": {
+      "reach": 99,
+      "saved": 0,
+      "shares": 0,
+      "views": 111,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 3520,
+      "reels_skip_rate": 58
+     }
+    },
+    {
+     "id": "18149238913608353",
+     "caption": "Brutto vs. Netto: Wohin dein Gehalt wirklich geht.\n\nDas steht auf deiner Abrechnung:\n\nSpeicher dir den Beitrag, damit du",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhUweJ4oNJz/",
+     "timestamp": "2026-12-24T08:19:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18658404646043349",
+     "caption": "Disziplin ist, das zu tun, was du dir vorgenommen hast. Auch wenn die Lust schon lange weg ist.\n\nSpeicher dir das für di",
+     "comments_count": 0,
+     "like_count": 4,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhSKx4oB5d5/",
+     "timestamp": "2026-12-23T08:11:44+0000",
+     "insights": {
+      "reach": 111,
+      "saved": 0,
+      "shares": 0,
+      "views": 124,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 2979,
+      "reels_skip_rate": 65.8
+     }
+    },
+    {
+     "id": "18025013519955546",
+     "caption": "Schufa: 5 Fakten, die du kennen solltest.\n\nNummer 1 nutzt kaum jemand:\n\nSpeicher dir den Beitrag, damit du ihn wiederfin",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhSKv_6jZ0G/",
+     "timestamp": "2026-12-23T08:11:04+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17992528181880151",
+     "caption": "Vergiss Dropshipping. Vergiss Copy Trading.\n\nAlle Infos findest du über den Link in meiner Bio.\n\nFolge @geld.wissenkompa",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhQCGDySErW/",
+     "timestamp": "2026-12-22T12:17:17+0000",
+     "insights": {
+      "reach": 58,
+      "saved": 0,
+      "shares": 0,
+      "views": 64,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 2961,
+      "reels_skip_rate": 72.4
+     }
+    },
+    {
+     "id": "18095685743254929",
+     "caption": "Inflation erklärt: Warum dein Geld jedes Jahr weniger wert ist.\n\nMit Rechenbeispiel:\n\nSpeicher dir den Beitrag, damit du",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhQCCglJZC_/",
+     "timestamp": "2026-12-22T12:16:37+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18296118076294823",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhKl_2Ejbc6/",
+     "timestamp": "2026-12-20T09:35:08+0000",
+     "caption": "",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18103917575654748",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhAfH3XDRuy/",
+     "timestamp": "2026-12-16T11:22:39+0000",
+     "caption": "",
+     "insights": {}
+    }
+   ]
+  },
+  "psychofakten": {
+   "info": {
+    "id": "17841457367965804",
+    "followers_count": 0,
+    "media_count": 20,
+    "username": "psychofaktende"
+   },
+   "media": [
+    {
+     "id": "18151366636577940",
+     "caption": "Kognitive Dissonanz: Warum wir uns Entscheidungen schönreden.\n\nIn 5 Folien:\n\nSpeicher dir den Beitrag, damit du ihn wied",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhpyCiAjk9X/",
+     "timestamp": "2027-01-01T12:16:54+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18138476113805371",
+     "caption": "Plötzlich steht da ein anderer Mann 🚪\n\nEin Versuch von 1998, und viele merkten nichts. Schick das dem, der neue Frisuren",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhpWWoJBVBd/",
+     "timestamp": "2027-01-01T08:15:45+0000",
+     "insights": {
+      "reach": 115,
+      "saved": 1,
+      "shares": 0,
+      "views": 134,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 11853,
+      "reels_skip_rate": 34.8
+     }
+    },
+    {
+     "id": "18121658009604444",
+     "caption": "Der Sunk Cost Effekt: Warum wir an schlechten Entscheidungen festhalten.\n\nUnd wie du ihn erkennst:\n\nSpeicher dir den Bei",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhpWFEqjl3p/",
+     "timestamp": "2027-01-01T08:12:33+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18147056734621404",
+     "caption": "Diese Seite postet jeden Tag. Und niemand sitzt dafür am Handy.\n\nSo funktioniert das System:\n\nSpeicher dir den Beitrag, ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnXNBODb3J/",
+     "timestamp": "2026-12-31T13:43:54+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18086525129562816",
+     "caption": "Die Peak End Regel: Was wir wirklich von Erlebnissen behalten.\n\nErklärt in 5 Folien:\n\nSpeicher dir den Beitrag, damit du",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhnNfJ1jiLN/",
+     "timestamp": "2026-12-31T12:18:59+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17985250943920050",
+     "caption": "Ein Gorilla läuft durchs Bild. Siehst du ihn? 🦍\n\nDein Kopf zeigt dir vor allem das, wonach du suchst. Schick das dem, de",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhmyQ7zyQJv/",
+     "timestamp": "2026-12-31T08:21:50+0000",
+     "insights": {
+      "reach": 125,
+      "saved": 0,
+      "shares": 0,
+      "views": 131,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 10176,
+      "reels_skip_rate": 35.5
+     }
+    },
+    {
+     "id": "18029973998713971",
+     "caption": "Warum du Entscheidungen bereust: 5 Denkfehler.\n\nErkenne sie beim nächsten Mal:\n\nSpeicher dir den Beitrag, damit du ihn w",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhmx6sSGt5i/",
+     "timestamp": "2026-12-31T08:18:17+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17969230968248347",
+     "caption": "5 Psychologie Tricks für bessere Gespräche.\n\nWirken sofort:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\nDies",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkzEh-FFzL/",
+     "timestamp": "2026-12-30T13:49:50+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18124316429077693",
+     "caption": "Der Zeigarnik Effekt: Warum dich Unerledigtes nicht loslässt.\n\nUnd wie du ihn nutzt:\n\nSpeicher dir den Beitrag, damit du",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkotDKDE4e/",
+     "timestamp": "2026-12-30T12:19:06+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18659364556053520",
+     "caption": "Du zuckst. Aber es ist nicht deine Hand 🖐️\n\nSo leicht lässt sich dein Kopf austricksen. Schick das dem, der sagt, ihn ka",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhkNCS7sSVa/",
+     "timestamp": "2026-12-30T08:17:47+0000",
+     "insights": {
+      "reach": 124,
+      "saved": 0,
+      "shares": 0,
+      "views": 134,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 10984,
+      "reels_skip_rate": 41.1
+     }
+    },
+    {
+     "id": "18654148096006030",
+     "caption": "7 psychologische Effekte, die dein Verhalten steuern.\n\nOhne dass du es merkst:\n\nSpeicher dir den Beitrag, damit du ihn w",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhkMucFHA0w/",
+     "timestamp": "2026-12-30T08:14:38+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18479742382191216",
+     "caption": "Wie diese Seite ohne Handy jeden Tag postet. Der Ablauf dahinter.\n\nIn 6 Schritten:\n\nSpeicher dir den Beitrag, damit du i",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiNK3Cjype/",
+     "timestamp": "2026-12-29T13:40:01+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18134368645645704",
+     "caption": "Warum klingt deine Stimme auf Aufnahmen so komisch?\n\nDu hörst dich anders als alle anderen. Und heimlich magst du deine ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhiDNFxK07p/",
+     "timestamp": "2026-12-29T12:13:31+0000",
+     "insights": {
+      "reach": 107,
+      "saved": 0,
+      "shares": 0,
+      "views": 121,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 8223,
+      "reels_skip_rate": 57.9
+     }
+    },
+    {
+     "id": "17888979582526829",
+     "caption": "5 Gesprächsfehler, die sympathisch wirken verhindern.\n\nUnd was besser wirkt:\n\nSpeicher dir den Beitrag, damit du ihn wie",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhiC0NDGMdg/",
+     "timestamp": "2026-12-29T12:09:32+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18108995036438182",
+     "caption": "Wer sieht den Fleck auf deinem Shirt?\n\nViel weniger Leute, als du denkst. Und dafür gibt es einen Namen.\n\nDieser Kanal l",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/Dhhn09shboa/",
+     "timestamp": "2026-12-29T08:14:10+0000",
+     "insights": {
+      "reach": 112,
+      "saved": 0,
+      "shares": 1,
+      "views": 118,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 11038,
+      "reels_skip_rate": 34.2
+     }
+    },
+    {
+     "id": "17929032465448854",
+     "caption": "Der Spotlight Effekt: Andere achten viel weniger auf dich, als du denkst.\n\n5 Folien, die entlasten:\n\nSpeicher dir den Be",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhhnXNlDYCr/",
+     "timestamp": "2026-12-29T08:09:39+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18617083687068066",
+     "caption": "Warum schaut dich diese Steckdose an?\n\nDein Gehirn sieht Gesichter, wo keine sind. Das nennt sich Pareidolie.\n\nDieser Ka",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhfC44UoHfG/",
+     "timestamp": "2026-12-28T08:12:54+0000",
+     "insights": {
+      "reach": 100,
+      "saved": 0,
+      "shares": 0,
+      "views": 110,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7419,
+      "reels_skip_rate": 47
+     }
+    },
+    {
+     "id": "18478171534187362",
+     "caption": "Warum wir uns an Negatives stärker erinnern.\n\nDie Negativitätsverzerrung erklärt:\n\nSpeicher dir den Beitrag, damit du ih",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhfCk3LCeP3/",
+     "timestamp": "2026-12-28T08:09:44+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 1,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18107437235467398",
+     "caption": "Ein Glücksrad verändert deine Meinung\n\nWer die erste Zahl nennt, steuert dein Gefühl für den Preis.\n\nDieser Kanal läuft ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhceSezKsip/",
+     "timestamp": "2026-12-27T08:14:35+0000",
+     "insights": {
+      "reach": 113,
+      "saved": 0,
+      "shares": 0,
+      "views": 123,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 13435,
+      "reels_skip_rate": 38.4
+     }
+    },
+    {
+     "id": "18157866466543240",
+     "caption": "Der Bystander Effekt: Warum in Gruppen oft niemand hilft.\n\nUnd was du im Notfall tun kannst:\n\nSpeicher dir den Beitrag, ",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/Dhcd4DiJHhb/",
+     "timestamp": "2026-12-27T08:10:34+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 1,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18345547348278572",
+     "caption": "Warum du an der Tür vergisst\n\nDu wirst nicht vergesslich. Dein Gehirn blättert nur um.\n\nDieser Kanal läuft KI automatisi",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhZ6VhjhxPH/",
+     "timestamp": "2026-12-26T08:21:57+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 777,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "18146614993715184",
+     "caption": "Kognitive Dissonanz: Warum wir uns Entscheidungen schönreden.\n\nIn 5 Folien:\n\nSpeicher dir den Beitrag, damit du ihn wied",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhZ6P12oU4t/",
+     "timestamp": "2026-12-26T08:20:56+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18120178700581340",
+     "caption": "Warum du deinen Namen überall hörst\n\nDer Cocktailparty Effekt. Dein Gehirn ist ein Türsteher, der deinen Namen immer rei",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhXVFzRBRJk/",
+     "timestamp": "2026-12-25T08:18:03+0000",
+     "insights": {
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "views": 1,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 6666,
+      "reels_skip_rate": 0
+     }
+    },
+    {
+     "id": "18587050612072569",
+     "caption": "Der Sunk Cost Effekt: Warum wir an schlechten Entscheidungen festhalten.\n\nUnd wie du ihn erkennst:\n\nSpeicher dir den Bei",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhXVDIYjV47/",
+     "timestamp": "2026-12-25T08:17:23+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18132410884919050",
+     "caption": "Niemand kommt, um dich zu retten. Das ist die schlechte Nachricht. Die gute: Du brauchst niemanden.\n\nSpeicher dir das fü",
+     "comments_count": 0,
+     "like_count": 2,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhUwx0mqsze/",
+     "timestamp": "2026-12-24T08:22:15+0000",
+     "insights": {
+      "reach": 105,
+      "saved": 0,
+      "shares": 0,
+      "views": 111,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3358,
+      "reels_skip_rate": 51.9
+     }
+    },
+    {
+     "id": "17917503105577577",
+     "caption": "Die Peak End Regel: Was wir wirklich von Erlebnissen behalten.\n\nErklärt in 5 Folien:\n\nSpeicher dir den Beitrag, damit du",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhUwvJboCsS/",
+     "timestamp": "2026-12-24T08:21:36+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17948533845400372",
+     "caption": "Disziplin ist, das zu tun, was du dir vorgenommen hast. Auch wenn die Lust schon lange weg ist.\n\nSpeicher dir das für di",
+     "comments_count": 0,
+     "like_count": 4,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhSK7PsIEDn/",
+     "timestamp": "2026-12-23T08:12:50+0000",
+     "insights": {
+      "reach": 110,
+      "saved": 0,
+      "shares": 0,
+      "views": 122,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 3440,
+      "reels_skip_rate": 60.9
+     }
+    },
+    {
+     "id": "18182501656490785",
+     "caption": "Warum du Entscheidungen bereust: 5 Denkfehler.\n\nErkenne sie beim nächsten Mal:\n\nSpeicher dir den Beitrag, damit du ihn w",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhSK5uQDLdn/",
+     "timestamp": "2026-12-23T08:12:20+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "17907941049370827",
+     "caption": "Vergiss Dropshipping. Vergiss Copy Trading.\n\nAlle Infos findest du über den Link in meiner Bio.\n\nFolge @psychofaktende u",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "REELS",
+     "media_type": "VIDEO",
+     "permalink": "https://www.instagram.com/reel/DhQCf4qCFr1/",
+     "timestamp": "2026-12-22T12:20:49+0000",
+     "insights": {
+      "reach": 106,
+      "saved": 0,
+      "shares": 0,
+      "views": 123,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 3471,
+      "reels_skip_rate": 66
+     }
+    },
+    {
+     "id": "17984922237175777",
+     "caption": "5 Psychologie Tricks für bessere Gespräche.\n\nWirken sofort:\n\nSpeicher dir den Beitrag, damit du ihn wiederfindest.\n\nKomm",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhQCWdQJeZS/",
+     "timestamp": "2026-12-22T12:19:19+0000",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18126852443283622",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhKoqZYAKpW/",
+     "timestamp": "2026-12-20T09:58:25+0000",
+     "caption": "",
+     "insights": {
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "views": 0,
+      "total_interactions": 0
+     }
+    },
+    {
+     "id": "18123106991326042",
+     "caption": "7 psychologische Effekte, die dein Verhalten steuern.\n\nOhne dass du es merkst:\n\nSpeicher dir den Beitrag, damit du ihn w",
+     "comments_count": 0,
+     "like_count": 0,
+     "media_product_type": "FEED",
+     "media_type": "CAROUSEL_ALBUM",
+     "permalink": "https://www.instagram.com/p/DhAcYinAP3t/",
+     "timestamp": "2026-12-16T10:58:43+0000",
+     "insights": {}
+    }
+   ]
+  }
+ }
+}
