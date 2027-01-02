@@ -421,5 +421,22 @@
   "done_long": false,
   "done_shorts": 0,
   "done_thumb": false
+ },
+ {
+  "v": "akteversessen/v23",
+  "kanal": "akteversessen",
+  "date": "2027-01-05",
+  "long": "18:00",
+  "shorts": [
+   "18:20",
+   "18:40",
+   "19:00",
+   "19:20",
+   "19:40",
+   "20:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
