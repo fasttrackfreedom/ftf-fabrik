@@ -219,5 +219,39 @@
   "status": "gesperrt",
   "gesperrt_seit": "2026-12-24",
   "hinweis": "Instagram Sperre, Einspruch am 24.12.2026 eingelegt. Bei Freischaltung zurück nach accounts.json."
+ },
+ "theaifreeway": {
+  "lang": "en",
+  "handle": "@the.ai.freeway",
+  "ig_user_id": "17841480402443410",
+  "tz": "America/New_York",
+  "times": {
+   "story": [
+    "08:30",
+    "14:30",
+    "20:00"
+   ],
+   "post": [
+    "09:00",
+    "13:00",
+    "18:30"
+   ],
+   "reel": [
+    "09:00",
+    "13:00",
+    "18:30"
+   ]
+  },
+  "product_url": "theaifreeway.vercel.app",
+  "youtube": false,
+  "page_id": "61596777611628",
+  "funnel_url": "https://theaifreeway.vercel.app/en/autopilot/",
+  "kette": "ki_en",
+  "per_day": {
+   "car": 1,
+   "reel": 3,
+   "story": 1
+  },
+  "note": "Von Instagram gesperrt am 2027-01-02 (Kontointegritaet, Verbindung zu anderem Konto). Nach erfolgreichem Einspruch zurueck nach accounts.json."
  }
 }

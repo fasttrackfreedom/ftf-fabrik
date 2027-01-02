@@ -31,39 +31,6 @@
    "story": 1
   }
  },
- "theaifreeway": {
-  "lang": "en",
-  "handle": "@the.ai.freeway",
-  "ig_user_id": "17841480402443410",
-  "tz": "America/New_York",
-  "times": {
-   "story": [
-    "08:30",
-    "14:30",
-    "20:00"
-   ],
-   "post": [
-    "09:00",
-    "13:00",
-    "18:30"
-   ],
-   "reel": [
-    "09:00",
-    "13:00",
-    "18:30"
-   ]
-  },
-  "product_url": "theaifreeway.vercel.app",
-  "youtube": false,
-  "page_id": "61596777611628",
-  "funnel_url": "https://theaifreeway.vercel.app/en/autopilot/",
-  "kette": "ki_en",
-  "per_day": {
-   "car": 1,
-   "reel": 3,
-   "story": 1
-  }
- },
  "mindsetfabrik": {
   "lang": "de",
   "handle": "@die.mindsetfabrik",
