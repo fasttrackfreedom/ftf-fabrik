@@ -50,5 +50,22 @@
   "done_long": false,
   "done_shorts": 0,
   "done_thumb": false
+ },
+ {
+  "v": "unsolved3d/v04",
+  "kanal": "unsolved3d",
+  "date": "2027-01-04",
+  "long": "11:00",
+  "shorts": [
+   "11:20",
+   "11:40",
+   "12:00",
+   "12:20",
+   "12:40",
+   "13:00"
+  ],
+  "done_long": false,
+  "done_shorts": 0,
+  "done_thumb": false
  }
 ]
